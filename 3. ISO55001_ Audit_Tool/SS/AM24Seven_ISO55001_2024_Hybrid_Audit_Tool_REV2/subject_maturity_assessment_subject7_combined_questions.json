@@ -1,0 +1,172 @@
+[
+  {
+    "element": "10.1 Nonconformity and corrective action",
+    "theme": "ISO 10 / Governance intent",
+    "question": "Is there approved governance that defines how 10.1 Nonconformity and corrective action is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactive / Nonconforming: 10.1 Nonconformity and corrective action is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 10.1 Nonconformity and corrective action exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 10.1 Nonconformity and corrective action is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for nonconformity control, learning and improvement realisation.",
+      "4 - Integrated / Managed: 10.1 Nonconformity and corrective action is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 10.1 Nonconformity and corrective action is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 10 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoClause": "10",
+    "gfmamOverlay": "Corrective Action and Continual Improvement",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "10.1 Nonconformity and corrective action",
+    "theme": "ISO 10 / Process design",
+    "question": "Is there a defined, repeatable process for 10.1 Nonconformity and corrective action that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactive / Nonconforming: 10.1 Nonconformity and corrective action is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 10.1 Nonconformity and corrective action exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 10.1 Nonconformity and corrective action is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for nonconformity control, learning and improvement realisation.",
+      "4 - Integrated / Managed: 10.1 Nonconformity and corrective action is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 10.1 Nonconformity and corrective action is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 10 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoClause": "10",
+    "gfmamOverlay": "Corrective Action and Continual Improvement",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "10.1 Nonconformity and corrective action",
+    "theme": "ISO 10 / Evidence and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 10.1 Nonconformity and corrective action is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactive / Nonconforming: 10.1 Nonconformity and corrective action is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 10.1 Nonconformity and corrective action exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 10.1 Nonconformity and corrective action is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for nonconformity control, learning and improvement realisation.",
+      "4 - Integrated / Managed: 10.1 Nonconformity and corrective action is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 10.1 Nonconformity and corrective action is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 10 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoClause": "10",
+    "gfmamOverlay": "Corrective Action and Continual Improvement",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "10.1 Nonconformity and corrective action",
+    "theme": "ISO 10 / Integration and decision making",
+    "question": "Is 10.1 Nonconformity and corrective action integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactive / Nonconforming: 10.1 Nonconformity and corrective action is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 10.1 Nonconformity and corrective action exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 10.1 Nonconformity and corrective action is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for nonconformity control, learning and improvement realisation.",
+      "4 - Integrated / Managed: 10.1 Nonconformity and corrective action is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 10.1 Nonconformity and corrective action is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 10 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoClause": "10",
+    "gfmamOverlay": "Corrective Action and Continual Improvement",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "10.1 Nonconformity and corrective action",
+    "theme": "ISO 10 / Review and improvement",
+    "question": "Is 10.1 Nonconformity and corrective action periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactive / Nonconforming: 10.1 Nonconformity and corrective action is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 10.1 Nonconformity and corrective action exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 10.1 Nonconformity and corrective action is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for nonconformity control, learning and improvement realisation.",
+      "4 - Integrated / Managed: 10.1 Nonconformity and corrective action is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 10.1 Nonconformity and corrective action is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 10 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoClause": "10",
+    "gfmamOverlay": "Corrective Action and Continual Improvement",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "10.2 Continual improvement",
+    "theme": "ISO 10 / Governance intent",
+    "question": "Is there approved governance that defines how 10.2 Continual improvement is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactive / Nonconforming: 10.2 Continual improvement is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 10.2 Continual improvement exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 10.2 Continual improvement is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for nonconformity control, learning and improvement realisation.",
+      "4 - Integrated / Managed: 10.2 Continual improvement is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 10.2 Continual improvement is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 10 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoClause": "10",
+    "gfmamOverlay": "Corrective Action and Continual Improvement",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "10.2 Continual improvement",
+    "theme": "ISO 10 / Process design",
+    "question": "Is there a defined, repeatable process for 10.2 Continual improvement that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactive / Nonconforming: 10.2 Continual improvement is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 10.2 Continual improvement exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 10.2 Continual improvement is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for nonconformity control, learning and improvement realisation.",
+      "4 - Integrated / Managed: 10.2 Continual improvement is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 10.2 Continual improvement is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 10 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoClause": "10",
+    "gfmamOverlay": "Corrective Action and Continual Improvement",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "10.2 Continual improvement",
+    "theme": "ISO 10 / Evidence and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 10.2 Continual improvement is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactive / Nonconforming: 10.2 Continual improvement is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 10.2 Continual improvement exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 10.2 Continual improvement is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for nonconformity control, learning and improvement realisation.",
+      "4 - Integrated / Managed: 10.2 Continual improvement is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 10.2 Continual improvement is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 10 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoClause": "10",
+    "gfmamOverlay": "Corrective Action and Continual Improvement",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "10.2 Continual improvement",
+    "theme": "ISO 10 / Integration and decision making",
+    "question": "Is 10.2 Continual improvement integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactive / Nonconforming: 10.2 Continual improvement is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 10.2 Continual improvement exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 10.2 Continual improvement is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for nonconformity control, learning and improvement realisation.",
+      "4 - Integrated / Managed: 10.2 Continual improvement is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 10.2 Continual improvement is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 10 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoClause": "10",
+    "gfmamOverlay": "Corrective Action and Continual Improvement",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "10.2 Continual improvement",
+    "theme": "ISO 10 / Review and improvement",
+    "question": "Is 10.2 Continual improvement periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactive / Nonconforming: 10.2 Continual improvement is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 10.2 Continual improvement exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 10.2 Continual improvement is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for nonconformity control, learning and improvement realisation.",
+      "4 - Integrated / Managed: 10.2 Continual improvement is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 10.2 Continual improvement is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 10 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoClause": "10",
+    "gfmamOverlay": "Corrective Action and Continual Improvement",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "element": "9.1 Monitoring, measurement, analysis and evaluation",
+    "theme": "ISO 55001:2024 Clause 9 - Performance Evaluation",
+    "clause": "9.",
+    "subClause": "9.1",
+    "questionNo": "ISO-49",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine what needs to be monitored and measured related to meeting stakeholder requirements in accordance with ISO 55001:2024 clause 9.1 (Monitoring, measurement, analysis and evaluation)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 9.1 Monitoring, measurement, analysis and evaluation is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 9.1 Monitoring, measurement, analysis and evaluation are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 9.1 Monitoring, measurement, analysis and evaluation is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 9.1 Monitoring, measurement, analysis and evaluation is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 9.1 Monitoring, measurement, analysis and evaluation is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 9.1 Monitoring, measurement, analysis and evaluation: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Stakeholder needs and expectations register, communication plan and requirement traceability matrix",
+    "auditPrompts": "• Does this determination include the performance of the assets, asset management, and the asset management system?",
+    "whyItMatters": "Monitoring, measuring, analyzing, and evaluating the performance of assets, asset management, and the asset management system is essential to determine whether the intended outcomes of the asset management system are being achieved. These activities also support evidence-based decision making, providing assurance to stakeholders, and identification of improvement opportunities. ISO 55001 expands the performance lens by emphasizing that organizations must determine what to monitor, how to evaluate it, and how results are reported, across i) asset performance, ii) financial and non-financial asset management performance, iii) asset management system performance, and iv) effectiveness of risk and opportunity management processes. This clause also emphasizes the need to consider the timing, methods, and retention of documented information as evidence of analysis and evaluation results. These requirements align with the broader ISO 55000 intent of systematic value realization, continual improvement, and risk-informed asset management. Without clarity on what to monitor and why, organizations risk underperforming, misinforming stakeholders, or making suboptimal investment or lifecycle decisions. A cost-effective and risk-based approach to monitoring ensures that data gathering supports organizational objectives while considering constraints on resources and relevance of information.",
+    "questionGuidance": "When evaluating an organization's alignment with this question, the assessor should consider the scope of 'monitoring' (ISO 55001 Clause 3.1.10) and 'performance' (ISO 55001 Clause 3.1.18) to clarify the range of measurable results, i.e. condition, reliability, availability, cost, and value delivery."
+  },
+  {
+    "element": "9.1 Monitoring, measurement, analysis and evaluation",
+    "theme": "ISO 55001:2024 Clause 9 - Performance Evaluation",
+    "clause": "9.",
+    "subClause": "9.1",
+    "questionNo": "ISO-50",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine the methods to be used for monitoring, measurement, analysis, and evaluation (where applicable) to ensure valid results in accordance with ISO 55001:2024 clause 9.1 (Monitoring, measurement, analysis and evaluation)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 9.1 Monitoring, measurement, analysis and evaluation is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 9.1 Monitoring, measurement, analysis and evaluation are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 9.1 Monitoring, measurement, analysis and evaluation is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 9.1 Monitoring, measurement, analysis and evaluation is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 9.1 Monitoring, measurement, analysis and evaluation is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 9.1 Monitoring, measurement, analysis and evaluation: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Monitoring and measurement plan, KPI dashboard, analysis records and management review inputs",
+    "auditPrompts": "• Does the organization determine when the monitoring and measurement will be performed? • Does the organization determine when the results from monitoring and measurement will be analyzed and evaluated?",
+    "whyItMatters": "Monitoring, measuring, analyzing, and evaluating the performance of assets, asset management, and the asset management system is essential to determine whether the intended outcomes of the asset management system are being achieved. These activities also support evidence-based decision making, providing assurance to stakeholders, and identification of improvement opportunities.",
+    "questionGuidance": "When evaluating an organization's alignment with this question, the assessor should consider the method and timing of evaluation, i.e. how and when analysis and evaluation will be performed (dashboards, KPIs, scheduled reviews etc.), as well as defining criteria and frequency."
+  },
+  {
+    "element": "9.1 Monitoring, measurement, analysis and evaluation",
+    "theme": "ISO 55001:2024 Clause 9 - Performance Evaluation",
+    "clause": "9.",
+    "subClause": "9.1",
+    "questionNo": "ISO-51",
+    "question": "Can the organisation demonstrate, with objective evidence, that it evaluate the contribution to achievement of organizational objectives and report this to relevant stakeholders in accordance with ISO 55001:2024 clause 9.1 (Monitoring, measurement, analysis and evaluation)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 9.1 Monitoring, measurement, analysis and evaluation is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 9.1 Monitoring, measurement, analysis and evaluation are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 9.1 Monitoring, measurement, analysis and evaluation is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 9.1 Monitoring, measurement, analysis and evaluation is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 9.1 Monitoring, measurement, analysis and evaluation is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 9.1 Monitoring, measurement, analysis and evaluation: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Stakeholder needs and expectations register, communication plan and requirement traceability matrix",
+    "auditPrompts": "• Does the organization evaluate the performance of the assets and their contribution to the achievement of organizational objectives? • Does the organization evaluate the performance of asset management and its contribution to the achievement of organizational objectives? • Does the organization evaluate the effectiveness of the asset management system and its contribution to the achievement of organizational objectives?",
+    "whyItMatters": "Monitoring, measuring, analyzing, and evaluating the performance of assets, asset management, and the asset management system is essential to determine whether the intended outcomes of the asset management system are being achieved. These activities also support evidence-based decision making, providing assurance to stakeholders, and identification of improvement opportunities.",
+    "questionGuidance": "When evaluating an organization's alignment with this question, the assessor should consider i) Determining what to monitor (i.e. relevant data and information across asset performance (reliability, service levels etc.), financial and non-financial performance (cost-benefit, stakeholder obligations etc.), asset management system effectiveness and achievement of objectives, effectiveness of risk and opportunity processes), and ii) Integration with other clauses. Consider how 'monitoring' links with ISO 55001 Clause 6.2 (Monitoring of progress toward objectives), ISO 55001 Clause 8.3 (Monitoring outsourced provider performance), ISO 55001 Clause 9.3 (Management review inputs), and ISO 55001 Clause 10.1 (Evaluation of improvement actions). Where relevant, also examine whether the organization has balanced cost, benefit, and risk in its monitoring approach (especially cost-effective use of data, criticality analysis, and performance indicators)."
+  },
+  {
+    "element": "9.1 Monitoring, measurement, analysis and evaluation",
+    "theme": "ISO 55001:2024 Clause 9 - Performance Evaluation",
+    "clause": "9.",
+    "subClause": "9.1",
+    "questionNo": "ISO-52",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine the documented information required to evidence the results of monitoring, measurement, analysis and evaluation, and make this available in accordance with ISO 55001:2024 clause 9.1 (Monitoring, measurement, analysis and evaluation)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 9.1 Monitoring, measurement, analysis and evaluation is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 9.1 Monitoring, measurement, analysis and evaluation are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 9.1 Monitoring, measurement, analysis and evaluation is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 9.1 Monitoring, measurement, analysis and evaluation is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 9.1 Monitoring, measurement, analysis and evaluation is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 9.1 Monitoring, measurement, analysis and evaluation: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Documented information register, document control process, data quality rules and retention controls",
+    "auditPrompts": "",
+    "whyItMatters": "Monitoring, measuring, analyzing, and evaluating the performance of assets, asset management, and the asset management system is essential to determine whether the intended outcomes of the asset management system are being achieved. These activities also support evidence-based decision making, providing assurance to stakeholders, and identification of improvement opportunities.",
+    "questionGuidance": "When evaluating an organization's alignment with this question, the assessor should consider reporting and documentation. The standard requires organizations to define the reporting methods, recipients, and timeframes, as well as maintain documented information that evidences evaluations and supports transparency and governance."
+  },
+  {
+    "element": "9.1 Monitoring, measurement, analysis and evaluation",
+    "theme": "ISO 55001:2024 Clause 9 - Performance Evaluation",
+    "clause": "9.",
+    "subClause": "9.1",
+    "questionNo": "ISO-53",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine how to evaluate and report on the effectiveness of the processes for managing risks and opportunities in accordance with ISO 55001:2024 clause 9.1 (Monitoring, measurement, analysis and evaluation)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 9.1 Monitoring, measurement, analysis and evaluation is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 9.1 Monitoring, measurement, analysis and evaluation are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 9.1 Monitoring, measurement, analysis and evaluation is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 9.1 Monitoring, measurement, analysis and evaluation is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 9.1 Monitoring, measurement, analysis and evaluation is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 9.1 Monitoring, measurement, analysis and evaluation: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset risk framework, risk register, treatment plans, contingency interface and control effectiveness evidence",
+    "auditPrompts": "",
+    "whyItMatters": "Monitoring, measuring, analyzing, and evaluating the performance of assets, asset management, and the asset management system is essential to determine whether the intended outcomes of the asset management system are being achieved. These activities also support evidence-based decision making, providing assurance to stakeholders, and identification of improvement opportunities.",
+    "questionGuidance": "When evaluating an organization's alignment with this question, the assessor should consider the evaluation and reporting approaches taken by the organization relating to the effectiveness of their risk and opportunity processes."
+  },
+  {
+    "element": "9.2 Internal audit",
+    "theme": "ISO 55001:2024 Clause 9 - Performance Evaluation",
+    "clause": "9.",
+    "subClause": "9.2",
+    "questionNo": "ISO-54",
+    "question": "Can the organisation demonstrate, with objective evidence, that it conduct internal audits at planned intervals to verify the conformity and effective implementation of the asset management system in accordance with ISO 55001:2024 clause 9.2 (Internal audit)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 9.2 Internal audit is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 9.2 Internal audit are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 9.2 Internal audit is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 9.2 Internal audit is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 9.2 Internal audit is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 9.2 Internal audit: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "• Does the organization's internal audit provide information to assist in the determination on whether the asset management system conforms to its own requirements? • Does the organization's internal audit provide information to assist in the determination on whether the asset management system conforms to the requirements of ISO 55001? • Does the organization's internal audit provide information to assist in the determination on whether the asset management system is effectively implemented and maintained?",
+    "whyItMatters": "Internal audits are one of the most effective assurance mechanisms to verify that the asset management system i) conforms to the organization’s own requirements, ii) meets the requirements of ISO 55001, and iii) is effectively implemented and maintained. They provide insights into whether asset management processes are being applied consistently, whether performance is being evaluated, and whether opportunities for improvement are being identified and acted upon. ISO 55001 reinforces that internal audits must be systematic, evidence-based, and appropriately planned to ensure coverage of the most significant processes and risks. Internal audits should inform top management about the performance and health of the asset management system and support continual improvement. A poorly scoped, infrequent, or inconsistently executed audit program may result in unidentified nonconformities or missed improvement opportunities, and fail to provide meaningful assurance to decision-makers and stakeholders.",
+    "questionGuidance": "When evaluating this question the assessor should consider: i) Audit Program Design. Check how the organization defines and maintains an internal audit program for asset management that considers a) the importance of the processes being audited, b) previous audit results, including corrective actions and trends, c) risks and opportunities identified through risk assessments or performance monitoring, and d) documented information on the frequency, methods, and criteria used to conduct internal audits; ii) Audit Execution. Check if the scope and objectives of each audit are clearly established and aligned with ISO 55001 requirements, and whether the organization ensures auditors are objective, impartial, and competent, particularly regarding asset management-specific topics; iii) Reporting and record keeping. Check if audit results and records are formally retained, and if they include findings, nonconformities, recommendations, and corrective actions, and check if audit results are communicated to relevant management levels in a timely and structured manner; and iv) Evidence & Continual Improvement. Check if documented information is retained to demonstrate that audits have been conducted and followed up appropriately, and whether audit outputs feed into management review (ISO 55001 Clause 9.3) and influence corrective actions and performance evaluations."
+  },
+  {
+    "element": "9.2 Internal audit",
+    "theme": "ISO 55001:2024 Clause 9 - Performance Evaluation",
+    "clause": "9.",
+    "subClause": "9.2",
+    "questionNo": "ISO-55",
+    "question": "Can the organisation demonstrate, with objective evidence, that it plan, establish, implement, and maintain its audit program, including defining the audit frequency, selecting appropriate methods, assigning responsibilities, meeting planning requirements, and ensuring effective reporting in accordance with ISO 55001:2024 clause 9.2 (Internal audit)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 9.2 Internal audit is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 9.2 Internal audit are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 9.2 Internal audit is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 9.2 Internal audit is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 9.2 Internal audit is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 9.2 Internal audit: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "• Are the importance of the processes concerned and the results of previous audits considered when establishing the internal audit programme? • Are the criteria and scope for each audit clearly defined and documented? • Are auditors selected to ensure independence, objectivity, and impartiality? • Are the audit results communicated to top management and other relevant stakeholders? • Are nonconformities and improvement opportunities identified during audits addressed and followed up? • Is there documented information available to evidence the execution of the audit programme and its results?",
+    "whyItMatters": "Internal audits are one of the most effective assurance mechanisms to verify that the asset management system i) conforms to the organization’s own requirements, ii) meets the requirements of ISO 55001, and iii) is effectively implemented and maintained. They provide insights into whether asset management processes are being applied consistently, whether performance is being evaluated, and whether opportunities for improvement are being identified and acted upon. ISO 55001 reinforces that internal audits must be systematic, evidence-based, and appropriately planned to ensure coverage of the most significant processes and risks. Internal audits should inform top management about the performance and health of the asset management system and support continual improvement. A poorly scoped, infrequent, or inconsistently executed audit program may result in unidentified nonconformities or missed improvement opportunities, and fail to provide meaningful assurance to decision-makers and stakeholders.",
+    "questionGuidance": "ISO 19011 provides guidelines for auditing management systems. When evaluating this question the assessor should consider: i) Audit Program Design. Check how the organization defines and maintains an internal audit program for asset management that considers a) the importance of the processes being audited, b) previous audit results, including corrective actions and trends, c) risks and opportunities identified through risk assessments or performance monitoring, and d) documented information on the frequency, methods, and criteria used to conduct internal audits; ii) Audit Execution. Check if the scope and objectives of each audit are clearly established and aligned with ISO 55001 requirements, and whether the organization ensures auditors are objective, impartial, and competent, particularly regarding asset management-specific topics; iii) Reporting and record keeping. Check if audit results and records are formally retained, and if they include findings, nonconformities, recommendations, and corrective actions, and check if audit results are communicated to relevant management levels in a timely and structured manner; and iv) Evidence & Continual Improvement. Check if documented information is retained to demonstrate that audits have been conducted and followed up appropriately, and whether audit outputs feed into management review (ISO 55001 Clause 9.3) and influence corrective actions and performance evaluations."
+  },
+  {
+    "element": "9.3 Management review",
+    "theme": "ISO 55001:2024 Clause 9 - Performance Evaluation",
+    "clause": "9.",
+    "subClause": "9.3",
+    "questionNo": "ISO-56",
+    "question": "Can the organisation demonstrate, with objective evidence, that it does top management conduct regular reviews of the asset management system to confirm its ongoing suitability, adequacy and effectiveness in accordance with ISO 55001:2024 clause 9.3 (Management review)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 9.3 Management review is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 9.3 Management review are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 9.3 Management review is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 9.3 Management review is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 9.3 Management review is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 9.3 Management review: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Leadership commitment evidence, governance minutes, delegated authorities and communication records",
+    "auditPrompts": "",
+    "whyItMatters": "Top management plays a central role in reviewing the asset management system to ensure it remains suitable, adequate, and effective in achieving its intended outcomes. Their leadership ensures reviews are action-oriented and decisions made have the authority to drive system-wide improvements. Without this oversight, critical issues or performance gaps may remain unresolved.",
+    "questionGuidance": "When assessing this question, relevant guidance can be found in i) ISO 55002 Clause 9.3.1: clarifies the frequency, scope, and planning of reviews, ii) ISO 55002 Clause 9.3.3: emphasizes that reviews need not cover all components at once and may be staggered, and iii) ISO 55002 Clause 9.3.5: covers documented information as evidence of review activities. Questions should probe whether reviews are scheduled, documented, and led by top management, with authority to initiate change."
+  },
+  {
+    "element": "9.3 Management review",
+    "theme": "ISO 55001:2024 Clause 9 - Performance Evaluation",
+    "clause": "9.",
+    "subClause": "9.3",
+    "questionNo": "ISO-57",
+    "question": "Can the organisation demonstrate, with objective evidence, that it does top management ensure that reviews of the asset management system take into account all relevant inputs in accordance with ISO 55001:2024 clause 9.3 (Management review)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 9.3 Management review is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 9.3 Management review are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 9.3 Management review is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 9.3 Management review is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 9.3 Management review is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 9.3 Management review: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Leadership commitment evidence, governance minutes, delegated authorities and communication records",
+    "auditPrompts": "• Are actions from previous reviews tracked and considered in the new review? • Are changes in external and internal factors relevant to asset management assessed? • Are changes in stakeholders and stakeholder needs and expectations analyzed? • Are asset management performance data reviewed, including nonconformities, corrective actions, and results from monitoring and audits? • Are changes in risk and opportunity profiles assessed? • Is the effectiveness of the decision-making framework, to enabling the achievement of the asset management objectives, analyzed? • Are improvement opportunities to the asset, asset management and asset management system identified and considered?",
+    "whyItMatters": "Effective management reviews depend on the quality and completeness of their inputs. Failure to consider relevant information, such as trends, stakeholder needs, risks, and internal/external changes can lead to inaccurate conclusions and missed improvement opportunities in the asset management system.",
+    "questionGuidance": "When assessing this question, refer to ISO 55002 Clause 9.3.2: specifies required inputs such as I) previous review actions, ii) asset management performance, iii) external/internal context, and iv) risks, and opportunities for improvement. Questions should assess whether these inputs are systematically gathered, evaluated, and reflected in review records."
+  },
+  {
+    "element": "9.3 Management review",
+    "theme": "ISO 55001:2024 Clause 9 - Performance Evaluation",
+    "clause": "9.",
+    "subClause": "9.3",
+    "questionNo": "ISO-58",
+    "question": "Can the organisation demonstrate, with objective evidence, that it does top management ensure that the results of management reviews include clear decisions on continual improvement opportunities, the adequacy of resources, and any required changes to the assets, asset management, or the asset management system in accordance with ISO 55001:2024 clause 9.3 (Management review)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 9.3 Management review is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 9.3 Management review are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 9.3 Management review is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 9.3 Management review is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 9.3 Management review is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 9.3 Management review: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management decision-making framework, value criteria and decision records",
+    "auditPrompts": "• Have decisions regarding continuous improvement opportunities been formalized and recorded? • Has the adequacy of available resources for asset management been evaluated and documented? • Have needs for changes in assets, asset management, or the system been identified and recorded? • Does the organization make documented information available as evidence of the results of the management review?",
+    "whyItMatters": "Documented outputs from the management review are critical for tracking decisions, assigning responsibilities, and enabling continual improvement. Without clearly defined outputs, improvements may lack follow-through, and system weaknesses may persist.",
+    "questionGuidance": "ISO 55002 Clause 9.3.4 specifies outputs such as decisions, actions, and changes to the asset management system or controls, and ISO 55002 Clause 9.3.5 highlights the need to cover outsourced processes in review outputs. Questions should verify whether outputs are documented, actionable, and linked to follow-up responsibilities."
+  }
+]

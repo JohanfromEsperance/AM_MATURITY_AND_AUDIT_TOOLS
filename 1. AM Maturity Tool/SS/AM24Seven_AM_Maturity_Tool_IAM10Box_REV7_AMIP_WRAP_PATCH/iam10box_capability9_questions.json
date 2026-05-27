@@ -1,0 +1,212 @@
+[
+  {
+    "element": "2.5 Management of Change",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for controlled change to assets, processes, organisation and systems, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for management of change is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for management of change is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for management of change is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for management of change is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for management of change is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "2.5 Management of Change",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for controlled change to assets, processes, organisation and systems, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for management of change is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for management of change is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for management of change is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for management of change is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for management of change is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "2.5 Management of Change",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve controlled change to assets, processes, organisation and systems, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for management of change is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for management of change is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for management of change is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for management of change is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for management of change is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "2.5 Management of Change",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is controlled change to assets, processes, organisation and systems consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for management of change is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for management of change is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for management of change is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for management of change is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for management of change is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "2.5 Management of Change",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for controlled change to assets, processes, organisation and systems measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for management of change is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for management of change is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for management of change is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for management of change is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for management of change is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for monitoring of performance, condition, risk, controls and value delivery, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for monitoring is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for monitoring is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for monitoring is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for monitoring is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for monitoring is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for monitoring of performance, condition, risk, controls and value delivery, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for monitoring is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for monitoring is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for monitoring is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for monitoring is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for monitoring is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve monitoring of performance, condition, risk, controls and value delivery, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for monitoring is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for monitoring is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for monitoring is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for monitoring is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for monitoring is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is monitoring of performance, condition, risk, controls and value delivery consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for monitoring is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for monitoring is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for monitoring is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for monitoring is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for monitoring is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for monitoring of performance, condition, risk, controls and value delivery measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for monitoring is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for monitoring is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for monitoring is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for monitoring is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for monitoring is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for structured improvement, lessons learned and capability uplift, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for continuous improvement is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for continuous improvement is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for continuous improvement is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for continuous improvement is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for continuous improvement is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for structured improvement, lessons learned and capability uplift, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for continuous improvement is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for continuous improvement is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for continuous improvement is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for continuous improvement is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for continuous improvement is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve structured improvement, lessons learned and capability uplift, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for continuous improvement is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for continuous improvement is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for continuous improvement is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for continuous improvement is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for continuous improvement is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is structured improvement, lessons learned and capability uplift consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for continuous improvement is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for continuous improvement is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for continuous improvement is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for continuous improvement is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for continuous improvement is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "IAM 10-Box: Review & Continual Improvement",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for structured improvement, lessons learned and capability uplift measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Review & Continual Improvement capability for continuous improvement is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Review & Continual Improvement capability for continuous improvement is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Review & Continual Improvement capability for continuous improvement is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Review & Continual Improvement capability for continuous improvement is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Review & Continual Improvement capability for continuous improvement is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Monitoring, audit, review, improvement and management of change. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Review & Continual Improvement"
+  }
+]

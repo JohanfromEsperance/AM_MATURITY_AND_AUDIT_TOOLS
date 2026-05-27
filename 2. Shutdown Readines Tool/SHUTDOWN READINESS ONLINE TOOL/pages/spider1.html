@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Shutdown Readiness — Spider</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <style>
+    :root { --egg:#f7f5f0; --ink:#24303a; --line:#dadfe6; }
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:var(--ink);
+         margin:0;background:#fff}
+    .wrap{max-width:1100px;margin:0 auto;padding:16px}
+    .card{background:var(--egg);border:1px solid var(--line);border-radius:14px;padding:16px}
+    h1{margin:0 0 10px;font-size:1.4rem}
+    .sub{color:#66727f;margin-bottom:12px}
+    .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}
+    .btn{border:1px solid var(--line);background:#fff;border-radius:10px;
+         padding:.5rem .8rem;font-weight:600;cursor:pointer}
+    canvas{width:100%;height:520px}
+    @media print{
+      .toolbar{display:none}
+      .card{border:0;background:#fff}
+      body{background:#fff}
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Shutdown Readiness • Spider (1–5)</h1>
+      <div class="sub" id="meta">Loading latest category scores…</div>
+      <div class="toolbar">
+        <button class="btn" id="btnRefresh">Refresh</button>
+        <button class="btn" id="btnPrint">Print</button>
+        <button class="btn" id="btnSave">Save PNG</button>
+      </div>
+      <canvas id="spider"></canvas>
+    </div>
+  </div>
+
+  <script>
+    const meta = document.getElementById('meta');
+    const ctx  = document.getElementById('spider').getContext('2d');
+    let chart;
+
+    // RH-bar-matching band colors (outer→inner or per step):
+    // close to: red -> amber -> yellow -> light-green -> green
+    const BAND_COLORS = [
+      '#ffb3b3', // 0–1
+      '#ffe4c9', // 1–2
+      '#fff6c9', // 2–3
+      '#dcf8d6', // 3–4
+      '#cff6d1'  // 4–5
+    ];
+
+    // Plugin to paint radial bands behind the radar
+    const radialBandsPlugin = {
+      id: 'radialBands',
+      beforeDraw(chart, args, opts) {
+        const {ctx, chartArea, scales} = chart;
+        if(!scales || !scales.r) return;
+        const scale = scales.r;
+        const centerX = scale.xCenter;
+        const centerY = scale.yCenter;
+
+        // Work out ring radii for ticks 0..5 (we force min=0, max=5)
+        const min = scale.min ?? 0;
+        const max = scale.max ?? 5;
+        const steps = 5; // 5 bands of width 1 each
+        for (let i = 0; i < steps; i++) {
+          const innerVal = i;       // 0,1,2,3,4
+          const outerVal = i + 1;   // 1,2,3,4,5
+          const innerR = scale.getDistanceFromCenterForValue(innerVal);
+          const outerR = scale.getDistanceFromCenterForValue(outerVal);
+
+          ctx.save();
+          ctx.beginPath();
+          // outer circle
+          ctx.arc(centerX, centerY, outerR, 0, Math.PI * 2);
+          // inner circle (cut-out)
+          ctx.arc(centerX, centerY, innerR, 0, Math.PI * 2, true);
+          ctx.closePath();
+          ctx.fillStyle = BAND_COLORS[i] || '#eee';
+          ctx.fill();
+          ctx.restore();
+        }
+      }
+    };
+
+    // Render radar with labels/values (1–5)
+    function render(labels, values){
+      if (chart) chart.destroy();
+      chart = new Chart(ctx, {
+        type: 'radar',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Category score (1–5)',
+            data: values,
+            fill: true,
+            borderWidth: 2,
+            // keep dataset legible above the bands
+            backgroundColor: 'rgba(74, 123, 220, 0.18)', // soft brand-ish fill
+            borderColor: 'rgba(74, 123, 220, 0.9)',
+            pointRadius: 3,
+            pointHoverRadius: 5
+          }]
+        },
+        options: {
+          responsive: true,
+          animation: { duration: 300 },
+          maintainAspectRatio: false,
+          scales: {
+            r: {
+              beginAtZero: true,
+              min: 0,
+              max: 5,
+              ticks: { stepSize: 1, showLabelBackdrop: false },
+              grid: { lineWidth: 1, color: 'rgba(36,48,58,0.15)' },
+              angleLines: { lineWidth: 1, color: 'rgba(36,48,58,0.15)' },
+              pointLabels: { color: '#24303a', font: { weight: 600 } }
+            }
+          },
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label(ctx){ return `${ctx.label}: ${ctx.formattedValue}/5`; }
+              }
+            }
+          }
+        },
+        plugins: [radialBandsPlugin]
+      });
+
+      const filled = values.filter(v => Number(v) > 0).length;
+      meta.textContent = `Updated ${new Date().toLocaleString()} • ${filled}/12 categories scored`;
+    }
+
+    // Load data from localStorage and/or ask opener
+    async function loadData(){
+      // localStorage fallback
+      try{
+        const cache = JSON.parse(localStorage.getItem('sr_spider') || 'null');
+        if (cache && Array.isArray(cache.labels) && Array.isArray(cache.values)) {
+          render(cache.labels, cache.values.map(Number));
+        }
+      }catch{}
+
+      // Ask opener if present (same-origin recommended; relaxed for dev)
+      if (window.opener && window.opener !== window) {
+        window.addEventListener('message', function onMsg(ev){
+          if (!ev.data) return;
+          if (ev.data.type === 'sr:scores') {
+            const p = ev.data.payload || {};
+            if (Array.isArray(p.labels) && Array.isArray(p.values)) {
+              render(p.labels, p.values.map(Number));
+              try{ localStorage.setItem('sr_spider', JSON.stringify(p)); }catch{}
+            }
+          }
+        });
+        try{ window.opener.postMessage({type:'sr:getScores'}, '*'); }catch{}
+      }
+    }
+
+    // UI handlers
+    document.getElementById('btnRefresh').onclick = loadData;
+    document.getElementById('btnPrint').onclick   = () => window.print();
+    document.getElementById('btnSave').onclick    = () => {
+      const a = document.createElement('a');
+      a.href = document.getElementById('spider').toDataURL('image/png');
+      a.download = `Shutdown-Readiness-Spider-${new Date().toISOString().slice(0,10)}.png`;
+      a.click();
+    };
+
+    loadData();
+  </script>
+</body>
+</html>

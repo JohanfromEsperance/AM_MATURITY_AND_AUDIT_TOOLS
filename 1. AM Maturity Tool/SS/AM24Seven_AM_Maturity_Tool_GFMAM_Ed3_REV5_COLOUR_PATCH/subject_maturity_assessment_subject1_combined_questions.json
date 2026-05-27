@@ -1,0 +1,197 @@
+[
+  {
+    "element": "1.1 Organisational Purpose and Context",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for alignment of asset management to organisational purpose, operating context and external/internal drivers?",
+    "options": [
+      "1 - Initial / Reactive: Organisational purpose and context alignment is unclear or undocumented; intent is mostly reactive and not visibly linked to organisational objectives, stakeholder outcomes and asset portfolio priorities.",
+      "2 - Developing / Structured: Intent for organisational purpose and context alignment is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for organisational purpose and context alignment, with defined objectives, artefacts and expected outcomes for Context & Stakeholders.",
+      "4 - Integrated / Managed: Direction for organisational purpose and context alignment is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for organisational purpose and context alignment is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.1 Organisational Purpose and Context",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for alignment of asset management to organisational purpose, operating context and external/internal drivers?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for organisational purpose and context alignment; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for organisational purpose and context alignment exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for organisational purpose and context alignment are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for organisational purpose and context alignment is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for organisational purpose and context alignment is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.1 Organisational Purpose and Context",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve alignment of asset management to organisational purpose, operating context and external/internal drivers?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for organisational purpose and context alignment; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for organisational purpose and context alignment is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as strategy, external and internal context scans, operating model assumptions and value drivers is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for organisational purpose and context alignment is available and used for routine planning, execution and assurance; typical artefacts include strategy, external and internal context scans, operating model assumptions and value drivers.",
+      "4 - Integrated / Managed: Information for organisational purpose and context alignment is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for organisational purpose and context alignment is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise organisational objectives, stakeholder outcomes and asset portfolio priorities."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.1 Organisational Purpose and Context",
+    "theme": "Implementation and integration",
+    "question": "Is alignment of asset management to organisational purpose, operating context and external/internal drivers consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Organisational purpose and context alignment is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Organisational purpose and context alignment is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Organisational purpose and context alignment is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Organisational purpose and context alignment is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Organisational purpose and context alignment is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves organisational objectives, stakeholder outcomes and asset portfolio priorities."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.1 Organisational Purpose and Context",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for alignment of asset management to organisational purpose, operating context and external/internal drivers measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of organisational purpose and context alignment is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of organisational purpose and context alignment is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of organisational purpose and context alignment is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of organisational purpose and context alignment is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to organisational objectives, stakeholder outcomes and asset portfolio priorities.",
+      "5 - Optimised / Value-led: Performance of organisational purpose and context alignment is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.2 Stakeholder Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for identification, analysis and management of stakeholder needs, expectations and value criteria?",
+    "options": [
+      "1 - Initial / Reactive: Stakeholder identification, engagement and requirements management is unclear or undocumented; intent is mostly reactive and not visibly linked to stakeholder confidence, service commitments and licence to operate.",
+      "2 - Developing / Structured: Intent for stakeholder identification, engagement and requirements management is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for stakeholder identification, engagement and requirements management, with defined objectives, artefacts and expected outcomes for Context & Stakeholders.",
+      "4 - Integrated / Managed: Direction for stakeholder identification, engagement and requirements management is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for stakeholder identification, engagement and requirements management is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.2 Stakeholder Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for identification, analysis and management of stakeholder needs, expectations and value criteria?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for stakeholder identification, engagement and requirements management; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for stakeholder identification, engagement and requirements management exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for stakeholder identification, engagement and requirements management are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for stakeholder identification, engagement and requirements management is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for stakeholder identification, engagement and requirements management is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.2 Stakeholder Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve identification, analysis and management of stakeholder needs, expectations and value criteria?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for stakeholder identification, engagement and requirements management; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for stakeholder identification, engagement and requirements management is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as stakeholder maps, needs analysis, engagement records and service level commitments is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for stakeholder identification, engagement and requirements management is available and used for routine planning, execution and assurance; typical artefacts include stakeholder maps, needs analysis, engagement records and service level commitments.",
+      "4 - Integrated / Managed: Information for stakeholder identification, engagement and requirements management is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for stakeholder identification, engagement and requirements management is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise stakeholder confidence, service commitments and licence to operate."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.2 Stakeholder Management",
+    "theme": "Implementation and integration",
+    "question": "Is identification, analysis and management of stakeholder needs, expectations and value criteria consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Stakeholder identification, engagement and requirements management is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Stakeholder identification, engagement and requirements management is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Stakeholder identification, engagement and requirements management is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Stakeholder identification, engagement and requirements management is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Stakeholder identification, engagement and requirements management is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves stakeholder confidence, service commitments and licence to operate."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.2 Stakeholder Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for identification, analysis and management of stakeholder needs, expectations and value criteria measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of stakeholder identification, engagement and requirements management is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of stakeholder identification, engagement and requirements management is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of stakeholder identification, engagement and requirements management is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of stakeholder identification, engagement and requirements management is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to stakeholder confidence, service commitments and licence to operate.",
+      "5 - Optimised / Value-led: Performance of stakeholder identification, engagement and requirements management is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.3 Asset Costing and Valuation",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for asset cost, value, life cycle cost and financial information used for decisions?",
+    "options": [
+      "1 - Initial / Reactive: Asset costing, valuation and financial transparency is unclear or undocumented; intent is mostly reactive and not visibly linked to capital allocation, lifecycle affordability and value decisions.",
+      "2 - Developing / Structured: Intent for asset costing, valuation and financial transparency is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset costing, valuation and financial transparency, with defined objectives, artefacts and expected outcomes for Context & Stakeholders.",
+      "4 - Integrated / Managed: Direction for asset costing, valuation and financial transparency is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset costing, valuation and financial transparency is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.3 Asset Costing and Valuation",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for asset cost, value, life cycle cost and financial information used for decisions?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset costing, valuation and financial transparency; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset costing, valuation and financial transparency exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset costing, valuation and financial transparency are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset costing, valuation and financial transparency is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset costing, valuation and financial transparency is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.3 Asset Costing and Valuation",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve asset cost, value, life cycle cost and financial information used for decisions?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset costing, valuation and financial transparency; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset costing, valuation and financial transparency is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as asset registers, valuation rules, lifecycle cost models, impairment and renewal assumptions is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset costing, valuation and financial transparency is available and used for routine planning, execution and assurance; typical artefacts include asset registers, valuation rules, lifecycle cost models, impairment and renewal assumptions.",
+      "4 - Integrated / Managed: Information for asset costing, valuation and financial transparency is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset costing, valuation and financial transparency is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise capital allocation, lifecycle affordability and value decisions."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.3 Asset Costing and Valuation",
+    "theme": "Implementation and integration",
+    "question": "Is asset cost, value, life cycle cost and financial information used for decisions consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset costing, valuation and financial transparency is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset costing, valuation and financial transparency is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset costing, valuation and financial transparency is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset costing, valuation and financial transparency is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset costing, valuation and financial transparency is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves capital allocation, lifecycle affordability and value decisions."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "1.3 Asset Costing and Valuation",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for asset cost, value, life cycle cost and financial information used for decisions measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset costing, valuation and financial transparency is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset costing, valuation and financial transparency is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset costing, valuation and financial transparency is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset costing, valuation and financial transparency is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to capital allocation, lifecycle affordability and value decisions.",
+      "5 - Optimised / Value-led: Performance of asset costing, valuation and financial transparency is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  }
+]

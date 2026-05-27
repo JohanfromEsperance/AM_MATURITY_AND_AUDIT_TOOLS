@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ISO 55001:2024 Asset Management System Audit Tool</title>
+  <link rel="stylesheet" href="subject_audit maturity_assessment_style.css" />
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand-block">
+      <img src="logo.png" alt="The Asset Academy" class="logo" />
+      <div><strong>AM24Seven</strong><span> ISO 55001:2024 Asset Management System Audit Tool</span></div>
+    </div>
+    <div class="overall-wrap">
+      <span>Overall completion</span>
+      <div class="progress"><div id="overallFill"></div></div>
+      <strong id="overallPct">0%</strong>
+    </div>
+    <div class="actions">
+      <span class="pill" id="assessmentLabel">Assessment: default</span>
+      <button id="btnSpiderChart">Clause Spider</button>
+      <button id="btnElementSpider">Element Spider</button>
+      <button id="btnSummaryReport">Summary Report</button>
+      <button id="btnAMIP">Generate AMIP</button>
+      <button id="btnExportPdfReport">Export PDF Report</button>
+      <button id="btnNewAssessment">New</button>
+      <button id="btnLoadAssessment">Load</button>
+      <button id="btnSaveAssessment">Save</button>
+      <button id="btnBackSite">Back to Asset Academy</button>
+    </div>
+  </header>
+
+  <div class="mobile-subjects" id="mobileSubjects"></div>
+
+  <div class="layout">
+    <aside class="left-panel">
+      <h3>ISO 55001:2024 Capabilities</h3>
+      <nav id="leftNav"></nav>
+      <div class="help-card">
+        <strong>Assessment logic</strong>
+        <p>Score each question from 1 to 5 and capture evidence notes. The tool saves responses in the browser and keeps the existing CSV, summary and radar chart functions.</p>
+      </div>
+    </aside>
+
+    <main class="content-panel">
+      <section class="intro-card">
+        <h1>ISO 55001:2024 Asset Management System Audit Tool</h1>
+        <p>Converted to the IAM Anatomy Version 4 10-Box clause model. GFMAM Landscape elements have been re-organised into IAM clause areas, with rephrased questions, artefact-based evidence prompts, AMIP generation and Asset Academy styling.</p>
+      <div class="reference-strip"><strong>Reference basis:</strong> Institute of Asset Management (2024) <em>Asset Management – an Anatomy</em>, Version 4; Institute of Asset Management (2022) <em>The Pathway to Excellence in Asset Management</em>; Institute of Asset Management (2021) <em>Implementing and Improving a Management System for Asset Management</em>; Global Forum on Maintenance and Asset Management (2024) <em>The Asset Management Landscape</em>, Third Edition; ISO 55000-series asset management standards.</div></section>
+      <section class="assessment-card">
+        <main id="main-content">
+<section class="card references-card">
+  <h2>Harvard-style reference basis</h2>
+  <p>This audit tool uses rephrased, non-copied audit prompts interpreted from ISO 55001:2024, the supplied ISO audit workbook, ISO 55002 guidance principles, IAM Anatomy Version 4, IAM maturity guidance and GFMAM maturity guidance. It is designed for internal audit, gap assessment and improvement planning, not as a substitute for formal certification-body audit criteria.</p>
+  <ul>
+    <li>International Organization for Standardization (2024) <em>ISO 55001:2024 Asset management — Management systems — Requirements</em>.</li>
+    <li>Institute of Asset Management (2024) <em>Asset Management — an Anatomy</em>, Version 4.</li>
+    <li>Institute of Asset Management (2021) <em>Implementing and Improving a Management System for Asset Management</em>.</li>
+    <li>Global Forum on Maintenance and Asset Management (2021) <em>Asset Management Maturity: A Position Statement</em>.</li>
+    <li>Global Forum on Maintenance and Asset Management (2024) <em>The Asset Management Landscape</em>, Third Edition.</li>
+  </ul>
+</section>
+
+</main>
+      </section>
+    
+<section class="card references-card">
+  <h2>Harvard-style reference basis</h2>
+  <p>This audit tool uses rephrased, non-copied audit prompts interpreted from ISO 55001:2024, the supplied ISO audit workbook, ISO 55002 guidance principles, IAM Anatomy Version 4, IAM maturity guidance and GFMAM maturity guidance. It is designed for internal audit, gap assessment and improvement planning, not as a substitute for formal certification-body audit criteria.</p>
+  <ul>
+    <li>International Organization for Standardization (2024) <em>ISO 55001:2024 Asset management — Management systems — Requirements</em>.</li>
+    <li>Institute of Asset Management (2024) <em>Asset Management — an Anatomy</em>, Version 4.</li>
+    <li>Institute of Asset Management (2021) <em>Implementing and Improving a Management System for Asset Management</em>.</li>
+    <li>Global Forum on Maintenance and Asset Management (2021) <em>Asset Management Maturity: A Position Statement</em>.</li>
+    <li>Global Forum on Maintenance and Asset Management (2024) <em>The Asset Management Landscape</em>, Third Edition.</li>
+  </ul>
+</section>
+
+</main>
+
+    <aside class="right-panel">
+      <h3>Completion Tracker</h3>
+      <div id="trackerList"></div>
+      <div class="scale-card">
+        <strong>Audit Maturity scale</strong>
+        <p><strong>1 Reactive:</strong> unclear, local or event-driven.</p><p><strong>2 Developing:</strong> structured in parts but inconsistent.</p><p><strong>3 Established:</strong> repeatable, governed and evidenced.</p><p><strong>4 Integrated:</strong> cross-functional and decision-led.</p><p><strong>5 Value-led:</strong> adaptive, assured and continuously improved.</p>
+      </div>
+      <div class="scale-card">
+        <strong>Saved assessments</strong>
+        <div id="savedAssessmentList"></div>
+      </div>
+    </aside>
+  </div>
+  <footer>© The Asset Academy</footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="subject_audit maturity_assessment_script.js"></script>
+<script src="site_hardening.js"></script>
+<script src="ai_advisor.js"></script>
+</body>
+</html>

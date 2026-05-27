@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>ISO 55001 Auditoría — Printable Informe</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<!-- REV: 2025-11-11 (Perth) — Forked from Shutdown Readiness report.html; adapted for ISO 55001 clauses 4–10. -->
+<style>
+  :root{
+    --egg:#f7f5f0; --ink:#24303a; --line:#dadfe6;
+    --ok:#16a34a; --warn:#f59e0b; --bad:#ef4444;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:var(--ink);background:#fff;overflow-anchor:none}
+  .topbar{
+    position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);
+    display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 14px;z-index:5
+  }
+  .btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .8rem;font-weight:600;cursor:pointer}
+  .wrap{max-width:1100px;margin:0 auto;padding:16px}
+  h1,h2,h3{margin:.2rem 0 .6rem}
+  .card{background:var(--egg);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .meta{color:#66727f;margin-bottom:10px}
+  textarea.notes{width:100%;min-height:160px;border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;font:inherit}
+  .sec{page-break-before:always;margin-top:16px}
+  .head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+  .kv{display:flex;gap:10px;flex-wrap:wrap;font-size:.9rem;color:#45525f}
+  .kv .chip{border:1px solid var(--line);border-radius:999px;padding:4px 8px;background:#fff}
+  .kv .chip.ok{border-color:#bfe6c9;color:#0f5132}
+  .kv .chip.warn{border-color:#ffe2a8;color:#7a4d00}
+  .kv .chip.bad{border-color:#ffc0c0;color:#7a2020}
+
+  table{width:100%;border-collapse:collapse;margin-top:8px}
+  th,td{border:1px solid #e6eaf0;padding:8px;vertical-align:top}
+  th{background:#f7f9fc;text-align:left}
+  thead th{position:sticky;top:0;background:#f7f9fc;z-index:1}
+  .qid{white-space:nowrap;width:120px}
+  .score{text-align:center;font-weight:700;width:110px}
+  .score.ok{color:#0f5132}
+  .score.warn{color:#7a4d00}
+  .score.bad{color:#7a2020}
+  .loading{font-style:italic;color:#66727f}
+  #ifx{position:fixed;left:-99999px;top:-99999px;width:1px;height:1px;overflow:hidden;pointer-events:none;opacity:0}
+
+  .legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .legend .chip{border:1px solid var(--line);border-radius:999px;padding:4px 8px;background:#fff}
+
+  @media print{
+    .topbar{display:none}
+    .wrap{padding:0}
+    .card{border:0;background:#fff}
+    textarea.notes{border:0;min-height:0}
+    thead{display:table-header-group}
+  }
+</style>
+</head>
+<body>
+<div class="topbar">
+<div style="font-weight:800">ISO 55001 Auditoría — Printable Informe</div>
+<div>
+<button class="btn" id="btnSaveNotes">Guardar Notes</button>
+<button class="btn" id="btnPrint">Print</button>
+<button class="btn" id="btnClose">Close</button>
+</div>
+</div>
+<div class="wrap">
+<!-- Cover -->
+<div class="card">
+<h1 id="auditTitle">Auditoría: —</h1>
+<div class="meta" id="coverMeta">Cargaring…</div>
+<div class="legend">
+<div class="chip">Finalización = % questions with a selected status</div>
+<div class="chip ok">C = Conforme</div>
+<div class="chip warn">PC = Partially Conforme</div>
+<div class="chip bad">NC = Non-Conforme</div>
+</div>
+<h3 style="margin-top:10px">Auditoría Notes</h3>
+<textarea class="notes" id="auditNotes" placeholder="High-level observations, scope, constraints, key risks, etc. These notes save into the current audit."></textarea>
+</div>
+<!-- Per-clause sections will be appended here -->
+<div id="sections"></div>
+</div>
+<!-- Hidden iframe container (to render clause pages and read DOM) -->
+<div aria-hidden="true" id="ifx"></div>
+<script></script></body></html>

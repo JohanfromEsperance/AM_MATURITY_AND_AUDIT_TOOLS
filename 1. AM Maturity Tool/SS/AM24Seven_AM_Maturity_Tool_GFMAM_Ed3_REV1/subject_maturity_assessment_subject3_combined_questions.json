@@ -1,0 +1,542 @@
+[
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for asset management strategy, objectives and alignment to organisational objectives?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for asset management strategy, objectives and alignment to organisational objectives?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve asset management strategy, objectives and alignment to organisational objectives?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "Implementation and integration",
+    "question": "Is asset management strategy, objectives and alignment to organisational objectives consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for asset management strategy, objectives and alignment to organisational objectives measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for future demand, service needs, utilisation and demand scenarios?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for future demand, service needs, utilisation and demand scenarios?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve future demand, service needs, utilisation and demand scenarios?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "Implementation and integration",
+    "question": "Is future demand, service needs, utilisation and demand scenarios consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for future demand, service needs, utilisation and demand scenarios measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for sustainability, environmental, social and long term stewardship considerations?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for sustainability, environmental, social and long term stewardship considerations?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve sustainability, environmental, social and long term stewardship considerations?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "Implementation and integration",
+    "question": "Is sustainability, environmental, social and long term stewardship considerations consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for sustainability, environmental, social and long term stewardship considerations measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for integrated asset management planning across horizons and portfolios?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for integrated asset management planning across horizons and portfolios?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve integrated asset management planning across horizons and portfolios?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "Implementation and integration",
+    "question": "Is integrated asset management planning across horizons and portfolios consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for integrated asset management planning across horizons and portfolios measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.5 Decision-Making",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for decision criteria, trade-offs, optimisation and transparent investment choices?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.5 Decision-Making",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for decision criteria, trade-offs, optimisation and transparent investment choices?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.5 Decision-Making",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve decision criteria, trade-offs, optimisation and transparent investment choices?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.5 Decision-Making",
+    "theme": "Implementation and integration",
+    "question": "Is decision criteria, trade-offs, optimisation and transparent investment choices consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.5 Decision-Making",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for decision criteria, trade-offs, optimisation and transparent investment choices measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.6 Life cycle Value Realization",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for whole life value delivery across cost, risk, performance and opportunity?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.6 Life cycle Value Realization",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for whole life value delivery across cost, risk, performance and opportunity?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.6 Life cycle Value Realization",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve whole life value delivery across cost, risk, performance and opportunity?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.6 Life cycle Value Realization",
+    "theme": "Implementation and integration",
+    "question": "Is whole life value delivery across cost, risk, performance and opportunity consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.6 Life cycle Value Realization",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for whole life value delivery across cost, risk, performance and opportunity measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for people, funding, materials, technology and partner resources?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for people, funding, materials, technology and partner resources?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve people, funding, materials, technology and partner resources?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "Implementation and integration",
+    "question": "Is people, funding, materials, technology and partner resources consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for people, funding, materials, technology and partner resources measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for planned outage, shutdown and turnaround strategy and readiness?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for planned outage, shutdown and turnaround strategy and readiness?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve planned outage, shutdown and turnaround strategy and readiness?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "Implementation and integration",
+    "question": "Is planned outage, shutdown and turnaround strategy and readiness consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for planned outage, shutdown and turnaround strategy and readiness measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for business continuity, contingencies, resilience and recovery planning?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for business continuity, contingencies, resilience and recovery planning?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve business continuity, contingencies, resilience and recovery planning?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "Implementation and integration",
+    "question": "Is business continuity, contingencies, resilience and recovery planning consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for business continuity, contingencies, resilience and recovery planning measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  }
+]

@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AM8760 Subject Maturity Assessment – LITE</title>
+  <style>
+    :root{
+      --cream:#f7f3e8;
+      --ink:#1f2937;
+      --muted:#6b7280;
+      --line:#d1d5db;
+      --panel:#ffffff;
+      --chip:#f3f4f6;
+      --chip2:#eceef1;
+      --btn:#f0f1f3;
+      --btn2:#e5e7eb;
+      --ok:#16a34a;
+      --warn:#f59e0b;
+      --bad:#ef4444;
+      --na:#e5e7eb;
+      --teal:#0f766e;
+      --tealSoft:#dff3ef;
+      --maxw:1340px; --hTop:64px; --wLeft:260px; --wRight:320px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:var(--cream);
+      color:var(--ink);
+      font:14px/1.45 "Lexend Sans",system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+      overflow:hidden;
+      -webkit-user-select:none;
+      user-select:none;
+    }
+    img{pointer-events:none;-webkit-user-drag:none}
+    .shell{height:100vh;display:grid;grid-template-rows:var(--hTop) 1fr 28px}
+    .topbar{
+      display:grid;grid-template-columns:1fr 40% 1fr;align-items:center;gap:10px;
+      padding:0 12px;background:var(--panel);border-bottom:1px solid var(--line);position:relative;z-index:5
+    }
+    .top-left,.top-center,.top-right{display:flex;align-items:center;gap:10px}
+    .top-left{justify-content:flex-start}.top-center{justify-content:center}.top-right{justify-content:flex-end;gap:8px}
+    .logo{height:40px;width:auto;display:block}
+    .brand{font-weight:700;letter-spacing:.4px}
+    .brand small{color:var(--muted);font-weight:500;margin-left:.5ch}
+    .btn{
+      appearance:none;border:1px solid var(--line);background:var(--btn);color:var(--ink);
+      padding:8px 12px;border-radius:10px;cursor:pointer;font-size:13px;white-space:nowrap
+    }
+    .btn:hover{background:var(--btn2)}
+    .btn.ghost{background:transparent}
+    .btn.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+    .btn.primary:hover{filter:brightness(.95)}
+    .btn.locked-btn{background:#faf7f2;color:#9a5b00;border-style:dashed}
+    .pill{
+      background:#fafafa;padding:6px 10px;border:1px solid var(--line);border-radius:999px;
+      font-size:12px;color:#4b5563;white-space:nowrap
+    }
+    .overall-wrap{display:flex;align-items:center;gap:10px;width:100%;max-width:640px}
+    .overall-label{font-size:12px;color:var(--muted);white-space:nowrap}
+    .hbar{flex:1 1 auto;height:12px;border-radius:999px;border:1px solid var(--line);background:var(--na);display:flex;overflow:hidden}
+    .hseg{height:100%}.hseg.c{background:var(--ok)}.hseg.pc{background:var(--warn)}.hseg.nc{background:var(--bad)}
+    .overall-pct{font-variant-numeric:tabular-nums;font-size:12px;color:var(--ink);min-width:56px;text-align:right}
+    .main{display:grid;grid-template-columns:var(--wLeft) 1fr var(--wRight);min-height:0}
+    .left,.right{background:var(--panel);border-right:1px solid var(--line);overflow:auto}
+    .right{border-right:none;border-left:1px solid var(--line)}
+    .content{min-width:0;overflow:auto;display:flex;justify-content:center}
+    .container{width:100%;max-width:var(--maxw);padding:18px 20px 80px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+    .section-title{font-size:18px;font-weight:700;margin:6px 0 12px}
+    h1{font-size:22px;margin:0 0 10px}
+    h2{font-size:18px;margin:12px 0 6px}
+    h3{font-size:16px;margin:0 0 8px}
+    p{margin:6px 0;color:#374151}
+    ul{margin:6px 0 6px 18px}
+    .banner{
+      margin-bottom:14px;padding:12px 14px;border:1px solid #f0cf9c;background:#fff6e8;border-radius:14px;
+      display:flex;align-items:center;justify-content:space-between;gap:14px
+    }
+    .banner strong{color:#9a5b00}
+    .banner a{color:var(--teal);font-weight:700;text-decoration:none}
+    .nav-title{padding:14px 14px 8px;color:var(--muted);font-weight:600;letter-spacing:.4px}
+    .nav{display:flex;flex-direction:column;gap:8px;padding:0 10px 14px}
+    .nav button{
+      text-align:left;width:100%;background:var(--chip);border:1px solid var(--line);color:var(--ink);
+      padding:10px 12px;border-radius:10px;cursor:pointer;font-size:13px;position:relative
+    }
+    .nav button:hover{background:var(--chip2)}
+    .nav button.active{outline:2px solid #d7ede8;background:#f6fbfa}
+    .nav .sub{font-size:12px;color:#6b7280;display:block}
+    .nav button.locked{opacity:.78;background:#faf7f2;border-style:dashed}
+    .lock-tag{
+      display:inline-flex;align-items:center;gap:6px;font-size:11px;color:#9a5b00;background:#fff6e8;border:1px solid #f0cf9c;
+      border-radius:999px;padding:2px 8px;margin-left:6px
+    }
+    .tracker-head{display:flex;align-items:center;justify-content:space-between;padding:14px}
+    .mini{display:grid;grid-template-columns:1fr;gap:8px;align-items:center;padding:12px 14px;border-top:1px solid var(--line)}
+    .row-title{display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .row-title .name{font-weight:700}
+    .row-title .pct{font-variant-numeric:tabular-nums;color:var(--ink)}
+    .hbar.sm{height:10px}
+    .note{font-size:12px;color:#6b7280}
+    .kpi{display:flex;flex-wrap:wrap;gap:6px}
+    .lite-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+    .lite-tile{
+      border:1px solid var(--line);border-radius:14px;padding:14px;background:linear-gradient(180deg,#fff 0,#fbfcfc 100%);
+      min-height:170px;display:flex;flex-direction:column;justify-content:space-between
+    }
+    .lite-tile.locked{background:#fcfaf6;border-style:dashed;opacity:.88}
+    .lite-tile h4{margin:0 0 6px;font-size:15px}
+    .lite-tile p{font-size:13px;margin:0 0 10px}
+    .lite-actions{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{display:inline-block;font-size:11px;border-radius:999px;padding:4px 8px;border:1px solid var(--line);background:#f9fafb;color:#4b5563}
+    .active-chip{background:#e9f8f4;border-color:#bde9dc;color:#0f766e}
+    .locked-chip{background:#fff6e8;border-color:#f0cf9c;color:#9a5b00}
+    .detail-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .score-block{display:grid;grid-template-columns:repeat(3,110px);gap:8px}
+    .score{
+      border:1px solid var(--line);border-radius:12px;padding:10px 8px;text-align:center;background:#fff
+    }
+    .score strong{display:block;font-size:20px}
+    .score small{color:var(--muted)}
+    .lite-callout{
+      margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--tealSoft);border:1px solid #bde9dc
+    }
+    .right .card:last-child{margin-bottom:24px}
+    .copyright-bar{
+      background:#08e993;color:#1f2937;font-size:11px;display:flex;align-items:center;justify-content:flex-end;
+      padding-right:12px;height:28px;line-height:28px;border-top:1px solid #c7c7c7
+    }
+
+    .upsell-modal{
+      position:fixed;inset:0;background:rgba(17,24,39,.46);display:none;align-items:center;justify-content:center;
+      z-index:9998;padding:20px
+    }
+    .upsell-modal.show{display:flex}
+    .upsell-modal-content{
+      width:min(560px,100%);background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;
+      box-shadow:0 20px 40px rgba(0,0,0,.18)
+    }
+    .upsell-modal-content h3{font-size:22px;margin:0 0 8px}
+    .upsell-modal-content p{font-size:14px}
+    .upsell-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .upsell-link-btn,.upsell-close-btn{
+      appearance:none;text-decoration:none;border:1px solid var(--line);background:var(--btn);color:var(--ink);
+      padding:10px 14px;border-radius:12px;cursor:pointer;font-size:14px
+    }
+    .upsell-link-btn{background:var(--teal);color:#fff;border-color:var(--teal)}
+
+    .wallie-toggle{
+      position:fixed;right:24px;bottom:24px;z-index:9992;border:none;background:#8b3a00;color:#fff;
+      padding:12px 16px;border-radius:999px;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.18);font-weight:700
+    }
+    .wallie-shell{
+      position:fixed;right:24px;bottom:76px;width:420px;height:680px;max-width:calc(100vw - 24px);max-height:calc(100vh - 100px);
+      background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:none;flex-direction:column;
+      box-shadow:0 18px 40px rgba(0,0,0,.2);z-index:9993
+    }
+    .wallie-shell.show{display:flex}
+    .wallie-head{
+      display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:#f6f7f9;border-bottom:1px solid var(--line);
+      cursor:move;gap:10px
+    }
+    .wallie-head span{font-weight:700;color:#0d6b82}
+    .wallie-controls{display:flex;gap:8px}
+    .wallie-icon-btn{
+      width:36px;height:36px;border-radius:12px;border:1px solid #c8ccd2;background:#f7f7f8;cursor:pointer;font-size:18px;line-height:1
+    }
+    .wallie-body{flex:1 1 auto;min-height:0;background:#fff}
+    .wallie-body iframe{width:100%;height:100%;border:none}
+    .wallie-shell.minimised{height:auto}
+    .wallie-shell.minimised .wallie-body{display:none !important;height:0 !important;min-height:0 !important}
+    .wallie-shell.minimised .wallie-head{border-bottom:none}
+
+    @media (max-width:1200px){:root{--wRight:300px}.lite-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (max-width:1024px){.main{grid-template-columns:var(--wLeft) 1fr}.right{display:none}}
+    @media (max-width:820px){
+      .main{grid-template-columns:1fr}.left{display:none}.topbar{grid-template-columns:1fr}.top-center{order:3;padding:6px 0}
+      .lite-grid{grid-template-columns:1fr}.score-block{grid-template-columns:repeat(3,1fr)}.wallie-shell{right:10px;left:10px;width:auto}
+      .wallie-toggle{right:10px;bottom:10px}
+    }
+  </style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="top-left">
+      <img src="logo.png" alt="Logo" class="logo">
+      <div class="brand">AM8760 <small>Subject Maturity Assessment · Lite</small></div>
+      <button class="btn ghost" id="btnBackSite">Back to Asset-Academy</button>
+    </div>
+    <div class="top-center">
+      <div class="overall-wrap">
+        <div class="overall-label">Lite Access Coverage</div>
+        <div class="hbar" aria-label="Overall lite access">
+          <div id="overallNC" class="hseg nc" style="width:57%"></div>
+          <div id="overallPC" class="hseg pc" style="width:0%"></div>
+          <div id="overallC" class="hseg c" style="width:43%"></div>
+        </div>
+        <div id="overallPct" class="overall-pct">43%</div>
+      </div>
+    </div>
+    <div class="top-right">
+      <span class="pill" id="assessmentLabel">Lite Version</span>
+      <button class="btn locked-btn" onclick="openUpsell('Summary Report')">Summary Report</button>
+      <button class="btn locked-btn" onclick="openUpsell('New Assessment')">New Assessment</button>
+      <button class="btn locked-btn" onclick="openUpsell('Load Assessment')">Load Assessment</button>
+      <button class="btn locked-btn" onclick="openUpsell('Save Assessment')">Save Assessment</button>
+    </div>
+  </header>
+
+  <div class="main">
+    <aside class="left">
+      <div class="nav-title">Subjects</div>
+      <div class="nav" id="leftNav"></div>
+
+      <div class="card">
+        <div class="section-title">How to Use</div>
+        <p>
+          This lite version gives access to a limited sample of the maturity assessment experience.
+          Selected subjects are live. The remaining subjects are visible as preview-only so users can see the structure,
+          but detailed worksheets and reporting stay locked until registration.
+        </p>
+        <p class="note">
+          Downloads, reports, save/load functions, browser copy shortcuts, print actions and right-click actions are restricted in this lite build.
+        </p>
+      </div>
+    </aside>
+
+    <main class="content">
+      <div class="container">
+        <div class="banner">
+          <div>
+            <strong>Preview tools available now — register to unlock full access.</strong>
+            Explore a sample of the AM8760 Subject Maturity Assessment, then move into the full version for all seven subjects, reports and save/load capability.
+          </div>
+          <a href="https://asset-academy.com/asset-and-shutdown-management-training/" target="_blank" rel="noopener">Open registration page</a>
+        </div>
+
+        <div class="card">
+          <h1>AM8760 Subject Maturity Assessment</h1>
+          <p>
+            This index follows the same maturity assessment structure as the full tool, but it is deliberately limited for preview use.
+            A small sample of subject groups is enabled, while the rest remain visible as locked previews so users can understand the scope of the framework before subscribing.
+          </p>
+          <ul>
+            <li><strong>Left panel</strong> – choose a subject group.</li>
+            <li><strong>Centre panel</strong> – read the lite guidance sample for enabled subjects.</li>
+            <li><strong>Right panel</strong> – see which subject groups are open in the lite version.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="section-title">Lite Subject Access</div>
+          <div id="main-content"></div>
+        </div>
+      </div>
+    </main>
+
+    <aside class="right">
+      <div class="tracker-head">
+        <div style="font-weight:700">Lite Subject Access</div>
+        <div class="pill" id="overallPill">3 of 7 live</div>
+      </div>
+
+      <div id="trackerList"></div>
+
+      <div class="card">
+        <div class="section-title">What the full version adds</div>
+        <ul>
+          <li>All 7 subject groups unlocked</li>
+          <li>Detailed maturity criteria and scoring</li>
+          <li>Save and load assessments</li>
+          <li>Summary reporting and analysis outputs</li>
+          <li>Expanded learning guidance and improvement prompts</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="section-title">Register</div>
+        <p>Unlock the complete maturity assessment tool and associated learning content.</p>
+        <div class="kpi">
+          <a class="upsell-link-btn" href="https://asset-academy.com/asset-and-shutdown-management-training/" target="_blank" rel="noopener">Register now</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="copyright-bar">© The Asset Academy</div>
+</div>
+
+<div class="upsell-modal" id="upsellModal" aria-hidden="true">
+  <div class="upsell-modal-content">
+    <h3>Unlock the full Subject Maturity Assessment</h3>
+    <p>
+      The lite version shows only selected preview subjects. Please register to access all seven subject groups,
+      detailed scoring worksheets, reporting and assessment save/load functions.
+    </p>
+    <div class="upsell-actions">
+      <a class="upsell-link-btn" href="https://asset-academy.com/asset-and-shutdown-management-training/" target="_blank" rel="noopener">To Unlock the Tool - Register</a>
+      <button type="button" class="upsell-close-btn" onclick="closeUpsell()">Close</button>
+    </div>
+  </div>
+</div>
+
+<button class="wallie-toggle" id="wallieToggle" onclick="showWallie()">Open Wallie</button>
+<div class="wallie-shell" id="wallieShell">
+  <div class="wallie-head" id="wallieHead">
+    <span>Wallie · Asset Management Facilitator</span>
+    <div class="wallie-controls">
+      <button type="button" class="wallie-icon-btn" onclick="minimiseWallie(event)">−</button>
+      <button type="button" class="wallie-icon-btn" onclick="closeWallie(event)">×</button>
+    </div>
+  </div>
+  <div class="wallie-body">
+    <iframe id="JotFormIFrame-019d13a5da1676358c4cc76ff9f40b554300" title="Wallie: Asset Management Facilitator" allowtransparency="true" allow="geolocation; microphone; camera; fullscreen" src="https://agent.jotform.com/019d13a5da1676358c4cc76ff9f40b554300?embedMode=iframe&autofocus=0&background=1&shadow=1" frameborder="0" scrolling="no"></iframe>
+  </div>
+</div>
+<script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
+
+<script>
+const registrationUrl = 'https://asset-academy.com/asset-and-shutdown-management-training/';
+const activeSubjects = [1,4,6];
+const subjects = [
+  {
+    id:1,
+    title:'Subject 1',
+    subtitle:'Context & Value',
+    active:true,
+    summary:'Assesses whether organisational purpose, stakeholder value and asset management intent are clearly understood and translated into management direction.',
+    focus:['Purpose and context clarity','Stakeholder needs and value outcomes','Line of sight from organisational goals to asset management'],
+    score:{maturity:'Lite', coverage:'Open', sample:'Sample guidance'},
+    callout:'Use this sample to test the look and feel of the maturity tool. In the full version this subject expands into detailed questions, evidence prompts and maturity descriptors.'
+  },
+  {
+    id:2,
+    title:'Subject 2',
+    subtitle:'Strategy & Planning',
+    active:false,
+    summary:'Preview only in the lite version.',
+    focus:['Asset management strategy and objectives','Planning alignment','Demand and lifecycle planning'],
+    score:{maturity:'Locked', coverage:'Preview', sample:'Register'},
+    callout:'Full strategic planning criteria unlock after registration.'
+  },
+  {
+    id:3,
+    title:'Subject 3',
+    subtitle:'Lifecycle Delivery',
+    active:false,
+    summary:'Preview only in the lite version.',
+    focus:['Lifecycle interventions','Maintenance and operations','Delivery controls'],
+    score:{maturity:'Locked', coverage:'Preview', sample:'Register'},
+    callout:'Lifecycle delivery worksheets are part of the full version.'
+  },
+  {
+    id:4,
+    title:'Subject 4',
+    subtitle:'Asset Information',
+    active:true,
+    summary:'Looks at whether asset data, information flows and information governance are adequate to support evidence-based asset management decisions.',
+    focus:['Asset data quality and control','Information architecture and accessibility','Decision support through trusted information'],
+    score:{maturity:'Lite', coverage:'Open', sample:'Sample guidance'},
+    callout:'The full version adds scoring logic, evidence examples, information maturity descriptors and improvement prompts.'
+  },
+  {
+    id:5,
+    title:'Subject 5',
+    subtitle:'Risk & Review',
+    active:false,
+    summary:'Preview only in the lite version.',
+    focus:['Risk controls','Review cycles','Audit and assurance'],
+    score:{maturity:'Locked', coverage:'Preview', sample:'Register'},
+    callout:'Risk and review assessment content unlocks in the full tool.'
+  },
+  {
+    id:6,
+    title:'Subject 6',
+    subtitle:'Organisation & People',
+    active:true,
+    summary:'Examines leadership, roles, competence and organisational alignment needed to deliver an effective and sustained asset management system.',
+    focus:['Leadership and accountability','Role clarity and governance','Competence and capability'],
+    score:{maturity:'Lite', coverage:'Open', sample:'Sample guidance'},
+    callout:'This preview subject shows the layout and style of the tool. Full access unlocks the complete maturity criteria and improvement detail.'
+  },
+  {
+    id:7,
+    title:'Subject 7',
+    subtitle:'Enablers & Improvement',
+    active:false,
+    summary:'Preview only in the lite version.',
+    focus:['Monitoring and improvement','Change enablement','System sustainment'],
+    score:{maturity:'Locked', coverage:'Preview', sample:'Register'},
+    callout:'Improvement and enablement subject content is available in the full version.'
+  }
+];
+
+const leftNav = document.getElementById('leftNav');
+const mainContent = document.getElementById('main-content');
+const trackerList = document.getElementById('trackerList');
+
+function renderLeftNav(){
+  leftNav.innerHTML = '';
+  subjects.forEach(s => {
+    const btn = document.createElement('button');
+    btn.dataset.subject = s.id;
+    btn.className = s.active ? '' : 'locked';
+    btn.innerHTML = `
+      <strong>${s.title}</strong>
+      <span class="sub">${s.subtitle}</span>
+      ${s.active ? '<span class="lock-tag" style="background:#e9f8f4;border-color:#bde9dc;color:#0f766e">Lite active</span>' : '<span class="lock-tag">🔒 Preview only</span>'}
+    `;
+    btn.addEventListener('click', () => {
+      if (s.active) {
+        selectSubject(s.id);
+      } else {
+        openUpsell(s.title + ' – ' + s.subtitle);
+      }
+    });
+    leftNav.appendChild(btn);
+  });
+}
+
+function renderTracker(){
+  trackerList.innerHTML = '';
+  subjects.forEach(s => {
+    const row = document.createElement('div');
+    row.className = 'mini';
+    const val = s.active ? 100 : 0;
+    row.innerHTML = `
+      <div class="row-title">
+        <div class="name">${s.title}</div>
+        <div class="pct">${s.active ? 'Live' : 'Preview'}</div>
+      </div>
+      <div class="hbar sm">
+        <div class="hseg ${s.active ? 'c' : 'nc'}" style="width:${s.active ? 100 : 100}%"></div>
+      </div>
+      <div class="note">${s.subtitle}</div>
+    `;
+    row.addEventListener('click', () => {
+      if (s.active) selectSubject(s.id);
+      else openUpsell(s.title + ' – ' + s.subtitle);
+    });
+    trackerList.appendChild(row);
+  });
+}
+
+function renderOverview(){
+  const tiles = subjects.map(s => `
+    <div class="lite-tile ${s.active ? '' : 'locked'}">
+      <div>
+        <div class="tag ${s.active ? 'active-chip' : 'locked-chip'}">${s.active ? 'Lite active' : 'Preview only'}</div>
+        <h4>${s.title} · ${s.subtitle}</h4>
+        <p>${s.summary}</p>
+      </div>
+      <div class="lite-actions">
+        ${s.active
+          ? `<button class="btn primary" onclick="selectSubject(${s.id})">Open subject</button>`
+          : `<button class="btn locked-btn" onclick="openUpsell('${s.title} – ${s.subtitle}')">Preview only</button>`}
+      </div>
+    </div>
+  `).join('');
+  mainContent.innerHTML = `<div class="lite-grid">${tiles}</div>`;
+  document.querySelectorAll('#leftNav button').forEach(btn => btn.classList.remove('active'));
+}
+
+function selectSubject(n){
+  const subject = subjects.find(s => s.id === Number(n));
+  if (!subject) return;
+  if (!subject.active) {
+    openUpsell(subject.title + ' – ' + subject.subtitle);
+    return;
+  }
+  document.querySelectorAll('#leftNav button').forEach(btn => {
+    btn.classList.toggle('active', Number(btn.dataset.subject) === Number(n));
+  });
+  mainContent.innerHTML = `
+    <div class="detail-head">
+      <div>
+        <div class="tag active-chip">Lite active subject</div>
+        <h2>${subject.title} · ${subject.subtitle}</h2>
+        <p>${subject.summary}</p>
+      </div>
+      <div class="score-block">
+        <div class="score"><strong>${subject.score.maturity}</strong><small>Maturity mode</small></div>
+        <div class="score"><strong>${subject.score.coverage}</strong><small>Access</small></div>
+        <div class="score"><strong>${subject.score.sample}</strong><small>Content type</small></div>
+      </div>
+    </div>
+    <div class="lite-callout">${subject.callout}</div>
+    <div class="card" style="margin-top:14px;margin-bottom:0">
+      <div class="section-title">Sample focus areas</div>
+      <ul>${subject.focus.map(x => `<li>${x}</li>`).join('')}</ul>
+      <p>
+        This lite page is intentionally limited. The full version expands each focus area into structured maturity questions,
+        evidence checks, leadership prompts and practical improvement guidance.
+      </p>
+      <div class="lite-actions" style="margin-top:12px">
+        <button class="btn primary" onclick="openWallieForSubject('${subject.title} · ${subject.subtitle}')">Ask Wallie about this subject</button>
+        <button class="btn locked-btn" onclick="openUpsell('Detailed worksheet for ${subject.title}')">Open detailed worksheet</button>
+        <button class="btn locked-btn" onclick="openUpsell('Report for ${subject.title}')">Generate report</button>
+      </div>
+    </div>
+  `;
+}
+
+function openUpsell(targetName='this feature'){
+  const modal = document.getElementById('upsellModal');
+  modal.classList.add('show');
+  modal.setAttribute('aria-hidden','false');
+}
+function closeUpsell(){
+  const modal = document.getElementById('upsellModal');
+  modal.classList.remove('show');
+  modal.setAttribute('aria-hidden','true');
+}
+document.getElementById('upsellModal').addEventListener('click', (e) => {
+  if (e.target.id === 'upsellModal') closeUpsell();
+});
+
+document.getElementById('btnBackSite').onclick = function(){
+  window.open('https://asset-academy.com','_blank','noopener');
+};
+
+function hardenPage(){
+  const blockedKeys = ['u','s','p','c','x','a'];
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('copy', e => e.preventDefault());
+  document.addEventListener('cut', e => e.preventDefault());
+  document.addEventListener('paste', e => e.preventDefault());
+  document.addEventListener('dragstart', e => e.preventDefault());
+  document.addEventListener('selectstart', e => e.preventDefault());
+  document.addEventListener('keydown', function(e){
+    const key = (e.key || '').toLowerCase();
+    if ((e.ctrlKey || e.metaKey) && blockedKeys.includes(key)) {
+      e.preventDefault();
+      if (key === 'p' || key === 's') openUpsell('download / print');
+      return false;
+    }
+    if (e.key === 'F12' || ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i','j','c','s'].includes(key))) {
+      e.preventDefault();
+      return false;
+    }
+    if (e.key === 'PrintScreen') {
+      e.preventDefault();
+      openUpsell('screen capture');
+      return false;
+    }
+  }, true);
+  window.addEventListener('beforeprint', (e) => {
+    e.preventDefault?.();
+    openUpsell('print');
+  });
+  window.print = function(){
+    openUpsell('print');
+    return false;
+  };
+}
+
+function openWallieForSubject(subjectName){
+  showWallie();
+}
+
+function showWallie(){
+  const shell = document.getElementById('wallieShell');
+  const toggle = document.getElementById('wallieToggle');
+  shell.classList.add('show');
+  shell.classList.remove('minimised');
+  toggle.style.display = 'none';
+}
+function minimiseWallie(event){
+  if (event) {
+    event.preventDefault();
+    event.stopPropagation();
+    event.stopImmediatePropagation?.();
+  }
+  const shell = document.getElementById('wallieShell');
+  const toggle = document.getElementById('wallieToggle');
+  shell.classList.toggle('minimised');
+  if (shell.classList.contains('minimised')) {
+    toggle.textContent = 'Open Wallie';
+    toggle.style.display = 'block';
+  } else {
+    toggle.style.display = 'none';
+  }
+}
+function closeWallie(event){
+  if (event) {
+    event.preventDefault();
+    event.stopPropagation();
+    event.stopImmediatePropagation?.();
+  }
+  const shell = document.getElementById('wallieShell');
+  const toggle = document.getElementById('wallieToggle');
+  shell.classList.remove('show');
+  shell.classList.remove('minimised');
+  toggle.textContent = 'Open Wallie';
+  toggle.style.display = 'block';
+}
+
+(function enableWallieDrag(){
+  const shell = document.getElementById('wallieShell');
+  const head = document.getElementById('wallieHead');
+  let dragging = false, startX = 0, startY = 0, startRight = 24, startBottom = 76;
+
+  head.addEventListener('mousedown', function(e){
+    if (e.target.closest('button')) return;
+    dragging = true;
+    const rect = shell.getBoundingClientRect();
+    startX = e.clientX;
+    startY = e.clientY;
+    startRight = window.innerWidth - rect.right;
+    startBottom = window.innerHeight - rect.bottom;
+    document.body.style.cursor = 'move';
+  });
+
+  window.addEventListener('mousemove', function(e){
+    if (!dragging) return;
+    const dx = e.clientX - startX;
+    const dy = e.clientY - startY;
+    let newRight = startRight - dx;
+    let newBottom = startBottom - dy;
+    newRight = Math.max(8, Math.min(window.innerWidth - 120, newRight));
+    newBottom = Math.max(8, Math.min(window.innerHeight - 60, newBottom));
+    shell.style.right = newRight + 'px';
+    shell.style.bottom = newBottom + 'px';
+    shell.style.left = 'auto';
+    shell.style.top = 'auto';
+  });
+
+  window.addEventListener('mouseup', function(){
+    dragging = false;
+    document.body.style.cursor = '';
+  });
+})();
+
+renderLeftNav();
+renderTracker();
+renderOverview();
+hardenPage();
+</script>
+</body>
+</html>

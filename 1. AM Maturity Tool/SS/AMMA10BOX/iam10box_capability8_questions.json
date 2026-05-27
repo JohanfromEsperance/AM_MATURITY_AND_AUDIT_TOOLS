@@ -1,0 +1,142 @@
+[
+  {
+    "element": "2.6 Risk",
+    "theme": "IAM 10-Box: Risk Management",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for risk management across assets, systems, services and decisions, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Risk Management capability for risk is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Risk Management capability for risk is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Risk Management capability for risk is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Risk Management capability for risk is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Risk Management capability for risk is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Risk, contingency, resilience and control effectiveness. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Risk Management"
+  },
+  {
+    "element": "2.6 Risk",
+    "theme": "IAM 10-Box: Risk Management",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for risk management across assets, systems, services and decisions, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Risk Management capability for risk is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Risk Management capability for risk is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Risk Management capability for risk is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Risk Management capability for risk is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Risk Management capability for risk is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Risk, contingency, resilience and control effectiveness. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Risk Management"
+  },
+  {
+    "element": "2.6 Risk",
+    "theme": "IAM 10-Box: Risk Management",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve risk management across assets, systems, services and decisions, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Risk Management capability for risk is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Risk Management capability for risk is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Risk Management capability for risk is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Risk Management capability for risk is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Risk Management capability for risk is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Risk, contingency, resilience and control effectiveness. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Risk Management"
+  },
+  {
+    "element": "2.6 Risk",
+    "theme": "IAM 10-Box: Risk Management",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is risk management across assets, systems, services and decisions consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Risk Management capability for risk is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Risk Management capability for risk is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Risk Management capability for risk is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Risk Management capability for risk is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Risk Management capability for risk is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Risk, contingency, resilience and control effectiveness. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Risk Management"
+  },
+  {
+    "element": "2.6 Risk",
+    "theme": "IAM 10-Box: Risk Management",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for risk management across assets, systems, services and decisions measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Risk Management capability for risk is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Risk Management capability for risk is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Risk Management capability for risk is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Risk Management capability for risk is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Risk Management capability for risk is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Risk, contingency, resilience and control effectiveness. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Risk Management"
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "IAM 10-Box: Risk Management",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for business continuity, contingencies, resilience and recovery planning, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Risk Management capability for contingency planning & resilience analysis is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Risk Management capability for contingency planning & resilience analysis is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Risk Management capability for contingency planning & resilience analysis is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Risk Management capability for contingency planning & resilience analysis is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Risk Management capability for contingency planning & resilience analysis is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Risk, contingency, resilience and control effectiveness. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Risk Management"
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "IAM 10-Box: Risk Management",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for business continuity, contingencies, resilience and recovery planning, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Risk Management capability for contingency planning & resilience analysis is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Risk Management capability for contingency planning & resilience analysis is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Risk Management capability for contingency planning & resilience analysis is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Risk Management capability for contingency planning & resilience analysis is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Risk Management capability for contingency planning & resilience analysis is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Risk, contingency, resilience and control effectiveness. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Risk Management"
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "IAM 10-Box: Risk Management",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve business continuity, contingencies, resilience and recovery planning, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Risk Management capability for contingency planning & resilience analysis is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Risk Management capability for contingency planning & resilience analysis is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Risk Management capability for contingency planning & resilience analysis is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Risk Management capability for contingency planning & resilience analysis is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Risk Management capability for contingency planning & resilience analysis is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Risk, contingency, resilience and control effectiveness. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Risk Management"
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "IAM 10-Box: Risk Management",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is business continuity, contingencies, resilience and recovery planning consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Risk Management capability for contingency planning & resilience analysis is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Risk Management capability for contingency planning & resilience analysis is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Risk Management capability for contingency planning & resilience analysis is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Risk Management capability for contingency planning & resilience analysis is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Risk Management capability for contingency planning & resilience analysis is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Risk, contingency, resilience and control effectiveness. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Risk Management"
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "IAM 10-Box: Risk Management",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for business continuity, contingencies, resilience and recovery planning measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Risk Management capability for contingency planning & resilience analysis is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Risk Management capability for contingency planning & resilience analysis is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Risk Management capability for contingency planning & resilience analysis is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Risk Management capability for contingency planning & resilience analysis is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Risk Management capability for contingency planning & resilience analysis is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Risk, contingency, resilience and control effectiveness. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Risk Management"
+  }
+]

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Shutdown Readiness Tool v0.8 — Canvas (Shadow-DOM Pages)</title>
+  <style>
+    :root{ --eggshell:#F9F7F1; --ink:#24303A; --muted:#6B7A85; --edge:#DADFE6; --card:#FFFFFF; --accent:#7BA7FF;
+      --g1:#FFD6D6; --g2:#FFE4C9; --g3:#FFF6C9; --g4:#DCF8D6; --g5:#CFF6D1; padding: env(safe-area-inset); }
+    *{box-sizing:border-box}
+    html,body{height:100%; margin:0; padding:0; overflow:hidden}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial; background:var(--eggshell); color:var(--ink); font-size:clamp(14px, .9vw, 18px);
+      padding-block:3vh; display:flex; justify-content:center; align-items:center;}
+
+    .card{background:var(--card); border:1px solid var(--edge); border-radius:16px; box-shadow:0 2px 6px rgba(0,0,0,.05)}
+    .btn{cursor:pointer; border:1px solid var(--edge); background:#fff; color:var(--ink); padding:.5rem .8rem; border-radius:10px; font-weight:600}
+
+    /* Shell: centered, framed, and sized inside viewport */
+    .shell{max-width:1280px; width:95vw; height:calc(100vh - 6vh); margin:auto; border-radius:16px; border:1px solid var(--edge); overflow:hidden;
+      display:grid; grid-template-rows:10% 70% 10%;}
+
+    /* Header */
+    header{background:#ffffffcc; backdrop-filter:saturate(130%) blur(4px); border-bottom:1px solid var(--edge)}
+    .topbar{height:100%; display:grid; grid-template-columns:1fr minmax(300px,60vw) 1fr; align-items:center}
+    .brand{justify-self:start; padding-left:12px; font-weight:800}
+    .menu{justify-self:center; display:flex; flex-wrap:wrap; gap:10px}
+    .status{justify-self:end; padding-right:12px; display:flex; align-items:center; gap:10px}
+
+    /* Overall horizontal bar (0–100%) */
+    .hbar{position:relative; width:min(28vw,360px); height:14px; border:1px solid var(--edge); border-radius:999px; background:#fff; overflow:hidden}
+    .hbarFill{position:absolute; top:0; bottom:0; left:0; width:0%; background:linear-gradient(90deg, hsl(0,70%,55%), hsl(45,75%,55%), hsl(90,60%,45%));}
+    .hbarPct{font-weight:800; min-width:52px; text-align:right}
+
+    /* Middle: 20 | 60 | 20 */
+    .middle{display:grid; grid-template-columns:20% 60% 20%; gap:12px; padding:12px; overflow:hidden; min-height:0}
+
+    /* Left categories */
+    .sideLeft{display:flex; flex-direction:column; gap:10px; overflow:auto; min-height:0}
+    .leftHeader{padding:10px 12px; font-weight:800}
+    .catBtn{display:flex; align-items:center; justify-content:space-between; gap:10px; padding:.6rem .7rem; border:1px solid var(--edge); border-radius:10px; background:#fff; cursor:pointer}
+    .catBtn.active{outline:3px solid #cfe5ff}
+    .catIdx{font-size:.85rem; color:#556}
+
+    /* Main content */
+    .main{display:flex; flex-direction:column; gap:12px; overflow:auto; min-height:0}
+    .main .canvas{min-height:55vh; padding:14px}
+    .placeholder{display:grid; place-items:center; min-height:40vh; border:1px dashed var(--edge); border-radius:16px; color:var(--muted)}
+
+    /* Right: vertical stack of 12 horizontal bars (1..5) */
+    .sideRight{display:flex; flex-direction:column; gap:10px; overflow:auto; min-height:0}
+    .hstack{display:flex; flex-direction:column; gap:8px; padding:12px}
+    .row{display:grid; grid-template-columns:auto 1fr auto; gap:8px; align-items:center; cursor:pointer}
+    .miniBar{position:relative; height:12px; border:1px solid var(--edge); background:#fff; border-radius:999px; overflow:hidden}
+    .miniFill{position:absolute; top:0; left:0; bottom:0; width:0%}
+    .miniPct{font-size:.75rem; color:#556}
+
+    /* Footer */
+    footer{display:flex; align-items:center; justify-content:space-between; padding:0 12px; border-top:1px solid var(--edge); background:#ffffffcc; backdrop-filter: blur(4px)}
+
+    /* Responsive */
+    @media (max-width: 1024px){ .middle{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <!-- HEADER (10%) -->
+    <header>
+      <div class="topbar">
+        <div class="brand">Shutdown Readiness</div>
+        <div class="menu">
+          <button class="btn" data-nav="dashboard">Dashboard</button>
+          <button class="btn" data-nav="checklist">Checklist</button>
+          <button class="btn" data-nav="timeline">Timeline</button>
+          <button class="btn" data-nav="risk">Risks</button>
+          <button class="btn" data-nav="gates">Gates</button>
+          <button class="btn" data-nav="docs">Docs</button>
+        </div>
+        <div class="status">
+          <div class="hbar"><div id="overallFill" class="hbarFill"></div></div>
+          <div id="overallPct" class="hbarPct">0%</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MIDDLE (70%) -->
+    <div class="middle">
+      <!-- LEFT: Category Menu -->
+      <aside class="sideLeft">
+        <div class="card leftHeader">Categories</div>
+        <div id="catList" class="card" style="padding:10px"></div>
+      </aside>
+
+      <!-- CENTER: Main Content -->
+      <main class="main">
+        <div class="card canvas" id="content">
+          <div class="placeholder">Select a category from the left or right to load its questionnaire from <code>/pages</code>.</div>
+        </div>
+        <div class="card" style="padding:12px">
+          <strong>Usage</strong>
+          <ul>
+            <li>Each category is a separate HTML page under <code>/pages/</code> (e.g. <code>pages/management.html</code>).</li>
+            <li>Page scripts should call <code>parent.reportCategoryScore(key, avg, 5)</code> as answers change.</li>
+            <li>Scores persist and feed the right stack + header progress.</li>
+          </ul>
+        </div>
+      </main>
+
+      <!-- RIGHT: Vertical stack of 12 horizontal bars -->
+      <aside class="sideRight">
+        <div class="card" style="padding:10px 12px">
+          <strong>Category Readiness (1–5)</strong>
+          <div class="hstack" id="hstack"></div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- FOOTER (10%) -->
+    <footer>
+      <div>Eggshell • Pastel • Responsive</div>
+      <div>v0.8 (Shadow-DOM pages)</div>
+    </footer>
+  </div>
+
+  <script>
+    // ===== CONFIG: 12 categories wired to /pages/*.html =====
+    const categories = [
+      {key:'management',   label:'1 Management Questionnaire',   file:'management.html'},
+      {key:'safety',       label:'2 Safety',                      file:'safety.html'},
+      {key:'sow',          label:'3 SOW',                         file:'sow.html'},
+      {key:'timeline',     label:'4 Timeline',                    file:'timeline.html'},
+      {key:'engineering',  label:'5 Engineering / Projects',      file:'engineering-projects.html'},
+      {key:'hr',           label:'6 HR / ER',                     file:'hr-er.html'},
+      {key:'supply',       label:'7 Supply / Spares',             file:'supply-spares.html'},
+      {key:'cost',         label:'8 Cost Control',                file:'cost-control.html'},
+      {key:'quality',      label:'9 Quality',                     file:'quality.html'},
+      {key:'logistics',    label:'10 Logistics',                  file:'logistics.html'},
+      {key:'contractors',  label:'11 Contractor management',      file:'contractor-management.html'},
+      {key:'commissioning',label:'12 Commissioning',              file:'commissioning.html'}
+    ];
+
+    // ===== STATE (with persistence) =====
+    const LS_SCORES = 'sr_scores_v1';
+    let state = { scores:Object.fromEntries(categories.map(c=>[c.key, 0])) };
+    try{ const saved = JSON.parse(localStorage.getItem(LS_SCORES)||'null'); if(saved && saved.scores) state = saved; }catch(e){}
+
+    const pastel = {
+      1:getComputedStyle(document.documentElement).getPropertyValue('--g1'),
+      2:getComputedStyle(document.documentElement).getPropertyValue('--g2'),
+      3:getComputedStyle(document.documentElement).getPropertyValue('--g3'),
+      4:getComputedStyle(document.documentElement).getPropertyValue('--g4'),
+      5:getComputedStyle(document.documentElement).getPropertyValue('--g5')
+    };
+
+    function saveScores(){ localStorage.setItem(LS_SCORES, JSON.stringify(state)); }
+
+    // ===== LEFT MENU =====
+    const catList = document.getElementById('catList');
+    function renderLeftMenu(activeKey){
+      catList.innerHTML = '';
+      categories.forEach((c, idx)=>{
+        const btn = document.createElement('div');
+        btn.className = 'catBtn' + (activeKey===c.key? ' active' : '') ;
+        const scoredVal = state.scores[c.key] || 0;
+        const badge = scoredVal ? `<span class="catIdx" title="${scoredVal.toFixed(1)}/5">${scoredVal.toFixed(1)}/5</span>` : `<span class="catIdx">${String(idx+1).padStart(2,'0')}</span>`;
+        btn.innerHTML = `<div>${c.label}</div>${badge}`;
+        btn.addEventListener('click',()=>loadCategory(c));
+        catList.appendChild(btn);
+      });
+    }
+
+    // ===== RIGHT STACK (1..5 bars) =====
+    const stack = document.getElementById('hstack');
+    function renderHStack(){
+      stack.innerHTML = '';
+      categories.forEach(c=>{
+        const row = document.createElement('div'); row.className='row'; row.dataset.key=c.key;
+        const lab = document.createElement('div'); lab.textContent = c.label.split(' ')[0]; lab.title = c.label;
+        const bar = document.createElement('div'); bar.className='miniBar'; bar.title = c.label + ' — click to open';
+        const fill = document.createElement('div'); fill.className='miniFill';
+        const score = state.scores[c.key] || 0; // 0..5
+        const pct = Math.round((score/5)*100);
+        fill.style.width = pct+'%';
+        const step = Math.max(1, Math.min(5, Math.round(score||0)));
+        fill.style.background = pastel[step] || '#ddd';
+        bar.appendChild(fill);
+        const pctLab = document.createElement('div'); pctLab.className='miniPct'; pctLab.textContent = score? (score.toFixed(1)+'/5') : '';
+        row.appendChild(lab); row.appendChild(bar); row.appendChild(pctLab);
+        row.addEventListener('click',()=>{ loadCategory(c); });
+        stack.appendChild(row);
+      });
+    }
+
+    // ===== OVERALL BAR IN HEADER =====
+    function renderOverall(){
+      const vals = Object.values(state.scores);
+      const filled = vals.filter(v=>v>0);
+      const max = filled.length ? filled.length*5 : categories.length*5;
+      const sum = filled.length ? filled.reduce((a,b)=>a+b,0) : 0;
+      const pct = Math.round((sum/(max||1))*100);
+      document.getElementById('overallPct').textContent = pct + '%';
+      document.getElementById('overallFill').style.width = pct + '%';
+    }
+
+    // ===== LOAD CATEGORY PAGE into Shadow DOM (prevents CSS/JS collisions) =====
+    let currentShadowHost = null; // to clean up between loads
+    async function loadCategory(cat){
+      try{ renderLeftMenu(cat.key); }catch(e){}
+      const container = document.getElementById('content');
+      container.innerHTML = '';
+      const host = document.createElement('div');
+      host.id = 'pageHost';
+      host.style.all = 'initial'; /* extra isolation */
+      host.style.display = 'block';
+      host.style.width = '100%';
+      container.appendChild(host);
+      const shadow = host.attachShadow({mode:'open'});
+
+      try{
+        const res = await fetch('pages/'+cat.file, {cache:'no-store'});
+        if(!res.ok) throw new Error('HTTP '+res.status);
+        const html = await res.text();
+        const doc = new DOMParser().parseFromString(html,'text/html');
+
+        // Build a wrapper to hold body content
+        const wrapper = document.createElement('div');
+        // Copy BODY children (or whole doc if body missing)
+        const nodes = (doc.body && doc.body.childNodes.length) ? doc.body.childNodes : doc.childNodes;
+        nodes.forEach(n=>{
+          if(['HTML','HEAD'].includes(n.nodeName)) return;
+          wrapper.appendChild(n.cloneNode(true));
+        });
+        shadow.appendChild(wrapper);
+
+        // Re-execute any inline scripts inside the shadow
+        doc.querySelectorAll('script').forEach(s=>{
+          const exec = document.createElement('script');
+          if(s.src){
+            // Try to resolve relative to /pages/
+            const url = new URL(s.getAttribute('src'), location.origin + '/pages/');
+            exec.src = url.toString();
+          } else {
+            exec.textContent = s.textContent;
+          }
+          shadow.appendChild(exec);
+        });
+
+        // Inform the page about its key if it wants to use it
+        window.__ACTIVE_CATEGORY_KEY = cat.key;
+      } catch(err){
+        shadow.innerHTML = `<div style="font-family:Inter,system-ui; padding:12px; color:#333">Page error for <strong>${cat.label}</strong> (<code>pages/${cat.file}</code>) — ${err}</div>`;
+      }
+    }
+
+    // ===== API for pages to push score =====
+    window.reportCategoryScore = function(pageKey, score, max=5){
+      const key = pageKey || window.__ACTIVE_CATEGORY_KEY; // fallback to the active if not provided
+      if(!key) return;
+      const norm = Math.max(0, Math.min(5, (score/(max||5))*5));
+      state.scores[key] = norm; saveScores(); renderHStack(); renderOverall(); renderLeftMenu(key);
+    }
+
+    // ===== INIT =====
+    renderLeftMenu();
+    renderHStack();
+    renderOverall();
+    // Auto-load first category on start
+    loadCategory(categories[0]);
+  </script>
+</body>
+</html>

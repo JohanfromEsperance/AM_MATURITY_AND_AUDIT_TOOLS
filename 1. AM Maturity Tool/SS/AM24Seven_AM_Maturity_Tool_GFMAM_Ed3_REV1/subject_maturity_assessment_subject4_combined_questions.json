@@ -1,0 +1,362 @@
+[
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for leadership commitment, accountability and direction for asset management?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for leadership commitment, accountability and direction for asset management?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve leadership commitment, accountability and direction for asset management?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "Implementation and integration",
+    "question": "Is leadership commitment, accountability and direction for asset management consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for leadership commitment, accountability and direction for asset management measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.2 Organisational Arrangements",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for roles, accountabilities, interfaces and decision rights?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.2 Organisational Arrangements",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for roles, accountabilities, interfaces and decision rights?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.2 Organisational Arrangements",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve roles, accountabilities, interfaces and decision rights?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.2 Organisational Arrangements",
+    "theme": "Implementation and integration",
+    "question": "Is roles, accountabilities, interfaces and decision rights consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.2 Organisational Arrangements",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for roles, accountabilities, interfaces and decision rights measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.3 Organisational Culture",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for behaviours, collaboration and culture supporting asset management outcomes?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.3 Organisational Culture",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for behaviours, collaboration and culture supporting asset management outcomes?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.3 Organisational Culture",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve behaviours, collaboration and culture supporting asset management outcomes?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.3 Organisational Culture",
+    "theme": "Implementation and integration",
+    "question": "Is behaviours, collaboration and culture supporting asset management outcomes consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.3 Organisational Culture",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for behaviours, collaboration and culture supporting asset management outcomes measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.4 Competence Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for competence requirements, development, validation and succession?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.4 Competence Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for competence requirements, development, validation and succession?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.4 Competence Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve competence requirements, development, validation and succession?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.4 Competence Management",
+    "theme": "Implementation and integration",
+    "question": "Is competence requirements, development, validation and succession consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.4 Competence Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for competence requirements, development, validation and succession measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.5 Organisational Change Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for people-side change planning, engagement and adoption?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.5 Organisational Change Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for people-side change planning, engagement and adoption?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.5 Organisational Change Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve people-side change planning, engagement and adoption?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.5 Organisational Change Management",
+    "theme": "Implementation and integration",
+    "question": "Is people-side change planning, engagement and adoption consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.5 Organisational Change Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for people-side change planning, engagement and adoption measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.6 Knowledge Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for capturing, protecting and applying organisational and asset knowledge?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.6 Knowledge Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for capturing, protecting and applying organisational and asset knowledge?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.6 Knowledge Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve capturing, protecting and applying organisational and asset knowledge?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.6 Knowledge Management",
+    "theme": "Implementation and integration",
+    "question": "Is capturing, protecting and applying organisational and asset knowledge consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "4.6 Knowledge Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for capturing, protecting and applying organisational and asset knowledge measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  }
+]

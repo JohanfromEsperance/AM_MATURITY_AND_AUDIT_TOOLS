@@ -1,0 +1,16 @@
+{
+  "references": [
+    {
+      "name": "ISO 55001:2024",
+      "note": "Requisitos para sistemas de gestión de activos."
+    },
+    {
+      "name": "GFMAM Asset Management Landscape Ed.3",
+      "note": "Marco de referencia para disciplinas de gestión de activos."
+    },
+    {
+      "name": "Asset Academy AM24Seven",
+      "note": "Enfoque de aprendizaje y simulación de gestión de activos."
+    }
+  ]
+}

@@ -1,0 +1,2155 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Gestión de Activos Plan (AMP) – Mini Builder</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- Version: AMP_BUILDER_MINI_V1_2026-03-31 -->
+<style>
+    :root {
+      --bg-body: #f6efe3;
+      --bg-header: #f2e6d4;
+      --bg-panel: #f7f0e4;
+      --bg-panel-inner: #fffaf1;
+      --border-soft: #e2d6c2;
+      --accent: #f4b4b4;
+      --accent-strong: #f08c8c;
+      --category-green: #b8ed9f;
+      --category-green-hover: #a2e689;
+      --text-main: #5a4733;
+      --text-muted: #8a7a67;
+      --shadow-soft: 0 4px 10px rgba(180, 155, 120, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-body);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .app {
+      max-width: 1320px;
+      margin: 10px auto 20px;
+      padding: 0 10px 10px;
+      flex: 1 0 auto;
+    }
+
+    /* Top header ------------------------------------------------------ */
+
+    .top-header {
+      background: var(--bg-header);
+      border-radius: 6px;
+      border: 1px solid var(--border-soft);
+      padding: 8px 14px;
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: minmax(220px, 260px) minmax(260px, 1.1fr) minmax(320px, 1.4fr);
+      column-gap: 16px;
+      align-items: center;
+    }
+
+    @media (max-width: 1080px) {
+      .top-header {
+        grid-template-columns: 1fr;
+        row-gap: 10px;
+      }
+    }
+
+    .plan-title {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .plan-title-main {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .plan-title-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .plan-name-input {
+      margin-top: 4px;
+      font-size: 13px;
+      padding: 4px 6px;
+      border-radius: 4px;
+      border: 1px solid #ddcdb9;
+      background: #fff8ea;
+      width: 100%;
+    }
+
+    .overall-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .overall-label-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .overall-bar {
+      height: 12px;
+      border-radius: 8px;
+      background: #e7dac8;
+      overflow: hidden;
+      border: 1px solid #dccbb2;
+    }
+
+    .overall-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(to right, #8bdc7b, #4caf50);
+      transition: width 0.2s ease-out;
+    }
+
+    .overall-subtitle {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .top-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      align-items: flex-end;
+    }
+
+    .saved-plans {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .saved-plans label {
+      white-space: nowrap;
+    }
+
+    .saved-plans select {
+      font-size: 12px;
+      padding: 3px 5px;
+      border-radius: 4px;
+      border: 1px solid #ddcdb9;
+      background: #fffaf3;
+      max-width: 220px;
+    }
+
+    .top-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .btn-top {
+      border-radius: 4px;
+      border: 1px solid #f4c1c1;
+      background: #ffe1e1;
+      padding: 5px 10px;
+      font-size: 12px;
+      color: #8a4a4a;
+      cursor: pointer;
+      box-shadow: 0 2px 4px rgba(150, 110, 110, 0.4);
+      white-space: nowrap;
+    }
+
+    .btn-top:hover {
+      background: #ffd2d2;
+      border-color: #f5a6a6;
+    }
+
+    .btn-top.primary {
+      background: #f8bcbc;
+      border-color: #f19292;
+      color: #7e3535;
+    }
+
+    .btn-top.secondary {
+      background: #e0f2ff;
+      border-color: #90caf9;
+      color: #24587a;
+      box-shadow: 0 2px 4px rgba(80, 120, 150, 0.4);
+    }
+
+    /* Main layout ----------------------------------------------------- */
+
+    .main-layout {
+      margin-top: 12px;
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1.2fr) 260px;
+      column-gap: 8px;
+    }
+
+    @media (max-width: 1024px) {
+      .main-layout {
+        grid-template-columns: 220px minmax(0, 1.1fr);
+        grid-template-rows: auto 220px;
+        grid-template-areas:
+          "left middle"
+          "right middle";
+      }
+      .panel-left   { grid-area: left; }
+      .panel-middle { grid-area: middle; }
+      .panel-right  { grid-area: right; }
+    }
+
+    @media (max-width: 880px) {
+      .main-layout {
+        grid-template-columns: 1fr;
+        row-gap: 10px;
+        grid-template-areas:
+          "left"
+          "right"
+          "middle";
+      }
+    }
+
+    .panel {
+      background: var(--bg-panel);
+      border-radius: 6px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .panel-inner {
+      background: var(--bg-panel-inner);
+      margin: 4px;
+      border-radius: 4px;
+      padding: 8px 8px 10px;
+      height: calc(100% - 8px);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .panel-title {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .panel-subtitle {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    /* LEFT – header list --------------------------------------------- */
+
+    .header-list {
+      margin-top: 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 12px;
+      flex: 1 1 auto;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+
+    .header-row {
+      display: grid;
+      grid-template-columns: 18px minmax(0, 1fr) 50px;
+      column-gap: 4px;
+      align-items: center;
+      padding: 3px 4px;
+      border-radius: 4px;
+      background: #fdf8ee;
+      border: 1px solid #ead8c3;
+      cursor: pointer;
+    }
+
+    .header-row:hover {
+      background: #fbf1df;
+    }
+
+    .header-row.active {
+      background: var(--category-green);
+      border-color: #93d67d;
+    }
+
+    .header-row.export-selected {
+      border-color: #5fa851;
+      box-shadow: 0 0 0 1px rgba(95, 168, 81, 0.35);
+    }
+
+    .header-row input[type="checkbox"] {
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .header-label {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .header-status {
+      font-size: 11px;
+      text-align: right;
+      color: var(--text-muted);
+    }
+
+    .header-status.done {
+      color: #2f7a32;
+      font-weight: 600;
+    }
+
+    .left-footer {
+      margin-top: 6px;
+      padding-top: 6px;
+      border-top: 1px solid #e2d6c2;
+      text-align: center;
+    }
+
+    .btn-guide {
+      border-radius: 4px;
+      border: 1px solid #9ec3f7;
+      background: #e3f1ff;
+      padding: 5px 8px;
+      font-size: 11px;
+      color: #24587a;
+      cursor: pointer;
+      box-shadow: 0 2px 4px rgba(80, 120, 150, 0.4);
+      width: 100%;
+      max-width: 220px;
+    }
+
+    .btn-guide:hover {
+      background: #d3e7ff;
+    }
+
+    .btn-guide.locked {
+      background: #eef4fb;
+      border-color: #bfd0e3;
+      color: #6f8297;
+      cursor: not-allowed;
+      opacity: 0.82;
+    }
+
+    .btn-guide.locked:hover {
+      background: #e4edf7;
+    }
+
+    /* MIDDLE – accordion --------------------------------------------- */
+
+    .accordion {
+      flex: 1 1 auto;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+
+    .acc-item {
+      border-radius: 4px;
+      border: 1px solid #ead8c3;
+      margin-bottom: 6px;
+      background: #fffdf7;
+    }
+
+    .acc-header {
+      padding: 6px 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      background: #f9eddc;
+    }
+
+    .acc-title {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .acc-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .acc-toggle {
+      font-size: 18px;
+      line-height: 1;
+      color: var(--text-muted);
+    }
+
+    .acc-help {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 1px solid #d4a4a4;
+      background: #ffe1e1;
+      font-size: 11px;
+      line-height: 16px;
+      text-align: center;
+      padding: 0;
+      cursor: pointer;
+      color: #7f3232;
+    }
+
+    .acc-help:hover {
+      background: #ffd2d2;
+    }
+
+    .acc-body {
+      padding: 6px 8px 8px;
+      border-top: 1px solid #ead8c3;
+      display: none;
+    }
+
+    .acc-body.open {
+      display: block;
+    }
+
+    .guidance-block {
+      font-size: 12px;
+      color: var(--text-main);
+      background: #fff7e7;
+      border-radius: 3px;
+      border: 1px solid #e5cfb7;
+      padding: 6px;
+      max-height: 200px;
+      overflow-y: auto;
+      margin-bottom: 6px;
+    }
+
+    .user-input-label {
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .user-input {
+      width: 100%;
+      min-height: 80px;
+      resize: vertical;
+      font-size: 12px;
+      border-radius: 3px;
+      border: 1px solid #e3d1bd;
+      background: #fffaf1;
+      padding: 5px;
+      font-family: inherit;
+    }
+
+    .user-input:focus {
+      outline: 1px solid #f3b693;
+    }
+
+    .hint {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* RIGHT – dashboard ---------------------------------------------- */
+
+    .dash-stat {
+      font-size: 12px;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .dash-list {
+      margin-top: 4px;
+      font-size: 12px;
+      padding-left: 18px;
+      flex: 1 1 auto;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+
+    .dash-list li {
+      margin-bottom: 2px;
+    }
+
+    .dash-list li.selected {
+      color: #2f7a32;
+      font-weight: 600;
+    }
+
+    .dash-saved-title {
+      margin-top: 6px;
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .dash-saved-list {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin: 2px 0 0 0;
+      padding-left: 16px;
+      max-height: 80px;
+      overflow-y: auto;
+    }
+
+    /* Guidance modal -------------------------------------------------- */
+
+    .guidance-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+    }
+
+    .guidance-modal.open {
+      display: flex;
+    }
+
+    .guidance-modal-content {
+      background: #fffaf3;
+      border-radius: 6px;
+      border: 1px solid #e2d6c2;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+      max-width: 720px;
+      width: 94%;
+      max-height: 80vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .guidance-modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      border-bottom: 1px solid #e2d6c2;
+      background: #f7ebda;
+    }
+
+    .guidance-modal-title {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .guidance-close {
+      border: none;
+      background: transparent;
+      font-size: 16px;
+      cursor: pointer;
+      color: #8a7a67;
+      padding: 0 4px;
+    }
+
+    .guidance-modal-body {
+      padding: 8px 10px 10px;
+      font-size: 12px;
+      color: var(--text-main);
+      overflow-y: auto;
+    }
+
+    /* Footer ---------------------------------------------------------- */
+
+    .footer {
+      flex-shrink: 0;
+      border-top: 1px solid #e2d6c2;
+      background: #f2e6d4;
+      font-size: 11px;
+      color: var(--text-muted);
+      padding: 6px 10px;
+      text-align: center;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .top-header,
+      .panel-left,
+      .panel-right,
+      .top-buttons,
+      .saved-plans,
+      .footer,
+      .guidance-modal {
+        display: none !important;
+      }
+      .panel-middle {
+        box-shadow: none;
+        border-radius: 0;
+      }
+      .accordion {
+        overflow: visible;
+      }
+      .guidance-block {
+        display: none;
+      }
+    }
+
+
+    .mini-banner {
+      margin-top: 8px;
+      font-size: 11px;
+      color: #7a654f;
+      background: #fff3da;
+      border: 1px solid #ead2a8;
+      border-radius: 4px;
+      padding: 6px 8px;
+    }
+
+    .header-row.locked {
+      background: #f4efe7;
+      border-color: #dfd4c6;
+      cursor: not-allowed;
+      opacity: 0.72;
+      transition: background 0.18s ease, opacity 0.18s ease;
+    }
+
+    .header-row.locked:hover {
+      background: #ede3d4;
+      opacity: 0.82;
+    }
+
+    .header-row.locked .header-label,
+    .header-row.locked .header-status {
+      color: #9a8c7b;
+    }
+
+    .header-row.locked .header-label::before {
+      content: "🔒 ";
+      opacity: 0.95;
+    }
+
+    .acc-item.locked {
+      background: #f7f3eb;
+      border-color: #dfd4c6;
+      opacity: 0.84;
+      transition: background 0.18s ease, opacity 0.18s ease;
+    }
+
+    .acc-item.locked:hover {
+      background: #f1e7d8;
+      opacity: 0.92;
+    }
+
+    .acc-item.locked .acc-header {
+      background: #f2ece2;
+      cursor: not-allowed;
+      position: relative;
+    }
+
+    .acc-item.locked .acc-header:hover {
+      background: #ebdfcf;
+    }
+
+    .acc-item.locked .acc-title {
+      color: #8d7f6d;
+    }
+
+    .acc-item.locked .acc-title::before {
+      content: "";
+    }
+
+    .locked-preview {
+      font-size: 11px;
+      color: var(--text-muted);
+      background: #f8f4ec;
+      border-radius: 3px;
+      border: 1px dashed #d6c9b7;
+      padding: 6px;
+      margin-top: 6px;
+    }
+
+    .user-input[readonly] {
+      background: #f6f0e6;
+      color: #8d7f6d;
+      cursor: not-allowed;
+    }
+
+    .lock-chip {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10px;
+      line-height: 1;
+      padding: 4px 6px;
+      border-radius: 999px;
+      background: #efe5d6;
+      border: 1px solid #d8c7b1;
+      color: #8b7861;
+    }
+
+
+    .lock-chip.icon-only {
+      min-width: 26px;
+      justify-content: center;
+      padding: 4px 6px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .preview-chip {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10px;
+      line-height: 1;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: #efe5d6;
+      border: 1px solid #d8c7b1;
+      color: #8b7861;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+
+    /* Upsell modal + WALLIE -------------------------------------------- */
+
+    .upsell-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1001;
+      padding: 20px;
+    }
+
+    .upsell-modal.open {
+      display: flex;
+    }
+
+    .upsell-modal-content {
+      background: #fffaf3;
+      border-radius: 8px;
+      border: 1px solid #e2d6c2;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+      max-width: 620px;
+      width: 94%;
+      padding: 18px 18px 16px;
+    }
+
+    .upsell-modal-content h3 {
+      margin: 0 0 8px 0;
+      font-size: 18px;
+      color: var(--text-main);
+    }
+
+    .upsell-modal-content p {
+      margin: 0 0 12px 0;
+      font-size: 13px;
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    .upsell-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .upsell-link-btn,
+    .upsell-close-btn {
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 9px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .upsell-link-btn {
+      background: var(--accent-strong);
+      border-color: #e28d8d;
+      color: #fff;
+    }
+
+    .upsell-close-btn {
+      background: #fffaf1;
+      color: var(--text-main);
+    }
+
+    .wallie-shell {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 2000;
+      width: 360px;
+      height: 560px;
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      box-shadow: 0 18px 60px rgba(0,0,0,0.22);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .wallie-head {
+      background: #214b4e;
+      color: #fff;
+      padding: 10px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .wallie-body {
+      flex: 1;
+      min-height: 0;
+      background: #fff;
+    }
+
+    .wallie-toggle {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 1999;
+      border: none;
+      border-radius: 999px;
+      padding: 13px 18px;
+      background: #214b4e;
+      color: #fff;
+      font-weight: 700;
+      box-shadow: 0 18px 60px rgba(0,0,0,0.22);
+      display: none;
+      cursor: pointer;
+    }
+
+  </style>
+</head>
+<body>
+<div class="app">
+<!-- TOP HEADER -->
+<div class="top-header">
+<div class="plan-title">
+<div class="plan-title-main">Gestión de Activos Plan (AMP) – Mini Builder</div>
+<div class="plan-title-sub">
+          Mini AMP lead magnet version – users can complete one live element per section, while the rest remains visible as a preview of the full builder.
+        </div>
+<input class="plan-name-input" id="planName" oninput="handlePlanNameChange(this.value)" placeholder="Plan name (e.g. Pump Station AMP Mini v1.0 – teaser draft)" type="text"/>
+<div class="mini-banner">Mini version: one element per section is editable. Locked elements stay visible so users can see the full AMP structure and access the same learning pathway through the unlocked sections.</div>
+</div>
+<div class="overall-wrapper">
+<div class="overall-label-row">
+<span>Element completion</span>
+<span id="overallPercentLabel">0%</span>
+</div>
+<div class="overall-bar">
+<div class="overall-bar-fill" id="overallBarFill"></div>
+</div>
+<div class="overall-subtitle" id="overallSubtitle">
+          0 of 0 elements have user content.
+        </div>
+</div>
+<div class="top-actions">
+<div class="saved-plans">
+<label for="savedPlansSelect">Saved AMP drafts:</label>
+<select id="savedPlansSelect">
+<option value="">(none yet)</option>
+</select>
+</div>
+<div class="top-buttons">
+<button class="btn-top primary" onclick="savePlan()">Guardar Mini AMP</button>
+<button class="btn-top" onclick="loadPlan()">Load Mini AMP</button>
+<button class="btn-top" onclick="newPlan()">New Mini AMP</button>
+<button class="btn-top" onclick="printSelected()">Print selected mini elements</button>
+<button class="btn-top secondary" onclick="goToAssetAcademy()">Back to Asset-Academy.com</button>
+</div>
+</div>
+</div>
+<!-- MAIN LAYOUT -->
+<div class="main-layout">
+<!-- LEFT -->
+<div class="panel panel-left">
+<div class="panel-inner">
+<div class="panel-title">Mini AMP elements</div>
+<div class="panel-subtitle">
+            One element per section is unlocked for editing. Todos other elements remain visible as a preview of the full builder and cannot be opened. The AMP template downloads are also preview only in this mini version.
+          </div>
+<div class="header-list" id="headerList"></div>
+<div class="left-footer">
+<button class="btn-guide locked" onclick="showUpsell()" title="Vista only in the mini version">
+              🔒 AMP Template (.docx) – Vista only
+            </button>
+<button class="btn-guide locked" onclick="showUpsell()" style="margin-top:6px;" title="Vista only in the mini version">
+              🔒 AMP Template (PDF) – Vista only
+            </button>
+</div>
+</div>
+</div>
+<!-- MIDDLE -->
+<div class="panel panel-middle">
+<div class="panel-inner">
+<div class="panel-title">Guía and mini AMP text</div>
+<div class="accordion" id="accordion"></div>
+</div>
+</div>
+<!-- RIGHT -->
+<div class="panel panel-right">
+<div class="panel-inner">
+<div class="panel-title">Completion dashboard</div>
+<div class="dash-stat" id="dashStatMain"></div>
+<div class="panel-subtitle">
+            An unlocked element is considered <strong>complete</strong> once some user text has been entered.
+          </div>
+<ul class="dash-list" id="dashList"></ul>
+<div class="dash-saved-title" id="dashSavedTitle" style="display:none;">
+            Saved AMPs in this browser:
+          </div>
+<ul class="dash-saved-list" id="dashSavedList"></ul>
+</div>
+</div>
+</div>
+</div>
+ Guía modal 
+<div class="guidance-modal" id="guidanceModal">
+<div class="guidance-modal-content">
+<div class="guidance-modal-header">
+<div class="guidance-modal-title" id="guidanceModalTitle"></div>
+<button class="guidance-close" onclick="closeGuidance()">×</button>
+</div>
+<div class="guidance-modal-body" id="guidanceModalBody"></div>
+</div>
+</div>
+<div aria-hidden="true" class="upsell-modal" id="upsellModal">
+<div class="upsell-modal-content">
+<h3>Unlock the full AMP Builder</h3>
+<p>This section is available in preview only in the mini builder. Please visit <a href="https://asset-academy.com/asset-and-shutdown-management-training/" rel="noopener" target="_blank">Asset Academy training</a> to unlock the full AMP Builder.</p>
+<div class="upsell-actions">
+<a class="upsell-link-btn" href="https://asset-academy.com/asset-and-shutdown-management-training/" rel="noopener" target="_blank">To Unlock the Tool - Register</a>
+<button class="upsell-close-btn" onclick="closeUpsell()" type="button">Cerrar</button>
+</div>
+</div>
+</div>
+<button class="wallie-toggle" id="wallieToggle" onclick="showWallie()">Abrir Wallie</button>
+<div class="wallie-shell" id="wallieShell">
+<div class="wallie-head" id="wallieHead">
+<span>Wallie · Gestión de Activos Facilitator</span>
+<button class="upsell-close-btn" onclick="minimiseWallie(event)" style="padding:6px 10px;border-radius:10px;" type="button">_</button>
+</div>
+<div class="wallie-body">
+<iframe allow="geolocation; microphone; camera; fullscreen" allowtransparency="true" frameborder="0" id="JotFormIFrame-019d13a5da1676358c4cc76ff9f40b554300" scrolling="no" src="https://agent.jotform.com/019d13a5da1676358c4cc76ff9f40b554300?embedMode=iframe&amp;autofocus=0&amp;background=1&amp;shadow=1" style="max-width:100%;height:100%;border:none;width:100%;" title="Wallie: Gestión de Activos Facilitator"></iframe>
+</div>
+</div>
+<script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
+<!-- Footer -->
+<div class="footer">
+    © 2026 Asset Academy – Gestión de Activos Plan (AMP) Mini Builder. Todos rights reserved.
+  </div>
+<script>
+    /***********************
+     * DATA MODEL – from SAMP learning template
+     ***********************/
+    const planHeaders = [
+      /* 0 – Cover page */
+      {
+        id: "h0",
+        title: "0. Plan & organisation details (cover page)",
+        guidance:
+          "<p>This cover page captures the key information for this AMP and is normally printed as the first page.</p>" +
+          "<ul>" +
+          "<li>Organisation name and business unit.</li>" +
+          "<li>Asset / facility name covered by this AMP.</li>" +
+          "<li>Plan owner, asset lead and primary contact.</li>" +
+          "<li>Contact email and phone.</li>" +
+          "<li>AMP version, approval date and next review date.</li>" +
+          "<li>Scope notes – what is in and out of this AMP.</li>" +
+          "</ul>" +
+          "<p>Use this section as the standard title page that ties the AMP to ACMP and SAMP references.</p>"
+      },
+
+      /* 1 – INTRODUCTION */
+      {
+        id: "s1_intro",
+        title: "1. Introduction – overview",
+        guidance:
+          "<p><strong>Purpose of Section 1</strong></p>" +
+          "<p>This section explains what this AMP is, why it exists and where it sits in the hierarchy: SAMP → Asset Class Management Plan (ACMP) → Asset Management Plan (AMP) for a specific asset or facility.</p>" +
+          "<p>Use this header to summarise in one page how this AMP converts strategic direction into tactical actions.</p>"
+      },
+      {
+        id: "s1_1",
+        title: "1.1 Purpose of this AMP",
+        guidance:
+          "<p><strong>References</strong>: ISO 55001:2024 – 4.1, 4.3, 6.2.2, 8.1; GFMAM – Asset Management Planning, Lifecycle Delivery.</p>" +
+          "<p><strong>Cross-links</strong>: Aligns with ACMP Section 1 and SAMP strategic direction.</p>" +
+          "<p>This header explains the specific role of this AMP – converting strategic asset-class direction (ACMP) into practical, tactical actions for this asset or facility.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Why this asset/facility needs its own AMP (risk, value, complexity, regulatory obligations).</li>" +
+          "<li>How this AMP supports ACMP objectives and SAMP outcomes.</li>" +
+          "<li>What operational, maintenance and renewal decisions will be governed by this plan.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s1_2",
+        title: "1.2 Scope of the Plan",
+        guidance:
+          "<p><strong>References</strong>: ISO 4.3 (Scope of AMS); GFMAM – AM System, Asset Information.</p>" +
+          "<p><strong>Cross-links</strong>: Ensure scope aligns with ACMP Section 1.2.</p>" +
+          "<p>Define the boundary of this AMP so that readers know exactly what is covered.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Which asset(s) and systems are included in detail.</li>" +
+          "<li>Physical, functional and system boundaries.</li>" +
+          "<li>Interfaces with upstream and downstream assets and other AMPs.</li>" +
+          "<li>What is explicitly out of scope and covered by other plans.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s1_3",
+        title: "1.3 Alignment with organisational context",
+        guidance:
+          "<p><strong>References</strong>: ISO 4.1, 4.2, 4.4; GFMAM – Context & Stakeholders.</p>" +
+          "<p>Explain how this asset supports organisational purpose, stakeholder needs and compliance obligations.</p>" +
+          "<p><strong>Typical content:</strong></p>" +
+          "<ul>" +
+          "<li>Role of this facility in delivering services or outputs.</li>" +
+          "<li>Criticality of this facility to customers, regulators and internal stakeholders.</li>" +
+          "<li>Key regulatory obligations (safety, environment, service quality, reliability).</li>" +
+          "<li>Consequences for the organisation if this asset underperforms or fails.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s1_4",
+        title: "1.4 Stakeholder requirements",
+        guidance:
+          "<p><strong>References</strong>: ISO 4.2, 7.4; GFMAM – Stakeholder Management.</p>" +
+          "<p>Identify stakeholders who depend on or influence this asset and summarise their requirements.</p>" +
+          "<p><strong>Typical stakeholders:</strong></p>" +
+          "<ul>" +
+          "<li>Operations teams and asset operators.</li>" +
+          "<li>Maintenance providers and contractors.</li>" +
+          "<li>Safety and environmental regulators.</li>" +
+          "<li>Customers, community, neighbours and access users.</li>" +
+          "</ul>" +
+          "<p>Ensure requirements here are consistent with the stakeholder section in the ACMP.</p>"
+      },
+
+      /* 2 – ASSET DESCRIPTION & FUNCTION */
+      {
+        id: "s2_intro",
+        title: "2. Asset description & function – overview",
+        guidance:
+          "<p>This section provides a clear, non-technical description of the physical asset and what it does in the network or system.</p>" +
+          "<p>Use it to orient readers before they get into risk, condition and lifecycle detail.</p>"
+      },
+      {
+        id: "s2_1",
+        title: "2.1 Physical description of the asset",
+        guidance:
+          "<p><strong>References</strong>: ISO 7.5, 7.6; GFMAM – Asset Information, Configuration Management.</p>" +
+          "<p>Describe the physical configuration of the asset.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Location and accessibility (site, coordinates, access constraints).</li>" +
+          "<li>Major components and systems (e.g. pumps, switchboards, transformers, reservoirs, bridge elements).</li>" +
+          "<li>Key nameplate data or capacities (sizes, ratings, volumes, spans).</li>" +
+          "<li>Operational environment (corrosive, coastal, dusty, high temperature, etc.).</li>" +
+          "</ul>"
+      },
+      {
+        id: "s2_2",
+        title: "2.2 Asset function and performance requirements",
+        guidance:
+          "<p><strong>References</strong>: ISO 4.1, 4.2, 6.2.2; GFMAM – Outcomes & Impacts.</p>" +
+          "<p>Explain what the asset must do to support service delivery and what performance is required.</p>" +
+          "<p><strong>Typical content:</strong></p>" +
+          "<ul>" +
+          "<li>Required duty points (e.g. flow and head for pumps, voltage output, throughput, capacity).</li>" +
+          "<li>Operational reliability requirements (availability, maximum downtime, response times).</li>" +
+          "<li>Performance envelope and operating limits.</li>" +
+          "</ul>" +
+          "<p>Ensure performance requirements align with ACMP service level targets.</p>"
+      },
+      {
+        id: "s2_3",
+        title: "2.3 Asset role in the network / system",
+        guidance:
+          "<p><strong>References</strong>: ISO 4.4, 8.1; GFMAM – System Integration.</p>" +
+          "<p>Explain how this asset interacts with the broader network or system and what happens if it fails.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Upstream and downstream assets and flows.</li>" +
+          "<li>Feeders to and from this asset (mechanical, electrical, information, product).</li>" +
+          "<li>Redundancy or lack thereof (duty/standby, parallel lines, bypass options).</li>" +
+          "<li>Consequences of failure for the network, customers and safety.</li>" +
+          "</ul>"
+      },
+
+      /* 3 – CRITICALITY, RISK & FAILURE ANALYSIS */
+      {
+        id: "s3_1",
+        title: "3.1 Asset criticality",
+        guidance:
+          "<p><strong>References</strong>: ISO 6.1, 4.5; GFMAM – Risk, Value.</p>" +
+          "<p>Summarise how critical the asset is to service, safety, environment and compliance.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Criticality rating or category (e.g. high/medium/low or numeric score).</li>" +
+          "<li>Justification – consequence of failure for safety, environment, customers and costs.</li>" +
+          "<li>Dependency on this asset vs alternate paths or redundancy.</li>" +
+          "</ul>" +
+          "<p>Ensure criticality matches the asset class criticality hierarchy in the ACMP.</p>"
+      },
+      {
+        id: "s3_2",
+        title: "3.2 Asset-specific risks",
+        guidance:
+          "<p><strong>References</strong>: ISO 6.1.2 (Risk), 8.1; GFMAM – Risk Management.</p>" +
+          "<p>Document the main risks specific to this asset.</p>" +
+          "<p><strong>Types of risks:</strong></p>" +
+          "<ul>" +
+          "<li>Operational risks (e.g. loss of supply, unplanned outage, throughput shortfall).</li>" +
+          "<li>Condition-related risks (e.g. corrosion, fatigue, ageing, obsolescence).</li>" +
+          "<li>Control system risks (e.g. SCADA failure, cyber, automation logic).</li>" +
+          "<li>Environmental and safety risks.</li>" +
+          "</ul>" +
+          "<p>Summarise likelihood, consequence and key controls in place.</p>"
+      },
+      {
+        id: "s3_3",
+        title: "3.3 Failure modes & effects (FMEA summary)",
+        guidance:
+          "<p><strong>References</strong>: ISO 8.1 (Operational control); GFMAM – Reliability & Maintenance.</p>" +
+          "<p>Provide a simplified FMEA summary for this asset.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Dominant failure modes and causes.</li>" +
+          "<li>Effects of failure on safety, environment, service and cost.</li>" +
+          "<li>Detection methods and existing controls or mitigations.</li>" +
+          "</ul>" +
+          "<p>The detailed FMEA table can be included in the AMP appendices. ACMP holds class-level failure themes; this AMP captures asset-specific detail.</p>"
+      },
+
+      /* 4 – CONDITION & PERFORMANCE */
+      {
+        id: "s4_1",
+        title: "4.1 Condition summary",
+        guidance:
+          "<p><strong>References</strong>: ISO 9.1; GFMAM – Asset Condition.</p>" +
+          "<p>Summarise current asset condition using inspection and test results.</p>" +
+          "<p><strong>Typical content:</strong></p>" +
+          "<ul>" +
+          "<li>Structural condition grades or scores.</li>" +
+          "<li>Mechanical and electrical condition (wear, alignment, insulation, etc.).</li>" +
+          "<li>Corrosion, fatigue, cracking or other defects.</li>" +
+          "<li>Known issues requiring attention in the planning period.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s4_2",
+        title: "4.2 Monitoring methods & tools",
+        guidance:
+          "<p><strong>References</strong>: ISO 7.6, 9.1; GFMAM – Information & Knowledge.</p>" +
+          "<p>Describe how the asset is monitored.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Condition monitoring methods (vibration, oil analysis, thermography, CCTV).</li>" +
+          "<li>SCADA or telemetry alarms and trends.</li>" +
+          "<li>Inspection and test regimes (e.g. NDT, visual, pressure tests).</li>" +
+          "</ul>"
+      },
+      {
+        id: "s4_3",
+        title: "4.3 Performance analysis",
+        guidance:
+          "<p><strong>References</strong>: ISO 9.1, 9.3; GFMAM – Outcomes & Impacts.</p>" +
+          "<p>Show whether the asset is meeting its performance requirements.</p>" +
+          "<p><strong>Typical content:</strong></p>" +
+          "<ul>" +
+          "<li>Actual vs design throughput (flow, capacity, utilisation).</li>" +
+          "<li>Reliability measures (outage frequency, mean time between failures).</li>" +
+          "<li>Quality or service impacts (pressure, voltage, roughness, etc.).</li>" +
+          "</ul>"
+      },
+
+      /* 5 – LIFECYCLE MANAGEMENT – ASSET LEVEL */
+      {
+        id: "s5_1",
+        title: "5.1 Operation strategy (asset-specific)",
+        guidance:
+          "<p><strong>References</strong>: ISO 8.1; GFMAM – Operations & Service Delivery.</p>" +
+          "<p><strong>Cross-links</strong>: Derived directly from the class-level operation strategy in the ACMP.</p>" +
+          "<p>Describe how this asset is to be operated day-to-day.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Operating procedures and set points.</li>" +
+          "<li>Operating envelopes and limits.</li>" +
+          "<li>Required alarms, interlocks and control logic.</li>" +
+          "<li>Duty/standby arrangements and switching rules.</li>" +
+          "<li>Safety controls and emergency shutdown rules.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s5_2",
+        title: "5.2 Maintenance strategy",
+        guidance:
+          "<p><strong>References</strong>: ISO 8.1, 6.1; GFMAM – Maintenance Management Framework.</p>" +
+          "<p><strong>Cross-links</strong>: Follows the class-level maintenance strategy in the ACMP.</p>" +
+          "<p>Describe which maintenance philosophies apply to this asset.</p>" +
+          "<p><strong>Options include:</strong></p>" +
+          "<ul>" +
+          "<li>Run-to-failure (corrective).</li>" +
+          "<li>Time-based preventive maintenance.</li>" +
+          "<li>Condition-based maintenance.</li>" +
+          "<li>Reliability-centred maintenance (RCM) strategies.</li>" +
+          "<li>OEM-based servicing and inspection requirements.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s5_3",
+        title: "5.3 Detailed maintenance plan",
+        guidance:
+          "<p><strong>References</strong>: ISO 8.1; GFMAM – Maintenance, Reliability.</p>" +
+          "<p>This is where the tactical maintenance detail lives.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>List of preventive tasks and inspections.</li>" +
+          "<li>Frequencies, triggers and seasonal considerations.</li>" +
+          "<li>Required tools, skills, permits and isolation requirements.</li>" +
+          "<li>Acceptance criteria, pass/fail limits and follow-up actions.</li>" +
+          "</ul>" +
+          "<p>Ensure tasks support the renewal and performance strategies in the ACMP.</p>"
+      },
+      {
+        id: "s5_4",
+        title: "5.4 Renewal & refurbishment plan",
+        guidance:
+          "<p><strong>References</strong>: ISO 6.2.2, 8.1; GFMAM – Renewal / Replacement.</p>" +
+          "<p>Define how and when the asset will be renewed or refurbished.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Condition-based renewal criteria (grades, test thresholds).</li>" +
+          "<li>Risk-based triggers (probability x consequence).</li>" +
+          "<li>Cost vs life-extension decisions and options.</li>" +
+          "<li>Planned refurbishment programs and timeframes.</li>" +
+          "</ul>" +
+          "<p>Align renewal triggers with the ACMP renewal decision logic.</p>"
+      },
+      {
+        id: "s5_5",
+        title: "5.5 End-of-life & disposal",
+        guidance:
+          "<p><strong>References</strong>: ISO 8.1; GFMAM – Disposal / Repurposing.</p>" +
+          "<p>Describe how this asset will be taken out of service at end-of-life.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Safe decommissioning and isolation requirements.</li>" +
+          "<li>Environmental management and waste handling.</li>" +
+          "<li>Removal procedures and contractor requirements.</li>" +
+          "<li>Documentation, records and asset register updates.</li>" +
+          "</ul>"
+      },
+
+      /* 6 – FINANCIAL & RESOURCE REQUIREMENTS */
+      {
+        id: "s6_1",
+        title: "6.1 Lifecycle costing (asset-level)",
+        guidance:
+          "<p><strong>References</strong>: ISO 6.2, 7.1, 8.1; GFMAM – Funding & Financial Strategy.</p>" +
+          "<p>Summarise lifecycle costs for this asset over the planning horizon.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Annual operating and maintenance costs.</li>" +
+          "<li>Energy and consumable usage costs.</li>" +
+          "<li>Renewal and refurbishment cost estimates.</li>" +
+          "<li>Total lifecycle cost forecasts over the AMP period.</li>" +
+          "</ul>" +
+          "<p>These figures roll up into the ACMP long-term forecasts.</p>"
+      },
+      {
+        id: "s6_2",
+        title: "6.2 Budget requirements",
+        guidance:
+          "<p><strong>References</strong>: ISO 7.1; GFMAM – Resourcing.</p>" +
+          "<p>Describe the budget required in the next 1–5 years to deliver this AMP.</p>" +
+          "<p><strong>Typical content:</strong></p>" +
+          "<ul>" +
+          "<li>Annual OPEX budget needs (maintenance, operations, condition assessment).</li>" +
+          "<li>Short- to medium-term CAPEX requirements for renewals and upgrades.</li>" +
+          "<li>Key financial risks and funding constraints.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s6_3",
+        title: "6.3 Resource requirements",
+        guidance:
+          "<p><strong>References</strong>: ISO 7.1, 7.2; GFMAM – Competence & Resources.</p>" +
+          "<p>Describe the people, skills and tools needed to implement this AMP.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Internal roles and competencies required.</li>" +
+          "<li>Contractor and specialist support needs.</li>" +
+          "<li>Tools, test equipment and spares requirements.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s6_4",
+        title: "6.4 Investment prioritisation (asset-level)",
+        guidance:
+          "<p><strong>References</strong>: ISO 4.5, 6.2; GFMAM – Decision-Making.</p>" +
+          "<p>Explain how investments for this asset (renewals, upgrades, risk treatments) will be prioritised.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Criteria used (risk reduction, performance improvement, compliance, financial return).</li>" +
+          "<li>How this asset&#39;s projects compete with others in the portfolio.</li>" +
+          "<li>Links to ACMP and corporate investment prioritisation frameworks.</li>" +
+          "</ul>"
+      },
+
+      /* 7 – DATA, INFORMATION & DOCUMENTATION */
+      {
+        id: "s7_1",
+        title: "7.1 Asset information requirements (AIRs)",
+        guidance:
+          "<p><strong>References</strong>: ISO 7.5, 7.6; GFMAM – Asset Information.</p>" +
+          "<p>List the mandatory data fields and records required for this asset.</p>" +
+          "<p><strong>Typical items:</strong></p>" +
+          "<ul>" +
+          "<li>Asset IDs, locations, hierarchies and configuration data.</li>" +
+          "<li>Technical data: capacities, ratings, materials, dimensions.</li>" +
+          "<li>Condition, performance and failure history data.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s7_2",
+        title: "7.2 Data quality assessment",
+        guidance:
+          "<p><strong>References</strong>: ISO 7.6, 9.1; GFMAM – Data Quality.</p>" +
+          "<p>Assess the quality of asset data and highlight gaps.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Data completeness and accuracy ratings.</li>" +
+          "<li>Known errors, inconsistencies or missing fields.</li>" +
+          "<li>Planned actions to improve data quality.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s7_3",
+        title: "7.3 Systems & tools used",
+        guidance:
+          "<p><strong>References</strong>: ISO 7.6; GFMAM – Asset Information Systems.</p>" +
+          "<p>List the systems used to manage this asset and its information.</p>" +
+          "<p><strong>Typical content:</strong></p>" +
+          "<ul>" +
+          "<li>CMMS / EAM systems.</li>" +
+          "<li>SCADA, historian, telemetry and PLCs.</li>" +
+          "<li>GIS, drawing systems and document management.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s7_4",
+        title: "7.4 Documentation & records",
+        guidance:
+          "<p><strong>References</strong>: ISO 7.5.3; GFMAM – Documentation.</p>" +
+          "<p>Summarise key documents and records for this asset.</p>" +
+          "<p><strong>Include where relevant:</strong></p>" +
+          "<ul>" +
+          "<li>O&M manuals and OEM instructions.</li>" +
+          "<li>As-constructed drawings and models.</li>" +
+          "<li>Commissioning and test certificates.</li>" +
+          "<li>Safety and isolation procedures.</li>" +
+          "</ul>" +
+          "<p>Ensure references align with document control rules in the ACMP.</p>"
+      },
+
+      /* 8 – OPERATIONS, SAFETY & COMPLIANCE */
+      {
+        id: "s8_1",
+        title: "8.1 Operating procedures & controls",
+        guidance:
+          "<p><strong>References</strong>: ISO 8.1; GFMAM – Operations.</p>" +
+          "<p>Summarise the key operating procedures and controls specific to this asset.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Normal operating procedures and key steps.</li>" +
+          "<li>Control systems (SCADA, PLC, set points, trip settings).</li>" +
+          "<li>Isolation and lock-out/tag-out requirements.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s8_2",
+        title: "8.2 Safety requirements (asset-level)",
+        guidance:
+          "<p><strong>References</strong>: ISO 5.1, 6.1; GFMAM – Safety & Risk.</p>" +
+          "<p>Identify WHS hazards and safety controls associated with this asset.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Main hazards (energy sources, confined spaces, working at height, chemicals).</li>" +
+          "<li>Required permits and authorisations.</li>" +
+          "<li>Engineering and administrative controls.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s8_3",
+        title: "8.3 Compliance obligations",
+        guidance:
+          "<p><strong>References</strong>: ISO 4.2, 6.1, 9.2; GFMAM – Legislation & Standards.</p>" +
+          "<p>List compliance obligations that apply to this asset.</p>" +
+          "<p><strong>Typical items:</strong></p>" +
+          "<ul>" +
+          "<li>Regulatory inspections and certifications.</li>" +
+          "<li>Reporting requirements to regulators or authorities.</li>" +
+          "<li>Licence or approval conditions that rely on this asset&#39;s performance.</li>" +
+          "</ul>"
+      },
+
+      /* 9 – PERFORMANCE MONITORING & REPORTING */
+      {
+        id: "s9_1",
+        title: "9.1 Asset-level KPIs",
+        guidance:
+          "<p><strong>References</strong>: ISO 6.2.2, 9.1; GFMAM – Outcomes & Impacts.</p>" +
+          "<p>Define the KPIs used to monitor this asset&#39;s performance.</p>" +
+          "<p><strong>Examples:</strong></p>" +
+          "<ul>" +
+          "<li>Run hours, starts and trips for pumps or motors.</li>" +
+          "<li>Temperatures, pressures, flows or loads.</li>" +
+          "<li>Outage frequency or downtime for power and process assets.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s9_2",
+        title: "9.2 Monitoring, measurement & diagnostics",
+        guidance:
+          "<p><strong>References</strong>: ISO 9.1; GFMAM – Condition Monitoring.</p>" +
+          "<p>Describe how performance and condition are tracked and analysed.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Data sources and indicators.</li>" +
+          "<li>Thresholds or triggers for action.</li>" +
+          "<li>Diagnostic methods and responsibilities.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s9_3",
+        title: "9.3 Reporting & review frequency",
+        guidance:
+          "<p><strong>References</strong>: ISO 9.1, 9.3; GFMAM – Assurance & Review.</p>" +
+          "<p>Explain how often and by whom this asset&#39;s performance is reviewed.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Reporting formats and dashboards.</li>" +
+          "<li>Review forums (operations meetings, AM reviews, management review).</li>" +
+          "<li>Links to SAMP and ACMP performance reporting cycles.</li>" +
+          "</ul>"
+      },
+
+      /* 10 – IMPROVEMENT & OPTIMISATION */
+      {
+        id: "s10_1",
+        title: "10.1 Improvement initiatives (asset-level)",
+        guidance:
+          "<p><strong>References</strong>: ISO 10.1; GFMAM – Continuous Improvement.</p>" +
+          "<p>List current and planned improvement initiatives specific to this asset.</p>" +
+          "<p><strong>Typical examples:</strong></p>" +
+          "<ul>" +
+          "<li>Reliability improvement projects.</li>" +
+          "<li>Safety improvements and risk reduction actions.</li>" +
+          "<li>Cost optimisation and efficiency projects.</li>" +
+          "</ul>"
+      },
+      {
+        id: "s10_2",
+        title: "10.2 Innovation opportunities",
+        guidance:
+          "<p><strong>References</strong>: ISO 6.1.3, 10.1–10.3; GFMAM – Innovation.</p>" +
+          "<p>Describe technologies or methods that could materially improve performance, risk or cost.</p>" +
+          "<p>Examples include digital monitoring, new materials, automation and advanced analytics.</p>"
+      },
+      {
+        id: "s10_3",
+        title: "10.3 Lessons learned & knowledge transfer",
+        guidance:
+          "<p><strong>References</strong>: ISO 7.7, 10.1, 10.2; GFMAM – Knowledge Management.</p>" +
+          "<p>Explain how lessons from failures, incidents and reviews are captured and shared.</p>" +
+          "<p><strong>Include:</strong></p>" +
+          "<ul>" +
+          "<li>Mechanisms for recording lessons (e.g. post-incident reviews, debriefs).</li>" +
+          "<li>How lessons are incorporated into ACMPs and SAMP reviews.</li>" +
+          "<li>How knowledge is transferred to teams and contractors.</li>" +
+          "</ul>"
+      },
+
+      /* 11 – APPENDICES */
+      {
+        id: "s11_1",
+        title: "11. Appendices – supporting detail",
+        guidance:
+          "<p>This section signposts detailed supporting information that sits behind the AMP.</p>" +
+          "<p><strong>Typical appendices:</strong></p>" +
+          "<ul>" +
+          "<li>Detailed FMEA tables and failure data.</li>" +
+          "<li>Maintenance task sheets, job plans and inspection forms.</li>" +
+          "<li>Drawings, photographs and P&IDs.</li>" +
+          "<li>Risk registers, capacity curves and renewal modelling outputs.</li>" +
+          "</ul>" +
+          "<p>Use the text box to describe which appendices exist and where they are stored (DMS, SharePoint, etc.).</p>"
+      }
+    ];
+
+    const STORAGE_KEY = "amp_builder_mini_v1_last";
+    const PLANS_KEY   = "amp_builder_mini_v1_plans";
+
+    const editableClauseIds = planHeaders
+      .filter(h => h.id === "h0" || /^s\d+_1$/.test(h.id))
+      .map(h => h.id);
+
+    function getSectionGroup(id) {
+      if (id === "h0") return "0";
+      const match = id.match(/^s(\d+)/);
+      return match ? match[1] : id;
+    }
+
+    function isEditableClause(id) {
+      return editableClauseIds.includes(id);
+    }
+
+    function getUnlockedHeaders() {
+      return planHeaders.filter(h => isEditableClause(h.id));
+    }
+
+    function getLockedHeaders() {
+      return planHeaders.filter(h => !isEditableClause(h.id));
+    }
+
+    // State: { [id]: { text: string, include: boolean } }
+    let headerState = {};
+    let planName = "";
+
+
+    function sanitizeMiniState() {
+      planHeaders.forEach(h => {
+        if (!headerState[h.id]) headerState[h.id] = { text: "", include: false };
+        if (!isEditableClause(h.id)) {
+          headerState[h.id].text = "";
+          headerState[h.id].include = false;
+        }
+      });
+    }
+
+
+    /***********************
+     * INIT
+     ***********************/
+    document.addEventListener("DOMContentLoaded", () => {
+      planHeaders.forEach(h => {
+        headerState[h.id] = { text: "", include: false };
+      });
+      // default: cover page included
+      if (headerState["h0"]) {
+        headerState["h0"].include = true;
+      }
+
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        try {
+          const payload = JSON.parse(raw);
+          if (payload && payload.headerState) {
+            headerState = payload.headerState;
+            planName = payload.planName || "";
+          }
+        } catch (e) {
+          // ignore
+        }
+      }
+
+      sanitizeMiniState();
+      renderAll();
+      refreshSavedPlansList();
+    });
+
+    /***********************
+     * RENDER
+     ***********************/
+    function renderAll() {
+      renderHeaderList();
+      renderAccordion();
+      renderDashboard();
+      updateOverallProgress();
+      document.getElementById("planName").value = planName || "";
+    }
+
+    function renderHeaderList() {
+      const list = document.getElementById("headerList");
+      list.innerHTML = "";
+      planHeaders.forEach(h => {
+        const st = headerState[h.id] || { text: "", include: false };
+        const row = document.createElement("div");
+        row.className = "header-row";
+        row.dataset.id = h.id;
+
+        const editable = isEditableClause(h.id);
+        if (!editable) row.classList.add("locked");
+        if (st.include && editable) row.classList.add("export-selected");
+
+        const cb = document.createElement("input");
+        cb.type = "checkbox";
+        cb.checked = !!st.include;
+        cb.disabled = !editable;
+        cb.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (!editable) return;
+          setInclude(h.id, cb.checked);
+        });
+
+        const label = document.createElement("div");
+        label.className = "header-label";
+        label.textContent = h.title;
+
+        const status = document.createElement("div");
+        status.className = "header-status";
+        if (!editable) {
+          status.textContent = "View only";
+        } else if (st.text && st.text.trim().length > 0) {
+          status.textContent = "Done";
+          status.classList.add("done");
+        } else {
+          status.textContent = "Open";
+        }
+
+        row.appendChild(cb);
+        row.appendChild(label);
+        row.appendChild(status);
+
+        row.addEventListener("click", () => {
+          if (!editable) {
+            showUpsell();
+            return;
+          }
+          scrollToAccordion(h.id);
+        });
+
+        list.appendChild(row);
+      });
+    }
+
+    function renderAccordion() {
+      const acc = document.getElementById("accordion");
+      acc.innerHTML = "";
+
+      planHeaders.forEach((h, index) => {
+        const st = headerState[h.id] || { text: "", include: false };
+
+        const item = document.createElement("div");
+        item.className = "acc-item";
+        item.id = "accItem_" + h.id;
+
+        const editable = isEditableClause(h.id);
+        if (!editable) item.classList.add("locked");
+
+        const header = document.createElement("div");
+        header.className = "acc-header";
+        header.addEventListener("click", () => {
+          if (!editable) {
+            showUpsell();
+            return;
+          }
+          toggleAccordionBody(h.id);
+        });
+
+        const title = document.createElement("div");
+        title.className = "acc-title";
+        title.textContent = h.title;
+
+        const controls = document.createElement("div");
+        controls.className = "acc-controls";
+
+        const help = document.createElement("button");
+        help.type = "button";
+        help.className = "acc-help";
+        help.textContent = "?";
+        help.title = editable ? "Show guidance for this element" : "Locked in mini version";
+        help.disabled = !editable;
+        help.style.opacity = editable ? "1" : "0.45";
+        help.style.cursor = editable ? "pointer" : "not-allowed";
+        help.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (!editable) {
+            showUpsell();
+            return;
+          }
+          showGuidance(h.id);
+        });
+
+        const toggle = document.createElement("div");
+        toggle.className = editable ? "acc-toggle" : "lock-chip icon-only";
+        toggle.id = "accToggle_" + h.id;
+        toggle.textContent = editable ? (index === 0 ? "−" : "+") : "🔒";
+
+        controls.appendChild(help);
+        if (!editable) {
+          const preview = document.createElement("div");
+          preview.className = "preview-chip";
+          preview.textContent = "Preview only";
+          controls.appendChild(preview);
+        }
+        controls.appendChild(toggle);
+
+        header.appendChild(title);
+        header.appendChild(controls);
+
+        const body = document.createElement("div");
+        body.className = "acc-body";
+        body.id = "accBody_" + h.id;
+        if (editable && index === 0) body.classList.add("open");
+
+        const guidance = document.createElement("div");
+        guidance.className = "guidance-block";
+        guidance.innerHTML = h.guidance;
+        body.appendChild(guidance);
+
+        const label = document.createElement("div");
+        label.className = "user-input-label";
+        label.textContent = (h.id === "h0")
+          ? "Organisation details for this AMP:"
+          : "Your organisation’s AMP wording for this element:";
+        body.appendChild(label);
+
+        const textarea = document.createElement("textarea");
+        textarea.className = "user-input";
+        textarea.value = st.text || "";
+        textarea.placeholder = (h.id === "h0")
+          ? "Capture organisation name, AMP owner, approval details, planning horizon and review dates here."
+          : "Draft your AMP wording for this element here. This text is saved in this browser.";
+        textarea.addEventListener("input", () => {
+          setText(h.id, textarea.value);
+        });
+        body.appendChild(textarea);
+
+        const hint = document.createElement("div");
+        hint.className = "hint";
+        hint.textContent =
+          "Only the clause heading and your text are included when you use “Print selected mini elements”.";
+        body.appendChild(hint);
+
+        item.appendChild(header);
+        item.appendChild(body);
+        acc.appendChild(item);
+      });
+    }
+
+    function renderDashboard() {
+      const dashMain = document.getElementById("dashStatMain");
+      const dashList = document.getElementById("dashList");
+      const dashSavedTitle = document.getElementById("dashSavedTitle");
+      const dashSavedList = document.getElementById("dashSavedList");
+
+      dashList.innerHTML = "";
+      dashSavedList.innerHTML = "";
+
+      let completed = 0;
+      const unlockedHeaders = getUnlockedHeaders();
+      unlockedHeaders.forEach(h => {
+        const st = headerState[h.id] || { text: "", include: false };
+        if (st.text && st.text.trim().length > 0) completed++;
+      });
+
+      dashMain.textContent = completed + " of " + unlockedHeaders.length + " unlocked elements have user content.";
+
+      planHeaders.forEach(h => {
+        const st = headerState[h.id] || { text: "", include: false };
+        const li = document.createElement("li");
+        const editable = isEditableClause(h.id);
+        const status = !editable ? "View only" : ((st.text && st.text.trim().length > 0) ? "Done" : "Open");
+        const inc = (st.include && editable) ? " (selected)" : "";
+        li.textContent = h.title + ": " + status + inc;
+        if (st.include && editable) li.classList.add("selected");
+        dashList.appendChild(li);
+      });
+
+      const plans = getSavedPlans();
+      const names = Object.keys(plans);
+      if (names.length > 0) {
+        dashSavedTitle.style.display = "block";
+        names.sort((a, b) => a.localeCompare(b));
+        names.forEach(name => {
+          const li = document.createElement("li");
+          li.textContent = name;
+          dashSavedList.appendChild(li);
+        });
+      } else {
+        dashSavedTitle.style.display = "none";
+      }
+    }
+
+    function updateOverallProgress() {
+      let completed = 0;
+      const unlockedHeaders = getUnlockedHeaders();
+      unlockedHeaders.forEach(h => {
+        const st = headerState[h.id] || { text: "", include: false };
+        if (st.text && st.text.trim().length > 0) completed++;
+      });
+
+      const total = planHeaders.length;
+      const percent = total === 0 ? 0 : Math.round((completed / total) * 100);
+
+      document.getElementById("overallBarFill").style.width = percent + "%";
+      document.getElementById("overallPercentLabel").textContent = percent + "%";
+      document.getElementById("overallSubtitle").textContent =
+        completed + " of " + total + " elements have user content.";
+
+      document.querySelectorAll(".header-row").forEach(row => {
+        const id = row.dataset.id;
+        const st = headerState[id] || { text: "", include: false };
+        const statusEl = row.querySelector(".header-status");
+        statusEl.classList.remove("done");
+        if (st.text && st.text.trim().length > 0) {
+          statusEl.textContent = "Done";
+          statusEl.classList.add("done");
+        } else {
+          statusEl.textContent = "Open";
+        }
+        row.classList.toggle("export-selected", !!st.include);
+      });
+    }
+
+    /***********************
+     * STATE HELPERS
+     ***********************/
+    function setText(id, text) {
+      if (!isEditableClause(id)) return;
+      headerState[id] = headerState[id] || { text: "", include: false };
+      headerState[id].text = text;
+      updateOverallProgress();
+      renderDashboard();
+      saveLast(false);
+    }
+
+    function setInclude(id, include) {
+      if (!isEditableClause(id)) return;
+      headerState[id] = headerState[id] || { text: "", include: false };
+      headerState[id].include = include;
+      renderDashboard();
+      updateOverallProgress();
+      saveLast(false);
+    }
+
+    function handlePlanNameChange(name) {
+      planName = name;
+      saveLast(false);
+    }
+
+    function goToAssetAcademy() {
+      window.location.href = "https://asset-academy.com";
+    }
+
+        function openAmpGuide() {
+      showUpsell();
+    }
+
+    function openAmpDocGuide() {
+      showUpsell();
+    }
+
+    /***********************
+     * ACCORDION
+     ***********************/
+    function toggleAccordionBody(id) {
+      const body = document.getElementById("accBody_" + id);
+      const toggle = document.getElementById("accToggle_" + id);
+      if (!body || !toggle) return;
+      const open = body.classList.contains("open");
+      body.classList.toggle("open", !open);
+      toggle.textContent = open ? "+" : "−";
+    }
+
+    function scrollToAccordion(id) {
+      const item = document.getElementById("accItem_" + id);
+      if (!item) return;
+      item.scrollIntoView({ behavior: "smooth", block: "start" });
+
+      document.querySelectorAll(".header-row").forEach(row => {
+        row.classList.toggle("active", row.dataset.id === id);
+      });
+    }
+
+    /***********************
+     * GUIDANCE MODAL
+     ***********************/
+    function showGuidance(id) {
+      const modal = document.getElementById("guidanceModal");
+      const titleEl = document.getElementById("guidanceModalTitle");
+      const bodyEl = document.getElementById("guidanceModalBody");
+
+      const header = planHeaders.find(h => h.id === id);
+      if (!header) return;
+
+      titleEl.textContent = header.title + " – guidance";
+      bodyEl.innerHTML = header.guidance;
+      modal.classList.add("open");
+    }
+
+    function closeGuidance() {
+      const modal = document.getElementById("guidanceModal");
+      modal.classList.remove("open");
+    }
+
+    function showUpsell() {
+      const modal = document.getElementById("upsellModal");
+      if (!modal) return;
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    }
+
+    function closeUpsell() {
+      const modal = document.getElementById("upsellModal");
+      if (!modal) return;
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+    }
+
+    function showWallie() {
+      const shell = document.getElementById("wallieShell");
+      const toggle = document.getElementById("wallieToggle");
+      if (shell) shell.style.display = "flex";
+      if (toggle) toggle.style.display = "none";
+    }
+
+    function minimiseWallie(event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      const shell = document.getElementById("wallieShell");
+      const toggle = document.getElementById("wallieToggle");
+      if (shell) shell.style.display = "none";
+      if (toggle) toggle.style.display = "block";
+    }
+
+    window.addEventListener("click", function(event) {
+      const modal = document.getElementById("upsellModal");
+      if (modal && event.target === modal) {
+        closeUpsell();
+      }
+    });
+
+    window.addEventListener("keydown", function(event) {
+      if (event.key === "Escape") {
+        closeUpsell();
+      }
+    });
+
+    /***********************
+     * SAVE / LOAD – LAST SESSION
+     ***********************/
+    function saveLast(showAlert = true) {
+      const payload = {
+        headerState: headerState,
+        planName: planName,
+        timestamp: new Date().toISOString()
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+        if (showAlert) alert("AMP (last session) saved in this browser.");
+      } catch (e) {
+        if (showAlert) alert("Unable to save last session (localStorage issue).");
+      }
+    }
+
+    /***********************
+     * SAVE / LOAD – NAMED AMPs
+     ***********************/
+    function getSavedPlans() {
+      const raw = localStorage.getItem(PLANS_KEY);
+      if (!raw) return {};
+      try {
+        const plans = JSON.parse(raw);
+        if (plans && typeof plans === "object") return plans;
+      } catch (e) {
+        // ignore
+      }
+      return {};
+    }
+
+    function setSavedPlans(plans) {
+      try {
+        localStorage.setItem(PLANS_KEY, JSON.stringify(plans));
+      } catch (e) {
+        // ignore
+      }
+    }
+
+    function refreshSavedPlansList() {
+      const select = document.getElementById("savedPlansSelect");
+      const plans = getSavedPlans();
+      const names = Object.keys(plans);
+
+      select.innerHTML = "";
+      if (names.length === 0) {
+        const opt = document.createElement("option");
+        opt.value = "";
+        opt.textContent = "(none yet)";
+        select.appendChild(opt);
+      } else {
+        const blank = document.createElement("option");
+        blank.value = "";
+        blank.textContent = "(choose an AMP)";
+        select.appendChild(blank);
+
+        names.sort((a, b) => a.localeCompare(b));
+        names.forEach(name => {
+          const opt = document.createElement("option");
+          opt.value = name;
+          opt.textContent = name;
+          if (planName && name === planName) {
+            opt.selected = true;
+          }
+          select.appendChild(opt);
+        });
+      }
+
+      renderDashboard();
+    }
+
+    function savePlan(showAlert = true) {
+      let name = planName && planName.trim();
+      if (!name) {
+        name = prompt("Enter a name for this AMP (e.g. 'Pump Station AMP v1.0'):", "");
+        if (!name) {
+          if (showAlert) alert("AMP not saved – no name provided.");
+          return;
+        }
+        planName = name;
+        document.getElementById("planName").value = planName;
+      }
+
+      const plans = getSavedPlans();
+      plans[name] = {
+        headerState: headerState,
+        planName: name,
+        timestamp: new Date().toISOString()
+      };
+      setSavedPlans(plans);
+      saveLast(false);
+      refreshSavedPlansList();
+      if (showAlert) alert("SAMP saved as \"" + name + "\" in this browser.");
+    }
+
+    function loadPlan(showAlert = true) {
+      const plans = getSavedPlans();
+      const select = document.getElementById("savedPlansSelect");
+      let name = (select && select.value) || "";
+
+      if (!name) {
+        const names = Object.keys(plans);
+        if (names.length === 0) {
+          if (showAlert) alert("No named AMPs saved in this browser.");
+          return;
+        }
+        name = names.sort((a, b) => a.localeCompare(b))[0];
+      }
+
+      const payload = plans[name];
+      if (!payload) {
+        if (showAlert) alert("Selected AMP not found.");
+        return;
+      }
+
+      headerState = payload.headerState || headerState;
+      planName = payload.planName || name;
+
+      sanitizeMiniState();
+      renderAll();
+      refreshSavedPlansList();
+      saveLast(false);
+
+      if (showAlert) alert("SAMP \"" + name + "\" loaded from this browser.");
+    }
+
+    function newPlan() {
+      if (!confirm("Start a new AMP and clear all text?")) return;
+      headerState = {};
+      planHeaders.forEach(h => {
+        headerState[h.id] = { text: "", include: false };
+      });
+      if (headerState["h0"]) headerState["h0"].include = true;
+      planName = "";
+      sanitizeMiniState();
+      renderAll();
+      saveLast(false);
+    }
+
+    /***********************
+     * PRINT SELECTED
+     ***********************/
+    function printSelected() {
+      const selected = planHeaders.filter(
+        h => isEditableClause(h.id) && headerState[h.id] && headerState[h.id].include
+      );
+
+      if (selected.length === 0) {
+        alert("No unlocked elements ticked for export/print.");
+        return;
+      }
+
+      const title = planName || "Asset Management Plan – Export";
+
+      const win = window.open("", "_blank");
+      if (!win) {
+        alert("Popup blocked – please allow popups to print.");
+        return;
+      }
+
+      const doc = win.document;
+      doc.title = title;
+
+      const style = doc.createElement("style");
+      style.textContent =
+        "body{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;margin:20px;font-size:13px;}" +
+        "h1{font-size:18px;margin-bottom:6px;}" +
+        "h2{font-size:15px;margin-top:16px;margin-bottom:4px;}" +
+        ".section{margin-bottom:10px;}" +
+        ".user-text{white-space:pre-wrap;border:1px solid #cccccc;padding:6px;border-radius:3px;background:#fdfdfd;}";
+      doc.head.appendChild(style);
+
+      doc.body.innerHTML = "";
+
+      const h1 = doc.createElement("h1");
+      h1.textContent = title;
+      doc.body.appendChild(h1);
+
+      selected.forEach(h => {
+        const st = headerState[h.id] || { text: "" };
+
+        const section = doc.createElement("div");
+        section.className = "section";
+
+        const h2 = doc.createElement("h2");
+        h2.textContent = h.title;
+        section.appendChild(h2);
+
+        const textDiv = doc.createElement("div");
+        textDiv.className = "user-text";
+        textDiv.textContent = st.text || "";
+        section.appendChild(textDiv);
+
+        doc.body.appendChild(section);
+      });
+
+      win.focus();
+      if (win.setTimeout) {
+        win.setTimeout(() => win.print(), 100);
+      } else {
+        win.print();
+      }
+    }
+  </script>
+</body>
+</html>

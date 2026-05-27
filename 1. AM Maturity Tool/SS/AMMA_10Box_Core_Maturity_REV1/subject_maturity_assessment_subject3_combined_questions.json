@@ -1,0 +1,74 @@
+[
+  {
+    "id": "C8",
+    "boxNo": 3,
+    "box": "Organization & People",
+    "subjectNo": "7.4.1",
+    "element": "Organizational Arrangements",
+    "workbookRow": 12,
+    "lens": "Core Maturity",
+    "focus": "Assess whether organizational arrangements is defined, applied, measured and improved as part of organization & people, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for organizational arrangements?",
+    "evidencePrompts": [
+      "Current documented approach for Organizational Arrangements",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C9",
+    "boxNo": 3,
+    "box": "Organization & People",
+    "subjectNo": "7.4.2",
+    "element": "Organizational Culture",
+    "workbookRow": 13,
+    "lens": "Core Maturity",
+    "focus": "Assess whether organizational culture is defined, applied, measured and improved as part of organization & people, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for organizational culture?",
+    "evidencePrompts": [
+      "Current documented approach for Organizational Culture",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C10",
+    "boxNo": 3,
+    "box": "Organization & People",
+    "subjectNo": "7.4.3",
+    "element": "Competence Management",
+    "workbookRow": 14,
+    "lens": "Core Maturity",
+    "focus": "Assess whether competence management is defined, applied, measured and improved as part of organization & people, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for competence management?",
+    "evidencePrompts": [
+      "Current documented approach for Competence Management",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C11",
+    "boxNo": 3,
+    "box": "Organization & People",
+    "subjectNo": "7.4.4",
+    "element": "Organizational Change Management",
+    "workbookRow": 15,
+    "lens": "Core Maturity",
+    "focus": "Assess whether organizational change management is defined, applied, measured and improved as part of organization & people, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for organizational change management?",
+    "evidencePrompts": [
+      "Current documented approach for Organizational Change Management",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  }
+]

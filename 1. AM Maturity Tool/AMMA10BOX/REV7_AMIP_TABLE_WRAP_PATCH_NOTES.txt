@@ -1,0 +1,14 @@
+REV7 AMIP table wrap patch
+
+Purpose
+- Fix AMIP report table dropdowns and inputs extending beyond fixed-width table cells.
+
+Changes made
+- Removed forced minimum widths from AMIP table dropdown classes.
+- Added max-width:100%, min-width:0 and box-sizing:border-box for table selects, inputs, textareas and editable cells.
+- Added overflow-wrap:anywhere and word-break:break-word to table cells so long artefact/action text wraps inside columns.
+- Tightened select and date input padding inside the AMIP table to preserve column fit.
+- Kept the existing accordion, scroll bar and table column structure intact.
+
+Primary file changed
+- amip_improvement_plan.html

@@ -1,0 +1,401 @@
+[
+  {
+    "element": "7.1 Resources",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.1",
+    "questionNo": "ISO-23",
+    "question": "Can the organisation demonstrate, with objective evidence, that it ensure that resources required to establish, implement maintain and improve the asset management system are determined and provided in accordance with ISO 55001:2024 clause 7.1 (Resources)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.1 Resources is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.1 Resources are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.1 Resources is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.1 Resources is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.1 Resources is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.1 Resources: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Resource plan, capability model, budget evidence and workforce/contractor plan",
+    "auditPrompts": "",
+    "whyItMatters": "To identify any resourcing gaps, during the development and implementation of the asset management system.",
+    "questionGuidance": "ISO 55000 Clause 2.5.3 describes the \"Elements of an asset management system\". ISO 55002 Clause 7.1 identifies resourcing aspects that an organization should consider including I) analyze and mapping its available resources, ii) determine any gaps, iii) identify options for resourcing the activities, and iv) criteria and processes for prioritizing asset management activities and reconciling proposed activities with available resources."
+  },
+  {
+    "element": "7.1 Resources",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.1",
+    "questionNo": "ISO-24",
+    "question": "Can the organisation demonstrate, with objective evidence, that it ensure the resources required to meet the asset management objectives and to implement activities specified in the asset management plans will be provided in accordance with ISO 55001:2024 clause 7.1 (Resources)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.1 Resources is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.1 Resources are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.1 Resources is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.1 Resources is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.1 Resources is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.1 Resources: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management objectives register, KPI cascade, targets and monitoring record",
+    "auditPrompts": "",
+    "whyItMatters": "The organization should determine the required resources to deliver the asset management objectives and asset management plans. To allow an organization to prioritize activities, a resourcing analysis, for the reconciliation of available budgets with funding, could be used to determine that not all proposed asset management activities can be resourced.",
+    "questionGuidance": "ISO 55002 Clause 7.1 identifies options an organization should consider for resourcing activities including guidance on the management of I) internal / external and human / non-human resource, and ii) tools, facilities or equipment that are required for the delivery and control of asset management activities."
+  },
+  {
+    "element": "7.2 Competence",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.2",
+    "questionNo": "ISO-25",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine the necessary competence of persons doing work under its control that affect performance of assets, asset management or asset management systems in accordance with ISO 55001:2024 clause 7.2 (Competence)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.2 Competence is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.2 Competence are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.2 Competence is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.2 Competence is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.2 Competence is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.2 Competence: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Competence matrix, role profiles, training plan, assessment records and refresher cycle",
+    "auditPrompts": "• Does the organization ensure that persons are competent based on education, training or experience? • Does the organization take action to acquire competence when needed and evaluate the effectiveness of such action? • Does the organization ensure the ongoing competence of persons through assessment against required competencies? • Does the organization periodically review competence requirements? • Does the organization make documented information available as evidence of competence?",
+    "whyItMatters": "To ensure that the asset management objectives and asset management plan(s) are delivered successfully, competency and its maintenance in asset management should be addressed at all levels of the organization in a way that ensures alignment between roles and levels and not just for those considered to be asset managers. The requirement specifically states a \"competence assessment\", reviewing documentation that shows assessment approach, methodology, and results should be an evidence requirement.",
+    "questionGuidance": "ISO 55000 defines competence as \"The ability to apply knowledge and skills to achieve intended results\". ISO 55002 Clause 7.2 provides an overall context for asset management competence and how it should be addressed within an organization. Guidance within ISO 55002 Clause 7.2.2 provides an example of content for I) a competence gap analysis, ii) the resulting competency improvement, and iii) competence training plans. Further guidance within ISO 55002 Clause 7.2.3 discusses the interdependency between an organization's asset management competencies, its organizational design and business processes and highlights the need for the monitoring of external third party resource provider."
+  },
+  {
+    "element": "7.3 Awareness",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.3",
+    "questionNo": "ISO-26",
+    "question": "Can the organisation demonstrate, with objective evidence, that it ensure that persons doing work under the organization's control are aware of how they impact on the achievement of the asset management objectives in accordance with ISO 55001:2024 clause 7.3 (Awareness)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.3 Awareness is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.3 Awareness are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.3 Awareness is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.3 Awareness is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.3 Awareness is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.3 Awareness: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management objectives register, KPI cascade, targets and monitoring record",
+    "auditPrompts": "• To what extent are persons doing work under the organization's control aware of the asset management policy? • To what extent are persons doing work under the organization's control aware of their contribution to their contribution and responsibility to the asset management system and the achievement of asset management objectives, including the benefits of improved performance? • To what extent are persons doing work under the organization's control aware of the activities they are responsible for and of risks and opportunities associated with this work, and how they relate to each other? • To what extent are persons doing work under the organization's control aware of implications of non-conformance with the requirements of the asset management system? • Does the organization evaluate the effectiveness of asset management awareness activities?",
+    "whyItMatters": "To ensure that the asset management objectives and asset management plan(s) are delivered successfully, persons, including staff, contractors, internal or external service providers, and suppliers, that are working under the organization’s control should have an appropriate awareness of the organization’s asset management system and activities. To ensure communications are effective in raising awareness of asset management and the asset management system, and not blindly sent out with no means of assuring they have been read or understood.",
+    "questionGuidance": "The need for an organization to make sure that all people working under the organization's control are provided with an appropriate awareness of the asset management system and activities is detailed in ISO 55002 Clause 7.3.1 with further examples of how the level of organizational awareness can be improved provided in Clause 7.3.2. (Note - there are two Clause 7.3.1's in ISO 55002). Communications of this type should be planned and assigned to the right levels of leadership to ensure execution."
+  },
+  {
+    "element": "7.4 Communication",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.4",
+    "questionNo": "ISO-27",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine internal and external communication requirements related to assets, asset management and the asset management system in accordance with ISO 55001:2024 clause 7.4 (Communication)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.4 Communication is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.4 Communication are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.4 Communication is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.4 Communication is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.4 Communication is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.4 Communication: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "• Has the organization determined what it will communicate? • Has the organization determined when to communicate? • Has the organization determined with whom to communicate? • Has the organization determined how to communicate? • Does the organization evaluate the effectiveness of internal and external communications? • Does the organization make documented information available on communications and the effectiveness of communications? • Does the organization make documented information available on communications and the effectiveness of communications?",
+    "whyItMatters": "To ensure that stakeholder engagement and communications are planned thoughtfully and executed effectively, particularly as not all employees will have email or intranet access, so face-to-face briefings may be required, especially with front line team members in operations and maintenance roles. To determine whether or not the organization has considered stakeholder engagement as part of the communication process. To measure the effectiveness of communications and maintain evidence of that effectiveness.",
+    "questionGuidance": "ISO 55002 Clause 7.4.2 provides examples what a communication plan should consider when being developed with further guidance on the content of a communications plan detailed in ISO 55002 Clause 7.4.3."
+  },
+  {
+    "element": "7.4 Communication",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.4",
+    "questionNo": "ISO-28",
+    "question": "Can the organisation demonstrate, with objective evidence, that it consult internal and external stakeholders to determine the communications they require and their effectiveness in accordance with ISO 55001:2024 clause 7.4 (Communication)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.4 Communication is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.4 Communication are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.4 Communication is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.4 Communication is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.4 Communication is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.4 Communication: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "",
+    "whyItMatters": "To ensure the appropriate awareness, asset management activities carried out by the organization need to be communicated to relevant stakeholders periodically, in a coordinated way, as an integral part of the organization’s asset management activity and asset management system.",
+    "questionGuidance": "ISO 55002 Clause 7.4.2 provides examples what a communication plan should consider when being developed with further guidance on the content of a communications plan detailed in ISO 55002 Clause 7.4.3."
+  },
+  {
+    "element": "7.5 Documented information",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.5",
+    "questionNo": "ISO-29",
+    "question": "Can the organisation demonstrate, with objective evidence, that it to what extent has the organization documented information determined as being necessary for the effectiveness of their asset management system in accordance with ISO 55001:2024 clause 7.5 (Documented information)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.5 Documented information is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.5 Documented information are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.5 Documented information is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.5 Documented information is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.5 Documented information is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.5 Documented information: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Documented information register, document control process, data quality rules and retention controls",
+    "auditPrompts": "• Does the organization document information as required by ISO 55001? • Does the organization document information determined as necessary for the effectiveness of the asset management system? • Does the organization document information for applicable legal and regulatory requirements?",
+    "whyItMatters": "For an asset management system to be effective, the organization needs to determine what information it needs to have in documented form to ensure activities can be controlled, and that it has evidence of what has taken place / been achieved.",
+    "questionGuidance": "When assessing this question, the assessor should be mindful that the extent of asset management system documentation is dependent on the nature of the organization, its assets, and the competence of the persons. The definition of documented information is provided within ISO 55000 Clause 3.1.6 as \"information required to be controlled and maintained by an organization (defined in ISO 55000 Clause 3.1.13) and the medium on which it is contained. Documented Information can refer to i) the management system (ISO 55000 Clause 3.4.2), including related processes (ISO 55000 Clause 3.1.19), ii) information created in order for the organization to operate (documentation), and iii) evidence of results achieved (e.g. records, key performance indicators)."
+  },
+  {
+    "element": "7.5 Documented information",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.5",
+    "questionNo": "ISO-30",
+    "question": "Can the organisation demonstrate, with objective evidence, that it when creating and updating documented information, how does the organization ensure that documented information is appropriately identified, formatted, reviewed and approved, and appropriate media is used in accordance with ISO 55001:2024 clause 7.5 (Documented information)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.5 Documented information is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.5 Documented information are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.5 Documented information is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.5 Documented information is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.5 Documented information is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.5 Documented information: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Documented information register, document control process, data quality rules and retention controls",
+    "auditPrompts": "",
+    "whyItMatters": "For an asset management system to be effective, the organization needs to ensure that the information it has determined it needs in documented form is i) identifiable, ii) in a format and on media which enables it to be used, and iii) suitable and adequate for the purpose it is to be used. If this is not adequately considered, there is a risk that the information cannot, or will not, be used.",
+    "questionGuidance": "ISO 55002 Clause 7.6 provides some limited information related to this"
+  },
+  {
+    "element": "7.5 Documented information",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.5",
+    "questionNo": "ISO-31",
+    "question": "Can the organisation demonstrate, with objective evidence, that it is documented information required by the asset management system controlled, available, suitable for use where and when it is needed, and adequately protected in accordance with ISO 55001:2024 clause 7.5 (Documented information)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.5 Documented information is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.5 Documented information are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.5 Documented information is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.5 Documented information is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.5 Documented information is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.5 Documented information: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Documented information register, document control process, data quality rules and retention controls",
+    "auditPrompts": "• Does the control of documented information address distribution, access, retrieval and use? • Does the control of documented information address storage and preservation? • Does the control of documented information address how change is controlled? • Does the control of documented information address retention and disposal?",
+    "whyItMatters": "For an asset management system to be effective, the organization needs to ensure that the information it has determined it needs in documented form is controlled, so it is available to individuals who need to use it, and they can be confident that what they are accessing is the version of the information they need.",
+    "questionGuidance": "Organizational considerations are provided within ISO 55002 Clause 7.6 including guidance on information that is required to be maintained i) over the asset life cycle and/or through the period of organizational responsibility, ii) after the asset has been disposed, and iii) to ensure effectiveness of the asset management system. A requirement is defined in ISO55000 Clause 3.1.20 as a \" need or expectation that is stated, generally implied or obligatory.\""
+  },
+  {
+    "element": "7.5 Documented information",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.5",
+    "questionNo": "ISO-32",
+    "question": "Can the organisation demonstrate, with objective evidence, that it ensure that information of external origin determined by the organization to be necessary for the planning & operation of the asset management system, is appropriate and controlled in accordance with ISO 55001:2024 clause 7.5 (Documented information)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.5 Documented information is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.5 Documented information are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.5 Documented information is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.5 Documented information is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.5 Documented information is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.5 Documented information: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "",
+    "whyItMatters": "It is imperative that documented information received from external sources, and which is deemed necessary for the planning and operation of the organization's asset management system, is appropriate and controlled.",
+    "questionGuidance": "When assessing this question, check the organization's processes for receiving, storing, utilizing, and managing documented information received from external sources. Also check for accessibility to the documented information, i.e. is it read only or editable."
+  },
+  {
+    "element": "7.6 Data and Information",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.6",
+    "questionNo": "ISO-33",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine the data and information required to support asset management in accordance with ISO 55001:2024 clause 7.6 (Data and Information)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.6 Data and Information is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.6 Data and Information are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.6 Data and Information is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.6 Data and Information is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.6 Data and Information is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.6 Data and Information: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Documented information register, document control process, data quality rules and retention controls",
+    "auditPrompts": "",
+    "whyItMatters": "To determine the information needs related to its assets, asset management and its asset management system, the organization needs a systematic approach to identify the necessary asset information and establish the appropriate information repositories.",
+    "questionGuidance": "The definition of documented information is provided within ISO 55000 Clause 3.1.6 as \"Information required to be controlled and maintained by an organization (defined in ISO 55000 Clause 3.1.13) and the medium on which it is contained\". ISO 55002 Clause 7.5 provides guidance on the information needs that an organization should determine related to its assets, asset management and its asset management system with examples of the areas that the organization should consider its asset information requirements provided in ISO55002 Clause 7.5.2. Further consideration, such as the value of information, continual improvement and ability to maintain the appropriate quality and timeliness of information is provided in ISO 55002 Clause 7.5.3."
+  },
+  {
+    "element": "7.6 Data and Information",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.6",
+    "questionNo": "ISO-34",
+    "question": "Can the organisation demonstrate, with objective evidence, that it establish data and information specifications in accordance with ISO 55001:2024 clause 7.6 (Data and Information)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.6 Data and Information is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.6 Data and Information are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.6 Data and Information is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.6 Data and Information is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.6 Data and Information is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.6 Data and Information: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Documented information register, document control process, data quality rules and retention controls",
+    "auditPrompts": "• Does the organization include attributes, units of measurement, quality and source in the data and information specifications?",
+    "whyItMatters": "There is a distinct difference between data and information that should be analyzed. Also, data management, particularly the removal of obsolete data, can be poor so that should also be assessed as part of the organization's approach to data management.",
+    "questionGuidance": "When assessing this question, check for i) the different types of attributes, ii) units of measurement, iii) the quality of data and information, and iv) the source of the data and information."
+  },
+  {
+    "element": "7.6 Data and Information",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.6",
+    "questionNo": "ISO-35",
+    "question": "Can the organisation demonstrate, with objective evidence, that it develop plans for the collection, integration, quality improvement, and sharing of data and information in accordance with ISO 55001:2024 clause 7.6 (Data and Information)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.6 Data and Information is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.6 Data and Information are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.6 Data and Information is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.6 Data and Information is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.6 Data and Information is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.6 Data and Information: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management plans, implementation schedule, resource plan, risk controls and approval evidence",
+    "auditPrompts": "",
+    "whyItMatters": "It is important for organizations to develop plans that detail the collection, integration, continual quality improvement, and sharing of data and information with its relevant stakeholders, whilst utilizing the processes developed for data and information management and handling.",
+    "questionGuidance": "When assessing this question, check how the organization has developed its plans and how it plans to implement."
+  },
+  {
+    "element": "7.6 Data and Information",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.6",
+    "questionNo": "ISO-36",
+    "question": "Can the organisation demonstrate, with objective evidence, that it put processes in place for data and information management in accordance with ISO 55001:2024 clause 7.6 (Data and Information)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.6 Data and Information is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.6 Data and Information are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.6 Data and Information is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.6 Data and Information is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.6 Data and Information is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.6 Data and Information: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Documented information register, document control process, data quality rules and retention controls",
+    "auditPrompts": "",
+    "whyItMatters": "It is important for organizations to determine and implement the processes for their data and information management.",
+    "questionGuidance": "When assessing this question, check for lifecycle processes related to information, for example its i) acquisition, ii) transformation, iii) storage, iv) control, v) sharing, vi) archival, and vii) deletion."
+  },
+  {
+    "element": "7.6 Data and Information",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.6",
+    "questionNo": "ISO-37",
+    "question": "Can the organisation demonstrate, with objective evidence, that it implement information sharing with its stakeholders in accordance with ISO 55001:2024 clause 7.6 (Data and Information)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.6 Data and Information is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.6 Data and Information are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.6 Data and Information is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.6 Data and Information is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.6 Data and Information is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.6 Data and Information: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Stakeholder needs and expectations register, communication plan and requirement traceability matrix",
+    "auditPrompts": "",
+    "whyItMatters": "It is important that organizations determine and implement the processes for the sharing of its information with its stakeholders.",
+    "questionGuidance": "When assessing this question, check how the organization determines and implements the requirements for sharing information."
+  },
+  {
+    "element": "7.6 Data and Information",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.6",
+    "questionNo": "ISO-38",
+    "question": "Can the organisation demonstrate, with objective evidence, that it ensure alignment, consistency and traceability of information and terminology between the financial and non-financial functions within the organization in accordance with ISO 55001:2024 clause 7.6 (Data and Information)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.6 Data and Information is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.6 Data and Information are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.6 Data and Information is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.6 Data and Information is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.6 Data and Information is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.6 Data and Information: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Documented information register, document control process, data quality rules and retention controls",
+    "auditPrompts": "• Are any necessary differences in information and terminology made available as documented information and communicated?",
+    "whyItMatters": "It is important that an organization understands the different requirements of its financial and non-financial functions, and determines and implements the requirements for the alignment, consistency and traceability of its information and terminology between functions.",
+    "questionGuidance": "When assessing this question, check how the organization ensures and documents such alignment, consistency and traceability, as well as the communication of any documented information where differences may occur, e.g. the challenge of aligning book value with value used for asset management decision making."
+  },
+  {
+    "element": "7.7 Knowledge",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.7",
+    "questionNo": "ISO-39",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine the knowledge needed to operate the asset management system in accordance with ISO 55001:2024 clause 7.7 (Knowledge)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.7 Knowledge is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.7 Knowledge are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.7 Knowledge is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.7 Knowledge is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.7 Knowledge is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.7 Knowledge: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Defined ISO 55001 evidence record, accountable owner, control procedure and review cycle",
+    "auditPrompts": "",
+    "whyItMatters": "It is important that an organization understands and determines the asset management knowledge that is required to operate its asset management system. Without such knowledge the achievement of its asset management objectives may be at risk.",
+    "questionGuidance": "ISO 55000 Clause 3.3.26 defines knowledge as one's understanding of facts, information and principles acquired through experience, research and/or education. With respect to Asset management knowledge, this can be derived from: i) internal sources such as intellectual property, knowledge gained from experience, lessons learned from failures or successful initiatives, bodies of knowledge, informal sources of knowledge and experience of people, results of improvement initiatives, simulation models) - see ISO 30401 for additional guidance, and ii) external sources such as books, standards, academia, attending conferences, and gathering knowledge from customers, partners, external service providers, or collaborators."
+  },
+  {
+    "element": "7.7 Knowledge",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.7",
+    "questionNo": "ISO-40",
+    "question": "Can the organisation demonstrate, with objective evidence, that it put processes in place for managing knowledge in accordance with ISO 55001:2024 clause 7.7 (Knowledge)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.7 Knowledge is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.7 Knowledge are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.7 Knowledge is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.7 Knowledge is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.7 Knowledge is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.7 Knowledge: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Defined ISO 55001 evidence record, accountable owner, control procedure and review cycle",
+    "auditPrompts": "• Does the organization put processes in place for utilizing available knowledge? • Does the organization put processes in place to ensure knowledge is accessible when needed for decision-making? • Does the organization put processes in place to retain existing knowledge? • Does the organization put processes in place to acquire new knowledge? • Does the organization put processes in place to handle outdated knowledge?",
+    "whyItMatters": "It is important that an organization manages its asset management knowledge effectively through appropriate processes, considering, for example, i) acquiring new knowledge, ii) utilizing existing available knowledge, iii) retaining knowledge, iv) ensure accessibility of knowledge, and v) handling outdated knowledge.",
+    "questionGuidance": "ISO 55000 Clause 3.3.26 defines knowledge as one's understanding of facts, information and principles acquired through experience, research and/or education. With respect to Asset management knowledge, this can be derived from: i) internal sources such as intellectual property, knowledge gained from experience, lessons learned from failures or successful initiatives, bodies of knowledge, informal sources of knowledge and experience of people, results of improvement initiatives, simulation models) - see ISO 30401 for additional guidance, and ii) external sources such as books, standards, academia, attending conferences, and gathering knowledge from customers, partners, external service providers, or collaborators."
+  },
+  {
+    "element": "7.7 Knowledge",
+    "theme": "ISO 55001:2024 Clause 7 - Support",
+    "clause": "7.",
+    "subClause": "7.7",
+    "questionNo": "ISO-41",
+    "question": "Can the organisation demonstrate, with objective evidence, that it when addressing changing requirements and trends, does the organization consider its current knowledge and determine how to update, develop, acquire, or access any necessary additional knowledge in accordance with ISO 55001:2024 clause 7.7 (Knowledge)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 7.7 Knowledge is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 7.7 Knowledge are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 7.7 Knowledge is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 7.7 Knowledge is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 7.7 Knowledge is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 7.7 Knowledge: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Defined ISO 55001 evidence record, accountable owner, control procedure and review cycle",
+    "auditPrompts": "",
+    "whyItMatters": "It is important that an organization understands and addresses changing requirements and trends, and equally important that it considers its current knowledge when determining how to manage such knowledge throughout its lifecycle.",
+    "questionGuidance": "ISO 55000 Clause 3.3.26 defines knowledge as one's understanding of facts, information and principles acquired through experience, research and/or education. With respect to Asset management knowledge, this can be derived from: i) internal sources such as intellectual property, knowledge gained from experience, lessons learned from failures or successful initiatives, bodies of knowledge, informal sources of knowledge and experience of people, results of improvement initiatives, simulation models) - see ISO 30401 for additional guidance, and ii) external sources such as books, standards, academia, attending conferences, and gathering knowledge from customers, partners, external service providers, or collaborators."
+  }
+]

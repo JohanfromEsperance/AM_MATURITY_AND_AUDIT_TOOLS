@@ -1,0 +1,13 @@
+<script type="text/plain" data-filename="pages/_accordion.css">details{border:1px solid #DADFE6; border-radius:12px; background:#fff; margin:8px 0}
+summary{cursor:pointer; list-style:none; padding:.7rem .9rem; font-weight:800}
+.panel{padding:.6rem .9rem .9rem .9rem; border-top:1px dashed #DADFE6}
+.question{border:1px solid #DADFE6; border-radius:10px; padding:.6rem; margin:.5rem 0; background:#fff}
+.qtext{font-weight:600; margin-bottom:.4rem}
+.qrow{display:grid; grid-template-columns:auto 1fr; gap:10px; align-items:center}
+.radios label{margin-right:8px}
+textarea{width:100%; min-height:60px; border:1px solid #DADFE6; border-radius:8px; padding:8px; resize:vertical}
+.legend{display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin:.5rem 0 1rem 0}
+.chip{display:inline-flex; align-items:center; gap:6px; border:1px solid #DADFE6; border-radius:10px; padding:.25rem .5rem; background:#fff}
+.sw{width:14px; height:14px; border-radius:4px; display:inline-block}
+.g1{background:#FFD6D6}.g2{background:#FFE4C9}.g3{background:#FFF6C9}.g4{background:#DCF8D6}.g5{background:#CFF6D1}
+</script>

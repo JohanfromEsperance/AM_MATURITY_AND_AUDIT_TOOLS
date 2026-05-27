@@ -1,0 +1,13 @@
+AM24Seven ISO 55001:2024 Model REV1
+
+Built from REV6 AMIP accordion base.
+
+Changes:
+- Converted primary assessment structure to IAM Anatomy Version 4 10-Box capability model.
+- Re-organised GFMAM Landscape element questions into 10 IAM capability areas.
+- Rephrased questions and maturity descriptors to avoid direct reproduction of IAM or GFMAM copyright text.
+- Retained scoring, notes, save/load, spider charts, detailed element spider, summary report, AMIP generation, CSV/PDF export, AI Advisor and hardening.
+- Added ISO 55001:2024 Framework page and Harvard-style reference block.
+- Updated local storage keys to avoid collisions with the GFMAM REV6 version.
+
+Reference basis: IAM Anatomy V4, IAM Pathway to Excellence, IAM Implementing and Improving a Management System for Asset Management, GFMAM Landscape Ed.3 and ISO 55000-series standards.

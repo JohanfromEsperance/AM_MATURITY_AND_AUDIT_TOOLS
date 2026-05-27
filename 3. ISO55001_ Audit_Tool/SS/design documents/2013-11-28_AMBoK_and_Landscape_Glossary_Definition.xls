@@ -1,0 +1,87 @@
+Id	Discipline Name	Element	Sub Element	Definition	
+34	Configuration Management			A management process for establishing and maintaining consistency of a product's physical and functional attributes with its design and operational information throughout its life.	
+10		Engineering Change		A change to the current approved configuration documentation of a configuration item at any point in the life cycle of the item.	
+35	Continuous Improvement			A process to assess, identify and resolve gaps in the application of the intended integrated support through assurance that defined processes are properly and effectively followed.	
+24		Process Audit		The process used to record approved procedures, ensure that the procedures are being followed and question existing procedures to assess whether the context within which the procedure operates has changed sufficiently to make a revised procedure more	
+26		Process Monitoring		The process used to collect information on the use of inputs, the progress of activities, and the way these are carried out.	
+1997		Support Change		The aim of support change is to identify and measure that the performed tasks are delivering their individual objectives as documented in the asset management plans and whether changes to those support tasks, are required.	
+2047		Requirements Change		A requirement is a capability to which an outcome (product or service) should conform. Closes the feedback loop, taking approved engineering changes back to the demand management process to consider whether an asset or non asset solution is required.	
+36	Demand Management			The process of balancing stakeholder needs with stated outputs.	
+8		Demand Analysis		The processes an organization uses to both assess and influence the demand for, and level of service from, an organization's assets.	
+2044		Needs Analysis		Needs analysis is a process where stakeholder demands/requirements are analysed and documented.	
+2045		Needs Solution		A process used to develop and document "user needs" in an output focused non-technical manner, where user needs are expressed in descriptive measurable terms reflecting the user's normal expressions.	
+38	Operations and Maintenance			Combination of processes and tasks necessary to deliver the requisite outputs and level of assurance.	
+1905		Maintenance		All actions intended to retain an item in, or restore it to, a state in which it can perform a required function.	
+14			Maintenance Delivery	The management of maintenance activities including both preventive and corrective maintenance management methodologies.	
+15			Maintenance Planning	The process conducted to evolve and establish maintenance concepts and requirements for a materiel system. One of the principal elements of ILS.	
+2046		Operations		All actions intended to enable an item to perform a required function, recognizing necessary adaption to changes in external conditions	
+18			Operations Management	The process conducted to specific those operational tasks from the Operations Plan, to be performed at a specific time or period.	
+19			Operations Planning	The process conducted to evolve and establish operational concepts and requirements for a materiel system.	
+39	Systems Engineering			An interdisciplinary, collaborative approach to derive, evolve and verify a life-cycle balanced system solution which satisfies customer expectations and meets public acceptability.	
+9		Design		The systematic and creative application of scientific and mathematical principles to practical ends, such as the design, manufacture, and operation of efficient and economical structures, machines, processes, and systems.	
+28		Specification		A document that specifies, in a complete, precise, verifiable manner, the requirements, design, behavior, or other characteristics of a system, component, product, result, or service and, often, the procedures for determining whether these provisions have been satisfied.	
+29		Support Analysis		The iterative process of identifying support requirements for a new system, especially in the early stages of system design. Acronym: Also called Logistics Support Analysis (LSA ).	
+2039		Concept Exploration		the possible service delivery options necessary to achieve identified outcomes flowing from stakeholder needs.	
+2040		Concept Validation		The development of experimental or prototype models and removal of any high risk aspects that may be evident in the conceptual solution. Support systems needed across the life cycle are also identified and included in the evaluation of alternatives to achieve a balanced, life cycle solution.	
+1803	Acquisition			The process by which an entity assumes control of an asset.	
+37		Integrated Support		A composite of all the support considerations necessary to assure the effective and economical support of a system for its life cycle. Also called Integrated Logistics Support (ILS).	
+4			Computer Support	The facilities, hardware, software (system software and support software), software development and support tools, documentation, personnel, training or other resources necessary to operate and support embedded computer systems and software intensive systems. Also called Computer Resources Support.	
+16			Manuals and Training	The structured process by which individuals are provided with the skills necessary for successful performance in their job, slot, billet, or specialty.  The processes, procedures, techniques and equipment used to train personnel to operate and support.	
+21			Packaging Handling Storage and Transport	The combination of resources, processes, procedures, design, considerations, and methods to ensure that all system, equipment, and support items are preserved, packaged, handled, and transported properly.	
+22			Personnel	Persons essential to the use (the operation) of the continuous mechanical handling equipment itself and persons legitimately in the vicinity.	
+27			Spares	A range of logical block addresses, a component device, or a peripheral device covered by one or more redundancy groups, component devices, or peripheral devices that can be used to replace all or part of a redundancy group or a peripheral device or all of a component device.	
+30			Support Equipment and Facilities	Equipment or facilities required to maintain, test, or operate an item	
+2041		Create and Dispose		The process conducted to acquire/dispose (bring on/take off to/from the inventory) an asset (including spares and special tools etc).	
+2037	Business Management			Those non asset specific business activities, processes and competencies needed to deliver assets that achieve the stated outputs of the enterprise.	
+1930		Project Management		Project Management is the discipline of planning, organizing and managing resources to bring about the successful completion of specific project goals and objectives.	
+1944		Quality Management		The process used to identify the system of organisational structures, procedures, responsibilities and evaluation mechanisms which ensures that the organisation is capable of delivering its product to specified standards.	
+1961		Risk Management		The art and science of identifying, analyzing and responding to risk factors throughout the life cycle of a project in the best interest of its objectives.	
+2042		HR Management		The management of an organization's workforce, or human resources.	
+2043		Information Management		planning, control and exploitation of information (1) (1.1.3.08) sources within an organisation.	
+2038	Culture and Leadership			Leadership: The process of influencing and directing the performance of group members towards the achievement of organisational goals.; Leadership: A set of learned beliefs, values and behaviors the way of life shared by the members of a society.	
+Id	Landscape Subject Group	Landscape Subject		Definition	
+1998	Asset Knowledge Enablers			This landscape subject group is the collector for Asset Information Strategy, Asset Knowledge Standards, Asset Information Systems, Asset Data and Knowledge.	
+2006		Asset Data and Knowledge		The data and knowledge held within an organization's asset information system.	
+2007		Asset Information Strategy		The approach to the definition, collection, management, reporting and overall governance of asset information necessary to support the implementation of an organization's asset management strategy.	
+2008		Asset Information Systems		The asset information systems an organization has in place to support the asset management activities and decision-making processes in accordance with the asset information strategy.	
+2009		Asset Knowledge Standards		The specification of a consistent structure and format for collecting and storing asset knowledge.	
+1999	Asset Management Decision-Making			This landscape subject group is the collector for Whole-life Cost & Value Optimisation, Operations & Maintenance Decision-Making, Capital Investment Decision-Making, Resourcing Strategy & Optimisation, Shutdowns & Outage Strategy & Optimisation, Ageing Assets Strategy	
+2004		Ageing Assets Strategy		The activities undertaken by an organization to develop the appropriate interventions for assets approaching the end of their economic life.	
+2016		Capital Investment Decision-Making		The activities undertaken by an organization to determine the capital expenditure requirements necessary to deliver the strategic plan.	
+2022		Operations and Maintenance Decision-Making		The process and activities undertaken to define appropriate maintenance requirements.	
+2026		Resourcing Strategy and Optimisation		The activities undertaken by an organization to optimize the use of people, plant, tools and materials to deliver the required asset management activities.	
+2029		Shutdowns and Outage Strategy and Optimisation		The activities undertaken by an organization to develop an optimized strategy for shutdowns or outages.	
+2036		Whole-life Cost and Value Optimisation		The activities undertaken by an organization to trade-off the costs and benefits of different renewal and maintenance interventions.	
+2000	Asset Management Strategy and Planning			This landscape subject area is the collector for Asset Management Policy, Asset Management Strategy, Demand Analysis, Strategic Planning, Asset Management Plan	
+8		Demand Analysis		The processes an organization uses to both assess and influence the demand for, and level of service from, an organization's assets.	
+1814		Asset Management Plan		The plans that specify the activities and resources, responsibilities and timescales and risks for the achievement of the asset management objectives.	
+1815		Asset Management Strategy		The strategic objectives and approach to the management of the physical assets of the business that will be used to achieve the organizational strategic plan.	
+2011		Asset Management Policy		The principles and requirements derived from and consistent with the organizational strategic plan that the organization will use to manage its physical assets.	
+2031		Strategic Planning		The processes an organization uses to undertake strategic asset management planning.	
+2001	Lifecycle Delivery Activities			This landscape subject group is the collector for Technical Standards & Legislation, Asset Acquisition & Commissioning, Systems Engineering, Configuration Management, Maintenance Delivery, Reliability Engineering, Asset Operations, Resource Management, Shutdown & Outage Management, Fault & Incident Response, Asset Rationalisation and Disposal	
+14		Maintenance Delivery		The management of maintenance activities including both preventive and corrective maintenance management methodologies.	
+34		Configuration Management		A management process for establishing and maintaining consistency of a product's physical and functional attributes with its design and operational information throughout its life.	
+39		Systems Engineering		An interdisciplinary, collaborative approach to derive, evolve and verify a life-cycle balanced system solution which satisfies customer expectations and meets public acceptability.	
+2005		Asset Acquisition and Commissioning		An organization's processes for the acquisition, installation and commissioning of assets.	
+2012		Asset Operations		The processes used by an organization to operate its assets to achieve the business goals.	
+2013		Asset Rationalisation and Disposal		The processes used by an organization to examine opportunities for asset rationalisation due to changes in performance and capacity requirements.	
+2020		Fault and Incident Response		The processes used by an organization to predict and respond to failures and incidents.	
+2024		Reliability Engineering		The processes for ensuring that an item shall operate to a defined standard for a defined period of time in a defined environment.	
+2025		Resource Management		The processes used by an organization to manage its resources in support of its asset management plans.	
+2028		Shutdown and Outage Management		The processes used by an organization to manage shutdowns or outages.	
+2033		Technical Standards and Legislation		The processes used by an organization to ensure its asset management activities are compliant with the relevant technical standards and legislation.	
+2002	Organisation and People Enablers			This landscape subject group is the collector for Contract & Supplier Management, Asset Management Leadership, Organizational Structure & Culture, Competence & Behaviour	
+2010		Asset Management Leadership		The leadership of the organizations in promoting a whole-life asset management approach to the stewardship of an organization's assets.	
+2017		Competence and Behaviour		The processes used by an organization to systematically develop and maintain an adequate supply of competent and motivated people to fulfil its asset management objectives.	
+2019		Contract and Supplier Management		The management and development of supply organizations.	
+2023		Organizational Structure & Culture		The structure and culture of an organization in terms of its ability to deliver effective asset management.	
+2003	Risk & Review			This landscape subject group is the collector for Criticality, Risk Assessment and Management, Contingency Planning & Resilience Analysis, Sustainable Development, Weather and Climate Change, Asset & Systems Change Management, Assets & Systems Performance & Health Monitoring, Management Review, Audit & Assurance, Accounting Practices, Stakeholder Relations	
+2014		Assets and Systems Performance and Health Monitoring		The processes and measures used by an organization to assess the performance and health of its assets using performance indicators.	
+2015		Asset and Systems Change Management		An organization's processes for reviewing the impact on its asset management system of any major change.	
+2018		Contingency Planning and Resilience Analysis		The processes and systems put in place by an organization to ensure it is able to continue to operate its assets to deliver the required level of service in the event of an adverse impact such as major weather incident, terrorism or major power failure.	
+2021		Management Review, Audit and Assurance		An organization's processes for reviewing and auditing the effectiveness of its asset management processes.	
+2027		Criticality, Risk Assessment and Management		The policies and processes for identifying, quantifying and mitigating risk and enhancing opportunities.	
+2030		Stakeholder Relations		The methods an organization uses to engage with stakeholders to articulate different scenarios within its strategic plans.	
+2032		Sustainable Development		An enduring, balanced approach to economic activity, environmental responsibility and social progress to ensure all Asset Management activities are sustainable in perpetuity.	
+2034		Accounting Practices		An organization's processes for defining and capturing maintenance and renewal unit costs and the methods used by an organization for the valuation and depreciation of its assets.	
+2035		Weather and Climate Change		The influence of environmental factors on all aspects of an organization's asset management processes.	

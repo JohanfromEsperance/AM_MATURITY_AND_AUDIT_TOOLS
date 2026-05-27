@@ -1,0 +1,442 @@
+[
+  {
+    "element": "6.1 Systems Engineering",
+    "question": "Is there a documented and current policy or approach in place?",
+    "options": [
+      "1 - No documented strategy or objectives for asset management.",
+      "2 - High-level awareness of need for strategy, but undocumented or informal.",
+      "3 - Documented strategy aligned with business objectives but not consistently applied.",
+      "4 - Strategy documented, implemented, and aligned with AM policy and SAMP.",
+      "5 - Strategy is integrated, reviewed, and supports continual improvement across enterprise."
+    ]
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "question": "Is the approach aligned with business objectives and stakeholder needs?",
+    "options": [
+      "1 - No clear alignment between AM objectives and business needs.",
+      "2 - Partial alignment exists but lacks stakeholder validation.",
+      "3 - Objectives documented and partially aligned with enterprise plans.",
+      "4 - AM objectives fully support business goals and stakeholder expectations.",
+      "5 - Objectives optimized, measured, and contribute to long-term value realization."
+    ]
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "question": "Is there a process for regular review and continuous improvement?",
+    "options": [
+      "1 - No regular review process or improvement cycle.",
+      "2 - Occasional reviews conducted reactively.",
+      "3 - Structured reviews exist but not consistently followed.",
+      "4 - Regular reviews embedded in planning and reporting cycles.",
+      "5 - Continuous improvement cycle optimized and benchmarked externally."
+    ]
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "question": "Are responsibilities clearly defined and assigned?",
+    "options": [
+      "1 - Roles and responsibilities undefined or inconsistently understood.",
+      "2 - Some role clarity but overlaps and gaps remain.",
+      "3 - Responsibilities documented and communicated to relevant staff.",
+      "4 - Roles clearly defined, assigned, and resourced across lifecycle.",
+      "5 - Responsibilities integrated into performance management and governance structure."
+    ]
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "question": "Are data and performance metrics used to guide decisions?",
+    "options": [
+      "1 - No metrics or KPIs used to guide AM decisions.",
+      "2 - Some ad-hoc data is used without formal analysis.",
+      "3 - KPIs defined and used in some areas for decision support.",
+      "4 - Comprehensive data and KPIs used for planning and monitoring.",
+      "5 - Advanced analytics and integrated data systems support predictive and strategic decision-making."
+    ]
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "question": "Is there a documented and current policy or approach in place?",
+    "options": [
+      "1 - No documented strategy or objectives for asset management.",
+      "2 - High-level awareness of need for strategy, but undocumented or informal.",
+      "3 - Documented strategy aligned with business objectives but not consistently applied.",
+      "4 - Strategy documented, implemented, and aligned with AM policy and SAMP.",
+      "5 - Strategy is integrated, reviewed, and supports continual improvement across enterprise."
+    ]
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "question": "Is the approach aligned with business objectives and stakeholder needs?",
+    "options": [
+      "1 - No clear alignment between AM objectives and business needs.",
+      "2 - Partial alignment exists but lacks stakeholder validation.",
+      "3 - Objectives documented and partially aligned with enterprise plans.",
+      "4 - AM objectives fully support business goals and stakeholder expectations.",
+      "5 - Objectives optimized, measured, and contribute to long-term value realization."
+    ]
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "question": "Is there a process for regular review and continuous improvement?",
+    "options": [
+      "1 - No regular review process or improvement cycle.",
+      "2 - Occasional reviews conducted reactively.",
+      "3 - Structured reviews exist but not consistently followed.",
+      "4 - Regular reviews embedded in planning and reporting cycles.",
+      "5 - Continuous improvement cycle optimized and benchmarked externally."
+    ]
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "question": "Are responsibilities clearly defined and assigned?",
+    "options": [
+      "1 - Roles and responsibilities undefined or inconsistently understood.",
+      "2 - Some role clarity but overlaps and gaps remain.",
+      "3 - Responsibilities documented and communicated to relevant staff.",
+      "4 - Roles clearly defined, assigned, and resourced across lifecycle.",
+      "5 - Responsibilities integrated into performance management and governance structure."
+    ]
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "question": "Are data and performance metrics used to guide decisions?",
+    "options": [
+      "1 - No metrics or KPIs used to guide AM decisions.",
+      "2 - Some ad-hoc data is used without formal analysis.",
+      "3 - KPIs defined and used in some areas for decision support.",
+      "4 - Comprehensive data and KPIs used for planning and monitoring.",
+      "5 - Advanced analytics and integrated data systems support predictive and strategic decision-making."
+    ]
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "question": "Is there a documented and current policy or approach in place?",
+    "options": [
+      "1 - No documented strategy or objectives for asset management.",
+      "2 - High-level awareness of need for strategy, but undocumented or informal.",
+      "3 - Documented strategy aligned with business objectives but not consistently applied.",
+      "4 - Strategy documented, implemented, and aligned with AM policy and SAMP.",
+      "5 - Strategy is integrated, reviewed, and supports continual improvement across enterprise."
+    ]
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "question": "Is the approach aligned with business objectives and stakeholder needs?",
+    "options": [
+      "1 - No clear alignment between AM objectives and business needs.",
+      "2 - Partial alignment exists but lacks stakeholder validation.",
+      "3 - Objectives documented and partially aligned with enterprise plans.",
+      "4 - AM objectives fully support business goals and stakeholder expectations.",
+      "5 - Objectives optimized, measured, and contribute to long-term value realization."
+    ]
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "question": "Is there a process for regular review and continuous improvement?",
+    "options": [
+      "1 - No regular review process or improvement cycle.",
+      "2 - Occasional reviews conducted reactively.",
+      "3 - Structured reviews exist but not consistently followed.",
+      "4 - Regular reviews embedded in planning and reporting cycles.",
+      "5 - Continuous improvement cycle optimized and benchmarked externally."
+    ]
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "question": "Are responsibilities clearly defined and assigned?",
+    "options": [
+      "1 - Roles and responsibilities undefined or inconsistently understood.",
+      "2 - Some role clarity but overlaps and gaps remain.",
+      "3 - Responsibilities documented and communicated to relevant staff.",
+      "4 - Roles clearly defined, assigned, and resourced across lifecycle.",
+      "5 - Responsibilities integrated into performance management and governance structure."
+    ]
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "question": "Are data and performance metrics used to guide decisions?",
+    "options": [
+      "1 - No metrics or KPIs used to guide AM decisions.",
+      "2 - Some ad-hoc data is used without formal analysis.",
+      "3 - KPIs defined and used in some areas for decision support.",
+      "4 - Comprehensive data and KPIs used for planning and monitoring.",
+      "5 - Advanced analytics and integrated data systems support predictive and strategic decision-making."
+    ]
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "question": "Is there a documented and current policy or approach in place?",
+    "options": [
+      "1 - No documented strategy or objectives for asset management.",
+      "2 - High-level awareness of need for strategy, but undocumented or informal.",
+      "3 - Documented strategy aligned with business objectives but not consistently applied.",
+      "4 - Strategy documented, implemented, and aligned with AM policy and SAMP.",
+      "5 - Strategy is integrated, reviewed, and supports continual improvement across enterprise."
+    ]
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "question": "Is the approach aligned with business objectives and stakeholder needs?",
+    "options": [
+      "1 - No clear alignment between AM objectives and business needs.",
+      "2 - Partial alignment exists but lacks stakeholder validation.",
+      "3 - Objectives documented and partially aligned with enterprise plans.",
+      "4 - AM objectives fully support business goals and stakeholder expectations.",
+      "5 - Objectives optimized, measured, and contribute to long-term value realization."
+    ]
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "question": "Is there a process for regular review and continuous improvement?",
+    "options": [
+      "1 - No regular review process or improvement cycle.",
+      "2 - Occasional reviews conducted reactively.",
+      "3 - Structured reviews exist but not consistently followed.",
+      "4 - Regular reviews embedded in planning and reporting cycles.",
+      "5 - Continuous improvement cycle optimized and benchmarked externally."
+    ]
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "question": "Are responsibilities clearly defined and assigned?",
+    "options": [
+      "1 - Roles and responsibilities undefined or inconsistently understood.",
+      "2 - Some role clarity but overlaps and gaps remain.",
+      "3 - Responsibilities documented and communicated to relevant staff.",
+      "4 - Roles clearly defined, assigned, and resourced across lifecycle.",
+      "5 - Responsibilities integrated into performance management and governance structure."
+    ]
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "question": "Are data and performance metrics used to guide decisions?",
+    "options": [
+      "1 - No metrics or KPIs used to guide AM decisions.",
+      "2 - Some ad-hoc data is used without formal analysis.",
+      "3 - KPIs defined and used in some areas for decision support.",
+      "4 - Comprehensive data and KPIs used for planning and monitoring.",
+      "5 - Advanced analytics and integrated data systems support predictive and strategic decision-making."
+    ]
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "question": "Is there a documented and current policy or approach in place?",
+    "options": [
+      "1 - No documented strategy or objectives for asset management.",
+      "2 - High-level awareness of need for strategy, but undocumented or informal.",
+      "3 - Documented strategy aligned with business objectives but not consistently applied.",
+      "4 - Strategy documented, implemented, and aligned with AM policy and SAMP.",
+      "5 - Strategy is integrated, reviewed, and supports continual improvement across enterprise."
+    ]
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "question": "Is the approach aligned with business objectives and stakeholder needs?",
+    "options": [
+      "1 - No clear alignment between AM objectives and business needs.",
+      "2 - Partial alignment exists but lacks stakeholder validation.",
+      "3 - Objectives documented and partially aligned with enterprise plans.",
+      "4 - AM objectives fully support business goals and stakeholder expectations.",
+      "5 - Objectives optimized, measured, and contribute to long-term value realization."
+    ]
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "question": "Is there a process for regular review and continuous improvement?",
+    "options": [
+      "1 - No regular review process or improvement cycle.",
+      "2 - Occasional reviews conducted reactively.",
+      "3 - Structured reviews exist but not consistently followed.",
+      "4 - Regular reviews embedded in planning and reporting cycles.",
+      "5 - Continuous improvement cycle optimized and benchmarked externally."
+    ]
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "question": "Are responsibilities clearly defined and assigned?",
+    "options": [
+      "1 - Roles and responsibilities undefined or inconsistently understood.",
+      "2 - Some role clarity but overlaps and gaps remain.",
+      "3 - Responsibilities documented and communicated to relevant staff.",
+      "4 - Roles clearly defined, assigned, and resourced across lifecycle.",
+      "5 - Responsibilities integrated into performance management and governance structure."
+    ]
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "question": "Are data and performance metrics used to guide decisions?",
+    "options": [
+      "1 - No metrics or KPIs used to guide AM decisions.",
+      "2 - Some ad-hoc data is used without formal analysis.",
+      "3 - KPIs defined and used in some areas for decision support.",
+      "4 - Comprehensive data and KPIs used for planning and monitoring.",
+      "5 - Advanced analytics and integrated data systems support predictive and strategic decision-making."
+    ]
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "question": "Is there a documented and current policy or approach in place?",
+    "options": [
+      "1 - No documented strategy or objectives for asset management.",
+      "2 - High-level awareness of need for strategy, but undocumented or informal.",
+      "3 - Documented strategy aligned with business objectives but not consistently applied.",
+      "4 - Strategy documented, implemented, and aligned with AM policy and SAMP.",
+      "5 - Strategy is integrated, reviewed, and supports continual improvement across enterprise."
+    ]
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "question": "Is the approach aligned with business objectives and stakeholder needs?",
+    "options": [
+      "1 - No clear alignment between AM objectives and business needs.",
+      "2 - Partial alignment exists but lacks stakeholder validation.",
+      "3 - Objectives documented and partially aligned with enterprise plans.",
+      "4 - AM objectives fully support business goals and stakeholder expectations.",
+      "5 - Objectives optimized, measured, and contribute to long-term value realization."
+    ]
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "question": "Is there a process for regular review and continuous improvement?",
+    "options": [
+      "1 - No regular review process or improvement cycle.",
+      "2 - Occasional reviews conducted reactively.",
+      "3 - Structured reviews exist but not consistently followed.",
+      "4 - Regular reviews embedded in planning and reporting cycles.",
+      "5 - Continuous improvement cycle optimized and benchmarked externally."
+    ]
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "question": "Are responsibilities clearly defined and assigned?",
+    "options": [
+      "1 - Roles and responsibilities undefined or inconsistently understood.",
+      "2 - Some role clarity but overlaps and gaps remain.",
+      "3 - Responsibilities documented and communicated to relevant staff.",
+      "4 - Roles clearly defined, assigned, and resourced across lifecycle.",
+      "5 - Responsibilities integrated into performance management and governance structure."
+    ]
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "question": "Are data and performance metrics used to guide decisions?",
+    "options": [
+      "1 - No metrics or KPIs used to guide AM decisions.",
+      "2 - Some ad-hoc data is used without formal analysis.",
+      "3 - KPIs defined and used in some areas for decision support.",
+      "4 - Comprehensive data and KPIs used for planning and monitoring.",
+      "5 - Advanced analytics and integrated data systems support predictive and strategic decision-making."
+    ]
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "question": "Is there a documented and current policy or approach in place?",
+    "options": [
+      "1 - No documented strategy or objectives for asset management.",
+      "2 - High-level awareness of need for strategy, but undocumented or informal.",
+      "3 - Documented strategy aligned with business objectives but not consistently applied.",
+      "4 - Strategy documented, implemented, and aligned with AM policy and SAMP.",
+      "5 - Strategy is integrated, reviewed, and supports continual improvement across enterprise."
+    ]
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "question": "Is the approach aligned with business objectives and stakeholder needs?",
+    "options": [
+      "1 - No clear alignment between AM objectives and business needs.",
+      "2 - Partial alignment exists but lacks stakeholder validation.",
+      "3 - Objectives documented and partially aligned with enterprise plans.",
+      "4 - AM objectives fully support business goals and stakeholder expectations.",
+      "5 - Objectives optimized, measured, and contribute to long-term value realization."
+    ]
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "question": "Is there a process for regular review and continuous improvement?",
+    "options": [
+      "1 - No regular review process or improvement cycle.",
+      "2 - Occasional reviews conducted reactively.",
+      "3 - Structured reviews exist but not consistently followed.",
+      "4 - Regular reviews embedded in planning and reporting cycles.",
+      "5 - Continuous improvement cycle optimized and benchmarked externally."
+    ]
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "question": "Are responsibilities clearly defined and assigned?",
+    "options": [
+      "1 - Roles and responsibilities undefined or inconsistently understood.",
+      "2 - Some role clarity but overlaps and gaps remain.",
+      "3 - Responsibilities documented and communicated to relevant staff.",
+      "4 - Roles clearly defined, assigned, and resourced across lifecycle.",
+      "5 - Responsibilities integrated into performance management and governance structure."
+    ]
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "question": "Are data and performance metrics used to guide decisions?",
+    "options": [
+      "1 - No metrics or KPIs used to guide AM decisions.",
+      "2 - Some ad-hoc data is used without formal analysis.",
+      "3 - KPIs defined and used in some areas for decision support.",
+      "4 - Comprehensive data and KPIs used for planning and monitoring.",
+      "5 - Advanced analytics and integrated data systems support predictive and strategic decision-making."
+    ]
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "question": "Is there a documented and current policy or approach in place?",
+    "options": [
+      "1 - No documented strategy or objectives for asset management.",
+      "2 - High-level awareness of need for strategy, but undocumented or informal.",
+      "3 - Documented strategy aligned with business objectives but not consistently applied.",
+      "4 - Strategy documented, implemented, and aligned with AM policy and SAMP.",
+      "5 - Strategy is integrated, reviewed, and supports continual improvement across enterprise."
+    ]
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "question": "Is the approach aligned with business objectives and stakeholder needs?",
+    "options": [
+      "1 - No clear alignment between AM objectives and business needs.",
+      "2 - Partial alignment exists but lacks stakeholder validation.",
+      "3 - Objectives documented and partially aligned with enterprise plans.",
+      "4 - AM objectives fully support business goals and stakeholder expectations.",
+      "5 - Objectives optimized, measured, and contribute to long-term value realization."
+    ]
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "question": "Is there a process for regular review and continuous improvement?",
+    "options": [
+      "1 - No regular review process or improvement cycle.",
+      "2 - Occasional reviews conducted reactively.",
+      "3 - Structured reviews exist but not consistently followed.",
+      "4 - Regular reviews embedded in planning and reporting cycles.",
+      "5 - Continuous improvement cycle optimized and benchmarked externally."
+    ]
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "question": "Are responsibilities clearly defined and assigned?",
+    "options": [
+      "1 - Roles and responsibilities undefined or inconsistently understood.",
+      "2 - Some role clarity but overlaps and gaps remain.",
+      "3 - Responsibilities documented and communicated to relevant staff.",
+      "4 - Roles clearly defined, assigned, and resourced across lifecycle.",
+      "5 - Responsibilities integrated into performance management and governance structure."
+    ]
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "question": "Are data and performance metrics used to guide decisions?",
+    "options": [
+      "1 - No metrics or KPIs used to guide AM decisions.",
+      "2 - Some ad-hoc data is used without formal analysis.",
+      "3 - KPIs defined and used in some areas for decision support.",
+      "4 - Comprehensive data and KPIs used for planning and monitoring.",
+      "5 - Advanced analytics and integrated data systems support predictive and strategic decision-making."
+    ]
+  }
+]

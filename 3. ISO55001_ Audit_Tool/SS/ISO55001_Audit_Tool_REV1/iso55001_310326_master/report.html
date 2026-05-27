@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>ISO 55001 Audit — Printable Report</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!-- REV: 2025-11-11 (Perth) — Forked from Shutdown Readiness report.html; adapted for ISO 55001 clauses 4–10. -->
+<style>
+  :root{
+    --egg:#f7f5f0; --ink:#24303a; --line:#dadfe6;
+    --ok:#16a34a; --warn:#f59e0b; --bad:#ef4444;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:var(--ink);background:#fff;overflow-anchor:none}
+  .topbar{
+    position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);
+    display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 14px;z-index:5
+  }
+  .btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .8rem;font-weight:600;cursor:pointer}
+  .wrap{max-width:1100px;margin:0 auto;padding:16px}
+  h1,h2,h3{margin:.2rem 0 .6rem}
+  .card{background:var(--egg);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .meta{color:#66727f;margin-bottom:10px}
+  textarea.notes{width:100%;min-height:160px;border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;font:inherit}
+  .sec{page-break-before:always;margin-top:16px}
+  .head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+  .kv{display:flex;gap:10px;flex-wrap:wrap;font-size:.9rem;color:#45525f}
+  .kv .chip{border:1px solid var(--line);border-radius:999px;padding:4px 8px;background:#fff}
+  .kv .chip.ok{border-color:#bfe6c9;color:#0f5132}
+  .kv .chip.warn{border-color:#ffe2a8;color:#7a4d00}
+  .kv .chip.bad{border-color:#ffc0c0;color:#7a2020}
+
+  table{width:100%;border-collapse:collapse;margin-top:8px}
+  th,td{border:1px solid #e6eaf0;padding:8px;vertical-align:top}
+  th{background:#f7f9fc;text-align:left}
+  thead th{position:sticky;top:0;background:#f7f9fc;z-index:1}
+  .qid{white-space:nowrap;width:120px}
+  .score{text-align:center;font-weight:700;width:110px}
+  .score.ok{color:#0f5132}
+  .score.warn{color:#7a4d00}
+  .score.bad{color:#7a2020}
+  .loading{font-style:italic;color:#66727f}
+  #ifx{position:fixed;left:-99999px;top:-99999px;width:1px;height:1px;overflow:hidden;pointer-events:none;opacity:0}
+
+  .legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .legend .chip{border:1px solid var(--line);border-radius:999px;padding:4px 8px;background:#fff}
+
+  @media print{
+    .topbar{display:none}
+    .wrap{padding:0}
+    .card{border:0;background:#fff}
+    textarea.notes{border:0;min-height:0}
+    thead{display:table-header-group}
+  }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div style="font-weight:800">ISO 55001 Audit — Printable Report</div>
+    <div>
+      <button class="btn" id="btnSaveNotes">Save Notes</button>
+      <button class="btn" id="btnPrint">Print</button>
+      <button class="btn" id="btnClose">Close</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <!-- Cover -->
+    <div class="card">
+      <h1 id="auditTitle">Audit: —</h1>
+      <div class="meta" id="coverMeta">Loading…</div>
+      <div class="legend">
+        <div class="chip">Completion = % questions with a selected status</div>
+        <div class="chip ok">C = Conforming</div>
+        <div class="chip warn">PC = Partially Conforming</div>
+        <div class="chip bad">NC = Non-Conforming</div>
+      </div>
+      <h3 style="margin-top:10px">Audit Notes</h3>
+      <textarea class="notes" id="auditNotes" placeholder="High-level observations, scope, constraints, key risks, etc. These notes save into the current audit."></textarea>
+    </div>
+
+    <!-- Per-clause sections will be appended here -->
+    <div id="sections"></div>
+  </div>
+
+  <!-- Hidden iframe container (to render clause pages and read DOM) -->
+  <div id="ifx" aria-hidden="true"></div>
+
+<script>
+/* ===== Base compatibility (borrowed/adapted from shutdown report) ===== */
+// Source: your Shutdown Readiness report.html (structure/approach). :contentReference[oaicite:1]{index=1}
+try{ if('scrollRestoration' in history) history.scrollRestoration='manual'; }catch{}
+
+function holdScroll(fn){ const x=scrollX, y=scrollY; try{fn();} finally{scrollTo(x,y);} }
+function pct(x){ return Math.round(Math.max(0,Math.min(100, Number(x)||0))); }
+
+/* ===== ISO 55001 audit state & progress ===== */
+const PROG_KEY   = 'iso55001_audit_progress';      // per-clause: {complete,c,pc,nc,status}
+const AUDIT_ID_K = 'iso55001_audit_id';            // current audit ID
+const NOTES_KEY  = 'iso55001_audit_notes_v1';      // high-level notes per audit ID
+// Optional sheets store if your clause pages persist answers as JSON
+const SHEETS_KEY = 'iso55001_audit_sheets_v1';     // { [auditId]: { '4':{ans,cmt}, ... } }
+
+function loadJSON(key, fallback){ try{ return JSON.parse(localStorage.getItem(key)||''); }catch{ return fallback; } }
+function saveJSON(key, val){ try{ localStorage.setItem(key, JSON.stringify(val)); }catch{} }
+
+let auditId = localStorage.getItem(AUDIT_ID_K) || 'default';
+let progress = loadJSON(PROG_KEY, {}) || {};
+let sheetsAll = loadJSON(SHEETS_KEY, {}) || {};
+let notesAll  = loadJSON(NOTES_KEY, {}) || {};
+
+if(!progress || typeof progress!=='object') progress = {};
+['4','5','6','7','8','9','10'].forEach(id=>{
+  if(!progress[id]) progress[id] = {complete:0,c:0,pc:0,nc:0,status:'NA'};
+});
+
+const myNotes = (notesAll[auditId] || '');
+const notesEl = document.getElementById('auditNotes');
+notesEl.value = myNotes;
+
+/* ===== Cover meta ===== */
+document.getElementById('auditTitle').textContent = `Audit: ${auditId}`;
+
+function calcOverall(){
+  let compSum=0, n=0, C=0, PC=0, NC=0;
+  ['4','5','6','7','8','9','10'].forEach(id=>{
+    const p=progress[id]||{};
+    if(typeof p.complete === 'number'){ compSum += p.complete; n++; }
+    C += Number(p.c||0); PC += Number(p.pc||0); NC += Number(p.nc||0);
+  });
+  const avgComp = n? Math.round(compSum/n):0;
+  // average band widths (normalize to 100 if

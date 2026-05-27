@@ -1,0 +1,522 @@
+[
+  {
+    "element": "6.1 Systems Engineering",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for systems thinking and engineering controls across the asset lifecycle?",
+    "options": [
+      "1 - Initial / Reactive: Systems engineering and requirements traceability is unclear or undocumented; intent is mostly reactive and not visibly linked to assets and systems delivered to required capability.",
+      "2 - Developing / Structured: Intent for systems engineering and requirements traceability is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for systems engineering and requirements traceability, with defined objectives, artefacts and expected outcomes for Delivery.",
+      "4 - Integrated / Managed: Direction for systems engineering and requirements traceability is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for systems engineering and requirements traceability is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for systems thinking and engineering controls across the asset lifecycle?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for systems engineering and requirements traceability; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for systems engineering and requirements traceability exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for systems engineering and requirements traceability are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for systems engineering and requirements traceability is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for systems engineering and requirements traceability is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve systems thinking and engineering controls across the asset lifecycle?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for systems engineering and requirements traceability; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for systems engineering and requirements traceability is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as requirements, functional analysis, interface control, verification and validation evidence is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for systems engineering and requirements traceability is available and used for routine planning, execution and assurance; typical artefacts include requirements, functional analysis, interface control, verification and validation evidence.",
+      "4 - Integrated / Managed: Information for systems engineering and requirements traceability is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for systems engineering and requirements traceability is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise assets and systems delivered to required capability."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "theme": "Implementation and integration",
+    "question": "Is systems thinking and engineering controls across the asset lifecycle consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Systems engineering and requirements traceability is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Systems engineering and requirements traceability is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Systems engineering and requirements traceability is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Systems engineering and requirements traceability is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Systems engineering and requirements traceability is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves assets and systems delivered to required capability."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for systems thinking and engineering controls across the asset lifecycle measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of systems engineering and requirements traceability is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of systems engineering and requirements traceability is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of systems engineering and requirements traceability is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of systems engineering and requirements traceability is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to assets and systems delivered to required capability.",
+      "5 - Optimised / Value-led: Performance of systems engineering and requirements traceability is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for creation, acquisition, commissioning and operational readiness of assets?",
+    "options": [
+      "1 - Initial / Reactive: Asset creation, acquisition and handover readiness is unclear or undocumented; intent is mostly reactive and not visibly linked to new assets that are operable, maintainable and value-aligned.",
+      "2 - Developing / Structured: Intent for asset creation, acquisition and handover readiness is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset creation, acquisition and handover readiness, with defined objectives, artefacts and expected outcomes for Delivery.",
+      "4 - Integrated / Managed: Direction for asset creation, acquisition and handover readiness is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset creation, acquisition and handover readiness is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for creation, acquisition, commissioning and operational readiness of assets?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset creation, acquisition and handover readiness; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset creation, acquisition and handover readiness exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset creation, acquisition and handover readiness are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset creation, acquisition and handover readiness is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset creation, acquisition and handover readiness is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve creation, acquisition, commissioning and operational readiness of assets?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset creation, acquisition and handover readiness; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset creation, acquisition and handover readiness is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as project requirements, lifecycle costing, maintainability reviews, commissioning and handover packs is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset creation, acquisition and handover readiness is available and used for routine planning, execution and assurance; typical artefacts include project requirements, lifecycle costing, maintainability reviews, commissioning and handover packs.",
+      "4 - Integrated / Managed: Information for asset creation, acquisition and handover readiness is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset creation, acquisition and handover readiness is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise new assets that are operable, maintainable and value-aligned."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "theme": "Implementation and integration",
+    "question": "Is creation, acquisition, commissioning and operational readiness of assets consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset creation, acquisition and handover readiness is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset creation, acquisition and handover readiness is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset creation, acquisition and handover readiness is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset creation, acquisition and handover readiness is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset creation, acquisition and handover readiness is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves new assets that are operable, maintainable and value-aligned."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for creation, acquisition, commissioning and operational readiness of assets measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset creation, acquisition and handover readiness is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset creation, acquisition and handover readiness is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset creation, acquisition and handover readiness is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset creation, acquisition and handover readiness is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to new assets that are operable, maintainable and value-aligned.",
+      "5 - Optimised / Value-led: Performance of asset creation, acquisition and handover readiness is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for reliability, availability, maintainability and supportability integration?",
+    "options": [
+      "1 - Initial / Reactive: Integrated reliability engineering and defect elimination is unclear or undocumented; intent is mostly reactive and not visibly linked to improved reliability, availability and supportability.",
+      "2 - Developing / Structured: Intent for integrated reliability engineering and defect elimination is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for integrated reliability engineering and defect elimination, with defined objectives, artefacts and expected outcomes for Delivery.",
+      "4 - Integrated / Managed: Direction for integrated reliability engineering and defect elimination is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for integrated reliability engineering and defect elimination is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for reliability, availability, maintainability and supportability integration?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for integrated reliability engineering and defect elimination; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for integrated reliability engineering and defect elimination exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for integrated reliability engineering and defect elimination are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for integrated reliability engineering and defect elimination is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for integrated reliability engineering and defect elimination is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve reliability, availability, maintainability and supportability integration?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for integrated reliability engineering and defect elimination; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for integrated reliability engineering and defect elimination is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as criticality, FMEA/RCM, reliability models, defect elimination logs and performance reviews is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for integrated reliability engineering and defect elimination is available and used for routine planning, execution and assurance; typical artefacts include criticality, FMEA/RCM, reliability models, defect elimination logs and performance reviews.",
+      "4 - Integrated / Managed: Information for integrated reliability engineering and defect elimination is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for integrated reliability engineering and defect elimination is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise improved reliability, availability and supportability."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "theme": "Implementation and integration",
+    "question": "Is reliability, availability, maintainability and supportability integration consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Integrated reliability engineering and defect elimination is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Integrated reliability engineering and defect elimination is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Integrated reliability engineering and defect elimination is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Integrated reliability engineering and defect elimination is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Integrated reliability engineering and defect elimination is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves improved reliability, availability and supportability."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for reliability, availability, maintainability and supportability integration measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of integrated reliability engineering and defect elimination is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of integrated reliability engineering and defect elimination is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of integrated reliability engineering and defect elimination is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of integrated reliability engineering and defect elimination is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to improved reliability, availability and supportability.",
+      "5 - Optimised / Value-led: Performance of integrated reliability engineering and defect elimination is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for operational control and asset use to achieve service outcomes?",
+    "options": [
+      "1 - Initial / Reactive: Asset operation within required operating envelopes is unclear or undocumented; intent is mostly reactive and not visibly linked to safe and efficient operation of assets to service requirements.",
+      "2 - Developing / Structured: Intent for asset operation within required operating envelopes is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset operation within required operating envelopes, with defined objectives, artefacts and expected outcomes for Delivery.",
+      "4 - Integrated / Managed: Direction for asset operation within required operating envelopes is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset operation within required operating envelopes is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for operational control and asset use to achieve service outcomes?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset operation within required operating envelopes; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset operation within required operating envelopes exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset operation within required operating envelopes are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset operation within required operating envelopes is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset operation within required operating envelopes is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve operational control and asset use to achieve service outcomes?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset operation within required operating envelopes; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset operation within required operating envelopes is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as operating standards, procedures, limits, operator rounds, handover and performance data is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset operation within required operating envelopes is available and used for routine planning, execution and assurance; typical artefacts include operating standards, procedures, limits, operator rounds, handover and performance data.",
+      "4 - Integrated / Managed: Information for asset operation within required operating envelopes is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset operation within required operating envelopes is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise safe and efficient operation of assets to service requirements."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "theme": "Implementation and integration",
+    "question": "Is operational control and asset use to achieve service outcomes consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset operation within required operating envelopes is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset operation within required operating envelopes is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset operation within required operating envelopes is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset operation within required operating envelopes is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset operation within required operating envelopes is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves safe and efficient operation of assets to service requirements."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for operational control and asset use to achieve service outcomes measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset operation within required operating envelopes is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset operation within required operating envelopes is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset operation within required operating envelopes is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset operation within required operating envelopes is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to safe and efficient operation of assets to service requirements.",
+      "5 - Optimised / Value-led: Performance of asset operation within required operating envelopes is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for maintenance strategies, planning, execution and control?",
+    "options": [
+      "1 - Initial / Reactive: Maintenance delivery, work management and maintenance execution is unclear or undocumented; intent is mostly reactive and not visibly linked to maintenance that sustains reliability, availability and risk control.",
+      "2 - Developing / Structured: Intent for maintenance delivery, work management and maintenance execution is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for maintenance delivery, work management and maintenance execution, with defined objectives, artefacts and expected outcomes for Delivery.",
+      "4 - Integrated / Managed: Direction for maintenance delivery, work management and maintenance execution is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for maintenance delivery, work management and maintenance execution is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for maintenance strategies, planning, execution and control?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for maintenance delivery, work management and maintenance execution; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for maintenance delivery, work management and maintenance execution exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for maintenance delivery, work management and maintenance execution are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for maintenance delivery, work management and maintenance execution is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for maintenance delivery, work management and maintenance execution is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve maintenance strategies, planning, execution and control?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for maintenance delivery, work management and maintenance execution; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for maintenance delivery, work management and maintenance execution is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as maintenance strategies, work orders, plans, schedules, backlogs, compliance and feedback history is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for maintenance delivery, work management and maintenance execution is available and used for routine planning, execution and assurance; typical artefacts include maintenance strategies, work orders, plans, schedules, backlogs, compliance and feedback history.",
+      "4 - Integrated / Managed: Information for maintenance delivery, work management and maintenance execution is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for maintenance delivery, work management and maintenance execution is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise maintenance that sustains reliability, availability and risk control."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "theme": "Implementation and integration",
+    "question": "Is maintenance strategies, planning, execution and control consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Maintenance delivery, work management and maintenance execution is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Maintenance delivery, work management and maintenance execution is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Maintenance delivery, work management and maintenance execution is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Maintenance delivery, work management and maintenance execution is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Maintenance delivery, work management and maintenance execution is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves maintenance that sustains reliability, availability and risk control."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for maintenance strategies, planning, execution and control measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of maintenance delivery, work management and maintenance execution is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of maintenance delivery, work management and maintenance execution is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of maintenance delivery, work management and maintenance execution is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of maintenance delivery, work management and maintenance execution is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to maintenance that sustains reliability, availability and risk control.",
+      "5 - Optimised / Value-led: Performance of maintenance delivery, work management and maintenance execution is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for incident preparedness, response, learning and restoration?",
+    "options": [
+      "1 - Initial / Reactive: Incident response, learning and restoration is unclear or undocumented; intent is mostly reactive and not visibly linked to rapid restoration and prevention of repeat events.",
+      "2 - Developing / Structured: Intent for incident response, learning and restoration is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for incident response, learning and restoration, with defined objectives, artefacts and expected outcomes for Delivery.",
+      "4 - Integrated / Managed: Direction for incident response, learning and restoration is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for incident response, learning and restoration is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for incident preparedness, response, learning and restoration?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for incident response, learning and restoration; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for incident response, learning and restoration exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for incident response, learning and restoration are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for incident response, learning and restoration is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for incident response, learning and restoration is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve incident preparedness, response, learning and restoration?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for incident response, learning and restoration; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for incident response, learning and restoration is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as incident plans, response records, root cause analysis, corrective actions and exercises is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for incident response, learning and restoration is available and used for routine planning, execution and assurance; typical artefacts include incident plans, response records, root cause analysis, corrective actions and exercises.",
+      "4 - Integrated / Managed: Information for incident response, learning and restoration is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for incident response, learning and restoration is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise rapid restoration and prevention of repeat events."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "theme": "Implementation and integration",
+    "question": "Is incident preparedness, response, learning and restoration consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Incident response, learning and restoration is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Incident response, learning and restoration is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Incident response, learning and restoration is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Incident response, learning and restoration is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Incident response, learning and restoration is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves rapid restoration and prevention of repeat events."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for incident preparedness, response, learning and restoration measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of incident response, learning and restoration is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of incident response, learning and restoration is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of incident response, learning and restoration is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of incident response, learning and restoration is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to rapid restoration and prevention of repeat events.",
+      "5 - Optimised / Value-led: Performance of incident response, learning and restoration is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for repurposing, retirement, disposal and end-of-life value decisions?",
+    "options": [
+      "1 - Initial / Reactive: Asset repurposing, retirement and disposal decisions is unclear or undocumented; intent is mostly reactive and not visibly linked to safe, compliant and value-conscious end-of-life outcomes.",
+      "2 - Developing / Structured: Intent for asset repurposing, retirement and disposal decisions is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset repurposing, retirement and disposal decisions, with defined objectives, artefacts and expected outcomes for Delivery.",
+      "4 - Integrated / Managed: Direction for asset repurposing, retirement and disposal decisions is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset repurposing, retirement and disposal decisions is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for repurposing, retirement, disposal and end-of-life value decisions?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset repurposing, retirement and disposal decisions; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset repurposing, retirement and disposal decisions exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset repurposing, retirement and disposal decisions are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset repurposing, retirement and disposal decisions is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset repurposing, retirement and disposal decisions is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve repurposing, retirement, disposal and end-of-life value decisions?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset repurposing, retirement and disposal decisions; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset repurposing, retirement and disposal decisions is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as disposal criteria, decommissioning plans, environmental controls, residual risk and value recovery evidence is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset repurposing, retirement and disposal decisions is available and used for routine planning, execution and assurance; typical artefacts include disposal criteria, decommissioning plans, environmental controls, residual risk and value recovery evidence.",
+      "4 - Integrated / Managed: Information for asset repurposing, retirement and disposal decisions is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset repurposing, retirement and disposal decisions is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise safe, compliant and value-conscious end-of-life outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "theme": "Implementation and integration",
+    "question": "Is repurposing, retirement, disposal and end-of-life value decisions consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset repurposing, retirement and disposal decisions is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset repurposing, retirement and disposal decisions is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset repurposing, retirement and disposal decisions is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset repurposing, retirement and disposal decisions is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset repurposing, retirement and disposal decisions is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves safe, compliant and value-conscious end-of-life outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for repurposing, retirement, disposal and end-of-life value decisions measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset repurposing, retirement and disposal decisions is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset repurposing, retirement and disposal decisions is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset repurposing, retirement and disposal decisions is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset repurposing, retirement and disposal decisions is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to safe, compliant and value-conscious end-of-life outcomes.",
+      "5 - Optimised / Value-led: Performance of asset repurposing, retirement and disposal decisions is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for supply chain, contracts, spares, services and supplier performance?",
+    "options": [
+      "1 - Initial / Reactive: Supply chain strategy and supplier performance is unclear or undocumented; intent is mostly reactive and not visibly linked to reliable supply support for asset lifecycle delivery.",
+      "2 - Developing / Structured: Intent for supply chain strategy and supplier performance is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for supply chain strategy and supplier performance, with defined objectives, artefacts and expected outcomes for Delivery.",
+      "4 - Integrated / Managed: Direction for supply chain strategy and supplier performance is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for supply chain strategy and supplier performance is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for supply chain, contracts, spares, services and supplier performance?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for supply chain strategy and supplier performance; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for supply chain strategy and supplier performance exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for supply chain strategy and supplier performance are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for supply chain strategy and supplier performance is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for supply chain strategy and supplier performance is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve supply chain, contracts, spares, services and supplier performance?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for supply chain strategy and supplier performance; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for supply chain strategy and supplier performance is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as supplier strategies, contract controls, critical spares, vendor performance and resilience evidence is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for supply chain strategy and supplier performance is available and used for routine planning, execution and assurance; typical artefacts include supplier strategies, contract controls, critical spares, vendor performance and resilience evidence.",
+      "4 - Integrated / Managed: Information for supply chain strategy and supplier performance is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for supply chain strategy and supplier performance is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise reliable supply support for asset lifecycle delivery."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "theme": "Implementation and integration",
+    "question": "Is supply chain, contracts, spares, services and supplier performance consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Supply chain strategy and supplier performance is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Supply chain strategy and supplier performance is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Supply chain strategy and supplier performance is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Supply chain strategy and supplier performance is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Supply chain strategy and supplier performance is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves reliable supply support for asset lifecycle delivery."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for supply chain, contracts, spares, services and supplier performance measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of supply chain strategy and supplier performance is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of supply chain strategy and supplier performance is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of supply chain strategy and supplier performance is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of supply chain strategy and supplier performance is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to reliable supply support for asset lifecycle delivery.",
+      "5 - Optimised / Value-led: Performance of supply chain strategy and supplier performance is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  }
+]

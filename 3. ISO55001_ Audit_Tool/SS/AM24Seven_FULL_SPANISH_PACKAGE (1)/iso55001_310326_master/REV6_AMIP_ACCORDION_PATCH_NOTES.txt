@@ -1,0 +1,8 @@
+REV6 AMIP ACCORDION PATCH
+- Rebuilt AMIP action table into subject-group accordions.
+- All AMIP subject groups now load closed on startup.
+- Opening one subject closes the previously open subject.
+- Added sticky horizontal scroll control above each open subject table.
+- Reduced Subject, Element and Artefact column widths.
+- Increased Source Pregunta / Requirement and Recommended Action usability.
+- Retained custom line, delete selected, individual delete, dropdown fields, save/load, CSV export, PDF export and AI advisor.

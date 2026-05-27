@@ -1,0 +1,16 @@
+{
+  "questions": 120,
+  "subjects": 7,
+  "question_count_by_subject": {
+    "1": 20,
+    "2": 15,
+    "3": 15,
+    "4": 30,
+    "5": 15,
+    "6": 15,
+    "7": 10
+  },
+  "single_file": true,
+  "uses_fetch": false,
+  "entry_file": "index.html"
+}

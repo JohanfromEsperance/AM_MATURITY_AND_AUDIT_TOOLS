@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Clause 9 — Desempeño Evaluation (ISO 55001 Auditoría)</title>
+<style>  html{height:auto;min-height:100vh;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+    overflow-x:hidden;
+    overflow-y:hidden;
+  }
+:root{
+    /* Theme */
+    --bg:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --chip:#f3f4f6; --chip2:#eceef1; --ok:#16a34a; --warn:#f59e0b; --bad:#ef4444;
+
+    /* Section tints for Clause 9 */
+    --sect9_1:#e9f6ff; /* 9.1 Monitoring, measurement, analysis & evaluation */
+    --sect9_2:#fff6e6; /* 9.2 Internal audit */
+    --sect9_3:#edf9ee; /* 9.3 Management review */
+
+    /* Layout */
+    --top-offset:72px;
+    --content-width:90vw; --maxw:1480px;
+    --wrap-pad-x:16px; --wrap-pad-y:16px;
+
+    /* Type */
+    --fs-base:clamp(13px,1.25vw,15px);
+    --fs-h1:clamp(18px,2.2vw,22px);
+    --fs-h2:clamp(16px,1.8vw,19px);
+    --fs-meta:clamp(11px,1.05vw,12px);
+  }
+
+  *{box-sizing:border-box}
+  html,.wrap{
+    width:min(100%,var(--content-width),var(--maxw));
+    margin:0 auto;
+    padding:var(--wrap-pad-y) var(--wrap-pad-x);
+  }
+  .top-actions{
+    position:sticky;top:0;z-index:4;
+    background:var(--bg);
+    padding:8px 0 10px;
+    border-bottom:1px solid var(--line);
+  }
+  .btn{
+    appearance:none;
+    border:1px solid var(--line);
+    background:var(--chip);
+    color:var(--ink);
+    padding:8px 12px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-right:8px;
+  }
+  .btn:hover{background:var(--chip2)}
+  .btn.danger{border-color:#ef9a9a;background:#ffecec}
+  .btn.print{border-color:#b6c3ff;background:#eef1ff}
+  .pill{
+    display:inline-block;
+    background:#fafafa;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:6px 10px;
+    font-size:var(--fs-meta);
+    color:var(--muted);
+    margin-left:6px;
+  }
+
+  .clause-banner{
+    margin:14px 0 18px;
+    padding:14px 16px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    background:#fff;
+    font-weight:700;
+    font-size:var(--fs-h1);
+  }
+  .crumbs{
+    font-size:var(--fs-meta);
+    color:var(--muted);
+    margin-top:6px;
+  }
+
+  .section{
+    border:1px solid var(--line);
+    border-radius:14px;
+    overflow:hidden;
+    margin:18px 0;
+    background:var(--panel);
+  }
+  .section .qwrap{display:none;}
+  .section.open .qwrap{display:block;}
+  .sect-head{
+    position:sticky;
+    top:var(--top-offset);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:12px 16px 16px;
+    border-bottom:1px solid var(--line);
+    background:inherit;
+    z-index:1;
+  }
+  .sect-title{
+    font-weight:800;
+    font-size:var(--fs-h2);
+  }
+  .sect-subtitle{
+    font-size:var(--fs-meta);
+    color:var(--muted);
+  }
+  .badge{
+    font-size:var(--fs-meta);
+    color:var(--muted);
+  }
+  .tint-9-1 .sect-head{background:var(--sect9_1)}
+  .tint-9-2 .sect-head{background:var(--sect9_2)}
+  .tint-9-3 .sect-head{background:var(--sect9_3)}
+
+  .qwrap{
+    margin-top:0;
+    padding-top:0;
+    transition:padding-top 120ms ease;
+  }
+
+  .q{
+    border-top:1px solid var(--line);
+    padding:12px 16px;
+    display:grid;
+    gap:8px;
+    grid-template-columns:1fr max-content;
+    align-items:start;
+  }
+  .q:nth-child(odd){background:#fafafa}
+  .crumb{
+    font-size:var(--fs-meta);
+    color:var(--muted);
+  }
+  .q-meta{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    flex-wrap:wrap;
+    margin-top:8px;
+  }
+  .q-code{
+    font-weight:700;
+    background:#fff;
+    border:1px solid var(--line);
+    padding:2px 6px;
+    border-radius:6px;
+  }
+  .q-text{
+    font-weight:600;
+    line-height:1.38;
+    font-size:clamp(13px,1.35vw,16px);
+  }
+  .help{
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    border:1px solid var(--line);
+    background:#fff;
+    cursor:pointer;
+    display:inline-grid;
+    place-items:center;
+    font-weight:800;
+    color:#4b5563;
+  }
+
+  .rate{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    justify-self:end;
+  }
+  .rate label{
+    display:flex;
+    gap:6px;
+    align-items:center;
+    padding:4px 8px;
+    border:1px solid var(--line);
+    border-radius:8px;
+    background:#fff;
+    cursor:pointer;
+    font-size:var(--fs-base);
+  }
+  .rate input{accent-color:var(--ok)}
+  .rate .c{border-color:var(--ok);color:#065f46}
+  .rate .pc{border-color:var(--warn);color:#7c2d12}
+  .rate .nc{border-color:var(--bad);color:#991b1b}
+
+  .hr{
+    height:1px;
+    background:var(--line);
+    margin:10px 0;
+  }
+  .notes{
+    grid-column:1/-1;
+    display:grid;
+    gap:6px;
+  }
+  .notes textarea{
+    width:100%;
+    min-height:92px;
+    resize:vertical;
+    padding:10px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    background:#fff;
+    font:var(--fs-base)/1.45 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  }
+
+  .modal-backdrop{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.3);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:50;
+  }
+  .modal{
+    background:#fff;
+    border-radius:14px;
+    border:1px solid var(--line);
+    max-width:680px;
+    width:92%;
+    padding:16px;
+  }
+  .modal h3{margin:0 0 8px}
+  .def-grid{display:grid;gap:8px}
+  .def{
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:10px;
+    background:#fafafa;
+  }
+  .def.c{border-left:6px solid var(--ok)}
+  .def.pc{border-left:6px solid var(--warn)}
+  .def.nc{border-left:6px solid var(--bad)}
+  .modal .btns{
+    display:flex;
+    justify-content:flex-end;
+    gap:8px;
+    margin-top:10px;
+  }
+
+
+  /* Question-level accordion: all questions start collapsed; one open per sub-clause */
+  .q{display:block;padding:0;overflow:hidden}
+  .q-head{width:100%;border:0;background:transparent;color:var(--ink);text-align:left;cursor:pointer;padding:12px 16px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+  .q-head:hover{background:rgba(15,118,110,.06)}
+  .q-head-main{min-width:0;display:grid;gap:7px}
+  .q-toggle{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;min-width:30px;height:30px;display:inline-grid;place-items:center;font-weight:900;color:#0f766e}
+  .q-body{display:none;padding:0 16px 14px 16px;grid-template-columns:1fr max-content;gap:12px;align-items:start}
+  .q.open .q-body{display:grid}
+  .q.open .q-toggle{background:#0f766e;color:#fff;border-color:#0f766e}
+  .q .hr{margin:0 0 10px 0}
+  @media print{
+    .top-actions,.help,.btn,.modal-backdrop{display:none!important}
+    .section{break-inside:avoid}
+    textarea{border:1px solid #999}
+  }
+  @media (max-width:720px){
+    .q{grid-template-columns:1fr}
+    .rate{justify-self:start}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top-actions">
+<button class="btn" id="saveBtn">Guardar Section</button>
+<button class="btn danger" id="clearBtn">Clear Section</button>
+<button class="btn print" id="printBtn">Print Section</button>
+<span class="pill" id="progressPill">Completion: 0%</span>
+<span class="pill" id="auditIdPill">Auditoría: default</span>
+</div>
+<div class="clause-banner">
+    Clause 9 — Desempeño Evaluation
+    <div class="crumbs">Clause → Clause Title → Sub-clause → Sub-clause Title → Pregunta Code</div>
+</div>
+<!-- 9.1 Monitoring, measurement, analysis & evaluation -->
+<section class="section tint-9-1" data-subclause="9.1">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 9.1 → Monitoring, Measurement, Analysis &amp; Evaluation</div>
+<div class="sect-subtitle">9.1 — Monitoring, Measurement, Analysis &amp; Evaluation</div>
+</div>
+<div class="badge">Sub-clause 9.1</div>
+</div>
+<div class="qwrap" id="q-9-1"></div>
+</section>
+<!-- 9.2 Internal audit -->
+<section class="section tint-9-2" data-subclause="9.2">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 9.2 → Internal Auditoría</div>
+<div class="sect-subtitle">9.2 — Internal Auditoría</div>
+</div>
+<div class="badge">Sub-clause 9.2</div>
+</div>
+<div class="qwrap" id="q-9-2"></div>
+</section>
+<!-- 9.3 Management review -->
+<section class="section tint-9-3" data-subclause="9.3">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 9.3 → Management Review</div>
+<div class="sect-subtitle">9.3 — Management Review</div>
+</div>
+<div class="badge">Sub-clause 9.3</div>
+</div>
+<div class="qwrap" id="q-9-3"></div>
+</section>
+</div>
+ Ayuda Modal 
+<div class="modal-backdrop" id="modal">
+<div aria-labelledby="modalTitle" aria-modal="true" class="modal" role="dialog">
+<h3 id="modalTitle">Pregunta Guía</h3>
+<div class="def-grid" id="modalBody"></div>
+<div class="btns"><button class="btn" id="closeModal">Cerrar</button></div>
+</div>
+</div>
+<script>
+/* ===== Clause meta ===== */
+const CLAUSE_NUMBER="9", CLAUSE_TITLE="Performance Evaluation";
+const SUB_TITLES={
+  "9.1":"Monitoring, Measurement, Analysis & Evaluation",
+  "9.2":"Internal Audit",
+  "9.3":"Management Review"
+};
+
+/* ===== Questions (kept exactly as your original) ===== */
+const DATA=[
+/* 9.1 Monitoring, measurement, analysis & evaluation */
+{id:"9.1.1",sub:"9.1",
+ text:"Are KPIs defined with calculation rules, data owners, and assurance methods?",
+ defs:{c:"KPI dictionary specifies calculation, sources, owners, review cadence, and assurance checks.",
+       pc:"KPIs exist but rules/ownership/assurance are incomplete.",
+       nc:"KPIs not defined or undocumented."},
+ evidence:["KPI dictionary","Data ownership matrix","Assurance plan"]},
+{id:"9.1.2",sub:"9.1",
+ text:"Are performance results analysed and evaluated against targets and tolerances (including trends and variances)?",
+ defs:{c:"Trend/variance analysis with narrative and actions when off-track.",
+       pc:"Basic result reporting; limited analysis or action linkage.",
+       nc:"No analysis or evaluation of performance."},
+ evidence:["Performance reports","Trend decks","Action registers"]},
+{id:"9.1.3",sub:"9.1",
+ text:"Is data quality monitored (completeness, accuracy, timeliness) and remediation tracked?",
+ defs:{c:"DQ metrics monitored and remediation closed out with owners.",
+       pc:"Some checks occur but remediation not tracked to closure.",
+       nc:"No systematic DQ monitoring/remediation."},
+ evidence:["DQ dashboard","Issue backlog","Closure evidence"]},
+{id:"9.1.4",sub:"9.1",
+ text:"Is asset performance (availability, reliability, cost) evaluated with CRP decision criteria?",
+ defs:{c:"Performance evaluated using CRP rules; decisions recorded.",
+       pc:"KPIs reported but CRP criteria not consistently applied.",
+       nc:"Performance not evaluated to support AM decisions."},
+ evidence:["CRP playbook","Decision logs","KPI with targets"]},
+{id:"9.1.5",sub:"9.1",
+ text:"Are compliance obligations and objectives monitored with clear status and escalation?",
+ defs:{c:"Obligations/objectives tracked with status, due dates, owners, and escalation.",
+       pc:"Tracked but statuses or escalations inconsistent.",
+       nc:"No structured monitoring of obligations/objectives."},
+ evidence:["Compliance register","Objective tracker","Escalation records"]},
+{id:"9.1.6",sub:"9.1",
+ text:"Are methods, frequencies, and responsibilities for monitoring/measurement defined and reviewed?",
+ defs:{c:"Documented plan with defined methods, frequencies, and roles; reviewed periodically.",
+       pc:"Plan exists but incomplete or not reviewed.",
+       nc:"No defined plan for monitoring/measurement."},
+ evidence:["M&V plan","RACI","Review minutes"]},
+
+/* 9.2 Internal audit */
+{id:"9.2.1",sub:"9.2",
+ text:"Is there a risk-based internal audit program covering all AMS requirements and processes over a cycle?",
+ defs:{c:"Risk-based plan covers all clauses/processes with defined cycle.",
+       pc:"Audit program exists but not risk-based or incomplete coverage.",
+       nc:"No AMS internal audit program."},
+ evidence:["Audit plan","Risk rationale","Coverage matrix"]},
+{id:"9.2.2",sub:"9.2",
+ text:"Are auditors competent and independent of the activities they audit?",
+ defs:{c:"Competency criteria and independence demonstrated in assignments.",
+       pc:"Competence or independence only partly evidenced.",
+       nc:"No evidence of competence or independence."},
+ evidence:["Auditor competence records","Assignment matrix","Conflict-of-interest checks"]},
+{id:"9.2.3",sub:"9.2",
+ text:"Are audit criteria, scope, frequency, and methods defined and used?",
+ defs:{c:"Audit TOR/methods defined; sampling and evidence standards used.",
+       pc:"Criteria/methods partially defined or inconsistently applied.",
+       nc:"No defined criteria/scope/methods."},
+ evidence:["Audit TOR","Method templates","Sampling guidance"]},
+{id:"9.2.4",sub:"9.2",
+ text:"Do audits produce nonconformities, opportunities for improvement, and corrective actions tracked to closure?",
+ defs:{c:"Findings categorised; actions with owners/dates; closure verified and reported.",
+       pc:"Actions raised but tracking/verification inconsistent.",
+       nc:"Findings not tracked to closure."},
+ evidence:["Audit reports","Action tracker","Closure verification"]},
+
+/* 9.3 Management review */
+{id:"9.3.1",sub:"9.3",
+ text:"Is a planned management review conducted at defined intervals to assure AMS suitability, adequacy, and effectiveness?",
+ defs:{c:"Review cadence and agenda defined; records show review held.",
+       pc:"Reviews occur but cadence or agenda inconsistent.",
+       nc:"No management review held or evidenced."},
+ evidence:["Review calendar","Agenda/pack","Minutes"]},
+{id:"9.3.2",sub:"9.3",
+ text:"Does the review consider performance trends, objectives status, nonconformities, risks/opportunities, resource adequacy, and improvement needs?",
+ defs:{c:"Inputs comprehensively addressed with decisions recorded.",
+       pc:"Inputs partly addressed; limited decisions.",
+       nc:"Required inputs not addressed."},
+ evidence:["Review input checklist","Performance pack","Decision log"]},
+{id:"9.3.3",sub:"9.3",
+ text:"Are outputs from the review (decisions, actions, resource changes) communicated and implemented?",
+ defs:{c:"Outputs assigned with due dates; progress tracked and communicated.",
+       pc:"Outputs recorded but not consistently implemented/communicated.",
+       nc:"No actionable outputs from reviews."},
+ evidence:["Action register","Comms notes","Implementation status"]},
+{id:"9.3.4",sub:"9.3",
+ text:"Are review outputs used to update the SAMP/AMPs, objectives, and the continual improvement roadmap?",
+ defs:{c:"Updates evidenced across plans/objectives and CI roadmap.",
+       pc:"Some updates occur but not systematic.",
+       nc:"No linkage from review to plan updates."},
+ evidence:["SAMP/AMP update records","Objective revisions","CI roadmap updates"]},
+];
+
+/* ===== Containers ===== */
+const containers={
+  "9.1":document.getElementById("q-9-1"),
+  "9.2":document.getElementById("q-9-2"),
+  "9.3":document.getElementById("q-9-3"),
+};
+
+/* ===== Render ===== */
+function qRowHTML(q){
+  const name=`rate_${q.id}`;
+  const clauseCrumb=`Clause ${CLAUSE_NUMBER} — ${CLAUSE_TITLE}`;
+  const subCrumb=`${q.sub} — ${SUB_TITLES[q.sub]||""}`;
+  const qCrumb=`Q ${q.id}`;
+  return `<div class="q" data-qid="${q.id}">
+    <div class="q-head" role="button" tabindex="0" aria-expanded="false">
+      <span class="q-head-main">
+        <span class="crumb">${clauseCrumb} &nbsp;›&nbsp; ${subCrumb} &nbsp;›&nbsp; <strong class="q-code">${qCrumb}</strong></span>
+        <span class="q-meta"><span class="q-text">${q.text}</span><button type="button" class="help" title="Guidance" data-help="${q.id}">?</button></span>
+      </span>
+      <span class="q-toggle" aria-hidden="true">+</span>
+    </div>
+    <div class="q-body">
+      <div>
+        <div class="hr"></div>
+        <div class="notes"><label for="notes_${q.id}">Notes</label><textarea id="notes_${q.id}" placeholder="Type auditor notes, observations, references, filenames…"></textarea></div>
+      </div>
+      <div class="rate" role="group" aria-label="Conformance rating">
+        <label class="nc"><input type="radio" name="${name}" value="NC"> NC</label>
+        <label class="pc"><input type="radio" name="${name}" value="PC"> PC</label>
+        <label class="c"><input type="radio" name="${name}" value="C"> C</label>
+      </div>
+    </div>
+  </div>`;
+}
+
+function render(){
+  Object.values(containers).forEach(el=>el.innerHTML="");
+  DATA.forEach(q=>containers[q.sub].insertAdjacentHTML("beforeend", qRowHTML(q)));
+  restoreState();
+  hookHelpButtons();
+  applyStickyClearance();
+  emitProgress();
+  emitHeight();
+  hookChangeEvents();
+  hookQuestionAccordions();
+}
+
+/* ===== Help modal ===== */
+const modal=document.getElementById("modal"),
+      modalBody=document.getElementById("modalBody"),
+      modalTitle=document.getElementById("modalTitle");
+document.getElementById("closeModal").onclick=()=>modal.style.display="none";
+
+function openHelp(q){
+  modalTitle.textContent=`Guidance — Q ${q.id}`;
+  modalBody.innerHTML=`<div class="def c"><strong>Conforming (C):</strong> ${q.defs.c}</div>
+  <div class="def pc"><strong>Partially Conforming (PC):</strong> ${q.defs.pc}</div>
+  <div class="def nc"><strong>Non-Conforming (NC):</strong> ${q.defs.nc}</div>
+  <div class="def"><strong>Evidence checklist:</strong> ${q.evidence.join(", ")}</div>`;
+  modal.style.display="flex";
+}
+function hookHelpButtons(){
+  document.querySelectorAll('[data-help]').forEach(b=>{
+    b.addEventListener('click',()=>{
+      const id=b.getAttribute('data-help');
+      const q=DATA.find(x=>x.id===id);
+      if(q) openHelp(q);
+    });
+  });
+}
+
+/* ===== Storage (per audit id) ===== */
+
+function hookQuestionAccordions(){
+  document.querySelectorAll('.q').forEach(q=>{
+    q.classList.remove('open');
+    const head=q.querySelector('.q-head');
+    const toggle=q.querySelector('.q-toggle');
+    if(!head || head.dataset.accordionReady==='1') return;
+    head.dataset.accordionReady='1';
+    function toggleQuestion(ev){
+      if(ev && ev.target && ev.target.closest('.help')) return;
+      const row=head.closest('.q');
+      const wrap=row ? row.closest('.qwrap') : null;
+      const wasOpen=row.classList.contains('open');
+      if(wrap){
+        wrap.querySelectorAll('.q.open').forEach(openRow=>{
+          openRow.classList.remove('open');
+          const h=openRow.querySelector('.q-head');
+          const t=openRow.querySelector('.q-toggle');
+          if(h) h.setAttribute('aria-expanded','false');
+          if(t) t.textContent='+';
+        });
+      }
+      if(!wasOpen){
+        row.classList.add('open');
+        head.setAttribute('aria-expanded','true');
+        if(toggle) toggle.textContent='−';
+      }
+      try{ if(typeof emitHeight==='function') setTimeout(emitHeight,20); }catch(e){}
+    }
+    head.addEventListener('click', toggleQuestion);
+    head.addEventListener('keydown',(ev)=>{
+      if(ev.key==='Enter' || ev.key===' '){
+        ev.preventDefault();
+        toggleQuestion(ev);
+      }
+    });
+  });
+}
+
+function closeAllQuestions(scope){
+  (scope||document).querySelectorAll('.q.open').forEach(row=>{
+    row.classList.remove('open');
+    const h=row.querySelector('.q-head');
+    const t=row.querySelector('.q-toggle');
+    if(h) h.setAttribute('aria-expanded','false');
+    if(t) t.textContent='+';
+  });
+}
+let auditId="default";
+const auditIdPill=document.getElementById('auditIdPill');
+function storageKey(){return `iso55001_audit_${auditId}_clause9`;}
+
+/* Current clause-state builder */
+function getState(){
+  const s={};
+  DATA.forEach(q=>s[q.id]={rate:null,notes:""});
+  document.querySelectorAll('.q input[type="radio"]:checked').forEach(r=>{
+    const qid=r.name.replace("rate_","");
+    if(s[qid]) s[qid].rate=r.value;
+  });
+  document.querySelectorAll('.q textarea').forEach(t=>{
+    const qid=t.id.replace("notes_","");
+    if(s[qid]) s[qid].notes=t.value.trim();
+  });
+  return s;
+}
+function setState(state){
+  DATA.forEach(q=>{
+    const s=state[q.id]||{};
+    if(s.rate){
+      const r=document.querySelector(`input[name="rate_${q.id}"][value="${s.rate}"]`);
+      if(r) r.checked=true;
+    }
+    if(typeof s.notes==="string"){
+      const t=document.getElementById(`notes_${q.id}`);
+      if(t) t.value=s.notes;
+    }
+  });
+}
+
+/* ---------- DASHBOARD SNAPSHOT (same pattern as Clause 4) ---------- */
+/* Writes this clause's answers into iso55001_audit_answers["9"]
+   as { code: "Q 9.x.x", state, notes } so dashboard.html can read it. */
+function updateAnswersSnapshot(){
+  const st = getState();
+  let answers = {};
+  try{
+    answers = JSON.parse(localStorage.getItem('iso55001_audit_answers') || '{}') || {};
+  }catch(e){
+    answers = {};
+  }
+
+  // This clause's answers go under key "9"
+  answers["9"] = DATA.map(q=>{
+    const rec = st[q.id] || {};
+    return {
+      code: "Q " + q.id,
+      state: rec.rate || "NA",
+      notes: rec.notes || ""
+    };
+  });
+
+  localStorage.setItem('iso55001_audit_answers', JSON.stringify(answers));
+}
+/* ------------------------------------------------------------------ */
+
+function saveState(localOnly=false){
+  localStorage.setItem(storageKey(), JSON.stringify(getState()));
+  updateAnswersSnapshot();          // keep dashboard snapshot in sync
+  updateCompletionPill();
+  emitProgress();
+  if(!localOnly) postParent({type:'clause:saved', clause:'9', auditId});
+}
+function clearState(){
+  localStorage.removeItem(storageKey());
+  DATA.forEach(q=>{
+    document.querySelectorAll(`input[name="rate_${q.id}"]`).forEach(r=>r.checked=false);
+    const t=document.getElementById(`notes_${q.id}`);
+    if(t) t.value="";
+  });
+  updateAnswersSnapshot();          // also reset snapshot for this clause
+  updateCompletionPill();
+  emitProgress();
+}
+function restoreState(){
+  const raw=localStorage.getItem(storageKey());
+  if(!raw){updateCompletionPill();return;}
+  try{setState(JSON.parse(raw));}catch(e){}
+  updateCompletionPill();
+}
+
+const progressPill=document.getElementById("progressPill");
+function calcCompletion(){
+  const st=getState(), total=DATA.length;
+  let ans=0,c=0,pc=0,nc=0;
+  Object.values(st).forEach(v=>{
+    if(v.rate){
+      ans++;
+      if(v.rate==='C') c++;
+      if(v.rate==='PC') pc++;
+      if(v.rate==='NC') nc++;
+    }
+  });
+  return {
+    pct:Math.round(ans/total*100),
+    dist:{
+      c:Math.round(c/total*100),
+      pc:Math.round(pc/total*100),
+      nc:Math.round(nc/total*100)
+    }
+  };
+}
+function updateCompletionPill(){
+  progressPill.textContent=`Completion: ${calcCompletion().pct}%`;
+}
+
+/* ===== Layout helpers ===== */
+function applyStickyClearance(){
+  document.querySelectorAll('.section').forEach(sec=>{
+    const head=sec.querySelector('.sect-head'),
+          wrap=sec.querySelector('.qwrap');
+    if(!head||!wrap) return;
+    const h=head.offsetHeight||0;
+    wrap.style.paddingTop=(h+4)+'px';
+  });
+}
+
+/* ===== Parent comms ===== */
+function postParent(p){
+  try{
+    window.parent && window.parent!==window && window.parent.postMessage(p,'*');
+  }catch(e){}
+}
+function emitProgress(){
+  const {pct,dist}=calcCompletion();
+  postParent({type:'clause:progress', clause:'9', completion:pct, dist});
+}
+function emitHeight(){
+  const h=Math.max(
+    720,
+    document.body.scrollHeight,
+    document.documentElement.scrollHeight,
+    document.body.offsetHeight,
+    document.documentElement.offsetHeight
+  );
+  postParent({type:'clause:height', h});
+}
+
+window.addEventListener('message',(ev)=>{
+  const msg=ev.data||{};
+  if(!msg || typeof msg!=='object') return;
+  switch(msg.type){
+    case 'audit:setId':
+      auditId=msg.auditId||'default';
+      auditIdPill.textContent=`Audit: ${auditId}`;
+      restoreState();
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight,30);
+      break;
+    case 'audit:new':
+      clearState();
+      saveState(true);
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight,30);
+      break;
+    case 'audit:load':
+      if(msg.auditId){
+        auditId=msg.auditId;
+        auditIdPill.textContent=`Audit: ${auditId}`;
+      }
+      restoreState();
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight,30);
+      break;
+    case 'audit:save':
+      saveState(false);
+      setTimeout(emitHeight,30);
+      break;
+  }
+});
+
+/* ===== Local buttons & change hooks ===== */
+document.getElementById("saveBtn").onclick=()=>saveState(false);
+document.getElementById("clearBtn").onclick=()=>{
+  if(confirm("Clear ratings and notes for Clause 9?")) clearState();
+};
+document.getElementById("printBtn").onclick=()=>window.print();
+
+function hookChangeEvents(){
+  document.querySelectorAll('.q input[type="radio"]').forEach(r=>
+    r.addEventListener('change',()=>{
+      updateCompletionPill();
+      emitProgress();
+      updateAnswersSnapshot();  // keep dashboard live for Clause 9
+    })
+  );
+  document.querySelectorAll('.q textarea').forEach(t=>
+    t.addEventListener('input',()=>{ setTimeout(emitHeight,50); })
+  );
+}
+
+/* ===== Init ===== */
+function init(){
+  render();
+  window.addEventListener('resize',()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+  const ro=new ResizeObserver(()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+  document.querySelectorAll('.sect-head').forEach(h=>ro.observe(h));
+  const mo=new MutationObserver(()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+  document.querySelectorAll('.section').forEach(s=>mo.observe(s,{childList:true,subtree:true}));
+  if(document.fonts && document.fonts.ready){
+    document.fonts.ready.then(()=>{
+      applyStickyClearance();
+      emitHeight();
+    });
+  }
+  postParent({type:'clause:ready', clause:'9'});
+  emitProgress();
+  emitHeight();
+}
+init();
+(function(){
+  const sections = Array.from(document.querySelectorAll('.section[data-subclause]'));
+  if (!sections.length) return;
+  const heads = sections.map(sec => sec.querySelector('.sect-head')).filter(Boolean);
+
+  // Start with all sections closed
+  sections.forEach(sec => sec.classList.remove('open'));
+
+  heads.forEach(head => {
+    if (!head) return;
+    head.style.cursor = 'pointer';
+    head.addEventListener('click', () => {
+      const sec = head.closest('.section');
+      if (!sec) return;
+      const isOpen = sec.classList.contains('open');
+
+      // Close all sections
+      sections.forEach(s => s.classList.remove('open'));
+      if (typeof closeAllQuestions === 'function') closeAllQuestions(document);
+
+      // Toggle clicked section
+      if (!isOpen) {
+        sec.classList.add('open');
+      }
+
+      // Recalculate sticky offsets and height for parent frame
+      try {
+        if (typeof applyStickyClearance === 'function') applyStickyClearance();
+        if (typeof emitHeight === 'function') emitHeight();
+      } catch(e){}
+    });
+  });
+})();
+
+</script>
+</body>
+</html>

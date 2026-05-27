@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Subject 1 Maturity Assessment</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Lexend+Sans&display=swap');
+
+    body {
+      font-family: 'Lexend Sans', sans-serif;
+      margin: 0;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .question-block {
+      margin-bottom: 30px;
+      border: 1px solid #ccc;
+      padding: 15px;
+      border-radius: 8px;
+      background-color: #f9f9f9;
+    }
+    .question-title {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .rating-option {
+      display: block;
+      margin: 5px 0;
+    }
+    textarea {
+      width: 100%;
+      height: 60px;
+      margin-top: 10px;
+      resize: vertical;
+      box-sizing: border-box;
+    }
+    .submit-btn {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .submit-btn:hover {
+      background-color: #218838;
+    }
+    #barChartContainer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 40px;
+    }
+    canvas {
+      max-width: 90vw;
+      height: auto !important;
+    }
+    .average-display {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div id="main-content"></div>
+<button class="submit-btn" onclick="exportCSV()">Export All Responses as CSV</button>
+<div id="barChartContainer">
+<canvas id="barChart"></canvas><div style="margin-top: 20px; display: flex; justify-content: center; gap: 20px;">
+<button onclick="prevPage()">⬅ Previous</button>
+<button onclick="nextPage()">Next ➡</button>
+</div>
+</div>
+<div class="average-display" id="averageRatingDisplay"></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const questions = [...Array(15)].map((_, i) => {
+      const section = i < 5 ? "1.1 Organisational Purpose and Context" :
+                      i < 10 ? "1.2 Stakeholder Management" :
+                               "1.3 Asset Costing and Valuation";
+      const baseQuestions = [
+        "Is there a documented and current policy or approach in place?",
+        "Is the approach aligned with business objectives and stakeholder needs?",
+        "Is there a process for regular review and continuous improvement?",
+        "Are responsibilities clearly defined and assigned?",
+        "Are data and performance metrics used to guide decisions?"
+      ];
+      const baseRatings = [
+        "Level 1", "Level 2", "Level 3", "Level 4", "Level 5"
+      ];
+      return {
+        element: section,
+        question: baseQuestions[i % 5],
+        ratings: baseRatings.map((r, idx) => `${idx + 1} - ${r}`)
+      };
+    });
+    localStorage.setItem("subject1Questions", JSON.stringify(questions));
+  </script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const questions = JSON.parse(localStorage.getItem("subject1Questions")) || [];
+  const responses = JSON.parse(localStorage.getItem("subject1Responses")) || [];
+
+  const itemsPerPage = 5;
+  let currentPage = 0;
+
+  function renderBarChart() {
+    const startIndex = currentPage * itemsPerPage;
+    const pageResponses = responses.slice(startIndex, startIndex + itemsPerPage);
+
+    const ctx = document.getElementById("barChart").getContext("2d");
+    const existingChart = Chart.getChart("barChart");
+    if (existingChart) existingChart.destroy();
+
+    new Chart(ctx, {
+      type: "bar",
+      data: {
+        labels: pageResponses.map((r, i) => `Q${startIndex + i + 1}`),
+        datasets: [{
+          label: "Maturity Rating",
+          data: pageResponses.map(r => parseInt(r.rating)),
+          backgroundColor: "rgba(54, 162, 235, 0.6)",
+          borderColor: "rgba(54, 162, 235, 1)",
+          borderWidth: 1
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              title: (context) => {
+                const index = currentPage * itemsPerPage + context[0].dataIndex;
+                const question = questions[index];
+                return `Q${index + 1}: ${question?.question || "Question text not available"}`;
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            ticks: {
+              maxRotation: 45,
+              minRotation: 45,
+              font: {
+                size: 10,
+                family: 'Lexend Sans'
+              }
+            }
+          },
+          y: {
+            beginAtZero: true,
+            min: 0,
+            max: 5,
+            ticks: {
+              stepSize: 1
+            }
+          }
+        }
+      }
+    });
+
+    const total = pageResponses.reduce((sum, r) => sum + parseInt(r.rating || 0), 0);
+    const avg = (total / pageResponses.length).toFixed(2);
+    document.getElementById("averageRatingDisplay").textContent = `Average Rating (Page ${currentPage + 1}): ${avg}`;
+  }
+
+  window.nextPage = function () {
+    const maxPages = Math.ceil(responses.length / itemsPerPage);
+    if (currentPage < maxPages - 1) {
+      currentPage++;
+      renderBarChart();
+    }
+  }
+
+  window.prevPage = function () {
+    if (currentPage > 0) {
+      currentPage--;
+      renderBarChart();
+    }
+  }
+
+  renderBarChart();
+});
+</script>
+</body>
+</html>

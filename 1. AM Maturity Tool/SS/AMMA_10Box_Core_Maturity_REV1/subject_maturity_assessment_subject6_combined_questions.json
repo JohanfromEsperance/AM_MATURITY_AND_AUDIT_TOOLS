@@ -1,0 +1,128 @@
+[
+  {
+    "id": "C23",
+    "boxNo": 6,
+    "box": "Life Cycle Delivery",
+    "subjectNo": "7.7.1",
+    "element": "Asset Creation and Acquisition",
+    "workbookRow": 27,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset creation and acquisition is defined, applied, measured and improved as part of life cycle delivery, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset creation and acquisition?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Creation and Acquisition",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C24",
+    "boxNo": 6,
+    "box": "Life Cycle Delivery",
+    "subjectNo": "7.7.2",
+    "element": "Systems Engineering",
+    "workbookRow": 28,
+    "lens": "Core Maturity",
+    "focus": "Assess whether systems engineering is defined, applied, measured and improved as part of life cycle delivery, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for systems engineering?",
+    "evidencePrompts": [
+      "Current documented approach for Systems Engineering",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C25",
+    "boxNo": 6,
+    "box": "Life Cycle Delivery",
+    "subjectNo": "7.7.3",
+    "element": "Integrated Reliability",
+    "workbookRow": 29,
+    "lens": "Core Maturity",
+    "focus": "Assess whether integrated reliability is defined, applied, measured and improved as part of life cycle delivery, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for integrated reliability?",
+    "evidencePrompts": [
+      "Current documented approach for Integrated Reliability",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C26",
+    "boxNo": 6,
+    "box": "Life Cycle Delivery",
+    "subjectNo": "7.7.4",
+    "element": "Asset Operations",
+    "workbookRow": 30,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset operations is defined, applied, measured and improved as part of life cycle delivery, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset operations?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Operations",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C27",
+    "boxNo": 6,
+    "box": "Life Cycle Delivery",
+    "subjectNo": "7.7.5",
+    "element": "Maintenance Delivery",
+    "workbookRow": 31,
+    "lens": "Core Maturity",
+    "focus": "Assess whether maintenance delivery is defined, applied, measured and improved as part of life cycle delivery, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for maintenance delivery?",
+    "evidencePrompts": [
+      "Current documented approach for Maintenance Delivery",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C28",
+    "boxNo": 6,
+    "box": "Life Cycle Delivery",
+    "subjectNo": "7.7.6",
+    "element": "Incident Management & Response",
+    "workbookRow": 32,
+    "lens": "Core Maturity",
+    "focus": "Assess whether incident management & response is defined, applied, measured and improved as part of life cycle delivery, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for incident management & response?",
+    "evidencePrompts": [
+      "Current documented approach for Incident Management & Response",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C29",
+    "boxNo": 6,
+    "box": "Life Cycle Delivery",
+    "subjectNo": "7.7.7",
+    "element": "Asset Repurposing & Disposal (including Renewal)",
+    "workbookRow": 33,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset repurposing & disposal (including renewal) is defined, applied, measured and improved as part of life cycle delivery, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset repurposing & disposal (including renewal)?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Repurposing & Disposal (including Renewal)",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  }
+]

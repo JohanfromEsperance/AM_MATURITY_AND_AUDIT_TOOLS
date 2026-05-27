@@ -1,0 +1,512 @@
+[
+  {
+    "element": "7.1 Resources",
+    "theme": "ISO 7 / Governance intent",
+    "question": "Is there approved governance that defines how 7.1 Resources is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.1 Resources is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.1 Resources exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.1 Resources is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.1 Resources is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.1 Resources is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.1 Resources",
+    "theme": "ISO 7 / Process design",
+    "question": "Is there a defined, repeatable process for 7.1 Resources that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.1 Resources is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.1 Resources exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.1 Resources is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.1 Resources is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.1 Resources is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.1 Resources",
+    "theme": "ISO 7 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 7.1 Resources is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.1 Resources is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.1 Resources exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.1 Resources is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.1 Resources is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.1 Resources is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.1 Resources",
+    "theme": "ISO 7 / Integration and decision making",
+    "question": "Is 7.1 Resources integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.1 Resources is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.1 Resources exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.1 Resources is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.1 Resources is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.1 Resources is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.1 Resources",
+    "theme": "ISO 7 / Review and improvement",
+    "question": "Is 7.1 Resources periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.1 Resources is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.1 Resources exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.1 Resources is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.1 Resources is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.1 Resources is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.2 Competence",
+    "theme": "ISO 7 / Governance intent",
+    "question": "Is there approved governance that defines how 7.2 Competence is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.2 Competence is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.2 Competence exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.2 Competence is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.2 Competence is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.2 Competence is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.2 Competence",
+    "theme": "ISO 7 / Process design",
+    "question": "Is there a defined, repeatable process for 7.2 Competence that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.2 Competence is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.2 Competence exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.2 Competence is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.2 Competence is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.2 Competence is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.2 Competence",
+    "theme": "ISO 7 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 7.2 Competence is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.2 Competence is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.2 Competence exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.2 Competence is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.2 Competence is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.2 Competence is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.2 Competence",
+    "theme": "ISO 7 / Integration and decision making",
+    "question": "Is 7.2 Competence integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.2 Competence is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.2 Competence exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.2 Competence is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.2 Competence is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.2 Competence is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.2 Competence",
+    "theme": "ISO 7 / Review and improvement",
+    "question": "Is 7.2 Competence periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.2 Competence is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.2 Competence exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.2 Competence is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.2 Competence is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.2 Competence is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.3 Awareness",
+    "theme": "ISO 7 / Governance intent",
+    "question": "Is there approved governance that defines how 7.3 Awareness is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.3 Awareness is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.3 Awareness exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.3 Awareness is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.3 Awareness is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.3 Awareness is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.3 Awareness",
+    "theme": "ISO 7 / Process design",
+    "question": "Is there a defined, repeatable process for 7.3 Awareness that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.3 Awareness is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.3 Awareness exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.3 Awareness is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.3 Awareness is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.3 Awareness is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.3 Awareness",
+    "theme": "ISO 7 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 7.3 Awareness is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.3 Awareness is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.3 Awareness exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.3 Awareness is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.3 Awareness is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.3 Awareness is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.3 Awareness",
+    "theme": "ISO 7 / Integration and decision making",
+    "question": "Is 7.3 Awareness integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.3 Awareness is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.3 Awareness exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.3 Awareness is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.3 Awareness is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.3 Awareness is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.3 Awareness",
+    "theme": "ISO 7 / Review and improvement",
+    "question": "Is 7.3 Awareness periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.3 Awareness is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.3 Awareness exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.3 Awareness is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.3 Awareness is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.3 Awareness is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.4 Communication",
+    "theme": "ISO 7 / Governance intent",
+    "question": "Is there approved governance that defines how 7.4 Communication is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.4 Communication is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.4 Communication exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.4 Communication is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.4 Communication is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.4 Communication is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.4 Communication",
+    "theme": "ISO 7 / Process design",
+    "question": "Is there a defined, repeatable process for 7.4 Communication that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.4 Communication is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.4 Communication exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.4 Communication is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.4 Communication is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.4 Communication is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.4 Communication",
+    "theme": "ISO 7 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 7.4 Communication is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.4 Communication is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.4 Communication exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.4 Communication is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.4 Communication is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.4 Communication is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.4 Communication",
+    "theme": "ISO 7 / Integration and decision making",
+    "question": "Is 7.4 Communication integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.4 Communication is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.4 Communication exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.4 Communication is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.4 Communication is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.4 Communication is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.4 Communication",
+    "theme": "ISO 7 / Review and improvement",
+    "question": "Is 7.4 Communication periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.4 Communication is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.4 Communication exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.4 Communication is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.4 Communication is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.4 Communication is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.5 Information requirements",
+    "theme": "ISO 7 / Governance intent",
+    "question": "Is there approved governance that defines how 7.5 Information requirements is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.5 Information requirements is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.5 Information requirements exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.5 Information requirements is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.5 Information requirements is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.5 Information requirements is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.5 Information requirements",
+    "theme": "ISO 7 / Process design",
+    "question": "Is there a defined, repeatable process for 7.5 Information requirements that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.5 Information requirements is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.5 Information requirements exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.5 Information requirements is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.5 Information requirements is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.5 Information requirements is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.5 Information requirements",
+    "theme": "ISO 7 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 7.5 Information requirements is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.5 Information requirements is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.5 Information requirements exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.5 Information requirements is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.5 Information requirements is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.5 Information requirements is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.5 Information requirements",
+    "theme": "ISO 7 / Integration and decision making",
+    "question": "Is 7.5 Information requirements integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.5 Information requirements is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.5 Information requirements exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.5 Information requirements is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.5 Information requirements is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.5 Information requirements is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.5 Information requirements",
+    "theme": "ISO 7 / Review and improvement",
+    "question": "Is 7.5 Information requirements periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.5 Information requirements is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.5 Information requirements exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.5 Information requirements is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.5 Information requirements is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.5 Information requirements is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.6 Documented information",
+    "theme": "ISO 7 / Governance intent",
+    "question": "Is there approved governance that defines how 7.6 Documented information is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.6 Documented information is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.6 Documented information exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.6 Documented information is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.6 Documented information is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.6 Documented information is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.6 Documented information",
+    "theme": "ISO 7 / Process design",
+    "question": "Is there a defined, repeatable process for 7.6 Documented information that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.6 Documented information is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.6 Documented information exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.6 Documented information is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.6 Documented information is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.6 Documented information is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.6 Documented information",
+    "theme": "ISO 7 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 7.6 Documented information is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.6 Documented information is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.6 Documented information exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.6 Documented information is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.6 Documented information is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.6 Documented information is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.6 Documented information",
+    "theme": "ISO 7 / Integration and decision making",
+    "question": "Is 7.6 Documented information integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.6 Documented information is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.6 Documented information exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.6 Documented information is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.6 Documented information is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.6 Documented information is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "7.6 Documented information",
+    "theme": "ISO 7 / Review and improvement",
+    "question": "Is 7.6 Documented information periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 7.6 Documented information is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 7.6 Documented information exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 7.6 Documented information is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for enabling resources, people, information and documented control.",
+      "4 - Integrado / Gestionado: 7.6 Documented information is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 7.6 Documented information is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 7 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "7",
+    "gfmamOverlay": "Resources, Competence, Information and Communication",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  }
+]

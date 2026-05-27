@@ -1,0 +1,20 @@
+[
+  {
+    "id": "C22",
+    "boxNo": 5,
+    "box": "Asset Management Decision-making",
+    "subjectNo": "7.6.1",
+    "element": "Decision-making",
+    "workbookRow": 26,
+    "lens": "Core Maturity",
+    "focus": "Assess whether decision-making is defined, applied, measured and improved as part of asset management decision-making, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for decision-making?",
+    "evidencePrompts": [
+      "Current documented approach for Decision-making",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  }
+]

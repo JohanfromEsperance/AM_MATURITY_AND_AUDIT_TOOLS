@@ -1,0 +1,170 @@
+[
+  {
+    "element": "4.1 Understanding the organization and its context",
+    "theme": "ISO 55001:2024 Clause 4 - Context of the Organization",
+    "clause": "4.",
+    "subClause": "4.1",
+    "questionNo": "ISO-01",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine external and internal issues relevant to its purpose that impact on its ability to achieve the intended results of its asset management system in accordance with ISO 55001:2024 clause 4.1 (Understanding the organization and its context)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 4.1 Understanding the organization and its context is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 4.1 Understanding the organization and its context are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 4.1 Understanding the organization and its context is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 4.1 Understanding the organization and its context is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 4.1 Understanding the organization and its context is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 4.1 Understanding the organization and its context: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "",
+    "whyItMatters": "When establishing or reviewing an asset management system, it is important to take account of the external and internal contexts of the organization, since these can significantly influence the design and scope of the asset management system.",
+    "questionGuidance": "Evaluating the organization’s external context can include issues such as social and cultural, political, legal, regulatory, financial, technological, economic and environmental factors. Internal context can include issues such as the organizational culture, governance, structure, capability, organizational policies, objectives, strategies, etc. See ISO 55002 Clause 4.1.2 for details."
+  },
+  {
+    "element": "4.1 Understanding the organization and its context",
+    "theme": "ISO 55001:2024 Clause 4 - Context of the Organization",
+    "clause": "4.",
+    "subClause": "4.1",
+    "questionNo": "ISO-02",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine whether climate change is a relevant issue for its asset management system in accordance with ISO 55001:2024 clause 4.1 (Understanding the organization and its context)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 4.1 Understanding the organization and its context is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 4.1 Understanding the organization and its context are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 4.1 Understanding the organization and its context is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 4.1 Understanding the organization and its context is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 4.1 Understanding the organization and its context is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 4.1 Understanding the organization and its context: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "",
+    "whyItMatters": "When establishing or reviewing an asset management system, it is important to consider the impacts that climate change may (or may not) have on the organization, since the effects of climate change may significantly impact the asset portfolio meeting its requirements, and therefore the overall ability for an organization to meet its objectives.",
+    "questionGuidance": "Evaluating whether climate change is a relevant issue may be considered as part of Question 1 (see ISO 55002 Clause 4.1.2). If not, consideration should be given to the asset portfolio's performance requirements and the potential risks climate change may play in impacting the ability to meet asset management objectives (see ISO 55002 Clause 6)."
+  },
+  {
+    "element": "4.2 Understanding the needs and expectations of stakeholders",
+    "theme": "ISO 55001:2024 Clause 4 - Context of the Organization",
+    "clause": "4.",
+    "subClause": "4.2",
+    "questionNo": "ISO-03",
+    "question": "Can the organisation demonstrate, with objective evidence, that it identify and determine the impact that assets and the asset management system will have on stakeholders in accordance with ISO 55001:2024 clause 4.2 (Understanding the needs and expectations of stakeholders)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 4.2 Understanding the needs and expectations of stakeholders is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 4.2 Understanding the needs and expectations of stakeholders are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 4.2 Understanding the needs and expectations of stakeholders is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 4.2 Understanding the needs and expectations of stakeholders is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 4.2 Understanding the needs and expectations of stakeholders is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 4.2 Understanding the needs and expectations of stakeholders: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Stakeholder needs and expectations register, communication plan and requirement traceability matrix",
+    "auditPrompts": "• Does the organization identify the relevant stakeholders? • Does the organization determine the requirements of the relevant stakeholders? • Does the organization determine which stakeholder requirements will be met by the asset management system? • Does the organization determine the impacts of its activities on stakeholders? • Does the organization determine the significance to its own organizational objectives of the impact it's assets and asset management activities have on stakeholders?",
+    "whyItMatters": "Stakeholders have an influence in shaping the organizational plan and hence also its asset management system. Relevant stakeholders should therefore be identified, and their requirements captured and considered in the design of the asset management system. There should also be a focus on the 'line of sight' between organizational objectives, the stakeholders that influence these objectives, and their needs and expectations.",
+    "questionGuidance": "The organization's external and internal stakeholders should be identified using the guidance given in ISO 55002 Clause 4.2.2 and 4.2.3. ISO 55002 Clause 4.1.2 includes lists of external and internal contexts which can assist when engaging with stakeholders to determine their needs and expectations, and ISO 55002 Clause 4.2.4 identifies that a useful approach to understand the expectations of customers and users can be a level of service review."
+  },
+  {
+    "element": "4.3 Determining the scope of the asset management system",
+    "theme": "ISO 55001:2024 Clause 4 - Context of the Organization",
+    "clause": "4.",
+    "subClause": "4.3",
+    "questionNo": "ISO-04",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determined the boundaries and applicability of the asset management system in order to establish and document its scope in accordance with ISO 55001:2024 clause 4.3 (Determining the scope of the asset management system)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 4.3 Determining the scope of the asset management system is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 4.3 Determining the scope of the asset management system are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 4.3 Determining the scope of the asset management system is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 4.3 Determining the scope of the asset management system is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 4.3 Determining the scope of the asset management system is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 4.3 Determining the scope of the asset management system: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Approved AMS scope statement, asset portfolio boundary map and interface register",
+    "auditPrompts": "• Has the interaction with other management systems been considered? • Does the scope take account of the external and internal issues considered in Clause 4.1, and the needs and expectations of stakeholders considered in Clause 4.2? • Has the organization determined the asset portfolio covered by the asset management system? • Does the scope include details of the asset portfolio covered? • Is the scope of the asset management system captured as documented information?",
+    "whyItMatters": "Without a clearly determined scope for an asset management system there is a risk that responsibilities and processes will be unclear, particularly with the interfaces with other management systems in the organization (e.g. finance, health & safety etc.).",
+    "questionGuidance": "ISO 55002 Clause 4.3 provides guidance on what should be considered in determining the scope of the asset management system including i) the assets and their boundaries and interdependencies, ii) geographic boundaries, iii) functional/business unit boundaries, iv) the organization’s period of responsibility, v) other organizations involved in meeting the asset management system requirements, and vi) interfaces with other organizational management systems. Although ISO 55001 does not specify a document in which the scope should reside, it is considered good practice for it to be documented within the asset management policy and/or the SAMP."
+  },
+  {
+    "element": "4.4 Asset management system",
+    "theme": "ISO 55001:2024 Clause 4 - Context of the Organization",
+    "clause": "4.",
+    "subClause": "4.4",
+    "questionNo": "ISO-05",
+    "question": "Can the organisation demonstrate, with objective evidence, that it what has the organization done to establish, implement, maintain and continually improve an asset management system in accordance with ISO 55001:2024 clause 4.4 (Asset management system)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 4.4 Asset management system is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 4.4 Asset management system are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 4.4 Asset management system is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 4.4 Asset management system is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 4.4 Asset management system is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 4.4 Asset management system: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Continual improvement register, preventive/predictive action records and benefits realisation evidence",
+    "auditPrompts": "• Can the organization demonstrate that it has appropriate processes in place for its asset management system as required by ISO 55001, including the linkages between these processes?",
+    "whyItMatters": "An appropriately documented asset management system is needed to provide a sound framework for the direction, coordination and control of asset management activities, and to ensure the achievement of asset management objectives on a consistent basis, see ISO 55000 Clause 2.4.3 and Clause 2.5.",
+    "questionGuidance": "The organization's asset management system should be formally established, and appropriately documented (see ISO 55001 Clause 7.5), by closely integrating the various people, process, information and technology components necessary to achieve the asset management objectives; with appropriate linkages to other organizational functions and management systems (see ISO 55002 Clause 4.4 for details). The organization should prepare an asset management improvement plan to outline how it will establish, implement, maintain and continually improve the asset management system, and this should be updated and maintained as part of the management of continuous improvement. It is necessary to ensure linkages, alignment and consistency of the asset management documentation is achieved across the asset management system which should integrate with other relevant organizational functions."
+  },
+  {
+    "element": "4.5 Asset management decision-making",
+    "theme": "ISO 55001:2024 Clause 4 - Context of the Organization",
+    "clause": "4.",
+    "subClause": "4.5",
+    "questionNo": "ISO-06",
+    "question": "Can the organisation demonstrate, with objective evidence, that it established and applied an asset management decision making framework in accordance with ISO 55001:2024 clause 4.5 (Asset management decision-making)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 4.5 Asset management decision-making is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 4.5 Asset management decision-making are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 4.5 Asset management decision-making is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 4.5 Asset management decision-making is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 4.5 Asset management decision-making is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 4.5 Asset management decision-making: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management decision-making framework, value criteria and decision records",
+    "auditPrompts": "• Has the organization ensured the decision making framework is appropriate to the type, size and complexity of the organization? • Does the organization use the decision making framework to define and determine the value it seeks to derive from its assets through the asset management system? • Does the organization use the decision making framework to define the criteria to be used for asset management decision making to achieve the determined value? • Has the organization taken organizational context, organizational objectives, and external and internal issues into account? • Has the organization taken stakeholder requirements into account? • Has the organization taken the scope of the asset management system into account? • Has the organization taken risks and opportunities into account?",
+    "whyItMatters": "Good decision making is critical to successful asset management. However, the methods and effort required for making decisions vary greatly, and it is inappropriate to apply the same level of sophistication to every complexity of decision. Decision making frameworks ensure quality and consistency of decisions can be maintained. Understanding what 'value' is to an organization is the essential basis to the decision making criteria. Establishing a decision making framework ensures all perspectives of 'value' can be considered and aligned to organizational objectives. It is important to take into account context, scope, objectives, requirements, risks, opportunities and issues to ensure that the resultant decision making framework will enable decisions to be made that deliver value to the organization in an evidenced and consistent manner. Understanding these inputs also ensures that the decision making framework can be agile to changing conditions.",
+    "questionGuidance": "ISO 55002 Annex D outlines the requirements for a decision making framework, and Section 7.6.1 of the IAM Anatomy V4 provides further guidance on decision making. ISO 55002 Annex A outlines the concept of 'value in asset management', and Section 7.6.1 of the IAM Anatomy V4 provides further guidance on decision making, including a value framework. ISO 55002 Clause 4.4 explains the 'Context of the organization' (including stakeholder requirements, and scope of the asset management system). ISO 55002 Annex D outlines the requirements for a decision making framework, and ISO 55002 Annex E expands on 'Risk management in the context of ISO 55001'. Section 7.6.1 of the IAM Anatomy V4 provides further guidance on decision making."
+  },
+  {
+    "element": "4.5 Asset management decision-making",
+    "theme": "ISO 55001:2024 Clause 4 - Context of the Organization",
+    "clause": "4.",
+    "subClause": "4.5",
+    "questionNo": "ISO-07",
+    "question": "Can the organisation demonstrate, with objective evidence, that it define the criteria for asset management decision making, taking impacts, complexity, urgency and capabilities into account in accordance with ISO 55001:2024 clause 4.5 (Asset management decision-making)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 4.5 Asset management decision-making is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 4.5 Asset management decision-making are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 4.5 Asset management decision-making is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 4.5 Asset management decision-making is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 4.5 Asset management decision-making is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 4.5 Asset management decision-making: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management decision-making framework, value criteria and decision records",
+    "auditPrompts": "• The potential impacts of the decisions, including the time period over which such impacts can occur? • The complexity of the decisions? • The urgency or time available for making the decisions? • Capabilities appropriate to the above?",
+    "whyItMatters": "The time, cost, and effort to prepare for a decision must be proportionate to its impact, complexity, urgency, and the capabilities of the asset management system.",
+    "questionGuidance": "ISO 55002 Annex D provides more information on determining the criteria for decision making, which are influenced by the needs of external and internal stakeholders, by the asset management policy, and by the risk attitude of the organization"
+  },
+  {
+    "element": "4.5 Asset management decision-making",
+    "theme": "ISO 55001:2024 Clause 4 - Context of the Organization",
+    "clause": "4.",
+    "subClause": "4.5",
+    "questionNo": "ISO-08",
+    "question": "Can the organisation demonstrate, with objective evidence, that it use the decision-making framework to determine and select the appropriate methods, processes, and tools for asset management decision making in accordance with ISO 55001:2024 clause 4.5 (Asset management decision-making)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 4.5 Asset management decision-making is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 4.5 Asset management decision-making are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 4.5 Asset management decision-making is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 4.5 Asset management decision-making is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 4.5 Asset management decision-making is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 4.5 Asset management decision-making: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management decision-making framework, value criteria and decision records",
+    "auditPrompts": "• Do these deal with options to deliver the greatest value over the asset life cycle or other relevant horizons? • Do these deal with risks and opportunities and how these can change with time? • Do these have confidence in information? • Do these support governance for appropriate, timely decision-making?",
+    "whyItMatters": "The accuracy, efficiency, and repeatability to achieve positive or expected outcomes from decisions, and the agility to learn from negative or unexpected outcomes is determined by the deliberate implementation and improvement of the related methods, processes, and tools.",
+    "questionGuidance": "ISO 55001 states that asset management decision-making must be appropriate to the type, size and complexity of the organization, which follows that its methods, processes, and tools must be selected in the same way. The organization should be aiming for systematic achievement of value through its decision making, but the framework must be flexible enough to apply to different decision problems depending on criticality, time and the information available."
+  }
+]

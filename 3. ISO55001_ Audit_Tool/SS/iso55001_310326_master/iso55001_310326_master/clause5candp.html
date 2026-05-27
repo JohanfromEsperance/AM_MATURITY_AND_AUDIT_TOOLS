@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Clause 5 — Leadership (ISO 55001) — Context & Purpose</title>
+<style>
+  :root{
+    /* Match site theme */
+    --cream:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --chip:#f3f4f6; --chip2:#eceef1;
+    --maxw:1480px; --content:90vw;
+
+    /* Type scale */
+    --fs-base:clamp(13px,1.2vw,15px);
+    --fs-h1:clamp(18px,2.2vw,22px);
+    --fs-h2:clamp(15px,1.8vw,18px);
+    --fs-meta:clamp(11px,1.05vw,12px);
+  }
+  *{box-sizing:border-box}
+  html,body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+  body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+
+  .wrap{width:min(100%,var(--content),var(--maxw)); margin:0 auto; padding:14px 16px 24px}
+  .topbar{
+    position:sticky; top:0; z-index:5; display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+    background:var(--cream); border-bottom:1px solid var(--line); padding:8px 0 10px;
+  }
+  .btn{appearance:none; border:1px solid var(--line); background:var(--chip); color:var(--ink);
+       padding:8px 12px; border-radius:10px; cursor:pointer}
+  .btn:hover{background:var(--chip2)}
+  .btn.danger{background:#ffecec; border-color:#ef9a9a}
+  .btn.print{background:#eef1ff; border-color:#b6c3ff}
+  .pill{display:inline-block; background:#fafafa; border:1px solid var(--line);
+        color:var(--muted); padding:6px 10px; border-radius:999px; font-size:var(--fs-meta)}
+
+  h1{font-size:var(--fs-h1); margin:10px 0 12px}
+  h2{font-size:var(--fs-h2); margin:10px 0 8px}
+  p{margin:8px 0; color:#374151}
+  ul{margin:6px 0 6px 18px}
+  li{margin:4px 0}
+
+  /* Accordion */
+  .acc{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel); margin:12px 0}
+  .acc + .acc{margin-top:10px}
+  .acc-h{
+    width:100%; text-align:left; background:var(--panel); border:0; border-bottom:1px solid var(--line);
+    display:flex; gap:10px; align-items:center; padding:12px 14px; cursor:pointer; font-weight:700; font-size:var(--fs-h2)
+  }
+  .acc-h:focus{outline:2px solid var(--chip2)}
+  .acc-h .tag{font-size:var(--fs-meta); color:var(--muted); font-weight:600; margin-left:auto}
+  .acc-c{padding:12px 14px; display:none}
+  .acc.open .acc-c{display:block}
+  .acc.open .acc-h{background:#fafafa}
+
+  .grid{display:grid; gap:12px}
+  .callout{border:1px dashed var(--line); border-radius:10px; padding:10px; background:#fff}
+  .note{color:var(--muted); font-size:var(--fs-meta)}
+
+  @media print{
+    .topbar{display:none!important}
+    body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+    .acc-c{display:block!important}
+    .acc-h{background:#fff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <button class="btn" id="expandAll">Expand all</button>
+    <button class="btn" id="collapseAll">Collapse all</button>
+    <button class="btn print" id="printBtn">Print</button>
+    <button class="btn danger" id="closeBtn">Close</button>
+    <span class="pill">Clause 5 — Leadership (ISO 55001:2024)</span>
+  </div>
+
+  <h1>Clause 5 — Leadership</h1>
+  <p class="note">Use this Context & Purpose panel at audit kickoff and throughout engagement with executive/board to align governance expectations. Guidance paraphrases ISO&nbsp;55002 and maps to GFMAM subjects for cross-framework alignment. :contentReference[oaicite:0]{index=0}</p>
+
+  <!-- 1. Clause Overview -->
+  <section class="acc">
+    <button class="acc-h">
+      1) Clause Overview
+      <span class="tag">Leadership • Governance • Policy • Roles</span>
+    </button>
+    <div class="acc-c">
+      <p>Clause 5 sets the leadership and governance conditions needed to establish, direct, resource, and sustain an effective Asset Management System (AMS). Top management is accountable for AMS effectiveness, not only its approval. Leadership integrates asset management with organisational priorities, allocates resources, removes barriers, and cultivates asset stewardship and continual improvement.</p>
+    </div>
+  </section>
+
+  <!-- 2. Purpose -->
+  <section class="acc">
+    <button class="acc-h">
+      2) Purpose of Clause 5
+      <span class="tag">Strategic alignment • Clear authority • Visible commitment</span>
+    </button>
+    <div class="acc-c">
+      <ul>
+        <li>Embed asset management into the organisation’s governance and leadership structures.</li>
+        <li>Ensure AM is aligned with objectives; policy and direction are established, communicated, and supported.</li>
+        <li>Make roles, responsibilities, and authorities explicit and understood.</li>
+      </ul>
+      <p class="note">Leadership enables and sustains the AMS as a strategic discipline—beyond operational documentation.</p>
+    </div>
+  </section>
+
+  <!-- 3. Sub-clauses -->
+  <section class="acc">
+    <button class="acc-h">
+      3) Sub-clause Detail & Best-Practice Indicators
+      <span class="tag">5.1 • 5.2 • 5.3</span>
+    </button>
+    <div class="acc-c">
+      <div class="grid">
+
+        <div class="callout">
+          <h2>5.1 Leadership and Commitment</h2>
+          <p><strong>Intent:</strong> Top management demonstrates visible commitment to develop, implement, maintain, and improve the AMS.</p>
+          <p><strong>ISO 55002 (paraphrased):</strong> Leadership aligns AM with strategy, integrates AMS requirements into business processes, allocates resources, promotes risk-based thinking and value creation, and removes barriers.</p>
+          <p><strong>Best-practice indicators:</strong></p>
+          <ul>
+            <li>Regular executive involvement in AM governance/forums and reviews.</li>
+            <li>Decisions show cost–risk–performance (CRP) trade-offs and rationale.</li>
+            <li>Executive sponsorship and resource allocation for AM initiatives.</li>
+            <li>Leaders communicate AM expectations and support risk escalation.</li>
+          </ul>
+          <p><strong>GFMAM mapping:</strong> Groups 1, 2, 3 — Leadership, Governance, Strategic Planning, Risk Management, Organisational Structures.</p>
+        </div>
+
+        <div class="callout">
+          <h2>5.2 Asset Management Policy</h2>
+          <p><strong>Intent:</strong> Establish, approve, communicate, and review an AM Policy that guides decision-making and reflects commitments to value, lifecycle, risk, performance, compliance, and improvement.</p>
+          <p><strong>ISO 55002 (paraphrased):</strong> Develop the policy in line with strategy; communicate effectively; support it with measurable objectives; include commitments to legal compliance, risk management, and lifecycle performance.</p>
+          <p><strong>Best-practice indicators:</strong></p>
+          <ul>
+            <li>Policy approved by top management; accessible and understood organisation-wide.</li>
+            <li>Policy explicitly addresses value, lifecycle, risk, and performance.</li>
+            <li>Policy review is aligned to strategic cycles and management reviews; line-of-sight to SAMP/AMPs.</li>
+          </ul>
+          <p><strong>GFMAM mapping:</strong> Groups 1 & 2 — Asset Management Policy, Strategic Alignment, Risk & Opportunity Management.</p>
+        </div>
+
+        <div class="callout">
+          <h2>5.3 Organisational Roles, Responsibilities, and Authorities</h2>
+          <p><strong>Intent:</strong> Define, assign, communicate, and understand roles, responsibilities, decision rights, and authorities.</p>
+          <p><strong>ISO 55002 (paraphrased):</strong> Document responsibilities for lifecycle planning, risk management, decision-making, and performance evaluation; define authorisation levels; align with governance structures.</p>
+          <p><strong>Best-practice indicators:</strong></p>
+          <ul>
+            <li>Role descriptions across strategic/tactical/operational AM functions.</li>
+            <li>Decision-making authority and thresholds for key lifecycle decisions.</li>
+            <li>Competency mapping aligned with roles; RACI/authority models in use.</li>
+            <li>Clear interfaces between executive leadership, AM governance, and operations.</li>
+          </ul>
+          <p><strong>GFMAM mapping:</strong> Groups 1 & 3 — Roles & Responsibilities, Competency Framework, Governance Controls, Performance Delivery.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Best-practice conformance profile -->
+  <section class="acc">
+    <button class="acc-h">
+      4) Best-Practice Conformance Profile (Dashboard Summary)
+      <span class="tag">Conforming • Partial • Non-conforming</span>
+    </button>
+    <div class="acc-c">
+      <h2>Conforming organisations</h2>
+      <ul>
+        <li>Leadership actively participates in AMS governance and reviews; barriers removed.</li>
+        <li>AM Policy aligned to objectives; communicated, accessible, and periodically reviewed.</li>
+        <li>Roles/authorities documented; CRP/value-based decisions evidenced across functions.</li>
+      </ul>
+
+      <h2>Partially conforming organisations</h2>
+      <ul>
+        <li>Leadership commitment is episodic or reactive; messages inconsistent.</li>
+        <li>Policy exists but is outdated or poorly communicated.</li>
+        <li>Roles exist but lack clarity/integration; decision practices vary by department.</li>
+      </ul>
+
+      <h2>Non-conforming organisations</h2>
+      <ul>
+        <li>No evident leadership involvement in AMS.</li>
+        <li>No policy or irrelevant to decision-making.</li>
+        <li>Roles unclear/undocumented; no AMS direction.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="note">Use this page alongside Clause-5 audit questions to brief executives, check policy alignment, and validate governance and role clarity during interviews and evidence reviews.</p>
+</div>
+
+<script>
+/* ---------- Accordion behaviours ---------- */
+function setOpen(el, open){ el.classList.toggle('open', !!open); }
+function expandAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,true)); emitHeightSoon(); }
+function collapseAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,false)); emitHeightSoon(); }
+
+document.getElementById('expandAll').onclick=expandAll;
+document.getElementById('collapseAll').onclick=collapseAll;
+document.getElementById('printBtn').onclick=()=>window.print();
+document.getElementById('closeBtn').onclick=()=>postParent({type:'summary:close'});
+
+/* ---------- Parent messaging for fit ---------- */
+function postParent(p){ try{ window.parent && window.parent!==window && window.parent.postMessage(p,'*'); }catch(e){} }
+function emitHeight(){
+  const h=Math.max(720,
+    document.body.scrollHeight, document.documentElement.scrollHeight,
+    document.body.offsetHeight, document.documentElement.offsetHeight);
+  postParent({type:'summary:height', h});
+}
+let emitTimer=null;
+function emitHeightSoon(){ clearTimeout(emitTimer); emitTimer=setTimeout(emitHeight, 40); }
+window.addEventListener('resize', emitHeightSoon);
+if(document.fonts && document.fonts.ready){ document.fonts.ready.then(emitHeightSoon); }
+new ResizeObserver(emitHeightSoon).observe(document.body);
+
+/* ---------- Init ---------- */
+(function init(){
+  const accs=[...document.querySelectorAll('.acc')];
+
+  // Default: all sections closed on load
+  accs.forEach(a => setOpen(a, false));
+
+  // Toggle with "one open at a time" behaviour
+  document.querySelectorAll('.acc-h').forEach(h => h.addEventListener('click', () => {
+    const a = h.parentElement;
+    const isOpen = a.classList.contains('open');
+
+    // Close all first
+    accs.forEach(x => setOpen(x, false));
+
+    // If the clicked one was previously closed, open it; if it was open, leave all closed
+    if (!isOpen) {
+      setOpen(a, true);
+    }
+
+    emitHeightSoon();
+  }));
+
+  postParent({type:'summary:ready'});
+  emitHeightSoon();
+})();
+
+</script>
+</body>
+</html>

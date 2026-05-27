@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ISO55001 Audit Lite | AM24Seven</title>
+<style>
+:root{
+  --cream:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#fff;
+  --chip:#f3f4f6; --chip2:#eceef1; --btn:#f0f1f3; --btn2:#e5e7eb;
+  --ok:#16a34a; --warn:#f59e0b; --bad:#ef4444; --na:#e5e7eb; --teal:#0f766e;
+  --wLeft:280px; --wRight:320px; --hTop:64px; --hBottom:34px; --maxw:1340px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  overflow:hidden;-webkit-user-select:none;user-select:none;
+}
+input,textarea,select,button{font:inherit}
+.shell{height:100vh;display:grid;grid-template-rows:var(--hTop) 1fr var(--hBottom)}
+.topbar{
+  display:grid;grid-template-columns:1fr 40% 1fr;align-items:center;gap:10px;
+  padding:0 12px;background:var(--panel);border-bottom:1px solid var(--line);position:relative;z-index:5;
+}
+.top-left,.top-center,.top-right{display:flex;align-items:center;gap:10px}
+.top-left{justify-content:flex-start}.top-center{justify-content:center}.top-right{justify-content:flex-end;gap:8px}
+.brandwrap{display:flex;align-items:center;gap:10px}
+.logo{height:40px;width:auto;display:block}
+.brand{font-weight:700;letter-spacing:.3px}.brand small{color:var(--muted);font-weight:500;margin-left:.5ch}
+.btn{appearance:none;border:1px solid var(--line);background:var(--btn);color:var(--ink);padding:8px 12px;border-radius:10px;cursor:pointer;font-size:13px;white-space:nowrap}
+.btn:hover{background:var(--btn2)}
+.btn.primary{background:var(--teal);color:#fff;border-color:#0b5e58}.btn.primary:hover{background:#0b5e58}
+.btn.locked{background:#f7f1ec;color:#7c2d12}
+.pill{background:#fafafa;padding:6px 10px;border:1px solid var(--line);border-radius:999px;font-size:12px;color:#4b5563;white-space:nowrap}
+.overall-wrap{display:flex;align-items:center;gap:10px;width:100%;max-width:640px}
+.overall-label{font-size:12px;color:var(--muted);white-space:nowrap}
+.hbar{flex:1 1 auto;height:12px;border-radius:999px;border:1px solid var(--line);background:var(--na);display:flex;overflow:hidden}
+.hseg{height:100%}.hseg.c{background:var(--ok)}.hseg.pc{background:var(--warn)}.hseg.nc{background:var(--bad)}
+.overall-pct{font-variant-numeric:tabular-nums;font-size:12px;min-width:56px;text-align:right}
+.main{display:grid;grid-template-columns:var(--wLeft) 1fr var(--wRight);min-height:0}
+.left,.right{background:var(--panel);overflow:auto}.left{border-right:1px solid var(--line)}.right{border-left:1px solid var(--line)}
+.content{min-width:0;overflow:auto;display:flex;justify-content:center}
+.container{width:100%;max-width:var(--maxw);padding:18px 20px 80px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.section-title{font-size:18px;font-weight:700;margin:6px 0 12px}
+h1{font-size:22px;margin:0 0 10px} h2{font-size:18px;margin:12px 0 6px} p{margin:6px 0;color:#374151} ul{margin:6px 0 6px 18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.infobox{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fcfcfc}
+.infobox h3{margin:0 0 8px;color:#0f766e;font-size:15px}
+.nav-title{padding:14px 14px 8px;color:var(--muted);font-weight:600;letter-spacing:.4px}
+.nav{display:flex;flex-direction:column;gap:8px;padding:0 10px 14px}
+.nav button{text-align:left;width:100%;background:var(--chip);border:1px solid var(--line);color:var(--ink);padding:10px 12px;border-radius:10px;cursor:pointer;position:relative}
+.nav button:hover{background:var(--chip2)}
+.nav button.active{outline:2px solid #bfd8d4;background:#f6f6f6}
+.nav .sub{font-size:12px;color:var(--muted);display:block}
+.state-tag{position:absolute;right:10px;top:9px;font-size:11px;border-radius:999px;padding:2px 8px;border:1px solid var(--line);background:#fff}
+.state-tag.live{color:#047857;background:#ecfdf5;border-color:#b7e4c7}
+.state-tag.locked{color:#9a3412;background:#fff7ed;border-color:#fdba74}
+.tracker-head{display:flex;align-items:center;justify-content:space-between;padding:14px}
+.mini{display:grid;grid-template-columns:1fr;gap:8px;align-items:center;padding:12px 14px;border-top:1px solid var(--line)}
+.row-title{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.row-title .name{font-weight:700}.row-title .pct{font-variant-numeric:tabular-nums}
+.hbar.sm{height:10px}
+.viewer-shell{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;min-height:820px}
+.viewer-top{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line);color:var(--muted);font-size:12px}
+.viewer-body{height:780px;position:relative;background:#fff}
+#viewer{width:100%;height:100%;border:0;background:#fff}
+.preview-note{color:#0f766e}
+.preview-banner{position:absolute;left:16px;right:16px;top:16px;z-index:8;background:#fff7ed;border:1px solid #fdba74;color:#7c2d12;padding:10px 14px;border-radius:12px;display:none;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.preview-banner.show{display:flex}
+.copyright-bar{background:#08e993;color:#1f2937;font-size:11px;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;height:100%;border-top:1px solid #c7c7c7}
+.modal-backdrop{position:fixed;inset:0;background:rgba(15,23,42,.35);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.modal-backdrop.show{display:flex}
+.modal{width:min(560px,100%);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 64px rgba(0,0,0,.18);padding:18px}
+.modal h3{margin:0 0 10px;font-size:20px}
+.modal p{margin:0 0 12px}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:14px}
+.wallie{position:fixed;right:18px;bottom:18px;width:360px;max-width:calc(100vw - 24px);z-index:60;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 18px 48px rgba(0,0,0,.2);overflow:hidden}
+.wallie.min{height:auto}
+.wallie-header{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:#f3f4f6;cursor:move}
+.wallie-title{font-weight:700;color:#0f766e}
+.wallie-actions{display:flex;gap:8px}
+.wallie-btn{width:34px;height:34px;border-radius:12px;border:1px solid #b9c2cc;background:#fff;cursor:pointer;font-size:18px;line-height:1}
+.wallie-body{height:520px;background:#fff}
+.wallie.min .wallie-body{display:none;height:0}
+.wallie iframe{width:100%;height:100%;border:0}
+@media (max-width:1200px){:root{--wRight:300px}}
+@media (max-width:1024px){.main{grid-template-columns:var(--wLeft) 1fr}.right{display:none}}
+@media (max-width:820px){.main{grid-template-columns:1fr}.left{display:none}.topbar{grid-template-columns:1fr}.top-center{order:3;padding:6px 0}.grid3{grid-template-columns:1fr}.wallie-shell{width:min(360px,calc(100vw - 20px))}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="top-left">
+      <div class="brandwrap">
+        <img src="logo.png" alt="Logo" class="logo" onerror="this.style.display='none'">
+        <div class="brand">AM24Seven <small>ISO 55001 Audit Lite</small></div>
+      </div>
+      <button class="btn" id="btnBack">Back to Asset Academy</button>
+    </div>
+    <div class="top-center">
+      <div class="overall-wrap">
+        <div class="overall-label">Overall Audit Preview</div>
+        <div class="hbar"><div id="overallNC" class="hseg nc" style="width:34%"></div><div id="overallPC" class="hseg pc" style="width:33%"></div><div id="overallC" class="hseg c" style="width:33%"></div></div>
+        <div id="overallPct" class="overall-pct">41%</div>
+      </div>
+    </div>
+    <div class="top-right">
+      <span class="pill">Lite Version</span>
+      <button class="btn locked" data-locked-action="summary">Summary Report</button>
+      <button class="btn locked" data-locked-action="dashboard">Dashboard</button>
+      <button class="btn locked" data-locked-action="spider">Spider</button>
+      <button class="btn primary" id="btnRegisterTop">Register</button>
+    </div>
+  </header>
+
+  <div class="main">
+    <aside class="left">
+      <div class="nav-title">Audit Clauses</div>
+      <div class="nav" id="leftNav"></div>
+      <div class="card">
+        <div class="section-title">Lite Access</div>
+        <p>Open selected live clauses fully. Other clauses load in preview mode so users can see the audit structure before registering.</p>
+        <p class="preview-note"><strong>Live sample clauses:</strong> 4, 6 and 8.</p>
+      </div>
+    </aside>
+
+    <main class="content">
+      <div class="container">
+        <div class="card">
+          <h1>ISO 55001 Audit Lite</h1>
+          <p>This lite version previews the AM24Seven ISO audit workflow inside the same viewer shell used across your maturity and shutdown tools.</p>
+          <div class="grid3">
+            <div class="infobox">
+              <h3>See the audit flow</h3>
+              <p>Users can open selected live clauses and work through the core audit logic in context.</p>
+            </div>
+            <div class="infobox">
+              <h3>Preview the framework</h3>
+              <p>Locked clauses still open in read-only mode so the full assessment structure remains visible.</p>
+            </div>
+            <div class="infobox">
+              <h3>Unlock the full model</h3>
+              <p>Registration opens all clauses, reporting, dashboard, spider outputs and saved audit workflows.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">Interactive Viewer</div>
+          <div class="viewer-shell">
+            <div class="viewer-top">
+              <div id="viewerLabel">Content Viewer | overview.html</div>
+              <div id="viewerMode" class="preview-note">Preview mode open.</div>
+            </div>
+            <div class="viewer-body">
+              <div id="previewBanner" class="preview-banner">
+                <div><strong>Preview mode.</strong> This clause is visible for review, but editing, save, report and scoring actions are locked in the lite version.</div>
+                <button class="btn primary" id="bannerRegisterBtn">Unlock the Tool – Register</button>
+              </div>
+              <iframe id="viewer" title="ISO audit viewer" src="about:blank"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <aside class="right">
+      <div class="tracker-head">
+        <div style="font-weight:700">Audit Progress</div>
+        <div class="pill" id="overallPill">Overall: 41%</div>
+      </div>
+      <div id="trackerList"></div>
+      <div class="card">
+        <div class="section-title">Legend</div>
+        <p><span class="pill" style="border-color:var(--bad);color:#991b1b">NC – Non-conforming</span></p>
+        <p><span class="pill" style="border-color:var(--warn);color:#92400e">PC – Partial</span></p>
+        <p><span class="pill" style="border-color:var(--ok);color:#065f46">C – Conforming</span></p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="copyright-bar">© The Asset Academy</div>
+</div>
+
+<div class="modal-backdrop" id="liteModal">
+  <div class="modal">
+    <h3>Unlock the full ISO Audit Tool</h3>
+    <p>This lite version lets users explore the workflow and selected live clauses. Register to access all clauses, scoring, saved audits, dashboard, spider and reports.</p>
+    <div class="modal-actions">
+      <button class="btn" id="closeModalBtn">Close</button>
+      <a class="btn primary" id="registerLink" href="https://asset-academy.com/asset-and-shutdown-management-training/" target="_blank" rel="noopener" style="text-decoration:none">Register</a>
+    </div>
+  </div>
+</div>
+
+
+<button class="wallie-toggle" id="wallieToggle" type="button" onclick="showWallie()">Open Wallie</button>
+<div class="wallie-shell show" id="wallieShell">
+  <div class="wallie-head" id="wallieHead">
+    <div>Wallie · Asset Management Facilitator</div>
+    <div class="wallie-head-actions">
+      <button class="wallie-btn" id="wallieMinBtn" type="button" onclick="minimiseWallie(event)" title="Minimise Wallie">_</button>
+      <button class="wallie-btn" type="button" onclick="hideWallie(event)" title="Close Wallie">✕</button>
+    </div>
+  </div>
+  <div class="wallie-body">
+    <iframe
+      id="JotFormIFrame-019d13a5da1676358c4cc76ff9f40b554300"
+      title="Wallie: Asset Management Facilitator"
+      allowtransparency="true"
+      allow="geolocation; microphone; camera; fullscreen"
+      src="https://agent.jotform.com/019d13a5da1676358c4cc76ff9f40b554300?embedMode=iframe&autofocus=0&background=1&shadow=1"
+      frameborder="0"
+      scrolling="no"></iframe>
+  </div>
+</div>
+
+<script>
+const REGISTER_URL = 'https://asset-academy.com/asset-and-shutdown-management-training/';
+const CLAUSES = [
+  {id:'4', title:'Context of the Organisation', src:'clause4.html', live:true, score:52},
+  {id:'5', title:'Leadership', src:'clause5.html', live:false, score:31},
+  {id:'6', title:'Planning', src:'clause6.html', live:true, score:48},
+  {id:'7', title:'Support', src:'clause7.html', live:false, score:29},
+  {id:'8', title:'Operation', src:'clause8.html', live:true, score:56},
+  {id:'9', title:'Performance Evaluation', src:'clause9.html', live:false, score:35},
+  {id:'10', title:'Improvement', src:'clause10.html', live:false, score:37}
+];
+const EXTRA_PAGES = {
+  overview:'overview.html',
+  summary:'summary.html',
+  dashboard:'dashboard.html',
+  spider:'spider_audit.html'
+};
+let currentClause = null, currentPreview = true;
+const leftNav = document.getElementById('leftNav');
+const trackerList = document.getElementById('trackerList');
+const viewer = document.getElementById('viewer');
+const viewerLabel = document.getElementById('viewerLabel');
+const viewerMode = document.getElementById('viewerMode');
+const previewBanner = document.getElementById('previewBanner');
+const modal = document.getElementById('liteModal');
+
+function buildLeftNav(){
+  leftNav.innerHTML = '';
+  CLAUSES.forEach(c=>{
+    const b = document.createElement('button');
+    b.dataset.id = c.id;
+    b.innerHTML = `<strong>Clause ${c.id}</strong><span class="sub">${c.title}</span><span class="state-tag ${c.live?'live':'locked'}">${c.live?'Live':'Locked'}</span>`;
+    b.addEventListener('click',()=>openClause(c.id));
+    leftNav.appendChild(b);
+  });
+}
+function buildTracker(){
+  trackerList.innerHTML = '';
+  CLAUSES.forEach(c=>{
+    const row = document.createElement('div');
+    row.className = 'mini';
+    const title = document.createElement('div');
+    title.className = 'row-title';
+    title.innerHTML = `<div class="name">Clause ${c.id}</div><div class="pct">${Math.round(c.score)}%</div>`;
+    const bar = document.createElement('div');
+    bar.className = 'hbar sm';
+    const nc = document.createElement('div'); nc.className = 'hseg nc';
+    const pc = document.createElement('div'); pc.className = 'hseg pc';
+    const cg = document.createElement('div'); cg.className = 'hseg c';
+    let ncp=0, pcp=0, cp=0;
+    if (c.score <= 33){ ncp = c.score; pcp = 0; cp = 0; }
+    else if (c.score <= 66){ ncp = 33; pcp = c.score-33; cp = 0; }
+    else { ncp = 33; pcp = 33; cp = c.score-66; }
+    nc.style.width = ncp + '%'; pc.style.width = pcp + '%'; cg.style.width = cp + '%';
+    bar.append(nc,pc,cg); row.append(title,bar); trackerList.appendChild(row);
+  });
+}
+function markActive(id){
+  document.querySelectorAll('#leftNav button').forEach(b=>b.classList.toggle('active', b.dataset.id===id));
+}
+function openModal(){ modal.classList.add('show'); }
+function closeModal(){ modal.classList.remove('show'); }
+function setMode(preview){
+  currentPreview = !!preview;
+  previewBanner.classList.toggle('show', currentPreview);
+  viewerMode.textContent = currentPreview ? 'Preview mode open.' : 'Live lite sample now open.';
+}
+async function loadIntoViewer(path, preview){
+  viewerLabel.textContent = `Content Viewer | ${path}`;
+  setMode(preview);
+  try{
+    const res = await fetch(path, {cache:'no-store'});
+    if(!res.ok) throw new Error('HTTP ' + res.status);
+    let html = await res.text();
+    const baseHref = new URL(path, window.location.href).href;
+    const inject = `
+<base href="${baseHref}">
+<script>
+(function(){
+  const PREVIEW = ${preview ? 'true':'false'};
+  function notifyLock(ev){
+    try{ parent.postMessage({type:'lite:blocked'}, '*'); }catch(e){}
+    ev.preventDefault(); ev.stopPropagation(); return false;
+  }
+  function harden(){
+    document.addEventListener('contextmenu', notifyLock, true);
+    document.addEventListener('copy', notifyLock, true);
+    document.addEventListener('cut', notifyLock, true);
+    document.addEventListener('paste', notifyLock, true);
+    document.addEventListener('dragstart', notifyLock, true);
+    if(PREVIEW){
+      const banner = document.createElement('div');
+      banner.textContent = 'Preview mode — interaction is locked in the lite version.';
+      banner.style.cssText = 'position:sticky;top:0;z-index:9999;background:#fff7ed;border:1px solid #fdba74;color:#7c2d12;padding:10px 14px;margin:8px;border-radius:12px;font:600 13px system-ui';
+      document.body.prepend(banner);
+      document.querySelectorAll('input, textarea, select, button').forEach(el=>{
+        const tag = el.tagName.toLowerCase();
+        if(tag === 'button' || tag === 'input' || tag === 'textarea' || tag === 'select'){
+          el.disabled = true;
+          el.addEventListener('click', notifyLock, true);
+          el.addEventListener('focus', notifyLock, true);
+        }
+      });
+      document.querySelectorAll('a').forEach(a=>{
+        a.addEventListener('click', notifyLock, true);
+      });
+      document.addEventListener('keydown', function(e){
+        if(e.key || e.ctrlKey || e.metaKey) notifyLock(e);
+      }, true);
+    }
+  }
+  if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', harden); } else { harden(); }
+})();
+<\/script>`;
+    if (/<head[^>]*>/i.test(html)) html = html.replace(/<head[^>]*>/i, m => m + inject);
+    else html = inject + html;
+    viewer.srcdoc = html;
+  }catch(err){
+    viewer.removeAttribute('srcdoc');
+    viewer.src = path;
+  }
+}
+function openClause(id){
+  const c = CLAUSES.find(x=>x.id===id); if(!c) return;
+  currentClause = c; markActive(id); loadIntoViewer(c.src, !c.live);
+}
+function blockTopAction(){ openModal(); openWallie(); }
+document.querySelectorAll('[data-locked-action]').forEach(btn=>btn.addEventListener('click', blockTopAction));
+document.getElementById('btnBack').onclick = ()=> window.open('https://asset-academy.com','_blank','noopener');
+document.getElementById('btnRegisterTop').onclick = ()=> window.open(REGISTER_URL,'_blank','noopener');
+document.getElementById('bannerRegisterBtn').onclick = ()=> window.open(REGISTER_URL,'_blank','noopener');
+document.getElementById('closeModalBtn').onclick = closeModal;
+document.getElementById('registerLink').href = REGISTER_URL;
+window.addEventListener('message', (ev)=>{ if(ev.data && ev.data.type === 'lite:blocked'){ openModal(); openWallie(); } });
+
+// hardening parent
+['contextmenu','copy','cut','paste','dragstart'].forEach(evt=>document.addEventListener(evt,e=>{ e.preventDefault(); }));
+document.addEventListener('keydown', function(e){
+  const k = (e.key||'').toLowerCase();
+  if((e.ctrlKey||e.metaKey) && ['s','p','u','c','x','a'].includes(k)){ e.preventDefault(); openModal(); }
+  if(k === 'printscreen' || e.keyCode === 44){ e.preventDefault(); openModal(); }
+  if(e.ctrlKey && e.shiftKey && ['i','j','c','s'].includes(k)){ e.preventDefault(); openModal(); }
+  if(e.key === 'F12'){ e.preventDefault(); openModal(); }
+}, true);
+
+// Wallie
+const wallieShell = document.getElementById('wallieShell');
+const wallieToggle = document.getElementById('wallieToggle');
+const wallieHead = document.getElementById('wallieHead');
+let dragState = null;
+const wallieButtons = wallieHead.querySelectorAll('.wallie-btn');
+wallieButtons.forEach((btn) => {
+  btn.addEventListener('pointerdown', (e) => { e.stopPropagation(); });
+  btn.addEventListener('mousedown', (e) => { e.stopPropagation(); });
+});
+function syncWallieMinButton(){
+  const minBtn = document.getElementById('wallieMinBtn');
+  if (!minBtn) return;
+  minBtn.textContent = wallieShell.classList.contains('minimised') ? '▢' : '_';
+  minBtn.title = wallieShell.classList.contains('minimised') ? 'Restore Wallie' : 'Minimise Wallie';
+}
+function showWallie(){ wallieShell.classList.add('show'); wallieShell.classList.remove('minimised'); wallieShell.style.height=''; wallieToggle.style.display='none'; syncWallieMinButton(); }
+function hideWallie(event){ if(event){event.preventDefault();event.stopPropagation();} wallieShell.classList.remove('show'); wallieShell.classList.remove('minimised'); wallieShell.style.height=''; wallieToggle.style.display='inline-flex'; syncWallieMinButton(); }
+function minimiseWallie(event){ if(event){event.preventDefault();event.stopPropagation();} wallieShell.classList.add('show'); const isMin = wallieShell.classList.toggle('minimised'); wallieToggle.style.display='none'; wallieShell.style.height = isMin ? 'auto' : ''; syncWallieMinButton(); }
+function openWallie(){ showWallie(); }
+wallieHead.addEventListener('pointerdown', (e) => {
+  if (e.target.closest('.wallie-btn')) return;
+  const rect = wallieShell.getBoundingClientRect();
+  dragState = { dx: e.clientX - rect.left, dy: e.clientY - rect.top };
+  wallieShell.style.left = rect.left + 'px'; wallieShell.style.top = rect.top + 'px'; wallieShell.style.right = 'auto'; wallieShell.style.bottom = 'auto';
+  wallieHead.setPointerCapture(e.pointerId);
+});
+wallieHead.addEventListener('pointermove', (e) => {
+  if (!dragState) return;
+  const maxLeft = window.innerWidth - wallieShell.offsetWidth - 8; const maxTop = window.innerHeight - wallieShell.offsetHeight - 8;
+  const nextLeft = Math.max(8, Math.min(maxLeft, e.clientX - dragState.dx)); const nextTop = Math.max(8, Math.min(maxTop, e.clientY - dragState.dy));
+  wallieShell.style.left = nextLeft + 'px'; wallieShell.style.top = nextTop + 'px';
+});
+function stopDrag(e){ dragState = null; if (e?.pointerId != null) { try { wallieHead.releasePointerCapture(e.pointerId); } catch(_) {} } }
+wallieHead.addEventListener('pointerup', stopDrag); wallieHead.addEventListener('pointercancel', stopDrag);
+
+// init
+buildLeftNav();
+buildTracker();
+syncWallieMinButton();
+wallieToggle.style.display='none';
+loadIntoViewer(EXTRA_PAGES.overview, true);
+</script>
+</body>
+</html>

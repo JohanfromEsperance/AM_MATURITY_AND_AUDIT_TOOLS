@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Subject 1 Maturity Assessment</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Lexend+Sans&display=swap');
+
+    body {
+      font-family: 'Lexend Sans', sans-serif;
+      margin: 0;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .question-block {
+      margin-bottom: 30px;
+      border: 1px solid #ccc;
+      padding: 15px;
+      border-radius: 8px;
+      background-color: #f9f9f9;
+    }
+    .question-title {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .rating-option {
+      display: block;
+      margin: 5px 0;
+    }
+    textarea {
+      width: 100%;
+      height: 60px;
+      margin-top: 10px;
+      resize: vertical;
+      box-sizing: border-box;
+    }
+    .submit-btn {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .submit-btn:hover {
+      background-color: #218838;
+    }
+    #barChartContainer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 40px;
+    }
+    canvas {
+      max-width: 90vw;
+      height: auto !important;
+    }
+    .average-display {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div id="main-content"></div>
+<button class="submit-btn" onclick="exportCSV()">Export All Responses as CSV</button>
+<div id="barChartContainer">
+<canvas id="barChart"></canvas><div style="margin-top: 20px; display: flex; justify-content: center; gap: 20px;">
+<button onclick="prevPage()">⬅ Previous</button>
+<button onclick="nextPage()">Next ➡</button>
+</div>
+</div>
+<div class="average-display" id="averageRatingDisplay"></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const questions = [...Array(15)].map((_, i) => {
+      const section = i < 5 ? "1.1 Organisational Purpose and Context" :
+                      i < 10 ? "1.2 Stakeholder Management" :
+                               "1.3 Asset Costing and Valuation";
+      const baseQuestions = [
+        "Is there a documented and current policy or approach in place?",
+        "Is the approach aligned with business objectives and stakeholder needs?",
+        "Is there a process for regular review and continuous improvement?",
+        "Are responsibilities clearly defined and assigned?",
+        "Are data and performance metrics used to guide decisions?"
+      ];
+      const baseRatings = [
+        "Level 1", "Level 2", "Level 3", "Level 4", "Level 5"
+      ];
+      return {
+        element: section,
+        question: baseQuestions[i % 5],
+        ratings: baseRatings.map((r, idx) => `${idx + 1} - ${r}`)
+      };
+    }
+renderQuestions();
+    localStorage.setItem("subject1Questions", JSON.stringify(questions));
+  </script>
+<script>
+    function renderQuestions() {
+      
+const questions = [
+  {
+    element: "1.1 Organisational Purpose and Context",
+    question: "Is there a documented and current policy or approach in place?",
+    ratings: [
+      "No documented strategy or objectives for asset management.",
+      "High-level awareness of need for strategy, but undocumented or informal.",
+      "Documented strategy aligned with business objectives but not consistently applied.",
+      "Strategy documented, implemented, and aligned with AM policy and SAMP.",
+      "Strategy is integrated, reviewed, and supports continual improvement across enterprise."
+    ]
+  },
+  {
+    element: "1.1 Organisational Purpose and Context",
+    question: "Is the approach aligned with business objectives and stakeholder needs?",
+    ratings: [
+      "No clear alignment between AM objectives and business needs.",
+      "Partial alignment exists but lacks stakeholder validation.",
+      "Objectives documented and partially aligned with enterprise plans.",
+      "AM objectives fully support business goals and stakeholder expectations.",
+      "Objectives optimized, measured, and contribute to long-term value realization."
+    ]
+  },
+  {
+    element: "1.1 Organisational Purpose and Context",
+    question: "Is there a process for regular review and continuous improvement?",
+    ratings: [
+      "No regular review process or improvement cycle.",
+      "Occasional reviews conducted reactively.",
+      "Structured reviews exist but not consistently followed.",
+      "Regular reviews embedded in planning and reporting cycles.",
+      "Continuous improvement cycle optimized and benchmarked externally."
+    ]
+  },
+  {
+    element: "1.1 Organisational Purpose and Context",
+    question: "Are responsibilities clearly defined and assigned?",
+    ratings: [
+      "Roles and responsibilities undefined or inconsistently understood.",
+      "Some role clarity but overlaps and gaps remain.",
+      "Responsibilities documented and communicated to relevant staff.",
+      "Roles clearly defined, assigned, and resourced across lifecycle.",
+      "Responsibilities integrated into performance management and governance structure."
+    ]
+  },
+  {
+    element: "1.1 Organisational Purpose and Context",
+    question: "Are data and performance metrics used to guide decisions?",
+    ratings: [
+      "No metrics or KPIs used to guide AM decisions.",
+      "Some ad-hoc data is used without formal analysis.",
+      "KPIs defined and used in some areas for decision support.",
+      "Comprehensive data and KPIs used for planning and monitoring.",
+      "Advanced analytics and integrated data systems support predictive and strategic decision-making."
+    ]
+  },
+  {
+    element: "1.2 Stakeholder Management",
+    question: "Is there a documented and current policy or approach in place?",
+    ratings: [
+      "No documented stakeholder engagement policy.",
+      "Stakeholder engagement recognised but not formalised.",
+      "Policy exists but inconsistently applied.",
+      "Policy implemented and aligned to broader AM objectives.",
+      "Stakeholder strategy fully integrated and reviewed regularly."
+    ]
+  },
+  {
+    element: "1.2 Stakeholder Management",
+    question: "Is the approach aligned with business objectives and stakeholder needs?",
+    ratings: [
+      "No defined stakeholder needs or mapping.",
+      "Partial mapping but little alignment.",
+      "Needs identified but engagement inconsistent.",
+      "Stakeholder engagement aligned with AM planning.",
+      "Needs mapped, engagement proactive, and feedback drives decisions."
+    ]
+  },
+  {
+    element: "1.2 Stakeholder Management",
+    question: "Is there a process for regular review and continuous improvement?",
+    ratings: [
+      "No stakeholder feedback process in place.",
+      "Ad-hoc reviews only.",
+      "Some engagement reviews undertaken.",
+      "Review and improvement embedded in engagement plan.",
+      "Reviews support learning loops and transparent improvements."
+    ]
+  },
+  {
+    element: "1.2 Stakeholder Management",
+    question: "Are responsibilities clearly defined and assigned?",
+    ratings: [
+      "No assigned stakeholder liaison roles.",
+      "Some roles identified but unclear.",
+      "Defined responsibilities but no accountability.",
+      "Roles and accountability embedded in the AM system.",
+      "Fully defined roles integrated into performance and engagement metrics."
+    ]
+  },
+  {
+    element: "1.2 Stakeholder Management",
+    question: "Are data and performance metrics used to guide decisions?",
+    ratings: [
+      "No metrics exist.",
+      "Basic satisfaction indicators tracked.",
+      "Feedback used but not systematised.",
+      "Data-driven stakeholder reporting is regular.",
+      "Metrics are embedded in dashboards and influence key AM decisions."
+    ]
+  },
+  {
+    element: "1.3 Asset Costing and Valuation",
+    question: "Is there a documented and current policy or approach in place?",
+    ratings: [
+      "No asset valuation or costing policy exists.",
+      "Informal understanding of value and cost approaches.",
+      "Policies exist but inconsistent across asset classes.",
+      "Documented policy applied and aligned to finance and AM plans.",
+      "Integrated cost and value frameworks underpinned by accounting standards."
+    ]
+  },
+  {
+    element: "1.3 Asset Costing and Valuation",
+    question: "Is the approach aligned with business objectives and stakeholder needs?",
+    ratings: [
+      "No alignment with business cases or reporting.",
+      "Costing data exists but poorly linked to planning.",
+      "Partial alignment of LCC and business outcomes.",
+      "Approach supports financial forecasting and investment planning.",
+      "Costing and valuation drive whole-of-life decision-making."
+    ]
+  },
+  {
+    element: "1.3 Asset Costing and Valuation",
+    question: "Is there a process for regular review and continuous improvement?",
+    ratings: [
+      "No regular cost or valuation reviews.",
+      "Financial reviews occur but not AM specific.",
+      "Structured review of some asset classes.",
+      "Reviews integrated in AM and finance cycles.",
+      "Continuous improvement informed by costing/valuation insights."
+    ]
+  },
+  {
+    element: "1.3 Asset Costing and Valuation",
+    question: "Are responsibilities clearly defined and assigned?",
+    ratings: [
+      "Unclear who is responsible for asset valuation.",
+      "Finance leads but not integrated with AM team.",
+      "Roles defined but gaps in practice.",
+      "Integrated roles in finance and AM groups.",
+      "Fully aligned responsibility model with defined decision rights."
+    ]
+  },
+  {
+    element: "1.3 Asset Costing and Valuation",
+    question: "Are data and performance metrics used to guide decisions?",
+    ratings: [
+      "No valuation metrics or cost KPIs in place.",
+      "Cost tracking occurs but is backward-looking.",
+      "Metrics used for some asset classes only.",
+      "Cost/value data informs decision models.",
+      "Data integrated into live dashboards and optimised for value delivery."
+    ]
+  }
+];
+localStorage.setItem("subject1Questions", JSON.stringify(questions));
+
+const questions = JSON.parse(localStorage.getItem("subject1Questions")) || [];
+      const container = document.getElementById("main-content");
+      const responses = JSON.parse(localStorage.getItem("subject1Responses")) || questions.map(q => ({
+        element: q.element,
+        question: q.question,
+        rating: "",
+        ratingDescription: "",
+        notes: ""
+      }));
+
+      questions.forEach((q, idx) => {
+        const wrapper = document.createElement("div");
+        wrapper.className = "question-block";
+
+        const title = document.createElement("div");
+        title.className = "question-title";
+        title.textContent = `${q.element}: ${q.question}`;
+        wrapper.appendChild(title);
+
+        q.ratings.forEach((r, i) => {
+          const label = document.createElement("label");
+          label.className = "rating-option";
+
+          const input = document.createElement("input");
+          input.type = "radio";
+          input.name = `rating-${idx}`;
+          input.value = i + 1;
+          input.setAttribute("data-description", r);
+          if (responses[idx]?.rating == i + 1) input.checked = true;
+
+          input.addEventListener("change", () => saveResponse(idx));
+          label.appendChild(input);
+          label.append(` ${r}`);
+          wrapper.appendChild(label);
+        }
+renderQuestions();
+
+        const notes = document.createElement("textarea");
+        notes.id = `notes-${idx}`;
+        notes.value = responses[idx]?.notes || "";
+        notes.placeholder = "Enter evidence or notes here...";
+        notes.addEventListener("input", () => saveResponse(idx));
+        wrapper.appendChild(notes);
+
+        container.appendChild(wrapper);
+      }
+renderQuestions();
+
+      function saveResponse(idx) {
+        const ratingInput = document.querySelector(`input[name='rating-${idx}']:checked`);
+        const notes = document.getElementById(`notes-${idx}`).value;
+        responses[idx].rating = ratingInput ? ratingInput.value : "";
+        responses[idx].ratingDescription = ratingInput ? ratingInput.getAttribute("data-description") : "";
+        responses[idx].notes = notes;
+        localStorage.setItem("subject1Responses", JSON.stringify(responses));
+        renderBarChart();
+      }
+
+      window.exportCSV = function () {
+        const headers = ["Element", "Question", "Answer (1-5)", "Rating Description", "Evidence / Notes"];
+        const csvRows = [headers.join(",")];
+        responses.forEach(r => {
+          const row = [
+            `"${r.element}"`,
+            `"${r.question}"`,
+            `"${r.rating}"`,
+            `"${r.ratingDescription.replace(/"/g, '""')}"`,
+            `"${r.notes.replace(/"/g, '""')}"`
+          ];
+          csvRows.push(row.join(","));
+        }
+renderQuestions();
+
+        const blob = new Blob([csvRows.join("\n")], { type: "text/csv" }
+renderQuestions();
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "Subject1_Responses.csv";
+        a.click();
+      };
+
+      window.renderBarChart = function () {
+        const complete = responses.filter(r => r.rating);
+        if (complete.length === 0) return;
+
+        const ctx = document.getElementById("barChart").getContext("2d");
+        const existing = Chart.getChart("barChart");
+        if (existing) existing.destroy();
+
+        new Chart(ctx, {
+          type: "bar",
+          data: {
+            labels: responses.map((r, i) => `Q${i + 1}`),
+            datasets: [{
+              label: "Maturity Rating",
+              data: responses.map(r => parseInt(r.rating || 0)),
+              backgroundColor: "rgba(54, 162, 235, 0.5)",
+              borderColor: "rgba(54, 162, 235, 1)",
+              borderWidth: 1
+            }]
+          },
+          options: {
+            responsive: true,
+            plugins: {
+              legend: { display: false },
+              tooltip: { enabled: true }
+            },
+            scales: {
+              x: {
+                ticks: {
+                  font: {
+                    size: 6,
+                    family: 'Lexend Sans'
+                  },
+                  callback: function(value, index) {
+                    return this.getLabelForValue(value);
+                  }
+                }
+              },
+              y: {
+                beginAtZero: true,
+                min: 0,
+                max: 5,
+                ticks: {
+                  stepSize: 1
+                }
+              }
+            }
+          }
+        }
+renderQuestions();
+
+        const total = responses.reduce((sum, r) => sum + parseInt(r.rating || 0), 0);
+        const avg = (total / responses.length).toFixed(2);
+        document.getElementById("averageRatingDisplay").textContent = `Average Maturity Rating: ${avg}`;
+      };
+
+      renderBarChart();
+    }
+renderQuestions();
+  </script>
+</body>
+</html>

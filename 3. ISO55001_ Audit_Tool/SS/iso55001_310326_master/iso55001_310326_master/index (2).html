@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ISO 55001 Audit Tool – INDEX (Rev)</title>
+<!-- REV: 2025-11-11 — Base: 1742master11; Patches: Overview viewer, bottom C&P/IMS, Back-to-Asset-Academy, Dashboard->dashboard.html, IMS Table -> imstable.html -->
+<!-- REV: 2025-11-21 — Added Load Audit button, current Audit ID label, and Saved Audits list on RH panel -->
+<style>
+  :root{
+    /* Base palette: cream + grayscale UI */
+    --cream:#f7f3e8;
+    --ink:#1f2937;
+    --muted:#38fa08;
+    --line:#d1d5db;
+    --panel:#ffffff;
+    --chip:#f3f4f6;
+    --chip2:#eceef1;
+    --btn:#f0f1f3;
+    --btn2:#e5e7eb;
+
+    /* Status colours for thermometers */
+    --ok:#16a34a;    /* Conforming (C)   - green  */
+    --warn:#f59e0b;  /* Partial (PC)     - orange */
+    --bad:#ef4444;   /* Non-conforming   - red    */
+    --na:#e5e7eb;    /* background/empty */
+
+    --maxw:1340px; --hTop:64px; --hBottom:56px; --wLeft:260px; --wRight:320px;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; background:var(--cream); color:var(--ink);
+    font:14px/1.45 system-ui, -apple-system, Segoe UI, Roboto, Inter, Helvetica, Arial, sans-serif;
+    overflow:hidden;
+  }
+  .logo {
+    height: 40px;
+    width: auto;
+    margin-right: 10px;
+    display: block;
+  }
+  .shell{
+    height:100vh; display:grid;
+    grid-template-rows: var(--hTop) 1fr var(--hBottom);
+  }
+
+  /* Top bar: three zones (left/center/right) */
+  .topbar{
+    position:relative; z-index:5;
+    display:grid; grid-template-columns: 1fr 40% 1fr; align-items:center;
+    gap:10px; padding:0 12px; background:var(--panel); border-bottom:1px solid var(--line);
+  }
+  .top-left, .top-center, .top-right{display:flex; align-items:center; gap:10px}
+  .top-left{justify-content:flex-start}
+  .top-center{justify-content:center}
+  .top-right{justify-content:flex-end; gap:8px}
+
+  .brand{font-weight:700; letter-spacing:.4px}
+  .brand small{color:var(--muted); font-weight:500; margin-left:.5ch}
+
+  .btn{
+    appearance:none; border:1px solid var(--line); background:var(--btn);
+    color:var(--ink); padding:8px 12px; border-radius:10px; cursor:pointer;
+  }
+  .btn:hover{background:var(--btn2)}
+  .btn.ghost{background:transparent}
+
+  /* Overall horizontal thermometer */
+  .overall-wrap{display:flex; align-items:center; gap:10px; width:100%; max-width:640px}
+  .overall-label{font-size:12px; color:var(--muted); white-space:nowrap}
+  .hbar{
+    flex:1 1 auto; height:12px; border-radius:999px; border:1px solid var(--line);
+    background:var(--na); display:flex; overflow:hidden;
+  }
+  .hseg{height:100%}
+  .hseg.nc{background:var(--bad)}
+  .hseg.pc{background:var(--warn)}
+  .hseg.c{background:var(--ok)}
+  .overall-pct{font-variant-numeric:tabular-nums; font-size:12px; color:var(--ink); min-width:56px; text-align:right}
+
+  /* Main area layout */
+  .main{
+    display:grid; gap:0;
+    grid-template-columns: var(--wLeft) 1fr var(--wRight);
+    min-height:0;
+  }
+  .left, .right{
+    background:var(--panel); border-right:1px solid var(--line); overflow:auto;
+  }
+  .right{border-right:none; border-left:1px solid var(--line)}
+  .content{
+    min-width:0; overflow:auto; display:flex; justify-content:center;
+  }
+  .container{
+    width:100%; max-width:var(--maxw);
+    padding:18px 20px 80px;
+  }
+  .section-title{font-size:18px; font-weight:700; margin:6px 0 12px}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; margin-bottom:14px}
+
+  /* The embedded viewer area (for summary & clauses & C&P pages) */
+  .viewer-wrap{margin-top:12px; display:none}
+  .viewer{width:100%; border:1px solid var(--line); border-radius:12px; background:#fff; height:80vh}
+
+  /* Left nav */
+  .nav-title{padding:14px 14px 8px; color:var(--muted); font-weight:600; letter-spacing:.4px}
+  .nav{display:flex; flex-direction:column; gap:8px; padding:0 10px 14px}
+  .nav button{
+    text-align:left; width:100%; background:var(--chip); border:1px solid var(--line); color:var(--ink);
+    padding:10px 12px; border-radius:10px; cursor:pointer;
+  }
+  .nav button:hover{background:var(--chip2)}
+  .nav button.active{outline:2px solid var(--btn2); background:#f6f6f6}
+  .sub{font-size:12px; color:var(--muted); display:block}
+
+  /* Right tracker with horizontal thermometer per clause */
+  .tracker-head{display:flex; align-items:center; justify-content:space-between; padding:14px}
+  .mini{
+    display:grid; grid-template-columns: 1fr; gap:8px; align-items:center;
+    padding:12px 14px; border-top:1px solid var(--line);
+  }
+  .row-title{display:flex; align-items:center; justify-content:space-between; gap:8px}
+  .row-title .name{font-weight:700}
+  .row-title .pct{font-variant-numeric:tabular-nums; color:var(--ink)}
+  .hbar.sm{height:10px}
+
+  /* Bottom toolbar */
+  .bottombar{
+    position:relative; z-index:5;
+    display:flex; align-items:center; gap:8px; padding:6px 10px; background:var(--panel);
+    border-top:1px solid var(--line); overflow:auto; white-space:nowrap;
+  }
+  .chip{
+    background:var(--chip2); border:1px solid var(--line);
+    padding:8px 12px; border-radius:999px; cursor:pointer; color:var(--ink);
+  }
+  .chip:hover{background:#10e256}
+  .chip.active{outline:2px solid var(--btn2)}
+
+  /* Content styles */
+  h1{font-size:22px; margin:0 0 12px}
+  h2{font-size:18px; margin:18px 0 8px}
+  p{margin:8px 0; color:#374151}
+  ul{margin:8px 0 8px 18px}
+  .grid{display:grid; gap:12px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .kpi{display:flex; gap:12px; flex-wrap:wrap}
+  .pill{
+    background:#fafafa;
+    padding:8px 10px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    font-size:12px;
+    color:var(--muted);
+  }
+  .pill.clickable{cursor:pointer;}
+
+  .note{font-size:12px; color:var(--muted)}
+
+  /* Responsive */
+  @media (max-width:1200px){ :root{ --wRight:300px } }
+  @media (max-width:1024px){ .main{grid-template-columns: var(--wLeft) 1fr} .right{display:none} }
+  @media (max-width:820px){ .main{grid-template-columns: 1fr} .left{display:none} .topbar{grid-template-columns:1fr} .top-center{order:3; padding:6px 0} }
+</style>
+</head>
+<body>
+<div class="shell">
+
+<!-- TOP BAR -->
+<header class="topbar">
+  <!-- Left group -->
+  <div class="top-left">
+
+    <!-- INSERTED LOGO -->
+    <img src="logo.png" alt="Logo" class="logo">
+
+    <div class="brand">AM8760 <small>ISO 55001 Audit Tool</small></div>
+    <!-- Back to Asset-Academy site -->
+    <button class="btn ghost" id="btnBackSite">Back to Asset-Academy</button>
+    <button class="btn ghost" id="btnSummary">ISO55001:2024 Summary</button>
+    <button class="btn ghost" id="btnOverview">Overview</button>
+    <button class="btn ghost" id="btnManual">User Manual</button>
+
+  </div>
+
+
+    <!-- Center group (40% width) -->
+    <div class="top-center">
+      <div class="overall-wrap">
+        <div class="overall-label">Overall</div>
+        <div class="hbar" aria-label="Overall NC/PC/C distribution">
+          <div id="overallNC" class="hseg nc" style="width:0%"></div>
+          <div id="overallPC" class="hseg pc" style="width:0%"></div>
+          <div id="overallC"  class="hseg c"  style="width:0%"></div>
+        </div>
+        <div id="overallPct" class="overall-pct">0%</div>
+      </div>
+    </div>
+
+    <!-- Right group -->
+    <div class="top-right">
+      <!-- Current audit indicator -->
+      <span class="pill" id="auditLabel">Audit: default</span>
+      <button class="btn ghost" id="btnDashboard">Dashboard</button>
+      <button class="btn ghost" id="btnReport">Report</button>
+      <button class="btn ghost" id="btnSpider">Spider</button>
+      <button class="btn" id="btnNewAudit">New Audit</button>
+      <button class="btn" id="btnLoadAudit">Load Audit</button>
+      <button class="btn" id="btnSaveAudit">Save Audit</button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <div class="main">
+    <!-- LEFT NAV -->
+    <aside class="left">
+      <div class="nav-title">Audit Clauses</div>
+      <div class="nav" id="leftNav"></div>
+
+      <div class="card">
+        <div class="section-title">Clause Actions</div>
+        <div class="toolbar">
+          <button class="btn sm" data-mark="C">Mark C</button>
+          <button class="btn sm" data-mark="PC">Mark PC</button>
+          <button class="btn sm" id="btnClear">Reset</button>
+        </div>
+        <p class="note">Status buttons update the right-hand tracker (demo). Clause pages send live progress.</p>
+      </div>
+    </aside>
+
+    <!-- CONTENT -->
+    <main class="content">
+      <div class="container">
+        <!-- Inline overview card content (only used when viewer hidden) -->
+        <div class="card" id="contentCard"></div>
+
+        <!-- Embedded viewer (Summary + Clause pages + C&P pages) -->
+        <div class="viewer-wrap" id="viewerWrap">
+          <iframe id="viewer" class="viewer" title="Embedded View" src="about:blank"></iframe>
+        </div>
+      </div>
+    </main>
+
+    <!-- RIGHT TRACKER -->
+    <aside class="right">
+      <div class="tracker-head">
+        <div style="font-weight:700">Audit Progress</div>
+        <div class="pill" id="overallPill">Overall: 0%</div>
+      </div>
+      <div id="trackerList"></div>
+      <div class="card">
+        <div class="section-title">Legend</div>
+        <div class="kpi">
+          <span class="pill" style="border-color:var(--bad);color:#991b1b;">NC – Non-conforming</span>
+          <span class="pill" style="border-color:var(--warn);color:#7c2d12;">PC – Partial</span>
+          <span class="pill" style="border-color:var(--ok);color:#065f46;">C – Conforming</span>
+        </div>
+      </div>
+      <!-- NEW: Saved audits list -->
+      <div class="card">
+        <div class="section-title">Saved Audits</div>
+        <div id="savedAuditList" class="kpi"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <footer class="bottombar" id="bottomBar"></footer>
+</div>
+
+<script>
+/* ---------- Data Model ---------- */
+const CLAUSES = [
+  { id:"4",  title:"Context of the Organisation", src:"clause4.html"  },
+  { id:"5",  title:"Leadership",                  src:"clause5.html"  },
+  { id:"6",  title:"Planning",                    src:"clause6.html"  },
+  { id:"7",  title:"Support",                     src:"clause7.html"  },
+  { id:"8",  title:"Operation",                   src:"clause8.html"  },
+  { id:"9",  title:"Performance Evaluation",      src:"clause9.html"  },
+  { id:"10", title:"Improvement",                 src:"clause10.html" }
+];
+
+// Bottom bar pages: Context & Purpose + IMS pages
+const BOTTOM_PAGES = [
+  { key:"overview", label:"Overview",                      src:"overview.html"},
+  { key:"c4cp",     label:"Clause 4 — Context & Purpose",  src:"clause4candp.html" },
+  { key:"c5cp",     label:"Clause 5 — Context & Purpose",  src:"clause5candp.html" },
+  { key:"c6cp",     label:"Clause 6 — Context & Purpose",  src:"clause6candp.html" },
+  { key:"c7cp",     label:"Clause 7 — Context & Purpose",  src:"clause7candp.html" },
+  { key:"c8cp",     label:"Clause 8 — Context & Purpose",  src:"clause8candp.html" },
+  { key:"c9cp",     label:"Clause 9 — Context & Purpose",  src:"clause9candp.html" },
+  { key:"c10cp",    label:"Clause 10 — Context & Purpose", src:"clause10candp.html" },
+  { key:"ims",      label:"IMS",                           src:"ims.html" },
+  { key:"ims-table",label:"IMS Table",                     src:"imstable.html" },
+  { key:"summary",  label:"SUMMARY",                       src:"summary.html" }
+];
+
+// Persistent progress snapshot (per browser, current audit)
+let progress = JSON.parse(localStorage.getItem("iso55001_audit_progress")||"null") || {};
+CLAUSES.forEach(c=>{
+  if(!progress[c.id]) progress[c.id]={complete:0, c:0, pc:0, nc:0, status:"NA"};
+});
+
+// Audit ID registry
+let auditId = localStorage.getItem("iso55001_audit_id") || "default";
+let auditIds = [];
+try {
+  auditIds = JSON.parse(localStorage.getItem("iso55001_audit_ids") || "[]") || [];
+} catch(e) {
+  auditIds = [];
+}
+if (!auditIds.includes(auditId)) auditIds.push(auditId);
+
+function saveProgress(){
+  localStorage.setItem("iso55001_audit_progress", JSON.stringify(progress));
+}
+function saveAuditIds(){
+  localStorage.setItem("iso55001_audit_ids", JSON.stringify(auditIds));
+}
+function pct(n){ return Math.max(0, Math.min(100, Math.round(n))); }
+
+/* ---------- Elements ---------- */
+const leftNav       = document.getElementById('leftNav');
+const trackerList   = document.getElementById('trackerList');
+const overallPill   = document.getElementById('overallPill');
+const contentCard   = document.getElementById('contentCard');
+const bottomBar     = document.getElementById('bottomBar');
+const viewerWrap    = document.getElementById('viewerWrap');
+const viewer        = document.getElementById('viewer');
+const savedAuditList= document.getElementById('savedAuditList');
+const auditLabel    = document.getElementById('auditLabel');
+
+const overallNC = document.getElementById('overallNC');
+const overallPC = document.getElementById('overallPC');
+const overallC  = document.getElementById('overallC');
+const overallPct= document.getElementById('overallPct');
+
+/* ---------- Audit ID helpers ---------- */
+function setCurrentAudit(id){
+  auditId = id || "default";
+  localStorage.setItem("iso55001_audit_id", auditId);
+  auditLabel.textContent = "Audit: " + auditId;
+  if (!auditIds.includes(auditId)) {
+    auditIds.push(auditId);
+    saveAuditIds();
+    renderSavedAudits();
+  }
+}
+
+function loadAudit(id){
+  if (!id) return;
+  setCurrentAudit(id.trim());
+  // Reset progress snapshot; clause iframes will repopulate as they post progress
+  progress = {};
+  CLAUSES.forEach(c=>{
+    progress[c.id]={complete:0, c:0, pc:0, nc:0, status:"NA"};
+  });
+  saveProgress();
+  buildTracker();
+
+  // Notify current clause iframe to load stored data for this audit
+  postToChild({type:'audit:load', auditId});
+}
+
+/* ---------- UI Builders ---------- */
+function buildLeftNav(){
+  leftNav.innerHTML = "";
+  CLAUSES.forEach(c=>{
+    const b = document.createElement('button');
+    b.id = `nav-${c.id}`;
+    b.innerHTML = `Clause ${c.id}: ${c.title}<span class="sub">Open clause workspace</span>`;
+    b.onclick = ()=> openClause(c.id);
+    leftNav.appendChild(b);
+  });
+}
+
+function buildBottomBar(){
+  bottomBar.innerHTML = "";
+  BOTTOM_PAGES.forEach(p=>{
+    const chip = document.createElement('div');
+    chip.className = "chip";
+    chip.dataset.key = p.key;
+    chip.textContent = p.label;
+    chip.onclick = ()=>{
+      if(p.key === "overview"){ openOverview(); markActiveChip(p.key); return; }
+      openPageInViewer(p.src);
+      markActiveChip(p.key);
+    };
+    bottomBar.appendChild(chip);
+  });
+}
+
+function markActiveChip(key){
+  document.querySelectorAll('.chip').forEach(ch=>{
+    ch.classList.toggle('active', ch.dataset.key === key);
+  });
+}
+
+function buildTracker(){
+  trackerList.innerHTML = "";
+  CLAUSES.forEach(c=>{
+    const p = progress[c.id] || {complete:0, c:0, pc:0, nc:0, status:"NA"};
+    const item = document.createElement('div');
+    item.className = "mini";
+
+    const title = document.createElement('div');
+    title.className = "row-title";
+    const name = document.createElement('div'); name.className="name"; name.textContent = `Clause ${c.id} — ${c.title}`;
+    const perc = document.createElement('div'); perc.className="pct"; perc.textContent = pct(p.complete) + "%";
+    title.appendChild(name); title.appendChild(perc);
+
+    const bar = document.createElement('div'); bar.className = "hbar sm";
+    const segNC = document.createElement('div'); segNC.className="hseg nc"; segNC.style.width = (p.nc||0)+"%";
+    const segPC = document.createElement('div'); segPC.className="hseg pc"; segPC.style.width = (p.pc||0)+"%";
+    const segC  = document.createElement('div'); segC.className ="hseg c";  segC.style.width  = (p.c ||0)+"%";
+    bar.appendChild(segNC); bar.appendChild(segPC); bar.appendChild(segC);
+
+    item.appendChild(title);
+    item.appendChild(bar);
+    trackerList.appendChild(item);
+  });
+  updateOverallTop();
+}
+
+function calcOverallCompletion(){
+  let tot = 0;
+  CLAUSES.forEach(c=>{ tot += (progress[c.id]?.complete||0); });
+  return tot/CLAUSES.length;
+}
+
+// Average NC/PC/C across clauses
+function calcOverallDistribution(){
+  let sumNC=0, sumPC=0, sumC=0;
+  CLAUSES.forEach(c=>{
+    const p = progress[c.id] || {};
+    sumNC += p.nc||0; sumPC += p.pc||0; sumC += p.c||0;
+  });
+  const n = CLAUSES.length || 1;
+  let avgNC = sumNC/n, avgPC = sumPC/n, avgC = sumC/n;
+  const total = avgNC + avgPC + avgC;
+  if(total > 100){
+    avgNC = avgNC/total*100; avgPC = avgPC/total*100; avgC = avgC/total*100;
+  }
+  return {nc:pct(avgNC), pc:pct(avgPC), c:pct(avgC)};
+}
+
+function updateOverallTop(){
+  const comp = pct(calcOverallCompletion());
+  const dist = calcOverallDistribution();
+  overallNC.style.width = dist.nc + "%";
+  overallPC.style.width = dist.pc + "%";
+  overallC.style.width  = dist.c  + "%";
+  overallPct.textContent = comp + "%";
+  overallPill.textContent = `Overall: ${comp}%`;
+}
+
+function markActiveClause(id){
+  CLAUSES.forEach(c=>{
+    const el = document.getElementById(`nav-${c.id}`);
+    if(!el) return;
+    el.classList.toggle('active', c.id === id);
+  });
+}
+
+/* ---------- Saved audits list ---------- */
+function renderSavedAudits(){
+  savedAuditList.innerHTML = "";
+  if (!auditIds || !auditIds.length){
+    const span = document.createElement('span');
+    span.className = 'note';
+    span.textContent = "No saved audits yet.";
+    savedAuditList.appendChild(span);
+    return;
+  }
+  auditIds.forEach(id=>{
+    const pill = document.createElement('span');
+    pill.className = 'pill clickable';
+    pill.textContent = id;
+    pill.title = "Click to load this audit";
+    pill.onclick = ()=> loadAudit(id);
+    savedAuditList.appendChild(pill);
+  });
+}
+
+/* ---------- Routing: Overview / Viewer ---------- */
+const contentMap = {
+  overview: `
+    <h1>Overview — ISO 55001 Audit Workspace</h1>
+    <p>Use the left menu to open a clause workspace. Top bar shows a centered overall horizontal thermometer (NC red, PC orange, C green). Right panel shows clause-by-clause thermometers and completion %. The Summary and Context & Purpose pages open in the viewer below.</p>
+    <div class="grid two">
+      <div class="card">
+        <h2>How to Use</h2>
+        <ul>
+          <li>Select a clause to open its workspace in the embedded viewer.</li>
+          <li>Use the bottom bar to open Context & Purpose or IMS pages in the same viewer.</li>
+          <li>Clause pages save to localStorage per Audit ID and post live progress here.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Next Steps</h2>
+        <ul>
+          <li>Wire Dashboard / Report / Spider routes.</li>
+          <li>Enable export to PDF/CSV.</li>
+          <li>Persist audits to an API or file store if required.</li>
+        </ul>
+      </div>
+    </div>
+  `
+};
+
+function showViewer(src){
+  contentCard.style.display = 'none';
+  viewerWrap.style.display  = 'block';
+  if (viewer.src !== src) viewer.src = src;
+}
+function hideViewer(){
+  viewerWrap.style.display  = 'none';
+  contentCard.style.display = 'block';
+}
+
+/* open Overview as a page in the viewer (overview.html) */
+function openOverview(){
+  openPageInViewer('overview.html');
+  markActiveChip('overview');
+  markActiveClause(null);
+  currentRoute = {type:'page', src:'overview.html'};
+}
+
+function openClause(id){
+  const c = CLAUSES.find(x=>x.id===id);
+  if(!c) return;
+  showViewer(c.src);
+  markActiveClause(id);
+  markActiveChip(null);
+  currentRoute = {type:'clause', id};
+  postToChild({type:'audit:setId', auditId});
+}
+
+function openSUMMARY(){
+  openPageInViewer('summary.html');
+  markActiveChip('summary');
+}
+
+function openPageInViewer(src){
+  showViewer(src);
+  markActiveClause(null);
+  currentRoute = {type:'page', src};
+}
+
+/* ---------- Message bridge with child iframes ---------- */
+function postToChild(msg){
+  try{
+    if (viewer && viewer.contentWindow) viewer.contentWindow.postMessage(msg, '*');
+  }catch(e){}
+}
+
+window.addEventListener('message', (ev)=>{
+  const msg = ev.data || {};
+  if (!msg || typeof msg !== 'object') return;
+
+  // Height messages (summary & clauses & C&P/IMS pages)
+  if (msg.type === 'summary:height' || msg.type === 'clause:height') {
+    const h = Math.max(600, Number(msg.h||0));
+    viewer.style.height = h + 'px';
+  }
+
+  // Summary/Context pages close requests
+  if (msg.type === 'summary:close') {
+    openOverview();
+    return;
+  }
+
+  // Clause progress messages
+  if (msg.type === 'clause:progress' && msg.clause) {
+    const id = String(msg.clause);
+    const comp = Number(msg.completion||0);
+    const dist = msg.dist || {c:0,pc:0,nc:0};
+    if(!progress[id]) progress[id]={complete:0, c:0, pc:0, nc:0, status:"NA"};
+    progress[id].complete = pct(comp);
+    progress[id].c  = pct(dist.c||0);
+    progress[id].pc = pct(dist.pc||0);
+    progress[id].nc = pct(dist.nc||0);
+    const maxBand = Math.max(progress[id].c, progress[id].pc, progress[id].nc);
+    progress[id].status = (maxBand===progress[id].c) ? "C" : (maxBand===progress[id].pc) ? "PC" : (maxBand===progress[id].nc) ? "NC" : "NA";
+    saveProgress();
+    buildTracker();
+  }
+
+  if (msg.type === 'clause:ready' && currentRoute.type==='clause'){
+    postToChild({type:'audit:setId', auditId});
+  }
+});
+
+/* ---------- Top bar buttons ---------- */
+document.getElementById('btnDashboard').onclick = ()=> window.open('dashboard.html','_blank','noopener');
+/* REPORT BUTTON: open printable report in a new tab */
+document.getElementById('btnReport').onclick = () => {
+  window.open('iso_audit_report.html', '_blank');
+};
+document.getElementById('btnSpider').onclick = () => {
+  window.open('spider_audit.html','_blank','noopener');
+};
+document.getElementById('btnSummary').onclick   = ()=> openSUMMARY();
+document.getElementById('btnOverview').onclick  = ()=> openOverview();
+
+document.getElementById('btnManual').onclick = ()=> openPageInViewer('iso55001_audit_user_manual.html');
+/* Back to Asset-Academy */
+document.getElementById('btnBackSite').onclick  = ()=> { window.location.href = 'https://asset-academy.com'; };
+
+/* ---------- New / Save / Load Audit ---------- */
+document.getElementById('btnNewAudit').onclick  = ()=>{
+  const name = prompt("Start a new audit — enter Audit ID (e.g., 'clientA_2025Q1'):", "default");
+  if (name===null) return;
+  const id = (name||"default").trim();
+  setCurrentAudit(id);
+
+  progress = {};
+  CLAUSES.forEach(c=>{progress[c.id]={complete:0, c:0, pc:0, nc:0, status:"NA"};});
+  saveProgress(); buildTracker();
+
+  postToChild({type:'audit:setId', auditId});
+  postToChild({type:'audit:new'});
+};
+
+document.getElementById('btnSaveAudit').onclick = ()=>{
+  // Ensure this auditId is registered, then tell current clause frame to save
+  setCurrentAudit(auditId);
+  postToChild({type:'audit:save'});
+  alert(`Saved progress for Audit ID: ${auditId}\n(Stored in this browser's local storage)`);
+};
+
+document.getElementById('btnLoadAudit').onclick = ()=>{
+  if (!auditIds.length){
+    alert("No saved audits found in this browser.");
+    return;
+  }
+  const current = auditId || "default";
+  const list = auditIds.join(", ");
+  const name = prompt("Load existing audit — enter Audit ID:\n\nExisting audits:\n" + list, current);
+  if (name===null) return;
+  loadAudit(name);
+};
+
+/* ---------- Clause status demo buttons (optional) ---------- */
+document.querySelectorAll('[data-mark]').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const active = [...document.querySelectorAll('.nav button')].find(b=>b.classList.contains('active'));
+    if(!active){ alert("Select a clause from the left to mark status."); return; }
+    const id = active.id.split('-')[1];
+    const val = btn.dataset.mark; // C / PC / NC
+    const p = progress[id] || (progress[id]={complete:0, c:0, pc:0, nc:0, status:"NA"});
+    p.status = val;
+    if(val==="C"){ p.c = Math.min(100, p.c + 5); p.pc = Math.max(0, p.pc - 2); }
+    if(val==="PC"){ p.pc = Math.min(100, p.pc + 5); }
+    if(val==="NC"){ p.nc = Math.min(100, p.nc + 5); }
+    p.complete = Math.min(100, p.c + p.pc + p.nc > 100 ? 100 : p.complete + 3);
+    buildTracker(); saveProgress();
+  });
+});
+
+document.getElementById('btnClear').onclick = ()=>{
+  const active = [...document.querySelectorAll('.nav button')].find(b=>b.classList.contains('active'));
+  if(!active){ alert("Select a clause to reset."); return; }
+  const id = active.id.split('-')[1];
+  progress[id] = {complete:0, c:0, pc:0, nc:0, status:"NA"};
+  buildTracker(); saveProgress();
+};
+
+/* ---------- Init ---------- */
+let currentRoute = {type:'overview'};
+function init(){
+  setCurrentAudit(auditId);
+  saveAuditIds();
+  buildLeftNav();
+  buildTracker();
+  buildBottomBar();
+  renderSavedAudits();
+  // Default landing: overview.html in viewer
+  openOverview();
+}
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,392 @@
+[
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for leadership commitment, accountability and direction for asset management?",
+    "options": [
+      "1 - Initial / Reactive: Asset management leadership, sponsorship and accountability is unclear or undocumented; intent is mostly reactive and not visibly linked to clear ownership and sustained commitment to asset value.",
+      "2 - Developing / Structured: Intent for asset management leadership, sponsorship and accountability is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset management leadership, sponsorship and accountability, with defined objectives, artefacts and expected outcomes for Leadership and People.",
+      "4 - Integrated / Managed: Direction for asset management leadership, sponsorship and accountability is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset management leadership, sponsorship and accountability is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for leadership commitment, accountability and direction for asset management?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset management leadership, sponsorship and accountability; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset management leadership, sponsorship and accountability exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset management leadership, sponsorship and accountability are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset management leadership, sponsorship and accountability is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset management leadership, sponsorship and accountability is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve leadership commitment, accountability and direction for asset management?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset management leadership, sponsorship and accountability; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset management leadership, sponsorship and accountability is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as leadership routines, governance forums, decision logs, objectives and visible sponsorship evidence is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset management leadership, sponsorship and accountability is available and used for routine planning, execution and assurance; typical artefacts include leadership routines, governance forums, decision logs, objectives and visible sponsorship evidence.",
+      "4 - Integrated / Managed: Information for asset management leadership, sponsorship and accountability is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset management leadership, sponsorship and accountability is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise clear ownership and sustained commitment to asset value."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "Implementation and integration",
+    "question": "Is leadership commitment, accountability and direction for asset management consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset management leadership, sponsorship and accountability is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset management leadership, sponsorship and accountability is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset management leadership, sponsorship and accountability is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset management leadership, sponsorship and accountability is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset management leadership, sponsorship and accountability is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves clear ownership and sustained commitment to asset value."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for leadership commitment, accountability and direction for asset management measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset management leadership, sponsorship and accountability is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset management leadership, sponsorship and accountability is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset management leadership, sponsorship and accountability is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset management leadership, sponsorship and accountability is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to clear ownership and sustained commitment to asset value.",
+      "5 - Optimised / Value-led: Performance of asset management leadership, sponsorship and accountability is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.2 Organisational Arrangements",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for roles, accountabilities, interfaces and decision rights?",
+    "options": [
+      "1 - Initial / Reactive: Organisational structure, roles, interfaces and decision rights is unclear or undocumented; intent is mostly reactive and not visibly linked to effective cross-functional coordination.",
+      "2 - Developing / Structured: Intent for organisational structure, roles, interfaces and decision rights is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for organisational structure, roles, interfaces and decision rights, with defined objectives, artefacts and expected outcomes for Leadership and People.",
+      "4 - Integrated / Managed: Direction for organisational structure, roles, interfaces and decision rights is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for organisational structure, roles, interfaces and decision rights is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.2 Organisational Arrangements",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for roles, accountabilities, interfaces and decision rights?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for organisational structure, roles, interfaces and decision rights; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for organisational structure, roles, interfaces and decision rights exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for organisational structure, roles, interfaces and decision rights are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for organisational structure, roles, interfaces and decision rights is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for organisational structure, roles, interfaces and decision rights is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.2 Organisational Arrangements",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve roles, accountabilities, interfaces and decision rights?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for organisational structure, roles, interfaces and decision rights; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for organisational structure, roles, interfaces and decision rights is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as RACI matrices, role descriptions, forums, escalation paths and interface maps is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for organisational structure, roles, interfaces and decision rights is available and used for routine planning, execution and assurance; typical artefacts include RACI matrices, role descriptions, forums, escalation paths and interface maps.",
+      "4 - Integrated / Managed: Information for organisational structure, roles, interfaces and decision rights is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for organisational structure, roles, interfaces and decision rights is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise effective cross-functional coordination."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.2 Organisational Arrangements",
+    "theme": "Implementation and integration",
+    "question": "Is roles, accountabilities, interfaces and decision rights consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Organisational structure, roles, interfaces and decision rights is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Organisational structure, roles, interfaces and decision rights is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Organisational structure, roles, interfaces and decision rights is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Organisational structure, roles, interfaces and decision rights is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Organisational structure, roles, interfaces and decision rights is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves effective cross-functional coordination."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.2 Organisational Arrangements",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for roles, accountabilities, interfaces and decision rights measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of organisational structure, roles, interfaces and decision rights is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of organisational structure, roles, interfaces and decision rights is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of organisational structure, roles, interfaces and decision rights is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of organisational structure, roles, interfaces and decision rights is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to effective cross-functional coordination.",
+      "5 - Optimised / Value-led: Performance of organisational structure, roles, interfaces and decision rights is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.3 Organisational Culture",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for behaviours, collaboration and culture supporting asset management outcomes?",
+    "options": [
+      "1 - Initial / Reactive: Asset management culture, behaviours and engagement is unclear or undocumented; intent is mostly reactive and not visibly linked to shared behaviours that support reliability, risk awareness and value.",
+      "2 - Developing / Structured: Intent for asset management culture, behaviours and engagement is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset management culture, behaviours and engagement, with defined objectives, artefacts and expected outcomes for Leadership and People.",
+      "4 - Integrated / Managed: Direction for asset management culture, behaviours and engagement is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset management culture, behaviours and engagement is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.3 Organisational Culture",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for behaviours, collaboration and culture supporting asset management outcomes?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset management culture, behaviours and engagement; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset management culture, behaviours and engagement exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset management culture, behaviours and engagement are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset management culture, behaviours and engagement is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset management culture, behaviours and engagement is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.3 Organisational Culture",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve behaviours, collaboration and culture supporting asset management outcomes?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset management culture, behaviours and engagement; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset management culture, behaviours and engagement is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as culture assessments, engagement evidence, leadership behaviours, learning records and improvement participation is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset management culture, behaviours and engagement is available and used for routine planning, execution and assurance; typical artefacts include culture assessments, engagement evidence, leadership behaviours, learning records and improvement participation.",
+      "4 - Integrated / Managed: Information for asset management culture, behaviours and engagement is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset management culture, behaviours and engagement is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise shared behaviours that support reliability, risk awareness and value."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.3 Organisational Culture",
+    "theme": "Implementation and integration",
+    "question": "Is behaviours, collaboration and culture supporting asset management outcomes consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset management culture, behaviours and engagement is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset management culture, behaviours and engagement is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset management culture, behaviours and engagement is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset management culture, behaviours and engagement is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset management culture, behaviours and engagement is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves shared behaviours that support reliability, risk awareness and value."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.3 Organisational Culture",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for behaviours, collaboration and culture supporting asset management outcomes measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset management culture, behaviours and engagement is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset management culture, behaviours and engagement is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset management culture, behaviours and engagement is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset management culture, behaviours and engagement is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to shared behaviours that support reliability, risk awareness and value.",
+      "5 - Optimised / Value-led: Performance of asset management culture, behaviours and engagement is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.4 Competence Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for competence requirements, development, validation and succession?",
+    "options": [
+      "1 - Initial / Reactive: Competence, capability and role-based learning is unclear or undocumented; intent is mostly reactive and not visibly linked to competent people performing asset management activities reliably.",
+      "2 - Developing / Structured: Intent for competence, capability and role-based learning is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for competence, capability and role-based learning, with defined objectives, artefacts and expected outcomes for Leadership and People.",
+      "4 - Integrated / Managed: Direction for competence, capability and role-based learning is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for competence, capability and role-based learning is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.4 Competence Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for competence requirements, development, validation and succession?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for competence, capability and role-based learning; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for competence, capability and role-based learning exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for competence, capability and role-based learning are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for competence, capability and role-based learning is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for competence, capability and role-based learning is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.4 Competence Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve competence requirements, development, validation and succession?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for competence, capability and role-based learning; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for competence, capability and role-based learning is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as competency frameworks, training matrices, assessments, authorisations and development plans is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for competence, capability and role-based learning is available and used for routine planning, execution and assurance; typical artefacts include competency frameworks, training matrices, assessments, authorisations and development plans.",
+      "4 - Integrated / Managed: Information for competence, capability and role-based learning is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for competence, capability and role-based learning is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise competent people performing asset management activities reliably."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.4 Competence Management",
+    "theme": "Implementation and integration",
+    "question": "Is competence requirements, development, validation and succession consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Competence, capability and role-based learning is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Competence, capability and role-based learning is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Competence, capability and role-based learning is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Competence, capability and role-based learning is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Competence, capability and role-based learning is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves competent people performing asset management activities reliably."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.4 Competence Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for competence requirements, development, validation and succession measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of competence, capability and role-based learning is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of competence, capability and role-based learning is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of competence, capability and role-based learning is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of competence, capability and role-based learning is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to competent people performing asset management activities reliably.",
+      "5 - Optimised / Value-led: Performance of competence, capability and role-based learning is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.5 Organisational Change Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for people-side change planning, engagement and adoption?",
+    "options": [
+      "1 - Initial / Reactive: Organisational change adoption and transition management is unclear or undocumented; intent is mostly reactive and not visibly linked to sustainable adoption of new asset management practices.",
+      "2 - Developing / Structured: Intent for organisational change adoption and transition management is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for organisational change adoption and transition management, with defined objectives, artefacts and expected outcomes for Leadership and People.",
+      "4 - Integrated / Managed: Direction for organisational change adoption and transition management is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for organisational change adoption and transition management is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.5 Organisational Change Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for people-side change planning, engagement and adoption?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for organisational change adoption and transition management; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for organisational change adoption and transition management exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for organisational change adoption and transition management are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for organisational change adoption and transition management is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for organisational change adoption and transition management is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.5 Organisational Change Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve people-side change planning, engagement and adoption?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for organisational change adoption and transition management; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for organisational change adoption and transition management is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as change plans, stakeholder impacts, training, adoption measures and benefit tracking is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for organisational change adoption and transition management is available and used for routine planning, execution and assurance; typical artefacts include change plans, stakeholder impacts, training, adoption measures and benefit tracking.",
+      "4 - Integrated / Managed: Information for organisational change adoption and transition management is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for organisational change adoption and transition management is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise sustainable adoption of new asset management practices."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.5 Organisational Change Management",
+    "theme": "Implementation and integration",
+    "question": "Is people-side change planning, engagement and adoption consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Organisational change adoption and transition management is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Organisational change adoption and transition management is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Organisational change adoption and transition management is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Organisational change adoption and transition management is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Organisational change adoption and transition management is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves sustainable adoption of new asset management practices."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.5 Organisational Change Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for people-side change planning, engagement and adoption measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of organisational change adoption and transition management is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of organisational change adoption and transition management is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of organisational change adoption and transition management is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of organisational change adoption and transition management is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to sustainable adoption of new asset management practices.",
+      "5 - Optimised / Value-led: Performance of organisational change adoption and transition management is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.6 Knowledge Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for capturing, protecting and applying organisational and asset knowledge?",
+    "options": [
+      "1 - Initial / Reactive: Knowledge capture, transfer and retention is unclear or undocumented; intent is mostly reactive and not visibly linked to retained organisational knowledge supporting better asset decisions.",
+      "2 - Developing / Structured: Intent for knowledge capture, transfer and retention is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for knowledge capture, transfer and retention, with defined objectives, artefacts and expected outcomes for Leadership and People.",
+      "4 - Integrated / Managed: Direction for knowledge capture, transfer and retention is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for knowledge capture, transfer and retention is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.6 Knowledge Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for capturing, protecting and applying organisational and asset knowledge?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for knowledge capture, transfer and retention; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for knowledge capture, transfer and retention exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for knowledge capture, transfer and retention are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for knowledge capture, transfer and retention is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for knowledge capture, transfer and retention is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.6 Knowledge Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve capturing, protecting and applying organisational and asset knowledge?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for knowledge capture, transfer and retention; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for knowledge capture, transfer and retention is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as lessons learned, standards, communities of practice, knowledge bases and succession evidence is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for knowledge capture, transfer and retention is available and used for routine planning, execution and assurance; typical artefacts include lessons learned, standards, communities of practice, knowledge bases and succession evidence.",
+      "4 - Integrated / Managed: Information for knowledge capture, transfer and retention is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for knowledge capture, transfer and retention is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise retained organisational knowledge supporting better asset decisions."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.6 Knowledge Management",
+    "theme": "Implementation and integration",
+    "question": "Is capturing, protecting and applying organisational and asset knowledge consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Knowledge capture, transfer and retention is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Knowledge capture, transfer and retention is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Knowledge capture, transfer and retention is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Knowledge capture, transfer and retention is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Knowledge capture, transfer and retention is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves retained organisational knowledge supporting better asset decisions."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "4.6 Knowledge Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for capturing, protecting and applying organisational and asset knowledge measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of knowledge capture, transfer and retention is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of knowledge capture, transfer and retention is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of knowledge capture, transfer and retention is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of knowledge capture, transfer and retention is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to retained organisational knowledge supporting better asset decisions.",
+      "5 - Optimised / Value-led: Performance of knowledge capture, transfer and retention is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  }
+]

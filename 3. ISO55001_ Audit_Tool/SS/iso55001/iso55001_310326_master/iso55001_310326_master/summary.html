@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ISO 55001 Summary</title>
+<style>  html{height:auto;min-height:100vh;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+    overflow-x:hidden;
+    overflow-y:hidden;
+  }
+:root{
+    /* Match site theme */
+    --cream:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --chip:#f3f4f6; --chip2:#eceef1;
+    --maxw:1480px; --content:90vw;
+
+    /* Type scale */
+    --fs-base:clamp(13px,1.2vw,15px);
+    --fs-h1:clamp(18px,2.2vw,22px);
+    --fs-h2:clamp(15px,1.8vw,18px);
+    --fs-meta:clamp(11px,1.05vw,12px);
+  }
+  *{box-sizing:border-box}
+  
+  
+
+  .wrap{width:min(100%,var(--content),var(--maxw)); margin:0 auto; padding:14px 16px 24px}
+  .topbar{
+    position:sticky; top:0; z-index:5; display:flex; gap:8px; align-items:center;
+    background:var(--cream); border-bottom:1px solid var(--line); padding:8px 0 10px;
+  }
+  .btn{appearance:none; border:1px solid var(--line); background:var(--chip); color:var(--ink);
+       padding:8px 12px; border-radius:10px; cursor:pointer}
+  .btn:hover{background:var(--chip2)}
+  .btn.danger{background:#ffecec; border-color:#ef9a9a}
+  .btn.print{background:#eef1ff; border-color:#b6c3ff}
+  .pill{display:inline-block; background:#fafafa; border:1px solid var(--line);
+        color:var(--muted); padding:6px 10px; border-radius:999px; font-size:var(--fs-meta)}
+
+  h1{font-size:var(--fs-h1); margin:10px 0 12px}
+  p{margin:8px 0; color:#374151}
+
+  /* Accordion */
+  .acc{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel); margin:12px 0}
+  .acc + .acc{margin-top:10px}
+  .acc-h{
+    width:100%; text-align:left; background:var(--panel); border:0; border-bottom:1px solid var(--line);
+    display:flex; gap:10px; align-items:center; padding:12px 14px; cursor:pointer; font-weight:700; font-size:var(--fs-h2)
+  }
+  .acc-h:focus{outline:2px solid var(--chip2)}
+  .acc-h .tag{font-size:var(--fs-meta); color:var(--muted); font-weight:600; margin-left:auto}
+  .acc-c{padding:12px 14px; display:none}
+  .acc.open .acc-c{display:block}
+  .acc.open .acc-h{background:#fafafa}
+
+  .grid{display:grid; gap:12px}
+  .note{color:var(--muted); font-size:var(--fs-meta)}
+  .bul{margin:6px 0 6px 18px}
+  .bul li{margin:4px 0}
+
+  @media print{
+    .topbar{display:none!important}
+    
+    .acc-c{display:block!important}
+    .acc-h{background:#fff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <button class="btn" id="expandAll">Expand all</button>
+    <button class="btn" id="collapseAll">Collapse all</button>
+    <button class="btn print" id="printBtn">Print</button>
+    <button class="btn danger" id="closeBtn">Close</button>
+    <span class="pill">ISO 55001:2024 — Summary</span>
+  </div>
+
+  <h1>ISO 55001 Asset Management System — Summary</h1>
+  <p class="note">This page summarises the AMS structure and intent, and provides concise guidance per clause for use during planning, audit kickoff, and leadership briefings.</p>
+
+  <!-- Overview -->
+  <section class="acc open">
+    <button class="acc-h">
+      Overview
+      <span class="tag">Strategy → Governance → Planning → Operation → Assurance → Improvement</span>
+    </button>
+    <div class="acc-c">
+      <div class="grid">
+        <p>The ISO 55001 Asset Management System (AMS) provides a structured, integrated framework to govern, operate, and continually improve asset-intensive organisations. It aligns decisions and resources to organisational purpose, value, risk appetite, and performance expectations to ensure assets deliver sustained value through the lifecycle while maintaining compliance, resilience, and financial responsibility.</p>
+        <p>Foundations establish scope, terms, and normative references to ensure common language and consistent decision-making across functions and documentation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clause 4 -->
+  <section class="acc open">
+    <button class="acc-h">
+      Clause 4 — Context of the Organisation
+      <span class="tag">Context • Stakeholders • Scope • Decision model</span>
+    </button>
+    <div class="acc-c">
+      <ul class="bul">
+        <li>Establish internal/external context, stakeholder needs, AMS scope/boundaries, and the cost–risk–performance decision approach.</li>
+        <li>Align strategic intent and stakeholder expectations to lifecycle plans and operational actions.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Clause 5 -->
+  <section class="acc">
+    <button class="acc-h">
+      Clause 5 — Leadership
+      <span class="tag">Policy • Roles • Accountability</span>
+    </button>
+    <div class="acc-c">
+      <ul class="bul">
+        <li>Leadership directs and supports the AMS, approves policy, and ensures roles and authorities are defined, understood, and resourced.</li>
+        <li>Embedding asset stewardship within governance and strategy execution is essential for maturity.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Clause 6 -->
+  <section class="acc">
+    <button class="acc-h">
+      Clause 6 — Planning
+      <span class="tag">Risks & Opportunities • Objectives • Plans</span>
+    </button>
+    <div class="acc-c">
+      <ul class="bul">
+        <li>Identify and treat risks/opportunities, set measurable objectives, and define plans to achieve them.</li>
+        <li>Integrate lifecycle planning, risk-based prioritisation, and change control to drive evidence-based decisions and value creation.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Clause 7 -->
+  <section class="acc">
+    <button class="acc-h">
+      Clause 7 — Support
+      <span class="tag">Resources • Competence • Comms • Information</span>
+    </button>
+    <div class="acc-c">
+      <ul class="bul">
+        <li>Provide resources, competence frameworks, awareness and communication, and controlled documentation, data, and knowledge systems.</li>
+        <li>Accuracy, governance, and integration of information are core enablers for decision-making.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Clause 8 -->
+  <section class="acc">
+    <button class="acc-h">
+      Clause 8 — Operation
+      <span class="tag">Operational Control • MoC • Providers • Performance</span>
+    </button>
+    <div class="acc-c">
+      <ul class="bul">
+        <li>Plan and control lifecycle activities via reliable processes aligned to the AMS; use risk insights, condition data, and reliability practices.</li>
+        <li>Change management and contractor control maintain system integrity and compliance.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Clause 9 -->
+  <section class="acc">
+    <button class="acc-h">
+      Clause 9 — Performance Evaluation
+      <span class="tag">Monitoring • Audit • Management Review</span>
+    </button>
+    <div class="acc-c">
+      <ul class="bul">
+        <li>Monitor, measure, analyse, and evaluate performance; run risk-based internal audits; conduct management reviews to assure suitability and effectiveness.</li>
+        <li>Performance insights inform decisions, escalate risks, and reinforce improvement.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Clause 10 -->
+  <section class="acc">
+    <button class="acc-h">
+      Clause 10 — Improvement
+      <span class="tag">Nonconformity • Corrective • Predictive</span>
+    </button>
+    <div class="acc-c">
+      <ul class="bul">
+        <li>Identify and act on improvement opportunities; manage nonconformities with evidence-based root cause analysis and verify corrective actions.</li>
+        <li>Use predictive/anticipatory actions to prevent potential failures and lift maturity.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- IMS & How this summary is used -->
+  <section class="acc">
+    <button class="acc-h">
+      Using this Summary in the Audit
+      <span class="tag">Kickoff • Guidance • Links</span>
+    </button>
+    <div class="acc-c">
+      <ul class="bul">
+        <li>Use at audit kickoff to brief stakeholders on scope, intent, and expectations.</li>
+        <li>Link each clause overview to its detailed **Context & Purpose** tab and clause workspace questions.</li>
+        <li>Capture observations in clause notes; escalate themes into the report and management review inputs.</li>
+      </ul>
+      <p class="note">Tip: Print this page or export as PDF for the entrance/exit meetings.</p>
+    </div>
+  </section>
+</div>
+
+<script>
+/* ---------- Accordion behaviours ---------- */
+function setOpen(el, open){
+  el.classList.toggle('open', !!open);
+}
+function expandAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,true)); emitHeightSoon(); }
+function collapseAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,false)); emitHeightSoon(); }
+
+/* ---------- Topbar buttons ---------- */
+document.getElementById('expandAll').onclick=expandAll;
+document.getElementById('collapseAll').onclick=collapseAll;
+document.getElementById('printBtn').onclick=()=>window.print();
+document.getElementById('closeBtn').onclick=()=>postParent({type:'summary:close'});
+
+/* ---------- Parent messaging for fit ---------- */
+function postParent(p){ try{ window.parent && window.parent!==window && window.parent.postMessage(p,'*'); }catch(e){} }
+function emitHeight(){
+  const h=Math.max(720,
+    document.body.scrollHeight, document.documentElement.scrollHeight,
+    document.body.offsetHeight, document.documentElement.offsetHeight);
+  postParent({type:'summary:height', h});
+}
+let emitTimer=null;
+function emitHeightSoon(){ clearTimeout(emitTimer); emitTimer=setTimeout(emitHeight, 40); }
+
+(function(){
+  const accs = Array.from(document.querySelectorAll('.acc'));
+  if (!accs.length) return;
+  const heads = accs.map(a => a.querySelector('.acc-h')).filter(Boolean);
+
+  // Start with all accordions closed
+  accs.forEach(a => setOpen(a, false));
+
+  heads.forEach(head => {
+    if (!head) return;
+    head.style.cursor = 'pointer';
+    head.addEventListener('click', () => {
+      const acc = head.parentElement;
+      if (!acc) return;
+      const isOpen = acc.classList.contains('open');
+
+      // Close all
+      accs.forEach(a => setOpen(a, false));
+
+      // Toggle clicked
+      if (!isOpen) {
+        setOpen(acc, true);
+      }
+
+      try { emitHeightSoon(); } catch(e){}
+    });
+  });
+})();
+
+window.addEventListener('resize', emitHeightSoon);
+if(document.fonts && document.fonts.ready){ document.fonts.ready.then(emitHeightSoon); }
+new ResizeObserver(emitHeightSoon).observe(document.body);
+
+/* ---------- Init ---------- */
+(function init(){
+  document.querySelectorAll('.acc').forEach(a=>setOpen(a,false));
+  postParent({type:'summary:ready'});
+  emitHeightSoon();
+})();
+</script>
+</body>
+</html>

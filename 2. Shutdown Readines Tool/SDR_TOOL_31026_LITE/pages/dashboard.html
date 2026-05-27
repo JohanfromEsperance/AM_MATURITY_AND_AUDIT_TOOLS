@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shutdown Readiness — Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Chart.js + DataLabels -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0"></script>
+  <style>
+    :root { --egg:#f7f5f0; --ink:#24303a; --line:#dadfe6; --ok:#4caf50; --bad:#e57373; }
+    *{box-sizing:border-box}
+    html,body{
+      margin:0;padding:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:#fff;color:var(--ink);
+      overflow-anchor:none; scroll-behavior:auto;
+    }
+    /* Unified top button style (same as index) */
+    .topbar{
+      position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line);
+      display:flex; align-items:center; justify-content:space-between; gap:8px; padding:10px 14px;
+    }
+    .top-btn{
+      appearance:none; border:1px solid #d5dbe3; background:#fff; color:#24303a;
+      border-radius:10px; padding:.45rem .9rem; font-weight:600; cursor:pointer;
+      box-shadow:0 1px 1px rgba(0,0,0,.04);
+      transition:background .15s ease, border-color .15s ease, transform .02s ease;
+    }
+    .top-btn:hover{ background:#f6f8fb; border-color:#c8cfda }
+    .top-btn:active{ transform:translateY(1px) }
+
+    .wrap{max-width:1200px; margin:0 auto; padding:16px}
+    .card{background:var(--egg); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:16px}
+    h1,h2{margin:.2rem 0 .6rem}
+    .meta{color:#66727f; font-size:.95rem}
+
+    /* Chart area fixed height to avoid layout shifts while Chart.js paints */
+    .chart-shell{height:340px; position:relative}
+    .chart-shell canvas{position:absolute; inset:0; width:100% !important; height:100% !important}
+
+    /* Compact matrix styles */
+    .grid-wrap{overflow:auto; border:1px solid var(--line); border-radius:12px}
+    table.matrix{
+      border-collapse:separate; border-spacing:0; width:100%;
+      font-size:.76rem;
+    }
+    /* Darker gridlines per your preference */
+    .matrix th, .matrix td{
+      border-bottom:1px solid #a5acb3;  /* darker */
+      border-right:1px solid #a5acb3;   /* darker */
+      padding:2px 3px; text-align:center; white-space:nowrap;
+    }
+    .matrix th:first-child, .matrix td:first-child{
+      position:sticky; left:0; background:#fafbfe; z-index:1;
+    }
+    .matrix tr:first-child th{ position:sticky; top:0; background:#fafbfe; z-index:2; border-bottom:1px solid #707781 !important }
+
+    /* tiny status boxes (12x12) */
+    .box{ display:inline-block; width:12px; height:12px; border-radius:2px; border:1px solid rgba(0,0,0,.06) }
+    .ok{ background:var(--ok) }
+    .bad{ background:var(--bad) }
+
+    /* hide padding/borders beyond a category's question count */
+    .none{
+      border-right:none !important; border-bottom:none !important;
+      padding:0 !important; background:transparent !important;
+    }
+
+    @media print{ .topbar{display:none} .wrap{padding:0} .card{border:0; background:#fff; margin:0 0 8px} }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div style="font-weight:800">Shutdown Readiness — Dashboard</div>
+    <div>
+      <button class="top-btn" onclick="window.print()">Print</button>
+      <button class="top-btn" onclick="window.close()">Close</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="card">
+      <h1 id="title">Audit: —</h1>
+      <div class="meta" id="meta">Loading…</div>
+    </div>
+
+    <div class="card">
+      <h2>Category Progress</h2>
+      <div class="chart-shell"><canvas id="catChart"></canvas></div>
+      <div style="display:flex; gap:16px; align-items:center; font-size:.9rem; color:#485665; margin-top:8px">
+        <span><span style="width:14px;height:14px;border-radius:3px;display:inline-block;margin-right:6px;border:1px solid rgba(0,0,0,.08);background:var(--ok)"></span>Answered</span>
+        <span><span style="width:14px;height:14px;border-radius:3px;display:inline-block;margin-right:6px;border:1px solid rgba(0,0,0,.08);background:var(--bad)"></span>Unanswered</span>
+        <span><span style="width:14px;height:14px;border-radius:3px;display:inline-block;margin-right:6px;border:1px solid rgba(0,0,0,.08);background:#8ab6ff"></span>Percent complete (line)</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Question Coverage Matrix</h2>
+      <div class="grid-wrap">
+        <table class="matrix" id="matrix"></table>
+      </div>
+    </div>
+  </div>
+
+<script>
+/* ===== Scroll guards ===== */
+try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch {}
+function holdScroll(fn){ const x = scrollX, y = scrollY; try{ fn(); } finally { scrollTo(x, y); } }
+
+/* ===== State ===== */
+const STORAGE_KEY = 'sr_state_v1_2';
+function loadState(){ try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch { return {}; } }
+const state = loadState();
+
+const categories = [
+  { key:'management',    label:'Management' },
+  { key:'safety',        label:'Safety' },
+  { key:'sow',           label:'SOW' },
+  { key:'timeline',      label:'Timeline' },
+  { key:'engineering',   label:'Engineering' },
+  { key:'hr',            label:'HR / ER' },
+  { key:'supply',        label:'Supply / Spares' },
+  { key:'cost',          label:'Cost Control' },
+  { key:'quality',       label:'Quality / Risk' },
+  { key:'logistics',     label:'Logistics' },
+  { key:'contractor',    label:'Contractors' },
+  { key:'commissioning', label:'Commissioning' },
+];
+
+document.getElementById('title').textContent = `Audit: ${state.auditName || 'Unnamed audit'}`;
+const scored = Object.values(state.scores||{}).filter(v => Number(v) > 0);
+const overallPct = scored.length ? Math.round((scored.reduce((a,b)=>a+Number(b),0) / (scored.length*5)) * 100) : 0;
+document.getElementById('meta').textContent =
+  `Generated: ${new Date().toLocaleString()} • Sections scored: ${scored.length}/12 • Overall readiness: ${overallPct}%`;
+
+/* ===== Metrics ===== */
+function answeredCount(sheet){
+  if (!sheet || !sheet.ans) return 0;
+  let n = 0;
+  for (const k of Object.keys(sheet.ans)){
+    const v = Number(sheet.ans[k]);
+    if (!Number.isNaN(v) && v >= 1 && v <= 5) n++;
+  }
+  return n;
+}
+function totalQuestions(sheet){
+  if (!sheet) return 0;
+  const a = new Set(Object.keys(sheet.ans || {}));
+  for (const k of Object.keys(sheet.cmt || {})){
+    const base = k.replace(/_c.*$/,'');
+    a.add(base);
+  }
+  return a.size;
+}
+
+const perCat = categories.map(c => {
+  const sheet = (state.sheets && state.sheets[c.key]) || {ans:{}, cmt:{}};
+  const answered = answeredCount(sheet);
+  const total = Math.max(totalQuestions(sheet), answered);
+  const pct = total ? Math.round((answered/total)*100) : 0;
+  return { key:c.key, label:c.label, answered, total, pct, sheet };
+});
+
+/* ===== Chart (stacked bars + line), no layout shifts ===== */
+Chart.register(ChartDataLabels);
+const labels = perCat.map(x => x.label);
+const answeredData   = perCat.map(x => x.answered);
+const unansweredData = perCat.map(x => Math.max(x.total - x.answered, 0));
+const pctForLabel    = perCat.map(x => x.pct);
+
+holdScroll(() => {
+  const ctx = document.getElementById('catChart').getContext('2d');
+  new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [
+        { label: 'Answered',   data: answeredData,   stack: 'q', backgroundColor: getComputedStyle(document.documentElement).getPropertyValue('--ok').trim() },
+        { label: 'Unanswered', data: unansweredData, stack: 'q', backgroundColor: getComputedStyle(document.documentElement).getPropertyValue('--bad').trim() },
+        {
+          type: 'line',
+          label: 'Percent complete',
+          data: perCat.map(x => x.answered),   // line shares the bar scale
+          borderWidth: 2, borderColor: '#8ab6ff', pointRadius: 2.5, tension: 0.2, yAxisID: 'y'
+        }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false, animation: { duration: 0 },
+      scales: {
+        x: { stacked: true, grid: { display:false } },
+        y: { stacked: true, beginAtZero: true, ticks: { precision:0 }, title: { display:true, text:'Questions' } }
+      },
+      plugins: {
+        legend: { display: true },
+        datalabels: {
+          anchor: 'end', align: 'end', offset: 2,
+          formatter: (value, ctx) => {
+            if (ctx.datasetIndex !== 1) return '';
+            const i = ctx.dataIndex, a = answeredData[i], u = unansweredData[i], t = a+u, p = pctForLabel[i];
+            return t ? `${p}% (${a}/${t})` : '';
+          },
+          font: { weight: '700' }
+        }
+      }
+    }
+  });
+});
+
+/* ===== Compact matrix ===== */
+const matrix = document.getElementById('matrix');
+// tallest column decides number of rows
+const maxQ = perCat.reduce((m, r) => Math.max(m, r.total), 0);
+
+function buildMatrixFragment(){
+  const frag = document.createDocumentFragment();
+
+  // header
+  const thead = document.createElement('thead');
+  const hrow = document.createElement('tr');
+  hrow.innerHTML = `<th>#</th>${perCat.map(c => `<th>${c.label}</th>`).join('')}`;
+  thead.appendChild(hrow);
+  frag.appendChild(thead);
+
+  // body
+  const tbody = document.createElement('tbody');
+  for (let q = 1; q <= maxQ; q++){
+    const tr = document.createElement('tr');
+
+    // row number
+    const first = document.createElement('td'); first.textContent = q;
+    first.style.fontWeight = '700';
+    tr.appendChild(first);
+
+    perCat.forEach(c => {
+      const td = document.createElement('td');
+
+      if (q <= c.total) {
+        const keys = Object.keys(c.sheet.ans || {});
+        const keyAt = keys[q-1];
+        const answered = keyAt ? (Number(c.sheet.ans[keyAt]) >= 1) : false;
+        const box = document.createElement('span');
+        box.className = 'box ' + (answered ? 'ok' : 'bad');
+        td.appendChild(box);
+      } else {
+        td.className = 'none';
+      }
+      tr.appendChild(td);
+    });
+
+    tbody.appendChild(tr);
+  }
+
+  frag.appendChild(tbody);
+  return frag;
+}
+
+holdScroll(() => {
+  matrix.innerHTML = '';
+  matrix.appendChild(buildMatrixFragment());
+});
+</script>
+</body>
+</html>

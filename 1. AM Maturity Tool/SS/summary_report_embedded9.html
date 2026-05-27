@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AM8760 Summary Report</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f9f9f9;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background: #003366;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #eef5ff;
+    }
+    #radarChart {
+      margin-top: 20px;
+      max-width: 100%;
+      max-height: 400px;
+    }
+    .actions {
+      text-align: center;
+    }
+    .buttons {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="reportContainer">
+    <h2 style="text-align:center;">AM8760 Summary Report</h2>
+
+    <table id="summaryTable">
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Questions</th>
+          <th>Answered</th>
+          <th>Average Rating</th>
+          <th>Completion (%)</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <canvas id="radarChart"></canvas>
+
+    <div class="buttons actions">
+      <button onclick="loadRadarChart()">📊 Generate Spider Chart</button>
+      <button onclick="exportPDF()">📄 Export as PDF</button>
+    </div>
+  </div>
+
+  <script src="radar_chart.js"></script>
+  <script>
+    function loadSummaryTable() {
+      const tbody = document.querySelector("#summaryTable tbody");
+      tbody.innerHTML = "";
+
+      for (let i = 1; i <= 7; i++) {
+        let data = [];
+        try {
+          data = JSON.parse(localStorage.getItem(`subject${i}Responses`)) || [];
+        } catch (e) {
+          console.error("Invalid JSON for subject " + i, e);
+        }
+
+        if (data.length === 0) continue;
+
+        const answered = data.filter(r => r.rating).length;
+        const total = data.length;
+        const ratingSum = data.reduce((sum, r) => sum + parseInt(r.rating || 0), 0);
+        const avg = answered ? (ratingSum / total).toFixed(2) : "0.00";
+        const percent = ((answered / total) * 100).toFixed(0);
+
+        const row = document.createElement("tr");
+        row.innerHTML = `
+          <td>Subject ${i}</td>
+          <td>${total}</td>
+          <td>${answered}</td>
+          <td>${avg}</td>
+          <td>${percent}%</td>
+        `;
+        tbody.appendChild(row);
+      }
+    }
+
+    async function exportPDF() {
+      const container = document.getElementById('reportContainer');
+      const canvas = await html2canvas(container);
+      const imgData = canvas.toDataURL('image/png');
+      const { jsPDF } = window.jspdf;
+      const pdf = new jsPDF({
+        orientation: 'portrait',
+        unit: 'pt',
+        format: 'a4'
+      });
+
+      const imgProps = pdf.getImageProperties(imgData);
+      const pdfWidth = pdf.internal.pageSize.getWidth();
+      const pdfHeight = (imgProps.height * pdfWidth) / imgProps.width;
+
+      pdf.addImage(imgData, 'PNG', 0, 0, pdfWidth, pdfHeight);
+      pdf.save("AM8760_Summary_Report.pdf");
+    }
+
+    document.addEventListener("DOMContentLoaded", loadSummaryTable);
+  </script>
+</body>
+</html>

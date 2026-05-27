@@ -1,0 +1,257 @@
+[
+  {
+    "element": "6.1 Actions to address risks and opportunities",
+    "theme": "ISO 6 / Governance intent",
+    "question": "Is there approved governance that defines how 6.1 Actions to address risks and opportunities is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.1 Actions to address risks and opportunities is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.1 Actions to address risks and opportunities exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.1 Actions to address risks and opportunities is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.1 Actions to address risks and opportunities is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.1 Actions to address risks and opportunities is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.1 Actions to address risks and opportunities",
+    "theme": "ISO 6 / Process design",
+    "question": "Is there a defined, repeatable process for 6.1 Actions to address risks and opportunities that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.1 Actions to address risks and opportunities is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.1 Actions to address risks and opportunities exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.1 Actions to address risks and opportunities is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.1 Actions to address risks and opportunities is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.1 Actions to address risks and opportunities is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.1 Actions to address risks and opportunities",
+    "theme": "ISO 6 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 6.1 Actions to address risks and opportunities is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.1 Actions to address risks and opportunities is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.1 Actions to address risks and opportunities exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.1 Actions to address risks and opportunities is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.1 Actions to address risks and opportunities is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.1 Actions to address risks and opportunities is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.1 Actions to address risks and opportunities",
+    "theme": "ISO 6 / Integration and decision making",
+    "question": "Is 6.1 Actions to address risks and opportunities integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.1 Actions to address risks and opportunities is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.1 Actions to address risks and opportunities exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.1 Actions to address risks and opportunities is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.1 Actions to address risks and opportunities is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.1 Actions to address risks and opportunities is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.1 Actions to address risks and opportunities",
+    "theme": "ISO 6 / Review and improvement",
+    "question": "Is 6.1 Actions to address risks and opportunities periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.1 Actions to address risks and opportunities is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.1 Actions to address risks and opportunities exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.1 Actions to address risks and opportunities is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.1 Actions to address risks and opportunities is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.1 Actions to address risks and opportunities is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.2 Asset management objectives and planning",
+    "theme": "ISO 6 / Governance intent",
+    "question": "Is there approved governance that defines how 6.2 Asset management objectives and planning is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.2 Asset management objectives and planning is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.2 Asset management objectives and planning exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.2 Asset management objectives and planning is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.2 Asset management objectives and planning is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.2 Asset management objectives and planning is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.2 Asset management objectives and planning",
+    "theme": "ISO 6 / Process design",
+    "question": "Is there a defined, repeatable process for 6.2 Asset management objectives and planning that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.2 Asset management objectives and planning is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.2 Asset management objectives and planning exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.2 Asset management objectives and planning is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.2 Asset management objectives and planning is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.2 Asset management objectives and planning is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.2 Asset management objectives and planning",
+    "theme": "ISO 6 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 6.2 Asset management objectives and planning is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.2 Asset management objectives and planning is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.2 Asset management objectives and planning exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.2 Asset management objectives and planning is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.2 Asset management objectives and planning is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.2 Asset management objectives and planning is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.2 Asset management objectives and planning",
+    "theme": "ISO 6 / Integration and decision making",
+    "question": "Is 6.2 Asset management objectives and planning integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.2 Asset management objectives and planning is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.2 Asset management objectives and planning exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.2 Asset management objectives and planning is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.2 Asset management objectives and planning is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.2 Asset management objectives and planning is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.2 Asset management objectives and planning",
+    "theme": "ISO 6 / Review and improvement",
+    "question": "Is 6.2 Asset management objectives and planning periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.2 Asset management objectives and planning is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.2 Asset management objectives and planning exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.2 Asset management objectives and planning is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.2 Asset management objectives and planning is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.2 Asset management objectives and planning is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.3 Planificación of changes",
+    "theme": "ISO 6 / Governance intent",
+    "question": "Is there approved governance that defines how 6.3 Planificación of changes is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.3 Planificación of changes is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.3 Planificación of changes exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.3 Planificación of changes is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.3 Planificación of changes is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.3 Planificación of changes is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.3 Planificación of changes",
+    "theme": "ISO 6 / Process design",
+    "question": "Is there a defined, repeatable process for 6.3 Planificación of changes that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.3 Planificación of changes is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.3 Planificación of changes exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.3 Planificación of changes is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.3 Planificación of changes is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.3 Planificación of changes is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.3 Planificación of changes",
+    "theme": "ISO 6 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 6.3 Planificación of changes is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.3 Planificación of changes is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.3 Planificación of changes exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.3 Planificación of changes is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.3 Planificación of changes is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.3 Planificación of changes is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.3 Planificación of changes",
+    "theme": "ISO 6 / Integration and decision making",
+    "question": "Is 6.3 Planificación of changes integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.3 Planificación of changes is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.3 Planificación of changes exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.3 Planificación of changes is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.3 Planificación of changes is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.3 Planificación of changes is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "6.3 Planificación of changes",
+    "theme": "ISO 6 / Review and improvement",
+    "question": "Is 6.3 Planificación of changes periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 6.3 Planificación of changes is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 6.3 Planificación of changes exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 6.3 Planificación of changes is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for objectives, risk based planning and change control.",
+      "4 - Integrado / Gestionado: 6.3 Planificación of changes is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 6.3 Planificación of changes is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 6 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "6",
+    "gfmamOverlay": "Strategic Planificación, Risk and Objectives",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  }
+]

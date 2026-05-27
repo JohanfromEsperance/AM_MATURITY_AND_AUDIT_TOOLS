@@ -1,0 +1,366 @@
+/* styles.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend&display=swap');
+
+/* Universal font */
+* {
+  font-family: 'Lexend', sans-serif;
+}
+
+/* Layout */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e7e7e7;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  }
+
+header {
+  height: 11%;
+  width: 100%;
+  text-align: center;
+    background-color: rgba(247, 244, 240, 0.9);  /* 0.5 = 50% opacity */
+  position: relative;
+  box-sizing: border-box;
+}
+
+.logo {
+  position: absolute;
+  top: 0;
+  left: 0;                        /* adjust as needed */
+  box-sizing: border-box;         /* ensures padding is counted within width/height */
+  padding: 5px;                  /* desired space around the image */
+    /* Reduce the “content‐box” dimensions to allow for padding */
+  width: calc(20% - 20px);        /* subtract horizontal padding (10px × 2) */
+  height: calc(100% - 20px);      /* subtract vertical padding (10px × 2) */
+  object-fit: contain;
+}
+
+.left-logo {
+  left: 0;
+}
+
+.right-logo {
+  right: 0;
+}
+
+.header-title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #003366;
+  margin: 0.5rem 0 0.25rem;
+  text-align: center;
+}
+
+.header-subtitle {
+  font-size: 1.25rem;
+  color: #333;
+  margin: 0;
+  text-align: center;
+}
+
+nav {
+  background-color: rgba(193, 228, 220, 0.5);  /* 0.5 = 50% opacity */
+  overflow: hidden;
+  width: 100%;
+  display: flex;
+  justify-content: normal;
+  box-sizing: border-box;
+}
+
+nav a {
+  display: block;
+  color: #000;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  flex: 1;
+  font-size: 1rem;
+}
+
+nav a:hover {
+  background-color: rgba(81, 224, 194, 0.6);  /* 0.5 = 50% opacity */
+  color: black;
+}
+
+.container {
+  display: flex;
+  flex: 1;
+  height: 60vh;
+  box-sizing: border-box;
+}
+
+.sidebar-left, .sidebar-right {
+  width: 15%;
+ background-color: rgba(245,240,234, 0.2);  /* 0.5 = 50% opacity */
+  padding: 1px;
+  color: #000;
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  overflow-y: auto;
+}
+
+.sidebar-left a, .sidebar-right a {
+  padding: 5px;
+  display: block;
+  color: black;
+  text-decoration: none;
+  margin-bottom: 5px;
+  border-radius: 10px;
+background-color: rgba(245,240,234, 1.0);  /* 0.5 = 50% opacity */
+}
+
+.sidebar-left a:hover, .sidebar-right a:hover {
+  background-color: #aeafb6;
+}
+
+.main-content {
+  width: 70%;
+  padding: 30px;
+  background-color: rgba(245, 240, 234, 0.8);  /* 80% opacity */
+  overflow-y: auto;
+  overflow-x: auto;
+  margin: 0 auto;             /* centers the content horizontally */
+  display: block;            /* ensures margin: auto works properly */
+}
+
+.main-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #002244;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.footer {
+  background-color: #51e0c2;
+  padding: 1px;
+  text-align: center;
+}
+
+.footer-line {
+  border: none;
+  border-top: 2px solid black;
+  margin: 1px auto;
+  width: 80%;
+}
+
+.footer-text {
+  font-size: 0.5rem;
+  color: black;
+  text-align: center;
+}
+
+.responsive-text {
+  font-size: clamp(0.5rem, 1.0vw, 1.5rem);
+  color: black;
+}
+
+.responsive-link {
+  font-size: clamp(0.5rem, 1.0vw, 1.0rem);
+  background-color: rgb(186, 184, 189);
+  color: black;
+}
+.page-section {
+  padding: 20px;
+  background-color: #e7e7e7;
+  color: #000;
+  font-family: 'Lexend', sans-serif;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  color: #002244;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.section-intro {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.section-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.column-box {
+  flex: 1;
+  min-width: 250px;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  padding: 15px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.section-image {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.section-summary {
+  margin-top: 30px;
+  background-color: #f8f8f8;
+  padding: 15px;
+  border-left: 4px solid #003366;
+}
+/* Table style for .main-content */
+.am-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #fff;
+  font-size: clamp(0.75rem, 1vw, 1rem);
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+.am-table th, .am-table td {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  text-align: left;
+  vertical-align: top;
+}
+.am-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+  color: #000;
+}
+.am-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+.financial-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+.financial-table th,
+.financial-table td {
+  padding: 8px;
+  border: 1px solid #ccc;
+  text-align: left;
+  font-size: clamp(0.6rem, 0.9vw, 1rem);
+}
+
+.financial-table th {
+  background-color: #d3d3d3;
+  font-weight: bold;
+}
+.asset-table-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.asset-table-scroll {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+.asset-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.asset-table th,
+.asset-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.asset-table th {
+  background-color: lightblue;
+  font-weight: bold;
+}
+
+.asset-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.table-note {
+  font-size: 0.35em;
+  margin-top: 12px;
+  color: #444;
+}
+.risk-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  text-align: center;
+}
+
+.risk-table th, .risk-table td {
+  padding: 10px;
+  border: 1px solid #999;
+  font-size: clamp(0.6rem, 1vw, 1rem);
+}
+
+.risk-label {
+  text-align: left;
+  font-weight: bold;
+  background-color: #f2f2f2;
+}
+
+.risk-low {
+  background-color: #A9DFBF;
+}
+
+.risk-medium {
+  background-color: #F9E79F;
+}
+
+.risk-high {
+  background-color: #F5B7B1;
+}
+
+.risk-extreme {
+  background-color: #E74C3C;
+  color: white;
+}
+.dynamic-section {
+  padding: 1rem;
+  overflow-y: auto;
+  overflow-x: auto;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.responsive-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  font-size: clamp(0.7rem, 0.8vw, 1rem);
+}
+
+.responsive-table th,
+.responsive-table td {
+  border: 1px solid #aaa;
+  padding: 0.5rem;
+  text-align: left;
+  vertical-align: top;
+  word-wrap: break-word;
+}
+
+.responsive-table th {
+  background-color: #ddeeff;
+  font-weight: bold;
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Shutdown Readiness — Spider</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <style>
+    :root { --egg:#f7f5f0; --ink:#24303a; --line:#dadfe6; }
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:var(--ink);margin:0;background:#fff}
+    .wrap{max-width:1100px;margin:0 auto;padding:16px}
+    .card{background:var(--egg);border:1px solid var(--line);border-radius:14px;padding:16px}
+    h1{margin:0 0 10px;font-size:1.4rem}
+    .sub{color:#66727f;margin-bottom:12px}
+    .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}
+    .btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .8rem;font-weight:600;cursor:pointer}
+    /* Fix canvas layout so it doesn't resize-loop */
+    #canvasWrap{width:100%;height:520px}
+    canvas{width:100%;height:100%}
+    @media print{ .toolbar{display:none} .card{border:0;background:#fff} body{background:#fff} }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Shutdown Readiness • Spider (1–5)</h1>
+      <div class="sub" id="meta">Loading latest category scores…</div>
+      <div class="toolbar">
+        <button class="btn" id="btnRefresh">Refresh</button>
+        <button class="btn" id="btnPrint">Print</button>
+        <button class="btn" id="btnSave">Save PNG</button>
+      </div>
+      <div id="canvasWrap"><canvas id="spider"></canvas></div>
+    </div>
+  </div>
+
+  <script>
+    const meta = document.getElementById('meta');
+    const ctx  = document.getElementById('spider').getContext('2d');
+    let chart, gotDataOnce = false;
+
+    const BAND_COLORS = ['#ffb3b3','#ffe4c9','#fff6c9','#dcf8d6','#cff6d1'];
+    const radialBandsPlugin = {
+      id: 'radialBands',
+      beforeDraw(chart) {
+        const {ctx, scales} = chart;
+        const r = scales.r; if(!r) return;
+        const cx=r.xCenter, cy=r.yCenter;
+        for (let i=0;i<5;i++){
+          const inner=r.getDistanceFromCenterForValue(i);
+          const outer=r.getDistanceFromCenterForValue(i+1);
+          ctx.save(); ctx.beginPath();
+          ctx.arc(cx,cy,outer,0,Math.PI*2);
+          ctx.arc(cx,cy,inner,0,Math.PI*2,true);
+          ctx.closePath();
+          ctx.fillStyle=BAND_COLORS[i]; ctx.fill(); ctx.restore();
+        }
+      }
+    };
+
+    function render(labels, values){
+      if (chart) chart.destroy();
+      chart = new Chart(ctx, {
+        type: 'radar',
+        data: { labels, datasets: [{
+          label: 'Category score (1–5)',
+          data: values, fill:true, borderWidth:2,
+          backgroundColor:'rgba(74,123,220,.18)', borderColor:'rgba(74,123,220,.9)',
+          pointRadius:3, pointHoverRadius:5
+        }]},
+        options: {
+          responsive:true, maintainAspectRatio:false, animation:{duration:250},
+          scales:{ r:{ beginAtZero:true, min:0, max:5, ticks:{stepSize:1, showLabelBackdrop:false},
+                       grid:{ color:'rgba(36,48,58,.15)' }, angleLines:{ color:'rgba(36,48,58,.15)' },
+                       pointLabels:{ color:'#24303a', font:{weight:600} } } },
+          plugins:{ legend:{display:false}, tooltip:{ callbacks:{
+            label(c){ return `${c.label}: ${c.formattedValue}/5`; }
+          }}}
+        },
+        plugins:[radialBandsPlugin]
+      });
+      const filled = values.filter(v => Number(v) > 0).length;
+      meta.textContent = `Updated ${new Date().toLocaleString()} • ${filled}/12 categories scored`;
+    }
+
+    // One-time message listener (NOT inside loadData)
+    window.addEventListener('message', function(ev){
+      if (!ev.data || ev.data.type !== 'sr:scores') return;
+      const p = ev.data.payload || {};
+      if (Array.isArray(p.labels) && Array.isArray(p.values)) {
+        gotDataOnce = true;
+        try{ localStorage.setItem('sr_spider', JSON.stringify(p)); }catch{}
+        render(p.labels, p.values.map(Number));
+      }
+    }, { once:false });
+
+    function tryLocal(){
+      try{
+        const cache = JSON.parse(localStorage.getItem('sr_spider') || 'null');
+        if (cache && Array.isArray(cache.labels) && Array.isArray(cache.values)) {
+          render(cache.labels, cache.values.map(Number));
+          return true;
+        }
+      }catch{}
+      return false;
+    }
+
+    function loadData(){
+      const hadLocal = tryLocal();
+      // Ask opener only once per Refresh; no re-registering listeners
+      if (window.opener && window.opener !== window) {
+        try{ window.opener.postMessage({type:'sr:getScores'}, '*'); }catch{}
+      } else if (!hadLocal) {
+        meta.textContent = 'No scores found yet — complete some sections, then refresh.';
+      }
+    }
+
+    document.getElementById('btnRefresh').onclick = loadData;
+    document.getElementById('btnPrint').onclick   = ()=> window.print();
+    document.getElementById('btnSave').onclick    = ()=>{
+      const a = document.createElement('a');
+      a.href = document.getElementById('spider').toDataURL('image/png');
+      a.download = `Shutdown-Readiness-Spider-${new Date().toISOString().slice(0,10)}.png`;
+      a.click();
+    };
+
+    loadData();
+  </script>
+</body>
+</html>

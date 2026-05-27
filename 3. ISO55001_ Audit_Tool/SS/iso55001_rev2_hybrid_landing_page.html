@@ -1,0 +1,334 @@
+<!-- AM24Seven ISO 55001:2024 Hybrid Audit Tool REV2 – Landing Page HTML -->
+<div class="aa-iso-audit-intro" id="aaIsoAuditIntroREV2">
+  <style>
+    .aa-iso-audit-intro{
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;
+      color:#1f2937;
+      max-width:1180px;
+      margin:0 auto;
+      line-height:1.55;
+    }
+    .aa-iso-audit-intro *{box-sizing:border-box;}
+    .aa-iso-audit-intro .hero{
+      background:linear-gradient(135deg,#ffffff 0%,#f8fafc 48%,#eef7f6 100%);
+      border:1px solid #d1d5db;
+      border-radius:18px;
+      padding:24px 22px 18px;
+      margin-bottom:16px;
+      box-shadow:0 10px 28px rgba(15,23,42,.06);
+    }
+    .aa-iso-audit-intro .eyebrow{
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      padding:5px 10px;
+      border-radius:999px;
+      background:#0f766e;
+      color:#fff;
+      font-weight:800;
+      font-size:12px;
+      letter-spacing:.3px;
+      text-transform:uppercase;
+      margin-bottom:10px;
+    }
+    .aa-iso-audit-intro h1{
+      font-size:32px;
+      margin:0 0 8px;
+      font-weight:900;
+      letter-spacing:.1px;
+      color:#111827;
+    }
+    .aa-iso-audit-intro .sub{
+      margin:0;
+      color:#4b5563;
+      font-size:16px;
+      max-width:880px;
+    }
+    .aa-iso-audit-intro .punch{
+      margin-top:14px;
+      padding:13px 15px;
+      border-left:6px solid #0f766e;
+      background:#ffffff;
+      border-radius:12px;
+      font-weight:800;
+      color:#111827;
+    }
+    .aa-iso-audit-intro .cta-row{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:16px;
+    }
+    .aa-iso-audit-intro .cta{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:10px 14px;
+      border-radius:12px;
+      text-decoration:none;
+      font-weight:850;
+      border:1px solid #0f766e;
+      background:#0f766e;
+      color:#ffffff;
+    }
+    .aa-iso-audit-intro .cta.secondary{
+      background:#ffffff;
+      color:#0f766e;
+    }
+    .aa-iso-audit-intro .badge-row{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:10px;
+      margin:14px 0 16px;
+    }
+    .aa-iso-audit-intro .badge{
+      border:1px solid #dbe3e6;
+      background:#ffffff;
+      border-radius:14px;
+      padding:12px;
+      min-height:76px;
+    }
+    .aa-iso-audit-intro .badge strong{
+      display:block;
+      color:#111827;
+      font-size:14px;
+      margin-bottom:4px;
+    }
+    .aa-iso-audit-intro .badge span{
+      display:block;
+      color:#6b7280;
+      font-size:13px;
+    }
+    .aa-iso-audit-intro .acc{
+      background:#ffffff;
+      border:1px solid #d1d5db;
+      border-radius:15px;
+      overflow:hidden;
+      margin:10px 0;
+    }
+    .aa-iso-audit-intro .acc-btn{
+      width:100%;
+      text-align:left;
+      border:0;
+      background:#f3f4f6;
+      color:#111827;
+      padding:15px 16px;
+      cursor:pointer;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      font-weight:900;
+      font-size:16px;
+    }
+    .aa-iso-audit-intro .acc-btn:hover{background:#eceef1;}
+    .aa-iso-audit-intro .acc-btn:focus{outline:2px solid #0f766e;outline-offset:2px;}
+    .aa-iso-audit-intro .acc-icon{
+      width:24px;
+      height:24px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:8px;
+      background:#0f766e;
+      color:#fff;
+      font-size:13px;
+      flex:0 0 auto;
+    }
+    .aa-iso-audit-intro .acc-tag{
+      margin-left:auto;
+      font-weight:700;
+      font-size:12px;
+      color:#6b7280;
+      white-space:nowrap;
+    }
+    .aa-iso-audit-intro .acc-panel{
+      display:none;
+      padding:16px;
+      border-top:1px solid #d1d5db;
+    }
+    .aa-iso-audit-intro .acc.open .acc-panel{display:block;}
+    .aa-iso-audit-intro .acc.open .acc-btn{background:#ffffff;}
+    .aa-iso-audit-intro h2{
+      font-size:17px;
+      margin:12px 0 6px;
+      font-weight:900;
+      color:#111827;
+    }
+    .aa-iso-audit-intro p{margin:8px 0;}
+    .aa-iso-audit-intro ul{margin:8px 0 8px 20px;padding:0;}
+    .aa-iso-audit-intro li{margin:5px 0;}
+    .aa-iso-audit-intro .grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:12px;
+      margin-top:10px;
+    }
+    .aa-iso-audit-intro .grid.three{grid-template-columns:repeat(3,1fr);}
+    .aa-iso-audit-intro .card{
+      border:1px solid #e5e7eb;
+      background:#f9fafb;
+      border-radius:14px;
+      padding:13px 13px 11px;
+    }
+    .aa-iso-audit-intro .card-title{
+      font-weight:900;
+      margin:0 0 6px;
+      font-size:14px;
+      color:#111827;
+    }
+    .aa-iso-audit-intro .note{
+      color:#5b6472;
+      font-size:13px;
+    }
+    .aa-iso-audit-intro .score-strip{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:10px;
+      margin-top:10px;
+    }
+    .aa-iso-audit-intro .score{
+      border-radius:14px;
+      padding:12px;
+      border:1px solid #d1d5db;
+      background:#fff;
+    }
+    .aa-iso-audit-intro .score b{display:block;font-size:18px;color:#111827;}
+    .aa-iso-audit-intro .score span{font-size:13px;color:#6b7280;}
+    .aa-iso-audit-intro .footer-note{
+      margin-top:14px;
+      padding:12px 14px;
+      border-radius:14px;
+      background:#f8fafc;
+      border:1px dashed #cbd5e1;
+      color:#475569;
+      font-size:13px;
+    }
+    @media (max-width:920px){
+      .aa-iso-audit-intro .badge-row{grid-template-columns:repeat(2,1fr);}
+      .aa-iso-audit-intro .grid,.aa-iso-audit-intro .grid.three{grid-template-columns:1fr;}
+      .aa-iso-audit-intro .score-strip{grid-template-columns:1fr;}
+      .aa-iso-audit-intro h1{font-size:25px;}
+      .aa-iso-audit-intro .acc-btn{align-items:flex-start;}
+      .aa-iso-audit-intro .acc-tag{display:none;}
+    }
+  </style>
+
+  <div class="hero">
+    <div class="eyebrow">REV2 Hybrid Release</div>
+    <h1>AM24Seven ISO 55001:2024 Hybrid Audit Tool</h1>
+    <p class="sub">A practical online workspace for certification audit outcomes, GFMAM maturity insight, evidence capture, AMIP improvement planning, and executive-ready reporting.</p>
+    <div class="punch">The tool separates certification conformance from maturity improvement so leaders can see both: what must be fixed for ISO 55001 and what should be improved to strengthen asset management capability.</div>
+    <div class="cta-row">
+      <a class="cta" href="#" aria-label="Open the ISO 55001 audit tool">Open the Tool</a>
+      <a class="cta secondary" href="#aaIsoAuditIntroREV2" aria-label="Review tool capability">Review Capability</a>
+    </div>
+  </div>
+
+  <div class="badge-row">
+    <div class="badge"><strong>ISO 55001:2024 Audit</strong><span>Clause 4 to Clause 10 certification outcome structure.</span></div>
+    <div class="badge"><strong>C / PC / NC Scoring</strong><span>Conforming, partially conforming, and non-conforming outcomes.</span></div>
+    <div class="badge"><strong>GFMAM Overlay</strong><span>Maturity view linked to asset management capability.</span></div>
+    <div class="badge"><strong>AMIP Report</strong><span>Improvement actions, priorities, owners, and evidence prompts.</span></div>
+  </div>
+
+  <section class="acc open">
+    <button class="acc-btn" type="button"><span class="acc-icon">1</span>What changed in REV2<span class="acc-tag">Hybrid audit + maturity</span></button>
+    <div class="acc-panel">
+      <p>The REV2 Hybrid version extends the original online audit landing-page concept from a single ISO 55001 audit workspace into a combined conformance, maturity, and improvement tool. The previous introduction positioned the tool as an online audit workspace aligned to ISO 55001:2024, with clause-based evidence capture, live visibility, and decision-ready reporting. REV2 keeps that intent and adds a stronger certification outcome layer plus an AM24Seven maturity and improvement pathway.</p>
+      <div class="grid">
+        <div class="card"><div class="card-title">Pure certification audit outcome</div><div class="note">A separate report now shows all Conforming, Partially Conforming, and Non-Conforming findings as a certification-style audit output.</div></div>
+        <div class="card"><div class="card-title">Hybrid maturity overlay</div><div class="note">The same assessment supports GFMAM-aligned maturity insight so the organisation can move beyond minimum compliance.</div></div>
+        <div class="card"><div class="card-title">AMIP improvement report</div><div class="note">Improvement items can be captured, grouped, exported, printed, saved, and reloaded.</div></div>
+        <div class="card"><div class="card-title">Evidence-based assurance</div><div class="note">Each question can capture evidence, notes, audit judgement, and improvement direction.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">2</span>What the tool is<span class="acc-tag">Digital audit workspace</span></button>
+    <div class="acc-panel">
+      <p>The AM24Seven ISO 55001:2024 Hybrid Audit Tool is a purpose-built platform for assessing, demonstrating, and improving an Asset Management System against ISO 55001:2024 requirements. It uses ISO clauses as the audit backbone and adds a practical maturity overlay to help organisations understand the gap between minimum conformance and stronger asset management capability.</p>
+      <p>It replaces fragmented checklists and uncontrolled spreadsheets with a structured environment for audit questions, evidence prompts, conformance decisions, maturity scoring, improvement actions, and reporting.</p>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">3</span>Certification audit outcome report<span class="acc-tag">C / PC / NC</span></button>
+    <div class="acc-panel">
+      <p>The new certification audit outcome report is designed for audit clarity. Every question can be marked with one of three outcomes:</p>
+      <div class="score-strip">
+        <div class="score"><b>C</b><span>Conforming: requirement is satisfied and supported by suitable evidence.</span></div>
+        <div class="score"><b>PC</b><span>Partially conforming: intent is partly met but evidence, consistency, deployment, or effectiveness is incomplete.</span></div>
+        <div class="score"><b>NC</b><span>Non-conforming: requirement is not met, not demonstrated, or not effectively controlled.</span></div>
+      </div>
+      <p>The report separates conforming, partially conforming, and non-conforming items so the audit result can be reviewed quickly by executives, auditors, asset managers, and implementation teams.</p>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">4</span>AMIP and maturity improvement<span class="acc-tag">Beyond compliance</span></button>
+    <div class="acc-panel">
+      <p>The AMIP report remains the improvement engine. It supports the practical work required after the audit by converting gaps, weak evidence, partial conformance, and maturity opportunities into visible improvement actions.</p>
+      <ul>
+        <li>Capture improvement items directly from audit findings.</li>
+        <li>Link improvement actions to ISO clauses and maturity themes.</li>
+        <li>Use the GFMAM overlay to understand whether the issue is a governance, strategy, lifecycle, risk, data, people, or improvement weakness.</li>
+        <li>Export, print, save, and reload the report for ongoing implementation tracking.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">5</span>Key benefits<span class="acc-tag">Assurance + action</span></button>
+    <div class="acc-panel">
+      <div class="grid three">
+        <div class="card"><div class="card-title">Aligned to ISO 55001:2024</div><div class="note">Structured around Clauses 4 to 10 with audit questions and evidence prompts.</div></div>
+        <div class="card"><div class="card-title">Clear audit judgement</div><div class="note">C, PC, and NC selections give a clean certification-style outcome.</div></div>
+        <div class="card"><div class="card-title">Maturity insight</div><div class="note">GFMAM overlay shows where organisational capability needs strengthening.</div></div>
+        <div class="card"><div class="card-title">Improvement roadmap</div><div class="note">AMIP report turns audit findings into actionable uplift work.</div></div>
+        <div class="card"><div class="card-title">Executive visibility</div><div class="note">Dashboards, charts, and grouped reports support fast decision-making.</div></div>
+        <div class="card"><div class="card-title">Repeatable process</div><div class="note">Save and reload assessments to track progress over time.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">6</span>Who it is for<span class="acc-tag">Asset-intensive organisations</span></button>
+    <div class="acc-panel">
+      <ul>
+        <li>Organisations pursuing ISO 55001 certification readiness.</li>
+        <li>Certified organisations preparing for surveillance or recertification audits.</li>
+        <li>Executives who need a clear view of conformance, risk, and improvement priorities.</li>
+        <li>Asset managers responsible for Asset Management System implementation.</li>
+        <li>Internal auditors, consultants, and assurance teams requiring repeatable evidence-based assessment.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">7</span>The Asset Academy difference<span class="acc-tag">Practical implementation</span></button>
+    <div class="acc-panel">
+      <p>The Asset Academy approach treats ISO 55001 as a management system for value delivery, not a paperwork exercise. REV2 keeps certification audit discipline visible while also showing the improvement work required to make the system useful in real operations.</p>
+      <p>This makes the tool suitable for learning, readiness reviews, internal audits, consulting delivery, and practical AMS uplift across asset-intensive environments such as ports, mining, utilities, energy, infrastructure, and heavy industry.</p>
+
+    </div>
+  </section>
+
+  <script>
+    (function(){
+      const root=document.getElementById('aaIsoAuditIntroREV2');
+      if(!root)return;
+      const accs=Array.from(root.querySelectorAll('.acc'));
+      const btns=Array.from(root.querySelectorAll('.acc-btn'));
+      function closeAll(except){accs.forEach(a=>{if(a!==except)a.classList.remove('open');});}
+      btns.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+          const acc=btn.closest('.acc');
+          closeAll(acc);
+          acc.classList.add('open');
+        });
+      });
+      if(accs.length){closeAll(accs[0]);accs[0].classList.add('open');}
+    })();
+  </script>
+</div>

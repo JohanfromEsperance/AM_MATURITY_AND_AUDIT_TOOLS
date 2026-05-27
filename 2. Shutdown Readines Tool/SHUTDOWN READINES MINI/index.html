@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shutdown Readiness – Mini</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --egg:#f1ede3; --ink:#24303a; --line:#dadfe6;
+      --brand:#4a7bdc;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:#fff;color:var(--ink)}
+    .page{min-height:100vh;display:flex;flex-direction:column;padding:5vh 2vw}
+    .top{
+      background:var(--egg); border:1px solid var(--line); border-radius:14px;
+      padding:10px 12px; display:flex; align-items:center; gap:12px; justify-content:space-between;
+      flex-wrap:wrap;
+    }
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800}
+    .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--brand)}
+    .leftgroup, .rightgroup{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+    .overall{display:flex; align-items:center; gap:10px}
+    .bar{height:20px; background:#dfe4f1; border:1px solid var(--line); border-radius:999px; overflow:hidden; width:300px}
+    .fill{height:100%; width:0%; background:linear-gradient(90deg,#ffb3b3,#ffe395,#c6f6c8)}
+    .val{font-weight:800; min-width:58px; text-align:right}
+    .btn{border:1px solid var(--line); background:#f7cece; padding:.5rem .75rem; border-radius:10px; font-weight:600; cursor:pointer}
+    .btn:active{transform:translateY(1px)}
+    .auditname{font-weight:600; opacity:.8}
+    .main{
+      margin-top:14px;
+      display:grid; grid-template-columns: 1fr 3fr 1fr; gap:12px; min-height:70vh;
+    }
+    .panel{
+      background:var(--egg); border:1px solid var(--line); border-radius:14px; overflow:hidden;
+      display:flex; flex-direction:column; min-height:0;
+    }
+    .panel h3{margin:0; padding:10px 12px; border-bottom:1px solid var(--line); font-size:1rem}
+    .left, .right{padding:8px; gap:8px}
+    .left, .right{display:flex; flex-direction:column}
+    .cat{display:flex; align-items:center; justify-content:space-between; gap:10px;
+         background:#b7f7bb; border:1px solid var(--line); border-radius:10px; padding:.5rem .6rem; cursor:pointer}
+    .cat.active{outline:2px solid var(--brand)}
+    .cat .name{font-weight:600; font-size:.95rem}
+    .cat .pill{border:1px solid var(--line); border-radius:999px; padding:.1rem .5rem; background:#d7e3ee; font-size:.75rem}
+    .rb{display:flex; flex-direction:column; gap:8px; padding:4px}
+    .rb-row{display:grid; grid-template-columns: 1fr 110px; gap:8px; align-items:center}
+    .rb-name{font-size:.9rem}
+    .rbbar{height:20px; border:1px solid var(--line); background:#fff; border-radius:999px; overflow:hidden; width:50px}
+    .rbbar .fill{background:linear-gradient(90deg,#ffb3b3,#ffe395,#c6f6c8)}
+    .rb-val{font-size:.82rem; text-align:right; opacity:.85}
+    .frame-wrap{flex:1; min-height:0; display:flex; flex-direction:column}
+    iframe{border:0; width:100%; height:100%; background:#fff}
+    @media (max-width: 900px){
+      .main{grid-template-columns: 1fr;}
+      .left, .right{order:-1}
+    }
+  
+    .mini-banner{
+      margin-top:8px;
+      padding:10px 12px;
+      border:1px solid var(--line);
+      background:#fff;
+      border-radius:10px;
+      font-size:.9rem;
+      line-height:1.4;
+    }
+    .cat.locked{
+      background:#e6eaef;
+      opacity:.92;
+      cursor:pointer;
+    }
+    .cat.locked:hover{
+      background:#dde3ea;
+    }
+    .cat.locked .name{
+      opacity:.9;
+    }
+    .cat.locked .name::before{
+      content:"🔒 ";
+    }
+    .cat.selected{
+      background:#c9f3cb;
+    }
+    .cat .meta{
+      display:flex;
+      align-items:center;
+      gap:6px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+    .preview-pill{
+      border:1px solid var(--line);
+      border-radius:999px;
+      padding:.12rem .45rem;
+      background:#fff;
+      font-size:.72rem;
+      opacity:.9;
+      white-space:nowrap;
+    }
+    .selection-note{
+      padding:8px 10px;
+      border:1px dashed var(--line);
+      border-radius:10px;
+      background:#fff;
+      font-size:.84rem;
+      line-height:1.4;
+      margin:0 8px 8px;
+    }
+    .upsell-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 3000;
+      padding: 20px;
+    }
+    .upsell-modal.open { display:flex; }
+    .upsell-modal-content {
+      background: #fffaf3;
+      border-radius: 12px;
+      border: 1px solid #e2d6c2;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+      max-width: 620px;
+      width: 94%;
+      padding: 18px 18px 16px;
+    }
+    .upsell-modal-content h3 {
+      margin: 0 0 8px 0;
+      font-size: 18px;
+      color: var(--ink);
+    }
+    .upsell-modal-content p {
+      margin: 0 0 12px 0;
+      font-size: 13px;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .upsell-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .upsell-link-btn,
+    .upsell-close-btn {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .upsell-link-btn {
+      background: #d57f7f;
+      border-color: #d57f7f;
+      color: #fff;
+    }
+    .upsell-close-btn {
+      background: #fffaf1;
+      color: var(--ink);
+    }
+    .wallie-shell {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 4000;
+      width: 360px;
+      height: 560px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 18px 60px rgba(0,0,0,0.22);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .wallie-head {
+      background: #214b4e;
+      color: #fff;
+      padding: 10px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .wallie-body {
+      flex: 1;
+      min-height: 0;
+      background: #fff;
+    }
+    .wallie-toggle {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 3999;
+      border: none;
+      border-radius: 999px;
+      padding: 13px 18px;
+      background: #214b4e;
+      color: #fff;
+      font-weight: 700;
+      box-shadow: 0 18px 60px rgba(0,0,0,0.22);
+      display: none;
+      cursor: pointer;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- TOP NAV -->
+    <div class="top">
+      <div class="leftgroup">
+        <div class="brand"><span class="dot"></span> Shutdown Readiness – Mini</div>
+        <div class="auditname" id="auditNameLabel"></div>
+      </div>
+
+      <div class="overall">
+        <div style="font-weight:600;">Overall</div>
+        <div class="bar" id="overall-progress"><div class="fill"></div></div>
+        <div class="val">0%</div>
+      </div>
+
+      <div class="rightgroup">
+        <button class="btn" onclick="window.open('pages/dashboard.html','_blank','noopener,width=1200,height=800')">Progress Dashboard</button>
+        <button class="btn" id="btnNew">New Audit</button>
+        <button class="btn" id="btnSaveAudit">Save Audit</button>
+        <button class="btn" id="btnLoadAudit">Load Audit</button>
+        <button class="btn" id="btnSpider">Performnace Spider</button>
+        <button class="btn" id="btnReport">Export Shutdown Readiness Report</button>
+        <button class="btn" onclick="window.open('https://791.07e.myftpupload.com/','_blank','noopener,width=1200,height=800')">Back to The Asset Academy</button>
+      </div>
+    </div>
+
+    <!-- 3-PANE CANVAS -->
+    <div class="main">
+      <!-- LEFT: categories -->
+      <div class="panel left">
+        <h3>Categories</h3>
+        <div class="selection-note" id="selectionNote">Mini version: select any two sections to complete. All remaining sections stay visible as preview only and will show the registration popup.</div>
+        <div id="catList" style="padding:8px; display:flex; flex-direction:column; gap:8px;"></div>
+      </div>
+
+      <!-- CENTER: main content -->
+      <div class="panel">
+        <h3 id="centerTitle">Select up to two categories</h3>
+        <div class="frame-wrap">
+          <iframe id="mainFrame" title="Questionnaire"></iframe>
+        </div>
+      </div>
+
+      <!-- RIGHT: stacked bars -->
+      <div class="panel right">
+        <h3>Mini readiness (1–5)</h3>
+        <div class="rb" id="rbStack"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="upsell-modal" id="upsellModal" aria-hidden="true">
+    <div class="upsell-modal-content">
+      <h3>Unlock the full Shutdown Readiness Tool</h3>
+      <p>This section is available in preview only in the mini version. Please visit <a href="https://asset-academy.com/asset-and-shutdown-management-training/" target="_blank" rel="noopener">Asset Academy training</a> to unlock the full tool.</p>
+      <div class="upsell-actions">
+        <a class="upsell-link-btn" href="https://asset-academy.com/asset-and-shutdown-management-training/" target="_blank" rel="noopener">To Unlock the Tool - Register</a>
+        <button type="button" class="upsell-close-btn" onclick="closeUpsell()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="wallie-toggle" id="wallieToggle" onclick="showWallie()">Open Wallie</button>
+  <div class="wallie-shell" id="wallieShell">
+    <div class="wallie-head">
+      <span>Wallie · Asset Management Facilitator</span>
+      <button type="button" class="upsell-close-btn" style="padding:6px 10px;border-radius:10px;" onclick="minimiseWallie(event)">_</button>
+    </div>
+    <div class="wallie-body">
+      <iframe id="JotFormIFrame-019d13a5da1676358c4cc76ff9f40b554300" title="Wallie: Asset Management Facilitator" allowtransparency="true" allow="geolocation; microphone; camera; fullscreen" src="https://agent.jotform.com/019d13a5da1676358c4cc76ff9f40b554300?embedMode=iframe&autofocus=0&background=1&shadow=1" frameborder="0" style="max-width:100%;height:100%;border:none;width:100%;" scrolling="no"></iframe>
+    </div>
+  </div>
+  <script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
+
+  <!-- =============== APP SCRIPT =============== -->
+  <script>
+    /* ---------- Config ---------- */
+    const categories = [
+      { key:'management', label:'Management Questionnaire', page:'pages/management.html' },
+      { key:'safety', label:'Safety', page:'pages/safety.html' },
+      { key:'sow', label:'SOW', page:'pages/SOW.html' },
+      { key:'timeline', label:'Timeline', page:'pages/timeline.html' },
+      { key:'engineering', label:'Engineering / Projects', page:'pages/engineering.html' },
+      { key:'hr', label:'HR / ER', page:'pages/hr-er.html' },
+      { key:'supply', label:'Supply / Spares', page:'pages/supply-spares.html' },
+      { key:'cost', label:'Cost Control', page:'pages/cost-control.html' },
+      { key:'quality', label:'Quality / Risk', page:'pages/quality-risk.html' },
+      { key:'logistics', label:'Logistics / Resources', page:'pages/logistics-resources.html' },
+      { key:'contractor', label:'Contractor management', page:'pages/contractor-management.html' },
+      { key:'commissioning', label:'Commissioning', page:'pages/commissioning.html' }
+    ];
+
+    const STORAGE_KEY = 'sr_state_v1_2';      // main working state (current audit in progress)
+    const SPIDER_KEY  = 'sr_spider';          // spider values (latest)
+    const AUDITS_KEY  = 'sr_audits';          // saved audits (multiple named snapshots)
+
+    /* ---------- State ---------- */
+    // state = { auditName, activeKey, scores:{key->0..5}, sheets:{key->{ans:{name->value}, cmt:{name->text}}} }
+    let state = (()=>{
+      try{
+        const s = JSON.parse(localStorage.getItem(STORAGE_KEY)||'');
+        if (s && s.scores && s.sheets) {
+          if (!Array.isArray(s.selectedKeys)) s.selectedKeys = [];
+          s.selectedKeys = s.selectedKeys.slice(0,2);
+          return s;
+        }
+      }catch{}
+      const scores = {}; const sheets = {}; categories.forEach(c => { scores[c.key]=0; sheets[c.key]={ans:{}, cmt:{}}; });
+      return { auditName: 'Unsaved mini audit', activeKey:null, selectedKeys:[], scores, sheets };
+    })();
+
+    function saveState(){ try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }catch{} }
+    function setAuditName(name){ state.auditName = name; saveState(); document.getElementById('auditNameLabel').textContent = `• ${state.auditName}`; }
+    function isUnlocked(key){ return state.selectedKeys.includes(key); }
+    function canUnlockMore(){ return (state.selectedKeys || []).length < 2; }
+    function ensureMiniState(){
+      if (!Array.isArray(state.selectedKeys)) state.selectedKeys = [];
+      if (state.selectedKeys.length > 2) state.selectedKeys = state.selectedKeys.slice(0,2);
+    }
+
+    /* ---------- Spider store ---------- */
+    const SR_LABELS = categories.map(c => c.label);
+    window.SR_SCORES = (()=>{
+      try{
+        return JSON.parse(localStorage.getItem(SPIDER_KEY)) || { labels: SR_LABELS, values: Array(12).fill(0) };
+      }catch{
+        return { labels: SR_LABELS, values: Array(12).fill(0) };
+      }
+    })();
+    function persistSpider(){ try{ localStorage.setItem(SPIDER_KEY, JSON.stringify(window.SR_SCORES)); }catch{} }
+    function keyToIndex(catKey){ const i = categories.findIndex(c => c.key === catKey); return i >= 0 ? i+1 : 0; }
+    window.recordSpiderScore = function(index1to12, avg){
+      const idx = Math.max(1, Math.min(12, index1to12|0));
+      const val = Math.max(0, Math.min(5, Number(avg)||0));
+      window.SR_SCORES.values[idx-1] = Number(val.toFixed(2));
+      persistSpider(); renderOverall(); renderHStack();
+    };
+
+    /* ---------- DOM refs ---------- */
+    const catList = document.getElementById('catList');
+    const rbStack = document.getElementById('rbStack');
+    const frame   = document.getElementById('mainFrame');
+    const centerTitle = document.getElementById('centerTitle');
+
+    /* ---------- UI Renderers ---------- */
+    function renderLeft(){
+      ensureMiniState();
+      catList.innerHTML = '';
+      categories.forEach((c, i)=>{
+        const unlocked = isUnlocked(c.key);
+        const item = document.createElement('button');
+        item.className = 'cat ' + (unlocked ? 'selected' : 'locked');
+        if (state.activeKey === c.key && unlocked) item.classList.add('active');
+        const status = unlocked ? 'Live' : 'Preview only';
+        item.innerHTML = `<span class="name">${i+1}. ${c.label}</span>
+                          <span class="meta"><span class="preview-pill">${status}</span><span class="pill">${(state.scores[c.key]||0).toFixed(1)}/5</span></span>`;
+        item.addEventListener('click', ()=> onCategoryClick(c.key));
+        catList.appendChild(item);
+      });
+      const note = document.getElementById('selectionNote');
+      if (note){
+        const count = state.selectedKeys.length;
+        note.innerHTML = count < 2
+          ? `Mini version: select any <strong>two</strong> sections to complete. You have selected <strong>${count}</strong> of 2. All remaining sections stay visible as preview only.`
+          : `Mini version: your two live sections are locked in for this audit. All remaining sections are <strong>preview only</strong> and will show the registration popup.`;
+      }
+    });
+    }
+    function renderHStack(){
+      rbStack.innerHTML = '';
+      categories.forEach((c, i)=>{
+        const val = Number(state.scores[c.key] || 0);
+        const row = document.createElement('div'); row.className='rb-row';
+        const name = document.createElement('div'); name.className='rb-name'; name.textContent = `${i+1}. ${c.label}`;
+        const barWrap = document.createElement('div'); barWrap.style.display='grid'; barWrap.style.gridTemplateColumns='1fr 60px'; barWrap.style.gap='8px'; barWrap.style.alignItems='center';
+        const bar = document.createElement('div'); bar.className='rbbar';
+        const fill = document.createElement('div'); fill.className='fill'; fill.style.width = `${(val/5)*100}%`;
+        bar.appendChild(fill);
+        const v = document.createElement('div'); v.className='rb-val'; v.textContent = `${val.toFixed(1)}/5`;
+        barWrap.appendChild(bar); barWrap.appendChild(v);
+        row.appendChild(name); row.appendChild(barWrap);
+        rbStack.appendChild(row);
+      });
+    }
+    function renderOverall(){
+      const unlockedKeys = (state.selectedKeys || []).slice(0,2);
+      const vals = unlockedKeys.map(k => Number(state.scores[k]||0)).filter(v=>v>0);
+      const pct = vals.length ? Math.round( (vals.reduce((a,b)=>a+b,0) / (vals.length*5)) * 100 ) : 0;
+      const wrap = document.getElementById('overall-progress');
+      wrap.querySelector('.fill').style.width = pct + '%';
+      document.querySelector('.overall .val').textContent = pct + '%';
+    }
+
+    /* ---------- Sheet (answers) helpers ---------- */
+    function getSheet(key){ return state.sheets[key] || (state.sheets[key]={ans:{}, cmt:{}}); }
+    function captureSheetFromDoc(key, doc){
+      const sheet = getSheet(key);
+      // answers (radio 1..5)
+      const radios = Array.from(doc.querySelectorAll('input[type="radio"][name][value]'));
+      const qnames = [...new Set(radios.map(r=>r.name))];
+      qnames.forEach(n=>{
+        const chosen = doc.querySelector(`input[type=radio][name="${CSS.escape(n)}"]:checked`);
+        sheet.ans[n] = chosen ? String(chosen.value) : (sheet.ans[n] ?? '');
+      });
+      // comments (textarea)
+      doc.querySelectorAll('textarea[name]').forEach(t=>{
+        sheet.cmt[t.name] = t.value ?? '';
+      });
+      saveState();
+    }
+    function restoreSheetToDoc(key, doc){
+      const sheet = getSheet(key);
+      // radios
+      Object.entries(sheet.ans||{}).forEach(([name,val])=>{
+        if(!name) return;
+        const el = doc.querySelector(`input[type=radio][name="${CSS.escape(name)}"][value="${CSS.escape(val)}"]`);
+        if(el){ el.checked = true; }
+      });
+      // textareas
+      Object.entries(sheet.cmt||{}).forEach(([name,val])=>{
+        const ta = doc.querySelector(`textarea[name="${CSS.escape(name)}"]`);
+        if(ta!=null){ ta.value = val; }
+      });
+    }
+    function clearSheet(key){
+      state.sheets[key] = { ans:{}, cmt:{} };
+      state.scores[key] = 0;
+      saveState();
+      const idx = keyToIndex(key);
+      if (idx) recordSpiderScore(idx, 0);
+      renderLeft(); renderHStack(); renderOverall();
+      // also clear the visible doc if current
+      if (state.activeKey === key) {
+        const doc = frame.contentDocument || frame.contentWindow?.document;
+        if (doc){
+          doc.querySelectorAll('input[type="radio"]:checked').forEach(r=>r.checked=false);
+          doc.querySelectorAll('textarea').forEach(t=>t.value='');
+        }
+      }
+    }
+
+    /* ---------- Category loading & autoscore (with retention) ---------- */
+    function onCategoryClick(key){
+      ensureMiniState();
+      if (isUnlocked(key)){
+        loadCategory(key);
+        return;
+      }
+      if (canUnlockMore()){
+        state.selectedKeys.push(key);
+        state.activeKey = key;
+        saveState();
+        renderLeft();
+        renderOverall();
+        loadCategory(key);
+        return;
+      }
+      showUpsell();
+    }
+
+    function loadCategory(key){
+      if (!isUnlocked(key)){
+        showUpsell();
+        return;
+      }
+      const cat = categories.find(c => c.key === key);
+      if (!cat) return;
+      state.activeKey = key; saveState();
+      renderLeft();
+      centerTitle.textContent = cat.label;
+      frame.src = cat.page;
+
+      frame.onload = ()=>{
+        const doc = frame.contentDocument || frame.contentWindow?.document;
+        if(!doc) return;
+
+        // 1) Restore any previously captured answers for this category
+        restoreSheetToDoc(key, doc);
+
+        // 2) Wire change listeners to keep answers + average in memory
+        const recalc = ()=>{
+          // capture current visible answers first (so we don't lose them)
+          captureSheetFromDoc(key, doc);
+
+          // compute average based on checked radios only
+          const radios = Array.from(doc.querySelectorAll('input[type="radio"][name][value]'));
+          const names = [...new Set(radios.map(i=>i.name))];
+          let total=0, count=0;
+          names.forEach(n=>{
+            const chosen = doc.querySelector(`input[type=radio][name="${CSS.escape(n)}"]:checked`);
+            if(chosen){ total += Number(chosen.value||0); count++; }
+          });
+          const avg = count ? (total / count) : 0; // 0..5
+          state.scores[key] = avg; saveState();
+
+          const idx = keyToIndex(key);
+          if (idx) recordSpiderScore(idx, avg);
+
+          renderHStack(); renderOverall(); renderLeft();
+        };
+
+        doc.addEventListener('change', (e)=>{
+          if(e.target.matches('input[type=radio], textarea, input[type=checkbox]')) recalc();
+        });
+
+        // Initial calc after restore
+        recalc();
+
+        // 3) Intercept in-page Clear buttons (if present) to also clear our memory
+        //    We match labels Save/Clear/Print by id or text, but won’t break pages if absent.
+        Array.from(doc.querySelectorAll('button, input[type=button]')).forEach(btn=>{
+          const txt = (btn.textContent||btn.value||'').trim().toLowerCase();
+          if (txt === 'clear'){
+            btn.addEventListener('click', ()=> setTimeout(()=>{ clearSheet(key); }, 50));
+          }
+        });
+      };
+
+      // Expose key for child pages that call parent.reportCategoryScore()
+      window.__ACTIVE_CATEGORY_KEY = key;
+    }
+
+    // Child push hook (e.g., pages call parent.reportCategoryScore(keyOrNothing, avg, 5))
+    window.reportCategoryScore = function(pageKey, score, max=5){
+      const key = pageKey || window.__ACTIVE_CATEGORY_KEY;
+      if(!key) return;
+      const norm = Math.max(0, Math.min(5, (Number(score)/(max||5))*5));
+      state.scores[key] = norm; saveState();
+      const idx = keyToIndex(key);
+      if (idx) recordSpiderScore(idx, norm);
+      renderHStack(); renderOverall(); renderLeft();
+    };
+    document.getElementById('btnReport').addEventListener('click', ()=>{
+  window.open('pages/report.html', '_blank');
+});
+
+    function showUpsell() {
+      const modal = document.getElementById('upsellModal');
+      if (!modal) return;
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+    }
+    function closeUpsell() {
+      const modal = document.getElementById('upsellModal');
+      if (!modal) return;
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+    }
+    function showWallie() {
+      const shell = document.getElementById('wallieShell');
+      const toggle = document.getElementById('wallieToggle');
+      if (shell) shell.style.display = 'flex';
+      if (toggle) toggle.style.display = 'none';
+    }
+    function minimiseWallie(event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      const shell = document.getElementById('wallieShell');
+      const toggle = document.getElementById('wallieToggle');
+      if (shell) shell.style.display = 'none';
+      if (toggle) toggle.style.display = 'block';
+    }
+    window.addEventListener('click', function(event) {
+      const modal = document.getElementById('upsellModal');
+      if (modal && event.target === modal) closeUpsell();
+    });
+    window.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape') closeUpsell();
+    });
+
+    /* ---------- Spider button ---------- */
+    document.getElementById('btnSpider').addEventListener('click', ()=>{
+      try{ localStorage.setItem(SPIDER_KEY, JSON.stringify(window.SR_SCORES)); }catch{}
+      window.open('pages/spider.html', '_blank');
+    });
+
+    /* ---------- Master Audit buttons ---------- */
+    function readAudits(){
+      try{
+        const a = JSON.parse(localStorage.getItem(AUDITS_KEY)||'{}');
+        return a && typeof a === 'object' ? a : {};
+      }catch{ return {}; }
+    }
+    function writeAudits(obj){ try{ localStorage.setItem(AUDITS_KEY, JSON.stringify(obj)); }catch{} }
+
+    // New Audit: clears current working state (but keeps saved audits)
+    document.getElementById('btnNew').addEventListener('click', ()=>{
+      const name = prompt('Start a new audit. Enter a name:', `Audit ${new Date().toISOString().slice(0,10)}`);
+      if (name === null) return;
+      const scores = {}; const sheets = {};
+      categories.forEach(c => { scores[c.key]=0; sheets[c.key]={ans:{}, cmt:{}}; });
+      state = { auditName: name || 'Untitled mini audit', activeKey: null, selectedKeys: [], scores, sheets };
+      saveState(); setAuditName(state.auditName);
+
+      // reset spider values too
+      window.SR_SCORES = { labels: SR_LABELS, values: Array(12).fill(0) };
+      persistSpider();
+
+      renderLeft(); renderHStack(); renderOverall();
+      if (state.activeKey && isUnlocked(state.activeKey)) {
+        loadCategory(state.activeKey);
+      } else {
+        centerTitle.textContent = 'Select up to two categories';
+        frame.removeAttribute('src');
+      }
+    });
+
+    // Save Audit snapshot
+    document.getElementById('btnSaveAudit').addEventListener('click', ()=>{
+      const audits = readAudits();
+      const name = prompt('Save audit as:', state.auditName || `Audit ${new Date().toISOString().slice(0,10)}`);
+      if (name === null || !name.trim()) return;
+      state.auditName = name.trim();
+      saveState(); setAuditName(state.auditName);
+      audits[name] = {
+        savedAt: new Date().toISOString(),
+        state
+      };
+      writeAudits(audits);
+      alert(`Saved audit "${name}".`);
+    });
+
+    // Load Audit snapshot
+    document.getElementById('btnLoadAudit').addEventListener('click', ()=>{
+      const audits = readAudits();
+      const names = Object.keys(audits);
+      if (names.length === 0){ alert('No saved audits yet.'); return; }
+      const pick = prompt(`Type the audit name to load:\n- ${names.join('\n- ')}`);
+      if (pick === null || !audits[pick]) return;
+      const snap = audits[pick].state;
+      if (!snap || !snap.scores || !snap.sheets){ alert('Invalid audit snapshot.'); return; }
+      state = snap; saveState(); setAuditName(state.auditName || pick);
+
+      // rebuild spider from loaded scores
+      window.SR_SCORES = { labels: SR_LABELS, values: categories.map((c,i)=> Number(state.scores[c.key]||0)) };
+      persistSpider();
+
+      ensureMiniState();
+      renderLeft(); renderHStack(); renderOverall();
+      if (state.activeKey && isUnlocked(state.activeKey)) {
+        loadCategory(state.activeKey);
+      } else {
+        centerTitle.textContent = 'Select up to two categories';
+        frame.removeAttribute('src');
+      }
+    });
+
+    /* ---------- Init ---------- */
+    function init(){
+      ensureMiniState();
+      setAuditName(state.auditName || 'Unsaved mini audit');
+      renderLeft(); renderHStack(); renderOverall();
+      categories.forEach((c, i)=>{
+        const v = Number(state.scores[c.key]||0);
+        if (v > 0) window.SR_SCORES.values[i] = Number(v.toFixed(2));
+      });
+      persistSpider();
+      if (state.activeKey && isUnlocked(state.activeKey)) {
+        loadCategory(state.activeKey);
+      } else {
+        centerTitle.textContent = 'Select up to two categories';
+      }
+    }
+    init();
+
+    /* ---------- Optional: answer spider page postMessage ---------- */
+    window.addEventListener('message', function(ev){
+      if (!ev.data) return;
+      if (ev.data.type === 'sr:getScores'){
+        ev.source?.postMessage({ type:'sr:scores', payload: window.SR_SCORES }, '*');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+[
+  {
+    "element": "5.1 Leadership and commitment",
+    "theme": "ISO 55001:2024 Clause 5 - Leadership",
+    "clause": "5.",
+    "subClause": "5.1",
+    "questionNo": "ISO-09",
+    "question": "Can the organisation demonstrate, with objective evidence, that it does top management demonstrate leadership and commitment in relation to the asset management system in accordance with ISO 55001:2024 clause 5.1 (Leadership and commitment)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 5.1 Leadership and commitment is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 5.1 Leadership and commitment are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 5.1 Leadership and commitment is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 5.1 Leadership and commitment is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 5.1 Leadership and commitment is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 5.1 Leadership and commitment: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Leadership commitment evidence, governance minutes, delegated authorities and communication records",
+    "auditPrompts": "• Does top management ensure that the asset management policy, the asset management system scope, the SAMP and asset management objectives are established and are compatible with the organizational objectives? • Does top management ensure that the asset management system requirements are integrated into the organization’s business processes? • Does top management ensure that the resources for the asset management system are available? • Does top management communicate the importance of effective asset management and of conforming to the asset management system requirements? • Does top management ensure that the asset management system achieves its intended results? • Does top management direct raising awareness of and supporting persons to contribute to the effectiveness of the asset management system? • Does top management promote continual improvement? • Does top management support other relevant roles to demonstrate their leadership as it applies to their areas of responsibility? • Does top management ensure that the asset management decision-making criteria are established and used and are aligned with the organizational objectives? • Has top management approved the asset management policy, asset management system scope and the SAMP?",
+    "whyItMatters": "ISO 55001 identifies leadership as one of the four fundamentals of asset management, as it is a key driver of value realization. It is important that ownership and accountability for asset management remains at the top management level. However, leadership and commitment is required at all managerial levels of the organization to support the development, implementation and continual improvement of asset management.",
+    "questionGuidance": "Top management (ISO 55000 Clause 3.3.3) can demonstrate leadership (ISO 55000 Clause 4.2.4) with respect to asset management by supporting asset management improvement activities and ensuring asset management is given the same level of stature within the organization as quality, safety etc. Top management can also demonstrate leadership by reinforcing asset management principles through their activities, including communications, objective setting and decision making. Top management may delegate responsibility for establishing, implementing, operating and improving the asset management system, but it is vital that overall accountability for asset management remains at the top management level."
+  },
+  {
+    "element": "5.2 Asset management policy",
+    "theme": "ISO 55001:2024 Clause 5 - Leadership",
+    "clause": "5.",
+    "subClause": "5.2",
+    "questionNo": "ISO-10",
+    "question": "Can the organisation demonstrate, with objective evidence, that it has top management established an asset management policy, and does it communicate, implement, periodically review and, update it as required in accordance with ISO 55001:2024 clause 5.2 (Asset management policy)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 5.2 Asset management policy is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 5.2 Asset management policy are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 5.2 Asset management policy is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 5.2 Asset management policy is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 5.2 Asset management policy is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 5.2 Asset management policy: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Leadership commitment evidence, governance minutes, delegated authorities and communication records",
+    "auditPrompts": "• Is the asset management policy appropriate to the purpose, needs, scale and nature of the organization and its assets, does it provide a framework for the establishment of asset management objectives and include a commitment to meeting relevant requirements and to continual improvement? • Is the asset management policy available as documented information, communicated within the organization and to stakeholders, as appropriate? • Has the asset management policy been developed to ensure it is consistent with the organizational plan and other organizational policies?",
+    "whyItMatters": "The asset management policy sets the vision and framework for asset management and therefore has an important influence on the organization's asset management system and activities. It must be consistent with the organizational objectives, thereby establishing one of the fundamentals of asset management - alignment. The asset management policy should be authorized by top management, demonstrating commitment to asset management within the organization.",
+    "questionGuidance": "The asset management policy should be a concise statement that outlines the principles the organization seeks to adopt in its application of asset management to achieve its organizational objectives. The organization should put in place a process to review and update the asset management policy. This should trigger an update of the policy should the organization’s external or internal context change."
+  },
+  {
+    "element": "5.3 Roles, responsibilities and authorities",
+    "theme": "ISO 55001:2024 Clause 5 - Leadership",
+    "clause": "5.",
+    "subClause": "5.3",
+    "questionNo": "ISO-11",
+    "question": "Can the organisation demonstrate, with objective evidence, that it does top management ensure that the responsibilities and authorities for relevant roles are assigned and communicated within the organization in accordance with ISO 55001:2024 clause 5.3 (Roles, responsibilities and authorities)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 5.3 Roles, responsibilities and authorities is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 5.3 Roles, responsibilities and authorities are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 5.3 Roles, responsibilities and authorities is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 5.3 Roles, responsibilities and authorities is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 5.3 Roles, responsibilities and authorities is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 5.3 Roles, responsibilities and authorities: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Leadership commitment evidence, governance minutes, delegated authorities and communication records",
+    "auditPrompts": "• Does top management assign responsibility and authority for ensuring that the asset management system conforms to the requirements of ISO 55001? • Does top management assign responsibility and authority for reporting on the performance of the assets, asset management and the asset management system to themselves and relevant stakeholders?",
+    "whyItMatters": "One of the activities identified as part of the leadership fundamental in ISO 55001 is the clear definition of roles, responsibilities and authorities with respect to asset management. It is important that individuals within the organization (and externally, as appropriate) are aware of their role in the development, implementation and improvement of the asset management system and have appropriate authority to deliver against these responsibilities.",
+    "questionGuidance": "The assessor should be checking that the definition of roles, responsibilities and authorities (ISO 55002 Clause 5.3) include both internal and outsourced responsibilities, and that interfaces and boundaries between functions have been addressed. The responsibilities assigned to each role can be captured in job descriptions or through an organizational chart. In assigning roles internally, consideration should be given to the support and development required to ensure the individual meets the competences required (ISO 55002 Clause 7.2). Where responsibilities are assigned to contracted service providers (see ISO 55002 Clause 8.3 Outsourcing), competence requirements should be documented as part of their contracts."
+  }
+]

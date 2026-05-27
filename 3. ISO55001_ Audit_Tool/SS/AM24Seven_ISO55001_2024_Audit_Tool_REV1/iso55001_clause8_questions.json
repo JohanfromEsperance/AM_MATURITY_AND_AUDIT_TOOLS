@@ -1,0 +1,149 @@
+[
+  {
+    "element": "8.1 Operational planning and control including life cycle management",
+    "theme": "ISO 55001:2024 Clause 8 - Operation",
+    "clause": "8.",
+    "subClause": "8.1",
+    "questionNo": "ISO-42",
+    "question": "Can the organisation demonstrate, with objective evidence, that it plan, implement, and control processes needed to meet requirements, and to implement the actions determined in planning (Clause 6), the asset management plans, and any improvement actions (Clause 10) in accordance with ISO 55001:2024 clause 8.1 (Operational planning and control including life cycle management)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 8.1 Operational planning and control including life cycle management is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 8.1 Operational planning and control including life cycle management are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 8.1 Operational planning and control including life cycle management is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 8.1 Operational planning and control including life cycle management is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 8.1 Operational planning and control including life cycle management is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 8.1 Operational planning and control including life cycle management: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management plans, implementation schedule, resource plan, risk controls and approval evidence",
+    "auditPrompts": "• Does the organization establish criteria for the required processes? • Do these processes include life cycle processes, such as the creation, acquisition, utilization, maintenance, improvement, renewal, and disposal of assets? • Does the organization implement the control of the processes, in accordance with this criteria? • Does the organization monitor and treat risks using the approach specified in its risk management processes (ISO 55001 Clause 6.1.2)? • Does the organization monitor and implement opportunities using the approach specified in its opportunities management process (ISO 55001 Clause 6.1.3)? • Does the organization ensure that the costs, risks, opportunities, and performance are effectively managed to realize value across the asset life cycle within its period of responsibility?",
+    "whyItMatters": "It is important that organizations understand and establish the alignment of their requirements and develop, implement, and control appropriate processes, including life cycle processes, to meet their requirements, ensuring: i) any risk and opportunity actions are addressed, ii) the asset management objectives are achieved, and iii) any continual improvement actions are managed accordingly. Having the suitable controls and measures in place is essential for the organization to identity any deviation from its plans and manage any risk to it delivering on its goals and commitments. This approach establishes alignment of objectives at a strategic level to the objectives at the operational level.",
+    "questionGuidance": "When assessing this question, check the organization's approach for planning, implementing, and controlling its lifecycle processes, including risk and opportunity management and its approach to value realization through balancing cost, risk, opportunity, and performance. ISO 55002 Clause 8.1.1 identifies the process required for meeting compliance with this requirement. ISO 55002 Clause 8.1.2 identifies the criteria to be established, and ISO 55002 Clause 8.1.3 identifies suitable control mechanisms."
+  },
+  {
+    "element": "8.1 Operational planning and control including life cycle management",
+    "theme": "ISO 55001:2024 Clause 8 - Operation",
+    "clause": "8.",
+    "subClause": "8.1",
+    "questionNo": "ISO-43",
+    "question": "Can the organisation demonstrate, with objective evidence, that it is documented information available necessary to provide confidence that processes have been carried out as planned in accordance with ISO 55001:2024 clause 8.1 (Operational planning and control including life cycle management)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 8.1 Operational planning and control including life cycle management is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 8.1 Operational planning and control including life cycle management are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 8.1 Operational planning and control including life cycle management is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 8.1 Operational planning and control including life cycle management is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 8.1 Operational planning and control including life cycle management is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 8.1 Operational planning and control including life cycle management: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management plans, implementation schedule, resource plan, risk controls and approval evidence",
+    "auditPrompts": "",
+    "whyItMatters": "It is important that organizations have sufficient documented information available to provide confidence that processes are, or have been, carried out as intended.",
+    "questionGuidance": "ISO 55001 Clause 7.5 provide more information on documented information, but it's also important to remember that the extent of documented information can differ from one organization to another due to many factors."
+  },
+  {
+    "element": "8.2 Control of change",
+    "theme": "ISO 55001:2024 Clause 8 - Operation",
+    "clause": "8.",
+    "subClause": "8.2",
+    "questionNo": "ISO-44",
+    "question": "Can the organisation demonstrate, with objective evidence, that it control planned changes in accordance with ISO 55001:2024 clause 8.2 (Control of change)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 8.2 Control of change is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 8.2 Control of change are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 8.2 Control of change is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 8.2 Control of change is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 8.2 Control of change is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 8.2 Control of change: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management plans, implementation schedule, resource plan, risk controls and approval evidence",
+    "auditPrompts": "• Does the organization review the unintended consequences of changes? • Does the organization mitigate any adverse effects of change?",
+    "whyItMatters": "Internal or external changes affecting assets, asset management or the asset management system can impact the organization's ability to achieve its asset management objectives and hence the associated risks must be robustly managed.",
+    "questionGuidance": "When assessing this question, check the organization's approach to planning of changes as per ISO 55001 Clause 6.3. ISO 55002 Clauses 8.2.1, 8.2.2 and 8.2.3 specify the processes required to support the achievement of this requirement."
+  },
+  {
+    "element": "8.3 Externally provided processes, products, technologies and services",
+    "theme": "ISO 55001:2024 Clause 8 - Operation",
+    "clause": "8.",
+    "subClause": "8.3",
+    "questionNo": "ISO-45",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine the processes, technologies, products, services or activities that are externally provided, including scope and boundaries in accordance with ISO 55001:2024 clause 8.3 (Externally provided processes, products, technologies and services)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 8.3 Externally provided processes, products, technologies and services is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 8.3 Externally provided processes, products, technologies and services are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 8.3 Externally provided processes, products, technologies and services is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 8.3 Externally provided processes, products, technologies and services is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 8.3 Externally provided processes, products, technologies and services is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 8.3 Externally provided processes, products, technologies and services: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "• Does the organization take into account associated risks and opportunities when determining these processes, technologies, products, services or activities and deciding on controls? • Does the organization integrate externally provided processes, technologies, products, services or activities into its asset management system? • Does the organization determine the interfaces between its own processes, technologies, products, services or activities and those provided externally? • Does the organization ensure that externally provided processes, technologies, products, services or activities are aligned with the SAMP and the asset management plans? • Does the organization ensure that externally provided processes, technologies, products, services or activities meet the relevant requirements of ISO 55001 Clauses 7.1 to 7.5 and Clauses 8.1 and 8.2?",
+    "whyItMatters": "When an organization outsources processes, technologies, products, services or activities to external providers, it can have an influence on the achievement of asset management objectives. It is therefore essential that the process to control and manage these outsourced activities are properly considered and integrated into the asset management system to provide assurance that such risks are being managed.",
+    "questionGuidance": "When assessing this question, check the organization's approach to managing its outsourced processes, technologies, products, services and activities. ISO 55002 Clause 8.3 provides the guidance to support the achievement of this requirement."
+  },
+  {
+    "element": "8.3 Externally provided processes, products, technologies and services",
+    "theme": "ISO 55001:2024 Clause 8 - Operation",
+    "clause": "8.",
+    "subClause": "8.3",
+    "questionNo": "ISO-46",
+    "question": "Can the organisation demonstrate, with objective evidence, that it control the processes, technologies, products, services or activities that are externally provided, including scope and boundaries in accordance with ISO 55001:2024 clause 8.3 (Externally provided processes, products, technologies and services)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 8.3 Externally provided processes, products, technologies and services is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 8.3 Externally provided processes, products, technologies and services are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 8.3 Externally provided processes, products, technologies and services is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 8.3 Externally provided processes, products, technologies and services is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 8.3 Externally provided processes, products, technologies and services is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 8.3 Externally provided processes, products, technologies and services: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "• Does the organization take into account associated risks and opportunities when determining the required level of control of processes, technologies, products, services or activities and deciding on controls? • Does the organization ensure that externally provided processes, technologies, products, services or activities are monitored in accordance with the requirements of ISO 55001 Clause 9.1?",
+    "whyItMatters": "Effective control of any externally provided aspects of the asset management system is essential for an organization if they want to eliminate or reduce risks to the achievement of its asset management objectives. Such risks may arise out of a lack of clarity between the organization and the service provider on the scope and boundaries of externally provided products, processes or services and the interface between the organization and the external partner.",
+    "questionGuidance": "When assessing this question, check the organization's approach to controlling its outsourced processes, technologies, products, services and activities. ISO 55002 Clause 8.3.2 (b) provides the guidance to support the achievement of this requirement."
+  },
+  {
+    "element": "8.3 Externally provided processes, products, technologies and services",
+    "theme": "ISO 55001:2024 Clause 8 - Operation",
+    "clause": "8.",
+    "subClause": "8.3",
+    "questionNo": "ISO-47",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine the responsibilities and authorities for managing the externally provided processes, technologies, products services or activities in accordance with ISO 55001:2024 clause 8.3 (Externally provided processes, products, technologies and services)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 8.3 Externally provided processes, products, technologies and services is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 8.3 Externally provided processes, products, technologies and services are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 8.3 Externally provided processes, products, technologies and services is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 8.3 Externally provided processes, products, technologies and services is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 8.3 Externally provided processes, products, technologies and services is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 8.3 Externally provided processes, products, technologies and services: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "",
+    "whyItMatters": "To exercise adequate control over the externally provided products, processes, services or activities, and ensure the benefits are realized as intended, the organization needs to identify and clearly document responsibilities and authorities.",
+    "questionGuidance": "When assessing this question, check the organization's approach to determining responsibilities and authorities of externally provided elements. ISO 55002 Clause 8.3.2 (a) provides the guidance to support the achievement of this requirement."
+  },
+  {
+    "element": "8.3 Externally provided processes, products, technologies and services",
+    "theme": "ISO 55001:2024 Clause 8 - Operation",
+    "clause": "8.",
+    "subClause": "8.3",
+    "questionNo": "ISO-48",
+    "question": "Can the organisation demonstrate, with objective evidence, that it determine the processes and scope for the sharing of knowledge and information between the organization and its external providers in accordance with ISO 55001:2024 clause 8.3 (Externally provided processes, products, technologies and services)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 8.3 Externally provided processes, products, technologies and services is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 8.3 Externally provided processes, products, technologies and services are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 8.3 Externally provided processes, products, technologies and services is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 8.3 Externally provided processes, products, technologies and services is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 8.3 Externally provided processes, products, technologies and services is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 8.3 Externally provided processes, products, technologies and services: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "",
+    "whyItMatters": "It is important for organizations to ensure that all the information and knowledge generated during the implementation of any externally provided products, process, services and/or activities is captured. It is also important for the organization to provide the external service provider with the information and knowledge required to successfully implement the product, process, service or activity.",
+    "questionGuidance": "When assessing this question, check the organization's processes for the sharing of knowledge with its service providers. ISO 55002 Clause 8.3.2 (c) & (e) and 8.3.4 provide the guidance to support the achievement of this requirement."
+  }
+]

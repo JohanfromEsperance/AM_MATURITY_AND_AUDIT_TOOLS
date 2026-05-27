@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Shutdown Readiness — Report</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <style>
+    :root{ --egg:#f7f5f0; --ink:#24303a; --line:#dadfe6; }
+    *{box-sizing:border-box}
+    html,body{ margin:0;padding:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:var(--ink);background:#fff; overflow-anchor:none; }
+    .topbar{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 14px;z-index:5}
+    .btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .8rem;font-weight:600;cursor:pointer}
+    .wrap{max-width:1100px;margin:0 auto;padding:16px}
+    h1,h2,h3{margin:.2rem 0 .6rem}
+    .card{background:var(--egg);border:1px solid var(--line);border-radius:14px;padding:16px}
+    .meta{color:#66727f;margin-bottom:10px}
+    textarea.notes{width:100%;min-height:160px;border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;font:inherit}
+    .sec{page-break-before:always;margin-top:16px}
+    .head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+    .kv{display:flex;gap:10px;flex-wrap:wrap;font-size:.9rem;color:#45525f}
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{border:1px solid #e6eaf0;padding:8px;vertical-align:top}
+    th{background:#f7f9fc;text-align:left}
+    .qid{white-space:nowrap;width:90px}
+    .score{text-align:center;font-weight:700;width:80px}
+    .loading{font-style:italic;color:#66727f}
+    #ifx{position:fixed;left:-99999px;top:-99999px;width:1px;height:1px;overflow:hidden;pointer-events:none;opacity:0}
+    @media print{ .topbar{display:none} .wrap{padding:0} .card{border:0;background:#fff} textarea.notes{border:0;min-height:0} thead{display:table-header-group} }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div style="font-weight:800">Shutdown Readiness — Printable Report</div>
+    <div>
+      <button class="btn" id="btnSaveNotes">Save Notes</button>
+      <button class="btn" id="btnPrint">Print</button>
+      <button class="btn" id="btnClose">Close</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="card">
+      <h1 id="auditTitle">Audit: —</h1>
+      <div class="meta" id="coverMeta">Loading…</div>
+      <h3>Audit Notes</h3>
+      <textarea class="notes" id="auditNotes" placeholder="Type high-level observations, scope, constraints, key risks, etc. These notes save into the current audit."></textarea>
+    </div>
+    <div id="sections"></div>
+  </div>
+
+  <div id="ifx" aria-hidden="true"></div>
+
+<script>
+/* ===== Basics ===== */
+try{ if('scrollRestoration' in history) history.scrollRestoration='manual'; }catch{}
+function holdScroll(fn){ const x=scrollX,y=scrollY; try{fn();}finally{scrollTo(x,y);} }
+
+const STORAGE_KEY='sr_state_v1_2';
+const categories=[
+  {key:'management',label:'Management Questionnaire',page:'management.html'},
+  {key:'safety',label:'Safety',page:'safety.html'},
+  {key:'sow',label:'SOW',page:'SOW.html'},
+  {key:'timeline',label:'Timeline',page:'timeline.html'},
+  {key:'engineering',label:'Engineering / Projects',page:'engineering.html'},
+  {key:'hr',label:'HR / ER',page:'hr-er.html'},
+  {key:'supply',label:'Supply / Spares',page:'supply-spares.html'},
+  {key:'cost',label:'Cost Control',page:'cost-control.html'},
+  {key:'quality',label:'Quality / Risk',page:'quality-risk.html'},
+  {key:'logistics',label:'Logistics / Resources',page:'logistics-resources.html'},
+  {key:'contractor',label:'Contractor management',page:'contractor-management.html'},
+  {key:'commissioning',label:'Commissioning',page:'commissioning.html'}
+];
+function loadState(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}')}catch{return{}}}
+function saveState(s){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(s))}catch{}}
+const state=loadState();
+
+/* ===== Cover ===== */
+document.getElementById('auditTitle').textContent=`Audit: ${state.auditName||'Unnamed audit'}`;
+const notesEl=document.getElementById('auditNotes'); notesEl.value=state.auditNotes||'';
+const scored=Object.values(state.scores||{}).filter(v=>Number(v)>0);
+const pct=scored.length?Math.round((scored.reduce((a,b)=>a+Number(b),0)/(scored.length*5))*100):0;
+document.getElementById('coverMeta').textContent=`Generated: ${new Date().toLocaleString()} • Sections scored: ${scored.length}/12 • Overall readiness: ${pct}%`;
+
+const container=document.getElementById('sections');
+const ifx=document.getElementById('ifx');
+
+/* ===== Loader that allows scripts to run (so dynamic pages render) ===== */
+function loadDocViaIframe(url){
+  return new Promise((resolve,reject)=>{
+    const f=document.createElement('iframe');
+    f.src=url;
+    // allow-scripts so the page builds its DOM; same-origin so we can read it
+    f.setAttribute('sandbox','allow-same-origin allow-scripts');
+    f.setAttribute('tabindex','-1'); f.setAttribute('aria-hidden','true');
+    f.style.width='1px'; f.style.height='1px'; f.style.opacity='0'; f.style.pointerEvents='none';
+
+    const cleanup=()=>{ try{f.remove()}catch{} };
+
+    f.onload=()=>{
+      const doc=f.contentDocument||f.contentWindow.document;
+      // Poll until radios appear or we timeout
+      let tries=0;
+      const timer=setInterval(()=>{
+        tries++;
+        const radios=doc.querySelectorAll('input[type=radio][name]');
+        if(radios.length>0 || tries>40){ // up to ~2s @ 50ms
+          clearInterval(timer);
+          try{ resolve(doc); } catch(e){ reject(e); }
+          cleanup();
+        }
+      },50);
+    };
+    f.onerror=()=>{ cleanup(); reject(new Error('iframe load error')); };
+    ifx.appendChild(f);
+  });
+}
+
+/* ===== Harvest rows from a rendered document ===== */
+function harvestRows(doc, sheet){
+  // Prefer explicit .question blocks if present
+  let rows=Array.from(doc.querySelectorAll('.question')).map((el,i)=>{
+    const id=el.getAttribute('data-id')||`q${i+1}`;
+    const num=el.getAttribute('data-qnum')||'';
+    const txt=(el.querySelector('.qtext')?.textContent||'').replace(/\s+/g,' ').trim()||id;
+    const score=(sheet.ans||{})[id]||'';
+    const comment=(sheet.cmt||{})[id+'_c']||(sheet.cmt||{})[id]||'';
+    return {num,text:txt,score,comment};
+  });
+  if(rows.length) return rows;
+
+  // Fallback: radio groups by name
+  const radios=Array.from(doc.querySelectorAll('input[type=radio][name]'));
+  const names=[...new Set(radios.map(r=>r.name))];
+
+  function qText(name){
+    const lbl=doc.querySelector(`label[for="${CSS.escape(name)}"]`);
+    if(lbl && lbl.textContent.trim()) return lbl.textContent.trim();
+    const qwrap=Array.from(doc.querySelectorAll('.qtext, .question, .q-item, fieldset, .q, .row, .item'))
+      .find(el=>el.querySelector(`input[type=radio][name="${CSS.escape(name)}"]`));
+    if(qwrap){
+      const qt=qwrap.querySelector('.qtext'); if(qt && qt.textContent.trim()) return qt.textContent.trim();
+      const raw=qwrap.textContent.replace(/\s+/g,' ').trim(); if(raw) return raw;
+    }
+    const first=doc.querySelector(`input[type=radio][name="${CSS.escape(name)}"]`);
+    if(first){
+      let p=first.closest('div,section,article,li,fieldset')?.previousElementSibling;
+      while(p && !p.textContent.trim()) p=p.previousElementSibling;
+      if(p && p.textContent.trim()) return p.textContent.trim();
+    }
+    return name;
+  }
+  function qComment(name){
+    if(sheet.cmt && (name+'_c') in sheet.cmt) return sheet.cmt[name+'_c'];
+    if(sheet.cmt && name in sheet.cmt) return sheet.cmt[name];
+    if(sheet.cmt){ const k=Object.keys(sheet.cmt).find(k=>k.startsWith(name)); if(k) return sheet.cmt[k]; }
+    return '';
+  }
+
+  return names.map((nm,i)=>({
+    num:String(i+1),
+    text:qText(nm),
+    score:(sheet.ans||{})[nm]||'',
+    comment:qComment(nm)
+  }));
+}
+
+/* ===== Build report ===== */
+(async function build(){
+  for(const cat of categories){
+    let sec;
+    holdScroll(()=>{
+      sec=document.createElement('section'); sec.className='sec';
+      const head=document.createElement('div'); head.className='head';
+      const h2=document.createElement('h2'); h2.textContent=cat.label;
+      const kv=document.createElement('div'); kv.className='kv';
+      const sVal=Number((state.scores||{})[cat.key]||0);
+      kv.innerHTML=`<div><b>Average:</b> ${sVal.toFixed(2)} / 5</div>`;
+      head.appendChild(h2); head.appendChild(kv); sec.appendChild(head);
+      const loading=document.createElement('div'); loading.className='loading'; loading.textContent='Loading questions…';
+      sec.appendChild(loading); container.appendChild(sec);
+    });
+
+    try{
+      const doc=await loadDocViaIframe(cat.page);      // important change
+      const sheet=(state.sheets&&state.sheets[cat.key])||{ans:{},cmt:{}};
+      const rows=harvestRows(doc,sheet);
+      if(!rows.length) throw new Error('no rows');
+
+      const table=document.createElement('table');
+      table.innerHTML=`<thead>
+        <tr><th class="qid">#</th><th>Assessment Criteria</th><th class="score">Score</th><th>Comments / Evidence</th></tr>
+      </thead>`;
+      const tbody=document.createElement('tbody');
+
+      rows.forEach(r=>{
+        const tr=document.createElement('tr');
+        tr.innerHTML=`
+          <td class="qid">${r.num||''}</td>
+          <td>${r.text}</td>
+          <td class="score">${r.score}</td>
+          <td>${r.comment?String(r.comment).replace(/\n/g,'<br>'):''}</td>`;
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+
+      holdScroll(()=>{ const loading=sec.querySelector('.loading'); if(loading) sec.replaceChild(table,loading); });
+    }catch(e){
+      holdScroll(()=>{ const loading=sec.querySelector('.loading'); if(loading) loading.textContent='Could not read questions from page.'; });
+    }
+  }
+})();
+
+/* ===== Buttons ===== */
+document.getElementById('btnPrint').onclick=()=>window.print();
+document.getElementById('btnClose').onclick=()=>window.close();
+document.getElementById('btnSaveNotes').onclick=()=>{
+  const s=loadState(); s.auditNotes=(notesEl.value||'').trim(); saveState(s); alert('Notes saved into the current audit.');
+};
+</script>
+</body>
+</html>

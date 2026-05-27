@@ -1,0 +1,11 @@
+
+window.App={
+ async init(){await Assessment.init();document.addEventListener("click",e=>{let a=e.target.dataset.action,v=e.target.dataset.view;if(v=="ident")Assessment.renderIdent();if(!a)return;if(a=="save")Assessment.save();if(a=="load")Assessment.load();if(a=="new")Assessment.reset();if(a=="summary")Reports.summary();if(a=="cert")Reports.cert();if(a=="amip")AMIP.build();if(a=="objectives")AMIP.objectives();if(a=="subjectSpider")this.subjectSpider();if(a=="elementSpider")this.elementSpider();if(a=="advisor")this.advisor();});document.addEventListener("contextmenu",e=>e.preventDefault())},
+ modal(html){document.getElementById("modalContent").innerHTML=html;document.getElementById("modal").classList.add("show")},
+ closeModal(){document.getElementById("modal").classList.remove("show")},
+ printModal(){window.print()},
+ subjectSpider(){let labels=Assessment.subjects().map(s=>"Cl."+s.clause);let vals=Assessment.subjects().map(s=>Assessment.avgBySubject(s.id));this.modal(`<h2>Radar por Cláusula</h2><canvas id="radar"></canvas>`);setTimeout(()=>ChartTools.radar(document.getElementById("radar"),labels,vals,"Madurez promedio por cláusula ISO 55001"),50)},
+ elementSpider(){let data=Assessment.avgByElement();let labels=Object.keys(data).slice(0,18);let vals=labels.map(k=>data[k]);this.modal(`<h2>Radar por Elemento</h2><p>Se muestran los primeros 18 elementos para mantener la legibilidad del radar. La tabla conserva todos los elementos.</p><canvas id="radar"></canvas><h3>Tabla de elementos</h3><div class="tableWrap"><table class="reportTable"><thead><tr><th>Elemento</th><th>Madurez promedio</th></tr></thead><tbody>${Object.entries(data).map(([k,v])=>`<tr><td>${k}</td><td>${v||"Sin datos"}</td></tr>`).join("")}</tbody></table></div>`);setTimeout(()=>ChartTools.radar(document.getElementById("radar"),labels,vals,"Madurez por elemento"),50)},
+ advisor(){this.modal(`<h2>Asesor IA</h2><p>Espacio reservado para el asistente embebido de Asset Academy / JotForm. Inserte aquí el iframe aprobado para producción.</p><div class="card"><b>Uso recomendado:</b> explicar requisitos ISO 55001, interpretar evidencia, orientar acciones AMIP y apoyar al usuario durante la evaluación.</div>`)}
+};
+App.init();

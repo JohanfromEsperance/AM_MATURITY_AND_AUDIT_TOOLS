@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AM24Seven ISO 55001:2024 - Auditoría Híbrida</title>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand"><div class="logo"></div><div><h1>AM24Seven <span>ISO 55001:2024</span></h1><p>Herramienta Híbrida de Auditoría</p></div></div>
+  <div class="progress"><small>Progreso general <b id="overallPct">0%</b></small><div class="bar"><span id="overallBar"></span></div></div>
+  <nav class="toolbar">
+    <button class="btn" data-action="subjectSpider">Radar por Cláusula</button>
+    <button class="btn" data-action="elementSpider">Radar por Elemento</button>
+    <button class="btn" data-action="summary">Informe Resumen</button>
+    <button class="btn" data-action="cert">Informe Certificación</button>
+    <button class="btn" data-action="amip">Generar AMIP</button>
+    <button class="btn" data-action="objectives">Objetivos</button>
+    <button class="btn" data-action="new">Nuevo</button>
+    <button class="btn" data-action="load">Cargar</button>
+    <button class="btn" data-action="save">Guardar</button>
+  </nav>
+</header>
+<section class="layout">
+  <aside class="panel left">
+    <h2>Cláusulas ISO 55001:2024</h2>
+    <button class="navItem" data-view="ident"><b>Identificación de la Evaluación</b><small>Cliente, sitio, auditor y contacto</small></button>
+    <button class="navItem" data-action="subjectSpider"><b>Radar por Cláusula</b><small>Gráfico radar de grupos de cláusulas</small></button>
+    <button class="navItem" data-action="elementSpider"><b>Radar por Elemento</b><small>Elementos ISO y tabla de brechas</small></button>
+    <button class="navItem" data-action="amip"><b>Generar AMIP</b><small>Plan de mejora de 6 meses</small></button>
+    <div id="subjectNav"></div>
+  </aside>
+  <main class="main"><div class="mainCard" id="main"></div></main>
+  <aside class="panel right">
+    <h2>Seguimiento de Finalización</h2>
+    <div id="tracker"></div>
+    <div class="card scale">
+      <h3>Escala de auditoría híbrida</h3>
+      <p><b>1 Reactivo:</b> no claro, local o impulsado por eventos.</p>
+      <p><b>2 En desarrollo:</b> estructurado en partes pero inconsistente.</p>
+      <p><b>3 Establecido:</b> repetible, gobernado y evidenciado.</p>
+      <p><b>4 Integrado:</b> interfuncional y dirigido por decisiones.</p>
+      <p><b>5 Orientado al valor:</b> adaptativo, asegurado y mejorado continuamente.</p>
+    </div>
+    <div class="card"><h3>Evaluaciones guardadas</h3><div id="savedList"></div></div>
+  </aside>
+</section>
+</div>
+<button class="floatAI" data-action="advisor">Asesor IA</button>
+<div class="modal" id="modal"><div class="modalBox"><button class="btn small" data-action="closeModal">Cerrar</button> <button class="btn small secondary" data-action="print">Exportar PDF / Imprimir</button><div id="modalContent"></div></div></div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

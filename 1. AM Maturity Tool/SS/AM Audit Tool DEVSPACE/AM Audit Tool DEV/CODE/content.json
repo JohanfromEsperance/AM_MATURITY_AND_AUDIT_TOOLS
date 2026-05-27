@@ -1,0 +1,151 @@
+{
+  "home": {
+    "title": "Welcome to the Port of ExSTO AM8760 Training Program",
+    "description": "This simulation introduces participants to ISO 55000-aligned asset management in a dynamic port environment.",
+    "content": [
+      "AM8760 is a comprehensive integrated training simulation designed to simulate the complexities of asset management.",
+      "Participants engage with real-world standards and decision-making based on ISO 55000 and GFMAM.",
+      "Select an asset class from the sidebars to view full details."
+    ]
+  },
+  "pages": [
+    {
+      "id": "am8760-overview",
+      "title": "AM8760 Overview",
+      "filepath": "pages/AM8760_MAIN_CONTENT.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "vision",
+      "title": "Vision & Policy",
+      "filepath": "pages/vision.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "kpi",
+      "title": "Key Performance Indicators",
+      "filepath": "pages/key_performance_indicators.html",
+      "target": ".main-content"
+    },
+        {
+      "id": "financial",
+      "title": "Financial Report",
+      "filepath": "pages/financial_report.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "state-of-asset",
+      "title": "State of the Asset",
+      "filepath": "pages/stateoftheasset_main_content.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "risk",
+      "title": "Risk Table",
+      "filepath": "pages/risk.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "capex",
+      "title": "Capital Investment Decision",
+      "filepath": "pages/capital_investment_decision_main_content.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "matrix",
+      "title": "Help Matrix",
+      "filepath": "pages/indexblocks.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "training",
+      "title": "Training",
+      "filepath": "pages/training_main_content.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "iso-test",
+      "title": "ISO Knowledge Test",
+      "filepath": "pages/knowledge_test.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "Subject1",
+      "title": "Context and Stakeholders",
+      "filepath": "contextandstakeholders/subject1.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "Subject2",
+      "title": "Governance",
+      "filepath": "governance/subject2main.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "subject3",
+      "title": "Asset Management Planning",
+      "filepath": "assetmanagementplanning/subject3.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "subject4",
+      "title": "Leadership and People",
+      "filepath": "leadershipandpeople/subject4.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "Subject5",
+      "title": "Data and Information",
+      "filepath": "dataandinformation/subject5.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "Subject6",
+      "title": "Delivery",
+      "filepath": "delivery/subject6.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "subject7",
+      "title": "Value Realisation",
+      "filepath": "valuerealisation/subject7.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "overview",
+      "title": "GFMAM Summary",
+      "filepath": "overview/overview.html",
+      "target": ".main-content"
+    },
+    {
+      "id": "Subject1Audittool",
+      "title": "Context and Stakeholders Audit",
+      "filepath": "contextandstakeholders/subject1_Audit_tool.html",
+      "target": ".main-content"
+    },
+        {
+      "id": "training2",
+      "title": "AM8760 Training Day 1",
+      "filepath": "AM8760 Training Modules/AM8760_GAME_TRAINING_SESSION_1.html",
+      "target": ".main-content"
+    },
+        {
+      "id": "training3",
+      "title": "AM8760 Training Day 2",
+      "filepath": "AM8760 Training Modules/AM8760_GAME_TRAINING_SESSION_2.html",
+      "target": ".main-content"
+    },
+            {
+      "id": "DAM1",
+      "title": "Digital Asset Management Elements",
+      "filepath": "DAM Modules/DAM_ELEMENTS_ANALYSIS.html",
+      "target": ".main-content"
+    },
+            {
+      "id": "DAM2",
+      "title": "Digital Asset Management Index",
+      "filepath": "DAM Modules/DAM_ELEMENTS_INDEX.html",
+      "target": ".main-content"
+    }
+  ]
+}

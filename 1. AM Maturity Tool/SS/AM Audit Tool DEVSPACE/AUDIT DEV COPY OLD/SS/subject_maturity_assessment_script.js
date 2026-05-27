@@ -1,0 +1,177 @@
+
+let currentSubject = 1;
+
+async function loadSubject(subjectNumber) {
+  currentSubject = subjectNumber;
+  const container = document.getElementById("main-content");
+  container.innerHTML = "";
+
+  const responseKey = `subject${subjectNumber}Responses`;
+  const questionFile = `subject_maturity_assessment_subject1_combined_questions.json`;
+
+  const res = await fetch(questionFile);
+  const questions = await res.json();
+
+  localStorage.setItem(`subject${subjectNumber}Questions`, JSON.stringify(questions));
+
+  const responses = JSON.parse(localStorage.getItem(responseKey)) || questions.map(q => ({
+    element: q.element,
+    question: q.question,
+    rating: "",
+    ratingDescription: "",
+    notes: ""
+  }));
+
+  questions.forEach((q, idx) => {
+    const wrapper = document.createElement("div");
+    wrapper.className = "question-block";
+
+    const title = document.createElement("div");
+    title.className = "question-title";
+    title.textContent = `${q.element}: ${q.question}`;
+    wrapper.appendChild(title);
+
+    q.options.forEach((option, i) => {
+      const label = document.createElement("label");
+      label.setAttribute("style", "display: flex; align-items: center; gap: 10px; padding: 2px 0;");
+
+      const input = document.createElement("input");
+      input.type = "radio";
+      input.name = `rating-${idx}`;
+      input.value = i + 1;
+      input.setAttribute("data-description", option);
+      if (responses[idx]?.rating == i + 1) input.checked = true;
+
+      input.addEventListener("change", () => saveResponse(idx));
+
+      label.title = option;
+      label.appendChild(input);
+      label.appendChild(document.createTextNode(` ${option}`));
+      wrapper.appendChild(label);
+    });
+
+    const notes = document.createElement("textarea");
+    notes.id = `notes-${idx}`;
+    notes.value = responses[idx]?.notes || "";
+    notes.placeholder = "Enter evidence or notes here...";
+    notes.addEventListener("input", () => saveResponse(idx));
+    wrapper.appendChild(notes);
+
+    container.appendChild(wrapper);
+  });
+
+  const exportBtn = document.createElement("button");
+  exportBtn.className = "submit-btn";
+  exportBtn.textContent = "Export All Responses as CSV";
+  exportBtn.onclick = exportCSV;
+
+  const clearBtn = document.createElement("button");
+  clearBtn.className = "submit-btn";
+  clearBtn.style.backgroundColor = "#dc3545";
+  clearBtn.textContent = "Clear All Responses";
+  clearBtn.onclick = clearResponses;
+
+  const buttonGroup = document.createElement("div");
+  buttonGroup.style.display = "flex";
+  buttonGroup.style.gap = "20px";
+  buttonGroup.appendChild(exportBtn);
+  buttonGroup.appendChild(clearBtn);
+  container.appendChild(buttonGroup);
+
+  const chartContainer = document.createElement("div");
+  chartContainer.id = "barChartContainer";
+  chartContainer.innerHTML = '<canvas id="barChart"></canvas>';
+  container.appendChild(chartContainer);
+
+  const avgDisplay = document.createElement("div");
+  avgDisplay.className = "average-display";
+  avgDisplay.id = "averageRatingDisplay";
+  container.appendChild(avgDisplay);
+
+  function saveResponse(idx) {
+    const ratingInput = document.querySelector(`input[name='rating-${idx}']:checked`);
+    const notes = document.getElementById(`notes-${idx}`).value;
+    responses[idx].rating = ratingInput ? ratingInput.value : "";
+    responses[idx].ratingDescription = ratingInput ? ratingInput.getAttribute("data-description") : "";
+    responses[idx].notes = notes;
+    localStorage.setItem(responseKey, JSON.stringify(responses));
+    renderBarChart();
+  }
+
+  function clearResponses() {
+    localStorage.removeItem(responseKey);
+    loadSubject(currentSubject);
+  }
+
+  function exportCSV() {
+    const headers = ["Element", "Question", "Answer (1-5)", "Rating Description", "Evidence / Notes"];
+    const csvRows = [headers.join(",")];
+    responses.forEach(r => {
+      const row = [
+        `"${r.element}"`,
+        `"${r.question}"`,
+        `"${r.rating}"`,
+        `"${r.ratingDescription.replace(/"/g, '""')}"`,
+        `"${r.notes.replace(/"/g, '""')}"`
+      ];
+      csvRows.push(row.join(","));
+    });
+
+    const blob = new Blob([csvRows.join("\n")], { type: "text/csv" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `Subject${subjectNumber}_Responses.csv`;
+    a.click();
+  }
+
+  function renderBarChart() {
+    const complete = responses.filter(r => r.rating);
+    if (complete.length === 0) return;
+
+    const ctx = document.getElementById("barChart").getContext("2d");
+    const existing = Chart.getChart("barChart");
+    if (existing) existing.destroy();
+
+    new Chart(ctx, {
+      type: "bar",
+      data: {
+        labels: responses.map((r, i) => `Q${i + 1}`),
+        datasets: [{
+          label: "Maturity Rating",
+          data: responses.map(r => parseInt(r.rating || 0)),
+          backgroundColor: "rgba(54, 162, 235, 0.5)",
+          borderColor: "rgba(54, 162, 235, 1)",
+          borderWidth: 1
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              title: function(context) {
+                const idx = context[0].dataIndex;
+                return (responses[idx]?.question || "") + " — " + (responses[idx]?.ratingDescription || "");
+              },
+              label: function(context) {
+                return `Rating: ${context.raw}`;
+              }
+            }
+          }
+        },
+        scales: {
+          y: { beginAtZero: true, min: 0, max: 5, ticks: { stepSize: 1 }}
+        }
+      }
+    });
+
+    const total = responses.reduce((sum, r) => sum + parseInt(r.rating || 0), 0);
+    const avg = (total / responses.length).toFixed(2);
+    document.getElementById("averageRatingDisplay").textContent = `Average Maturity Rating: ${avg}`;
+  }
+
+  renderBarChart();
+}
+
+loadSubject(1);

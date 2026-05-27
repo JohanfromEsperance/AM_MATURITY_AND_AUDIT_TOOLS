@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subject 1 Maturity Assessment</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .question-block {
+      margin-bottom: 30px;
+      border: 1px solid #ccc;
+      padding: 15px;
+      border-radius: 8px;
+      background-color: #f9f9f9;
+    }
+    .question-title {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .rating-option {
+      display: block;
+      margin: 5px 0;
+    }
+    textarea {
+      width: 100%;
+      height: 60px;
+      margin-top: 10px;
+      resize: vertical;
+      box-sizing: border-box;
+    }
+    .submit-btn {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .submit-btn:hover {
+      background-color: #218838;
+    }
+    canvas {
+      max-width: 100%;
+      margin-top: 40px;
+      display: block;
+    }
+    .average-display {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div id="main-content"></div>
+  <button class="submit-btn" onclick="exportCSV()">Export All Responses as CSV</button>
+  <canvas id="barChart"></canvas>
+  <div class="average-display" id="averageRatingDisplay"></div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // Assuming questions and responses already loaded from localStorage or default
+      const responses = JSON.parse(localStorage.getItem("subject1Responses")) || [];
+
+      function renderBarChart() {
+        const complete = responses.filter(r => r.rating);
+        if (complete.length !== responses.length) return;
+
+        const ctx = document.getElementById("barChart").getContext("2d");
+        const existing = Chart.getChart("barChart");
+        if (existing) existing.destroy();
+
+        new Chart(ctx, {
+          type: "bar",
+          data: {
+            labels: responses.map(r => r.question),
+            datasets: [{
+              label: "Maturity Rating",
+              data: responses.map(r => parseInt(r.rating)),
+              backgroundColor: "rgba(54, 162, 235, 0.5)",
+              borderColor: "rgba(54, 162, 235, 1)",
+              borderWidth: 1
+            }]
+          },
+          options: {
+            indexAxis: 'x',
+            responsive: true,
+            scales: {
+              y: {
+                beginAtZero: true,
+                min: 0,
+                max: 5,
+                ticks: {
+                  stepSize: 1
+                }
+              }
+            }
+          }
+        });
+
+        const total = responses.reduce((sum, r) => sum + parseInt(r.rating), 0);
+        const avg = (total / responses.length).toFixed(2);
+        document.getElementById("averageRatingDisplay").textContent = `Average Maturity Rating: ${avg}`;
+      }
+
+      renderBarChart();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C1",
+    "boxNo": 1,
+    "box": "Purpose & Context",
+    "subjectNo": "7.2.1",
+    "element": "Organizational Purpose and Context",
+    "workbookRow": 5,
+    "lens": "Core Maturity",
+    "focus": "Assess whether organizational purpose and context is defined, applied, measured and improved as part of purpose & context, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for organizational purpose and context?",
+    "evidencePrompts": [
+      "Current documented approach for Organizational Purpose and Context",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C2",
+    "boxNo": 1,
+    "box": "Purpose & Context",
+    "subjectNo": "7.2.2",
+    "element": "Stakeholder Management",
+    "workbookRow": 6,
+    "lens": "Core Maturity",
+    "focus": "Assess whether stakeholder management is defined, applied, measured and improved as part of purpose & context, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for stakeholder management?",
+    "evidencePrompts": [
+      "Current documented approach for Stakeholder Management",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  }
+]

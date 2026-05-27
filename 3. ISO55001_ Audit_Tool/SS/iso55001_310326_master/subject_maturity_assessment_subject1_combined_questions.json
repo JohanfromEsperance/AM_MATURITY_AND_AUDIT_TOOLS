@@ -1,0 +1,342 @@
+[
+  {
+    "element": "4.1 Organisation and context",
+    "theme": "ISO 4 / Governance intent",
+    "question": "Is there approved governance that defines how 4.1 Organisation and context is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.1 Organisation and context is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.1 Organisation and context exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.1 Organisation and context is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.1 Organisation and context is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.1 Organisation and context is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.1 Organisation and context",
+    "theme": "ISO 4 / Process design",
+    "question": "Is there a defined, repeatable process for 4.1 Organisation and context that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.1 Organisation and context is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.1 Organisation and context exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.1 Organisation and context is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.1 Organisation and context is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.1 Organisation and context is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.1 Organisation and context",
+    "theme": "ISO 4 / Evidence and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 4.1 Organisation and context is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.1 Organisation and context is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.1 Organisation and context exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.1 Organisation and context is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.1 Organisation and context is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.1 Organisation and context is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.1 Organisation and context",
+    "theme": "ISO 4 / Integration and decision making",
+    "question": "Is 4.1 Organisation and context integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.1 Organisation and context is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.1 Organisation and context exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.1 Organisation and context is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.1 Organisation and context is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.1 Organisation and context is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.1 Organisation and context",
+    "theme": "ISO 4 / Review and improvement",
+    "question": "Is 4.1 Organisation and context periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.1 Organisation and context is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.1 Organisation and context exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.1 Organisation and context is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.1 Organisation and context is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.1 Organisation and context is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.2 Stakeholders and requirements",
+    "theme": "ISO 4 / Governance intent",
+    "question": "Is there approved governance that defines how 4.2 Stakeholders and requirements is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.2 Stakeholders and requirements is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.2 Stakeholders and requirements exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.2 Stakeholders and requirements is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.2 Stakeholders and requirements is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.2 Stakeholders and requirements is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.2 Stakeholders and requirements",
+    "theme": "ISO 4 / Process design",
+    "question": "Is there a defined, repeatable process for 4.2 Stakeholders and requirements that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.2 Stakeholders and requirements is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.2 Stakeholders and requirements exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.2 Stakeholders and requirements is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.2 Stakeholders and requirements is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.2 Stakeholders and requirements is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.2 Stakeholders and requirements",
+    "theme": "ISO 4 / Evidence and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 4.2 Stakeholders and requirements is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.2 Stakeholders and requirements is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.2 Stakeholders and requirements exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.2 Stakeholders and requirements is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.2 Stakeholders and requirements is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.2 Stakeholders and requirements is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.2 Stakeholders and requirements",
+    "theme": "ISO 4 / Integration and decision making",
+    "question": "Is 4.2 Stakeholders and requirements integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.2 Stakeholders and requirements is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.2 Stakeholders and requirements exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.2 Stakeholders and requirements is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.2 Stakeholders and requirements is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.2 Stakeholders and requirements is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.2 Stakeholders and requirements",
+    "theme": "ISO 4 / Review and improvement",
+    "question": "Is 4.2 Stakeholders and requirements periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.2 Stakeholders and requirements is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.2 Stakeholders and requirements exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.2 Stakeholders and requirements is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.2 Stakeholders and requirements is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.2 Stakeholders and requirements is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.3 Scope of the asset management system",
+    "theme": "ISO 4 / Governance intent",
+    "question": "Is there approved governance that defines how 4.3 Scope of the asset management system is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.3 Scope of the asset management system is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.3 Scope of the asset management system exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.3 Scope of the asset management system is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.3 Scope of the asset management system is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.3 Scope of the asset management system is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.3 Scope of the asset management system",
+    "theme": "ISO 4 / Process design",
+    "question": "Is there a defined, repeatable process for 4.3 Scope of the asset management system that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.3 Scope of the asset management system is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.3 Scope of the asset management system exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.3 Scope of the asset management system is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.3 Scope of the asset management system is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.3 Scope of the asset management system is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.3 Scope of the asset management system",
+    "theme": "ISO 4 / Evidence and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 4.3 Scope of the asset management system is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.3 Scope of the asset management system is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.3 Scope of the asset management system exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.3 Scope of the asset management system is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.3 Scope of the asset management system is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.3 Scope of the asset management system is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.3 Scope of the asset management system",
+    "theme": "ISO 4 / Integration and decision making",
+    "question": "Is 4.3 Scope of the asset management system integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.3 Scope of the asset management system is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.3 Scope of the asset management system exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.3 Scope of the asset management system is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.3 Scope of the asset management system is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.3 Scope of the asset management system is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.3 Scope of the asset management system",
+    "theme": "ISO 4 / Review and improvement",
+    "question": "Is 4.3 Scope of the asset management system periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.3 Scope of the asset management system is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.3 Scope of the asset management system exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.3 Scope of the asset management system is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.3 Scope of the asset management system is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.3 Scope of the asset management system is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.4 Asset management system",
+    "theme": "ISO 4 / Governance intent",
+    "question": "Is there approved governance that defines how 4.4 Asset management system is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.4 Asset management system is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.4 Asset management system exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.4 Asset management system is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.4 Asset management system is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.4 Asset management system is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.4 Asset management system",
+    "theme": "ISO 4 / Process design",
+    "question": "Is there a defined, repeatable process for 4.4 Asset management system that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.4 Asset management system is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.4 Asset management system exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.4 Asset management system is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.4 Asset management system is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.4 Asset management system is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.4 Asset management system",
+    "theme": "ISO 4 / Evidence and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 4.4 Asset management system is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.4 Asset management system is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.4 Asset management system exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.4 Asset management system is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.4 Asset management system is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.4 Asset management system is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.4 Asset management system",
+    "theme": "ISO 4 / Integration and decision making",
+    "question": "Is 4.4 Asset management system integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.4 Asset management system is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.4 Asset management system exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.4 Asset management system is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.4 Asset management system is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.4 Asset management system is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "4.4 Asset management system",
+    "theme": "ISO 4 / Review and improvement",
+    "question": "Is 4.4 Asset management system periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactive / Nonconforming: 4.4 Asset management system is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - Developing / Partially conforming: 4.4 Asset management system exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Established / Conforming: 4.4 Asset management system is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for context, stakeholder value and system boundary.",
+      "4 - Integrated / Managed: 4.4 Asset management system is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimised / Value-led: 4.4 Asset management system is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 4 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidence examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoClause": "4",
+    "gfmamOverlay": "Context, Stakeholders and AM System Scope",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  }
+]

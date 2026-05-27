@@ -1,0 +1,327 @@
+[
+  {
+    "element": "5.1 Asset Management Data & Information Strategy",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for data and information strategy aligned to asset management decisions?",
+    "options": [
+      "1 - Initial / Reactive: Asset data and information strategy is unclear or undocumented; intent is mostly reactive and not visibly linked to information aligned to decisions, risks and asset lifecycle needs.",
+      "2 - Developing / Structured: Intent for asset data and information strategy is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset data and information strategy, with defined objectives, artefacts and expected outcomes for Data and Information.",
+      "4 - Integrated / Managed: Direction for asset data and information strategy is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset data and information strategy is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.1 Asset Management Data & Information Strategy",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for data and information strategy aligned to asset management decisions?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset data and information strategy; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset data and information strategy exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset data and information strategy are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset data and information strategy is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset data and information strategy is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.1 Asset Management Data & Information Strategy",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve data and information strategy aligned to asset management decisions?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset data and information strategy; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset data and information strategy is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as data strategy, information needs analysis, governance roadmap and system architecture principles is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset data and information strategy is available and used for routine planning, execution and assurance; typical artefacts include data strategy, information needs analysis, governance roadmap and system architecture principles.",
+      "4 - Integrated / Managed: Information for asset data and information strategy is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset data and information strategy is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise information aligned to decisions, risks and asset lifecycle needs."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.1 Asset Management Data & Information Strategy",
+    "theme": "Implementation and integration",
+    "question": "Is data and information strategy aligned to asset management decisions consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset data and information strategy is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset data and information strategy is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset data and information strategy is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset data and information strategy is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset data and information strategy is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves information aligned to decisions, risks and asset lifecycle needs."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.1 Asset Management Data & Information Strategy",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for data and information strategy aligned to asset management decisions measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset data and information strategy is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset data and information strategy is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset data and information strategy is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset data and information strategy is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to information aligned to decisions, risks and asset lifecycle needs.",
+      "5 - Optimised / Value-led: Performance of asset data and information strategy is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.2 Asset Management Data & Information Standards",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for data standards, definitions, quality rules and governance?",
+    "options": [
+      "1 - Initial / Reactive: Asset data and information standards is unclear or undocumented; intent is mostly reactive and not visibly linked to consistent, comparable and trusted asset information.",
+      "2 - Developing / Structured: Intent for asset data and information standards is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset data and information standards, with defined objectives, artefacts and expected outcomes for Data and Information.",
+      "4 - Integrated / Managed: Direction for asset data and information standards is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset data and information standards is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.2 Asset Management Data & Information Standards",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for data standards, definitions, quality rules and governance?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset data and information standards; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset data and information standards exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset data and information standards are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset data and information standards is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset data and information standards is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.2 Asset Management Data & Information Standards",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve data standards, definitions, quality rules and governance?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset data and information standards; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset data and information standards is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as naming conventions, taxonomy, data dictionaries, quality rules and master data standards is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset data and information standards is available and used for routine planning, execution and assurance; typical artefacts include naming conventions, taxonomy, data dictionaries, quality rules and master data standards.",
+      "4 - Integrated / Managed: Information for asset data and information standards is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset data and information standards is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise consistent, comparable and trusted asset information."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.2 Asset Management Data & Information Standards",
+    "theme": "Implementation and integration",
+    "question": "Is data standards, definitions, quality rules and governance consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset data and information standards is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset data and information standards is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset data and information standards is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset data and information standards is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset data and information standards is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves consistent, comparable and trusted asset information."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.2 Asset Management Data & Information Standards",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for data standards, definitions, quality rules and governance measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset data and information standards is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset data and information standards is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset data and information standards is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset data and information standards is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to consistent, comparable and trusted asset information.",
+      "5 - Optimised / Value-led: Performance of asset data and information standards is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.3 Asset Management Data & Information Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for data lifecycle controls, ownership, quality and stewardship?",
+    "options": [
+      "1 - Initial / Reactive: Asset data governance, quality and lifecycle management is unclear or undocumented; intent is mostly reactive and not visibly linked to trusted data for planning, risk, maintenance and investment decisions.",
+      "2 - Developing / Structured: Intent for asset data governance, quality and lifecycle management is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset data governance, quality and lifecycle management, with defined objectives, artefacts and expected outcomes for Data and Information.",
+      "4 - Integrated / Managed: Direction for asset data governance, quality and lifecycle management is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset data governance, quality and lifecycle management is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.3 Asset Management Data & Information Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for data lifecycle controls, ownership, quality and stewardship?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset data governance, quality and lifecycle management; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset data governance, quality and lifecycle management exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset data governance, quality and lifecycle management are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset data governance, quality and lifecycle management is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset data governance, quality and lifecycle management is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.3 Asset Management Data & Information Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve data lifecycle controls, ownership, quality and stewardship?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset data governance, quality and lifecycle management; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset data governance, quality and lifecycle management is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as data ownership, quality dashboards, cleansing logs, records controls and assurance evidence is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset data governance, quality and lifecycle management is available and used for routine planning, execution and assurance; typical artefacts include data ownership, quality dashboards, cleansing logs, records controls and assurance evidence.",
+      "4 - Integrated / Managed: Information for asset data governance, quality and lifecycle management is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset data governance, quality and lifecycle management is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise trusted data for planning, risk, maintenance and investment decisions."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.3 Asset Management Data & Information Management",
+    "theme": "Implementation and integration",
+    "question": "Is data lifecycle controls, ownership, quality and stewardship consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset data governance, quality and lifecycle management is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset data governance, quality and lifecycle management is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset data governance, quality and lifecycle management is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset data governance, quality and lifecycle management is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset data governance, quality and lifecycle management is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves trusted data for planning, risk, maintenance and investment decisions."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.3 Asset Management Data & Information Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for data lifecycle controls, ownership, quality and stewardship measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset data governance, quality and lifecycle management is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset data governance, quality and lifecycle management is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset data governance, quality and lifecycle management is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset data governance, quality and lifecycle management is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to trusted data for planning, risk, maintenance and investment decisions.",
+      "5 - Optimised / Value-led: Performance of asset data governance, quality and lifecycle management is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.4 Asset Management Data & Information Systems",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for information systems, integration and fit-for-purpose digital enablement?",
+    "options": [
+      "1 - Initial / Reactive: Asset information systems and digital integration is unclear or undocumented; intent is mostly reactive and not visibly linked to connected systems supporting lifecycle decisions and execution.",
+      "2 - Developing / Structured: Intent for asset information systems and digital integration is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset information systems and digital integration, with defined objectives, artefacts and expected outcomes for Data and Information.",
+      "4 - Integrated / Managed: Direction for asset information systems and digital integration is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset information systems and digital integration is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.4 Asset Management Data & Information Systems",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for information systems, integration and fit-for-purpose digital enablement?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset information systems and digital integration; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset information systems and digital integration exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset information systems and digital integration are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset information systems and digital integration is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset information systems and digital integration is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.4 Asset Management Data & Information Systems",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve information systems, integration and fit-for-purpose digital enablement?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset information systems and digital integration; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset information systems and digital integration is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as EAM/CMMS/APM/AIP architecture, interfaces, workflows, access controls and integration evidence is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset information systems and digital integration is available and used for routine planning, execution and assurance; typical artefacts include EAM/CMMS/APM/AIP architecture, interfaces, workflows, access controls and integration evidence.",
+      "4 - Integrated / Managed: Information for asset information systems and digital integration is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset information systems and digital integration is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise connected systems supporting lifecycle decisions and execution."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.4 Asset Management Data & Information Systems",
+    "theme": "Implementation and integration",
+    "question": "Is information systems, integration and fit-for-purpose digital enablement consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset information systems and digital integration is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset information systems and digital integration is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset information systems and digital integration is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset information systems and digital integration is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset information systems and digital integration is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves connected systems supporting lifecycle decisions and execution."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.4 Asset Management Data & Information Systems",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for information systems, integration and fit-for-purpose digital enablement measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset information systems and digital integration is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset information systems and digital integration is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset information systems and digital integration is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset information systems and digital integration is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to connected systems supporting lifecycle decisions and execution.",
+      "5 - Optimised / Value-led: Performance of asset information systems and digital integration is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.5 Configuration Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for configuration baselines, change control and asset information integrity?",
+    "options": [
+      "1 - Initial / Reactive: Configuration control and asset baseline integrity is unclear or undocumented; intent is mostly reactive and not visibly linked to accurate as-built/as-maintained knowledge of assets.",
+      "2 - Developing / Structured: Intent for configuration control and asset baseline integrity is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for configuration control and asset baseline integrity, with defined objectives, artefacts and expected outcomes for Data and Information.",
+      "4 - Integrated / Managed: Direction for configuration control and asset baseline integrity is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for configuration control and asset baseline integrity is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.5 Configuration Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for configuration baselines, change control and asset information integrity?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for configuration control and asset baseline integrity; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for configuration control and asset baseline integrity exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for configuration control and asset baseline integrity are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for configuration control and asset baseline integrity is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for configuration control and asset baseline integrity is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.5 Configuration Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve configuration baselines, change control and asset information integrity?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for configuration control and asset baseline integrity; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for configuration control and asset baseline integrity is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as asset hierarchy, functional locations, configuration baselines, change records and document control is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for configuration control and asset baseline integrity is available and used for routine planning, execution and assurance; typical artefacts include asset hierarchy, functional locations, configuration baselines, change records and document control.",
+      "4 - Integrated / Managed: Information for configuration control and asset baseline integrity is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for configuration control and asset baseline integrity is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise accurate as-built/as-maintained knowledge of assets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.5 Configuration Management",
+    "theme": "Implementation and integration",
+    "question": "Is configuration baselines, change control and asset information integrity consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Configuration control and asset baseline integrity is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Configuration control and asset baseline integrity is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Configuration control and asset baseline integrity is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Configuration control and asset baseline integrity is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Configuration control and asset baseline integrity is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves accurate as-built/as-maintained knowledge of assets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "5.5 Configuration Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for configuration baselines, change control and asset information integrity measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of configuration control and asset baseline integrity is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of configuration control and asset baseline integrity is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of configuration control and asset baseline integrity is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of configuration control and asset baseline integrity is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to accurate as-built/as-maintained knowledge of assets.",
+      "5 - Optimised / Value-led: Performance of configuration control and asset baseline integrity is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  }
+]

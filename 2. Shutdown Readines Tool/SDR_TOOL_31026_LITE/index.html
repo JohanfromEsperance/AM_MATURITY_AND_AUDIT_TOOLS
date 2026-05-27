@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shutdown Readiness | AM24Seven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --cream:#f7f3e8;
+      --ink:#1f2937;
+      --muted:#6b7280;
+      --line:#d1d5db;
+      --panel:#ffffff;
+      --chip:#f3f4f6;
+      --chip2:#eceef1;
+      --btn:#f0f1f3;
+      --btn2:#e5e7eb;
+      --ok:#16a34a;
+      --warn:#f59e0b;
+      --bad:#ef4444;
+      --na:#e5e7eb;
+      --teal:#0f766e;
+      --teal-soft:#d9f1ed;
+      --maxw:1340px;
+      --hTop:64px;
+      --wLeft:280px;
+      --wRight:320px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:var(--cream);
+      color:var(--ink);
+      font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+      overflow:hidden;
+      -webkit-user-select:none;
+      user-select:none;
+    }
+    input, textarea, select, button { font:inherit; }
+    .shell{ height:100vh; display:grid; grid-template-rows:var(--hTop) 1fr 30px; }
+    .topbar{
+      display:grid; grid-template-columns:1fr 40% 1fr; align-items:center; gap:10px;
+      padding:0 12px; background:var(--panel); border-bottom:1px solid var(--line);
+      position:relative; z-index:5;
+    }
+    .top-left,.top-center,.top-right{display:flex;align-items:center;gap:10px}
+    .top-left{justify-content:flex-start}.top-center{justify-content:center}.top-right{justify-content:flex-end;gap:8px}
+    .brandwrap{display:flex;align-items:center;gap:10px}
+    .brandmark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--teal),#6aa59c);display:grid;place-items:center;color:#fff;font-weight:800}
+    .brand{font-weight:700;letter-spacing:.3px}.brand small{color:var(--muted);font-weight:500;margin-left:.5ch}
+    .btn{appearance:none;border:1px solid var(--line);background:var(--btn);color:var(--ink);padding:8px 12px;border-radius:10px;cursor:pointer;font-size:13px;white-space:nowrap}
+    .btn:hover{background:var(--btn2)}
+    .btn.primary{background:var(--teal);color:#fff;border-color:#0b5e58}.btn.primary:hover{background:#0b5e58}
+    .pill{background:#fafafa;padding:6px 10px;border:1px solid var(--line);border-radius:999px;font-size:12px;color:#4b5563;white-space:nowrap}
+    .overall-wrap{display:flex;align-items:center;gap:10px;width:100%;max-width:640px}
+    .overall-label{font-size:12px;color:var(--muted);white-space:nowrap}
+    .hbar{flex:1 1 auto;height:12px;border-radius:999px;border:1px solid var(--line);background:var(--na);display:flex;overflow:hidden}
+    .hseg{height:100%}.hseg.c{background:var(--ok)}.hseg.pc{background:var(--warn)}.hseg.nc{background:var(--bad)}
+    .overall-pct{font-variant-numeric:tabular-nums;font-size:12px;color:var(--ink);min-width:56px;text-align:right}
+    .main{display:grid;grid-template-columns:var(--wLeft) 1fr var(--wRight);min-height:0}
+    .left,.right{background:var(--panel);overflow:auto}.left{border-right:1px solid var(--line)}.right{border-left:1px solid var(--line)}
+    .content{min-width:0;overflow:auto;display:flex;justify-content:center}
+    .container{width:100%;max-width:var(--maxw);padding:18px 20px 80px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+    .section-title{font-size:18px;font-weight:700;margin:6px 0 12px}
+    h1{font-size:22px;margin:0 0 10px} h2{font-size:18px;margin:12px 0 6px} p{margin:6px 0;color:#374151} ul{margin:6px 0 6px 18px}
+    .nav-title{padding:14px 14px 8px;color:var(--muted);font-weight:600;letter-spacing:.4px}
+    .nav{display:flex;flex-direction:column;gap:8px;padding:0 10px 14px}
+    .nav button{text-align:left;width:100%;background:var(--chip);border:1px solid var(--line);color:var(--ink);padding:10px 12px;border-radius:10px;cursor:pointer;font-size:13px;position:relative}
+    .nav button:hover{background:var(--chip2)} .nav button.active{outline:2px solid var(--btn2);background:#f6f6f6}
+    .nav .sub{font-size:12px;color:#6b7280;display:block}
+    .nav .state{position:absolute;top:10px;right:10px;font-size:11px;border-radius:999px;padding:2px 7px;border:1px solid var(--line);background:#fff}
+    .nav button .state.live{background:#ecfdf5;color:#166534;border-color:#bbf7d0}
+    .nav button .state.open{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}
+    .tracker-head{display:flex;align-items:center;justify-content:space-between;padding:14px}
+    .mini{display:grid;grid-template-columns:1fr;gap:8px;align-items:center;padding:12px 14px;border-top:1px solid var(--line)}
+    .row-title{display:flex;align-items:center;justify-content:space-between;gap:8px}.row-title .name{font-weight:700}.row-title .pct{font-variant-numeric:tabular-nums;color:var(--ink)}
+    .hbar.sm{height:10px}
+    .kpi{display:flex;flex-wrap:wrap;gap:6px}
+    .note{font-size:12px;color:#6b7280}
+    .viewer-shell{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 4px 14px rgba(15,23,42,.06)}
+    .viewer-meta{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;background:#f8fafc;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+    .viewer-stage{height:76vh;position:relative;background:radial-gradient(circle at top,#f7fafc 0,#ffffff 55%)}
+    iframe{border:0;width:100%;height:100%;background:#fff}
+    .hook{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+    .hook .tile{border:1px solid var(--line);border-radius:12px;background:#fcfcfc;padding:12px}
+    .hook strong{display:block;margin-bottom:6px;color:#0f766e}
+    .copyright-bar{background:#d8efe9;color:#1f2937;font-size:11px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;border-top:1px solid #c7d7d1}
+    .modal{position:fixed;inset:0;background:rgba(17,24,39,.48);display:none;align-items:center;justify-content:center;padding:20px;z-index:1000}
+    .modal.show{display:flex}
+    .dialog{width:min(720px,100%);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 60px rgba(15,23,42,.24);overflow:hidden}
+    .dialog-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding:18px 18px 10px;background:#f8fafc;border-bottom:1px solid var(--line)}
+    .dialog-head h3{margin:0 0 6px;font-size:18px}.dialog-head p{margin:0;color:#6b7280}.dialog-body{padding:16px 18px 18px}
+    .dialog-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.tool-btn{appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:10px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+    .tool-btn.primary{background:var(--teal);border-color:#0b5e58;color:#fff}
+    .security-toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%) translateY(30px);background:#111827;color:#fff;padding:10px 14px;border-radius:999px;font-size:12px;opacity:0;pointer-events:none;transition:all .2s ease;z-index:1200;box-shadow:0 10px 30px rgba(0,0,0,.24)}
+    .security-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+    .wallie-toggle{position:fixed;right:18px;bottom:18px;z-index:1100;border:1px solid #0b5e58;background:var(--teal);color:#fff;border-radius:999px;padding:12px 16px;font-weight:700;cursor:pointer;box-shadow:0 12px 28px rgba(15,118,110,.28)}
+    .wallie-shell{position:fixed;right:18px;bottom:18px;width:min(420px,calc(100vw - 24px));height:680px;max-height:calc(100vh - 24px);background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:none;z-index:1101;box-shadow:0 16px 50px rgba(15,23,42,.24)}
+    .wallie-shell.show{display:block}.wallie-shell.minimised{height:auto !important}.wallie-shell.minimised .wallie-body{display:none;height:0;overflow:hidden}
+    .wallie-head{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;background:#f8fafc;border-bottom:1px solid var(--line);cursor:move;font-weight:700;color:#0f766e}
+    .wallie-head-actions{display:flex;gap:8px}.wallie-btn{width:34px;height:34px;border-radius:10px;border:1px solid #c7ced6;background:#fff;cursor:pointer;font-size:18px;line-height:1}.wallie-body{height:calc(100% - 54px)}.wallie-body iframe{width:100%;height:100%}
+    @media (max-width:1200px){:root{--wRight:300px}}
+    @media (max-width:1024px){.main{grid-template-columns:var(--wLeft) 1fr}.right{display:none}}
+    @media (max-width:820px){.main{grid-template-columns:1fr}.left{display:none}.topbar{grid-template-columns:1fr}.top-center{order:3;padding:6px 0}.hook{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="top-left">
+      <div class="brandwrap">
+        <div class="brandmark">SR</div>
+        <div class="brand">AM24Seven <small>Shutdown Readiness</small></div>
+      </div>
+      <button class="btn" type="button" onclick="window.open('https://791.07e.myftpupload.com/','_blank','noopener,width=1200,height=800')">Back to The Asset Academy</button>
+    </div>
+    <div class="top-center">
+      <div class="overall-wrap">
+        <div class="overall-label">Overall Readiness</div>
+        <div class="hbar" aria-label="Overall readiness">
+          <div id="overallNC" class="hseg nc" style="width:0%"></div>
+          <div id="overallPC" class="hseg pc" style="width:0%"></div>
+          <div id="overallC" class="hseg c" style="width:0%"></div>
+        </div>
+        <div id="overallPct" class="overall-pct">0%</div>
+      </div>
+    </div>
+    <div class="top-right">
+      <span class="pill" id="auditNamePill">Unsaved audit</span>
+      <button class="btn" id="btnDashboard" type="button">Progress Dashboard</button>
+      <button class="btn" id="btnReport" type="button">Report</button>
+      <button class="btn" id="btnSpider" type="button">Spider</button>
+      <button class="btn" id="btnNew" type="button">New Audit</button>
+      <button class="btn primary" id="btnSaveAudit" type="button">Save Audit</button>
+      <button class="btn" id="btnLoadAudit" type="button">Load Audit</button>
+    </div>
+  </header>
+
+  <div class="main">
+    <aside class="left">
+      <div class="nav-title">Shutdown Categories</div>
+      <div class="nav" id="leftNav"></div>
+      <div class="card">
+        <div class="section-title">How this index works</div>
+        <p>This rebuilt main index uses the same AM24Seven shell style and viewer behaviour as the lite version, while retaining the full category set, saved audit logic, reporting hooks and page paths from the working readiness tool.</p>
+        <ul>
+          <li>All category file paths and names are retained as-is.</li>
+          <li>Scores update the overall bar, side tracker and spider store.</li>
+          <li>Working answers and comments are preserved in local storage.</li>
+        </ul>
+        <p class="note">The interactive viewer loads the existing page files without changing their locations.</p>
+      </div>
+    </aside>
+
+    <main class="content">
+      <div class="container">
+        <div class="card">
+          <h1>Shutdown Readiness</h1>
+          <p>This full version keeps the existing Shutdown Readiness page structure and paths, rebuilt into the same cleaner shell and content viewer pattern used in the lite version.</p>
+          <div class="hook">
+            <div class="tile"><strong>Open any category</strong><span>Work directly inside the integrated viewer while keeping navigation, progress and audit controls visible.</span></div>
+            <div class="tile"><strong>Retain answers</strong><span>Responses, comments and category scores persist in local storage for the current audit state.</span></div>
+            <div class="tile"><strong>Use Wallie</strong><span>Wallie stays available as a floating assistant for guidance while you review and complete the readiness workflow.</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="section-title">Interactive Viewer</div>
+          <div class="viewer-shell">
+            <div class="viewer-meta">
+              <div>Content Viewer | <span id="currentFile">HOME</span></div>
+              <div id="viewerState">Select a category from the left menu to begin.</div>
+            </div>
+            <div class="viewer-stage">
+              <iframe id="mainFrame" title="Shutdown readiness content" srcdoc="<div style='padding:32px;font-family:Inter,system-ui,sans-serif;background:#fff;height:100%;color:#334155'><h2 style='margin-top:0;color:#0f766e'>AM24Seven Shutdown Readiness</h2><p>The main index has been rebuilt in the lite viewer style while keeping the original readiness page structure intact.</p><p>Select a category from the left menu to start the assessment.</p></div>"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <aside class="right">
+      <div class="tracker-head">
+        <div style="font-weight:700">Readiness Progress</div>
+        <div class="pill" id="overallPill">Overall: 0%</div>
+      </div>
+      <div id="trackerList"></div>
+      <div class="card">
+        <div class="section-title">Readiness Scale</div>
+        <ul>
+          <li><strong>1–2</strong> – Early / weak readiness</li>
+          <li><strong>3</strong> – Developing / partial readiness</li>
+          <li><strong>4–5</strong> – Strong / controlled readiness</li>
+        </ul>
+        <p class="note">Scores are calculated from each loaded questionnaire page and rolled into the index dashboard.</p>
+      </div>
+      <div class="card">
+        <div class="section-title">Audit Controls</div>
+        <div class="kpi">
+          <span class="pill">12 categories</span>
+          <span class="pill">Saved audits</span>
+          <span class="pill">Spider linked</span>
+          <span class="pill">Wallie enabled</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="copyright-bar">
+    <div>© The Asset Academy</div>
+    <div>AM24Seven Shutdown Readiness</div>
+  </div>
+</div>
+
+<div class="modal" id="messageModal" aria-hidden="true">
+  <div class="dialog">
+    <div class="dialog-head">
+      <div>
+        <h3 id="messageTitle">Notice</h3>
+        <p id="messageSubtitle">Information</p>
+      </div>
+      <button class="tool-btn" type="button" onclick="closeMessageModal()">Close</button>
+    </div>
+    <div class="dialog-body">
+      <div id="messageBody">Action complete.</div>
+      <div class="dialog-actions">
+        <button class="tool-btn" type="button" onclick="closeMessageModal()">Continue</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="security-toast" id="securityToast">This full version index blocks copy, right-click, save page, print page and inspect actions on the shell.</div>
+<button class="wallie-toggle" id="wallieToggle" type="button" onclick="showWallie()">Open Wallie</button>
+<div class="wallie-shell" id="wallieShell">
+  <div class="wallie-head" id="wallieHead">
+    <span>Wallie · Asset Management Facilitator</span>
+    <div class="wallie-head-actions">
+      <button class="wallie-btn" id="wallieMinBtn" type="button" onclick="minimiseWallie(event)">_</button>
+      <button class="wallie-btn" type="button" onclick="hideWallie(event)">✕</button>
+    </div>
+  </div>
+  <div class="wallie-body">
+    <iframe id="JotFormIFrame-019d13a5da1676358c4cc76ff9f40b554300" title="Wallie: Asset Management Facilitator" allowtransparency="true" allow="geolocation; microphone; camera; fullscreen" src="https://agent.jotform.com/019d13a5da1676358c4cc76ff9f40b554300?embedMode=iframe&autofocus=0&background=1&shadow=1" frameborder="0" scrolling="no"></iframe>
+  </div>
+</div>
+<script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
+<script>
+  const categories = [
+    { key:'management', label:'Management Questionnaire', page:'pages/management.html' },
+    { key:'safety', label:'Safety', page:'pages/safety.html' },
+    { key:'sow', label:'SOW', page:'pages/SOW.html' },
+    { key:'timeline', label:'Timeline', page:'pages/timeline.html' },
+    { key:'engineering', label:'Engineering / Projects', page:'pages/engineering.html' },
+    { key:'hr', label:'HR / ER', page:'pages/hr-er.html' },
+    { key:'supply', label:'Supply / Spares', page:'pages/supply-spares.html' },
+    { key:'cost', label:'Cost Control', page:'pages/cost-control.html' },
+    { key:'quality', label:'Quality / Risk', page:'pages/quality-risk.html' },
+    { key:'logistics', label:'Logistics / Resources', page:'pages/logistics-resources.html' },
+    { key:'contractor', label:'Contractor management', page:'pages/contractor-management.html' },
+    { key:'commissioning', label:'Commissioning', page:'pages/commissioning.html' }
+  ];
+
+  const STORAGE_KEY = 'sr_state_v1_2';
+  const SPIDER_KEY  = 'sr_spider';
+  const AUDITS_KEY  = 'sr_audits';
+  const SR_LABELS = categories.map(c => c.label);
+
+  let state = (()=>{
+    try{
+      const s = JSON.parse(localStorage.getItem(STORAGE_KEY)||'');
+      if (s && s.scores && s.sheets) return s;
+    }catch{}
+    const scores = {}; const sheets = {};
+    categories.forEach(c => { scores[c.key]=0; sheets[c.key]={ans:{}, cmt:{}}; });
+    return { auditName: 'Unsaved audit', activeKey:null, scores, sheets };
+  })();
+
+  window.SR_SCORES = (()=>{
+    try{
+      return JSON.parse(localStorage.getItem(SPIDER_KEY)) || { labels: SR_LABELS, values: Array(12).fill(0) };
+    }catch{
+      return { labels: SR_LABELS, values: Array(12).fill(0) };
+    }
+  })();
+
+  const leftNav = document.getElementById('leftNav');
+  const trackerList = document.getElementById('trackerList');
+  const mainFrame = document.getElementById('mainFrame');
+  const currentFile = document.getElementById('currentFile');
+  const viewerState = document.getElementById('viewerState');
+  const overallPct = document.getElementById('overallPct');
+  const overallPill = document.getElementById('overallPill');
+  const auditNamePill = document.getElementById('auditNamePill');
+  const messageModal = document.getElementById('messageModal');
+  const messageTitle = document.getElementById('messageTitle');
+  const messageSubtitle = document.getElementById('messageSubtitle');
+  const messageBody = document.getElementById('messageBody');
+  const securityToast = document.getElementById('securityToast');
+  const wallieShell = document.getElementById('wallieShell');
+  const wallieToggle = document.getElementById('wallieToggle');
+  const wallieHead = document.getElementById('wallieHead');
+  let toastTimer = null;
+  let activeKey = null;
+
+  function saveState(){ try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }catch{} }
+  function persistSpider(){ try{ localStorage.setItem(SPIDER_KEY, JSON.stringify(window.SR_SCORES)); }catch{} }
+  function keyToIndex(catKey){ const i = categories.findIndex(c => c.key === catKey); return i >= 0 ? i+1 : 0; }
+  function setAuditName(name){ state.auditName = name || 'Unsaved audit'; saveState(); auditNamePill.textContent = state.auditName; }
+  function getSheet(key){ return state.sheets[key] || (state.sheets[key]={ans:{}, cmt:{}}); }
+  function readAudits(){ try{ const a = JSON.parse(localStorage.getItem(AUDITS_KEY)||'{}'); return a && typeof a === 'object' ? a : {}; }catch{ return {}; } }
+  function writeAudits(obj){ try{ localStorage.setItem(AUDITS_KEY, JSON.stringify(obj)); }catch{} }
+
+  function showMessage(title, subtitle, body){
+    messageTitle.textContent = title;
+    messageSubtitle.textContent = subtitle || 'Information';
+    messageBody.innerHTML = body;
+    messageModal.classList.add('show');
+    messageModal.setAttribute('aria-hidden','false');
+  }
+  function closeMessageModal(){ messageModal.classList.remove('show'); messageModal.setAttribute('aria-hidden','true'); }
+  window.closeMessageModal = closeMessageModal;
+
+  function barClass(score){
+    if (score <= 2.2) return 'nc';
+    if (score <= 3.4) return 'pc';
+    return 'c';
+  }
+
+  function renderNav(){
+    leftNav.innerHTML = '';
+    categories.forEach((cat, idx) => {
+      const score = Number(state.scores[cat.key] || 0);
+      const btn = document.createElement('button');
+      btn.className = activeKey === cat.key ? 'active' : '';
+      const stateClass = activeKey === cat.key ? 'open' : 'live';
+      const stateLabel = activeKey === cat.key ? 'Open' : 'Live';
+      btn.innerHTML = `<strong>${idx+1}. ${cat.label}</strong><span class="sub">${score > 0 ? 'Current score ' + score.toFixed(1) + '/5' : 'Ready for assessment'}</span><span class="state ${stateClass}">${stateLabel}</span>`;
+      btn.addEventListener('click', () => loadCategory(cat.key));
+      leftNav.appendChild(btn);
+    });
+  }
+
+  function renderTracker(){
+    trackerList.innerHTML = '';
+    categories.forEach((cat, idx) => {
+      const score = Number(state.scores[cat.key] || 0);
+      const row = document.createElement('div'); row.className = 'mini';
+      const title = document.createElement('div'); title.className = 'row-title';
+      title.innerHTML = `<div class="name">${idx+1}. ${cat.label}</div><div class="pct">${score.toFixed(1)}/5</div>`;
+      const bar = document.createElement('div'); bar.className = 'hbar sm';
+      const seg = document.createElement('div'); seg.className = 'hseg ' + barClass(score); seg.style.width = Math.round((score/5)*100) + '%';
+      bar.appendChild(seg); row.appendChild(title); row.appendChild(bar); trackerList.appendChild(row);
+    });
+  }
+
+  function renderOverall(){
+    const vals = categories.map(c => Number(state.scores[c.key]||0));
+    const nonZero = vals.filter(v => v > 0);
+    const pct = nonZero.length ? Math.round((nonZero.reduce((a,b)=>a+b,0) / (nonZero.length*5)) * 100) : 0;
+    let nc = 0, pc = 0, c = 0;
+    nonZero.forEach(v => {
+      if (v <= 2.2) nc++;
+      else if (v <= 3.4) pc++;
+      else c++;
+    });
+    const total = nonZero.length || 1;
+    document.getElementById('overallNC').style.width = ((nc/total)*100) + '%';
+    document.getElementById('overallPC').style.width = ((pc/total)*100) + '%';
+    document.getElementById('overallC').style.width = ((c/total)*100) + '%';
+    overallPct.textContent = pct + '%';
+    overallPill.textContent = 'Overall: ' + pct + '%';
+  }
+
+  function recordSpiderScore(index1to12, avg){
+    const idx = Math.max(1, Math.min(12, index1to12|0));
+    const val = Math.max(0, Math.min(5, Number(avg)||0));
+    window.SR_SCORES.values[idx-1] = Number(val.toFixed(2));
+    persistSpider();
+    renderOverall();
+    renderTracker();
+    renderNav();
+  }
+  window.recordSpiderScore = recordSpiderScore;
+
+  function captureSheetFromDoc(key, doc){
+    const sheet = getSheet(key);
+    const radios = Array.from(doc.querySelectorAll('input[type="radio"][name][value]'));
+    const qnames = [...new Set(radios.map(r=>r.name))];
+    qnames.forEach(n=>{
+      const chosen = doc.querySelector(`input[type=radio][name="${CSS.escape(n)}"]:checked`);
+      sheet.ans[n] = chosen ? String(chosen.value) : (sheet.ans[n] ?? '');
+    });
+    doc.querySelectorAll('textarea[name]').forEach(t=>{ sheet.cmt[t.name] = t.value ?? ''; });
+    saveState();
+  }
+
+  function restoreSheetToDoc(key, doc){
+    const sheet = getSheet(key);
+    Object.entries(sheet.ans||{}).forEach(([name,val])=>{
+      if(!name) return;
+      const el = doc.querySelector(`input[type=radio][name="${CSS.escape(name)}"][value="${CSS.escape(val)}"]`);
+      if(el){ el.checked = true; }
+    });
+    Object.entries(sheet.cmt||{}).forEach(([name,val])=>{
+      const ta = doc.querySelector(`textarea[name="${CSS.escape(name)}"]`);
+      if(ta!=null){ ta.value = val; }
+    });
+  }
+
+  function clearSheet(key){
+    state.sheets[key] = { ans:{}, cmt:{} };
+    state.scores[key] = 0;
+    saveState();
+    const idx = keyToIndex(key);
+    if (idx) recordSpiderScore(idx, 0);
+    renderNav(); renderTracker(); renderOverall();
+    if (state.activeKey === key) {
+      const doc = mainFrame.contentDocument || mainFrame.contentWindow?.document;
+      if (doc){
+        doc.querySelectorAll('input[type="radio"]:checked').forEach(r=>r.checked=false);
+        doc.querySelectorAll('textarea').forEach(t=>t.value='');
+      }
+    }
+  }
+
+  async function loadFramePage(pagePath){
+    try{
+      const res = await fetch(pagePath, { cache:'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const text = await res.text();
+      const pageUrl = new URL(pagePath, window.location.href).href;
+      const baseHref = pageUrl.substring(0, pageUrl.lastIndexOf('/') + 1);
+      let htmlText = text;
+      if (/<head[^>]*>/i.test(htmlText)) htmlText = htmlText.replace(/<head([^>]*)>/i, `<head$1><base href="${baseHref}">`);
+      else htmlText = `<base href="${baseHref}">` + htmlText;
+      mainFrame.removeAttribute('src');
+      mainFrame.srcdoc = htmlText;
+    }catch(err){
+      mainFrame.removeAttribute('srcdoc');
+      mainFrame.src = pagePath;
+    }
+  }
+
+  async function loadCategory(key){
+    const cat = categories.find(c => c.key === key);
+    if (!cat) return;
+    state.activeKey = key;
+    activeKey = key;
+    saveState();
+    renderNav();
+    currentFile.textContent = cat.page;
+    viewerState.textContent = cat.label + ' loaded in the interactive viewer.';
+    await loadFramePage(cat.page);
+    window.__ACTIVE_CATEGORY_KEY = key;
+  }
+
+  function hardenFrame(){
+    try {
+      const doc = mainFrame.contentDocument || mainFrame.contentWindow.document;
+      if (!doc) return;
+
+      const recalc = () => {
+        const key = state.activeKey || activeKey;
+        if (!key) return;
+        captureSheetFromDoc(key, doc);
+        const radios = Array.from(doc.querySelectorAll('input[type="radio"][name][value]'));
+        const names = [...new Set(radios.map(i=>i.name))];
+        let total=0, count=0;
+        names.forEach(n=>{
+          const chosen = doc.querySelector(`input[type=radio][name="${CSS.escape(n)}"]:checked`);
+          if(chosen){ total += Number(chosen.value||0); count++; }
+        });
+        const avg = count ? (total / count) : 0;
+        state.scores[key] = avg;
+        saveState();
+        const idx = keyToIndex(key);
+        if (idx) recordSpiderScore(idx, avg);
+        renderNav(); renderTracker(); renderOverall();
+      };
+
+      const key = state.activeKey || activeKey;
+      if (key) restoreSheetToDoc(key, doc);
+
+      doc.addEventListener('change', (e)=>{
+        if(e.target.matches('input[type="radio"], textarea, input[type="checkbox"], select')) recalc();
+      });
+      doc.addEventListener('input', (e)=>{
+        if(e.target.matches('textarea')) captureSheetFromDoc(key, doc);
+      });
+
+      Array.from(doc.querySelectorAll('button, input[type="button"]')).forEach(btn=>{
+        const txt = (btn.textContent||btn.value||'').trim().toLowerCase();
+        if (txt === 'clear') btn.addEventListener('click', ()=> setTimeout(()=>{ clearSheet(key); }, 50));
+      });
+
+      doc.addEventListener('contextmenu', (e) => blockEvent(e, 'Right-click is disabled in this readiness shell.'), true);
+      doc.addEventListener('copy', (e) => blockEvent(e, 'Copy is disabled in this readiness shell.'), true);
+      doc.addEventListener('cut', (e) => blockEvent(e, 'Cut is disabled in this readiness shell.'), true);
+      doc.addEventListener('dragstart', (e) => blockEvent(e, 'Drag and save actions are disabled in this readiness shell.'), true);
+
+      recalc();
+    } catch (err) {
+      // ignore inaccessible iframe cases
+    }
+  }
+  mainFrame.addEventListener('load', hardenFrame);
+
+  window.reportCategoryScore = function(pageKey, score, max=5){
+    const key = pageKey || window.__ACTIVE_CATEGORY_KEY;
+    if(!key) return;
+    const norm = Math.max(0, Math.min(5, (Number(score)/(max||5))*5));
+    state.scores[key] = norm; saveState();
+    const idx = keyToIndex(key);
+    if (idx) recordSpiderScore(idx, norm);
+    renderTracker(); renderOverall(); renderNav();
+  };
+
+  function flashSecurity(msg){
+    securityToast.textContent = msg || 'This readiness shell blocks copy, right-click, save page, print page and inspect actions.';
+    securityToast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => securityToast.classList.remove('show'), 2200);
+  }
+  function blockEvent(event, msg){ event.preventDefault(); event.stopPropagation(); flashSecurity(msg); return false; }
+
+  document.addEventListener('contextmenu', (e) => blockEvent(e, 'Right-click is disabled in this readiness shell.'), true);
+  document.addEventListener('copy', (e) => blockEvent(e, 'Copy is disabled in this readiness shell.'), true);
+  document.addEventListener('cut', (e) => blockEvent(e, 'Cut is disabled in this readiness shell.'), true);
+  document.addEventListener('dragstart', (e) => blockEvent(e, 'Drag and save actions are disabled in this readiness shell.'), true);
+  document.addEventListener('selectstart', (e) => {
+    const t = e.target;
+    if (t && (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT')) return;
+    blockEvent(e, 'Text selection is disabled in this readiness shell.');
+  }, true);
+  document.addEventListener('keydown', (e) => {
+    const key = (e.key || '').toLowerCase();
+    const ctrlOrMeta = e.ctrlKey || e.metaKey;
+    const blocked = (ctrlOrMeta && ['c','x','s','p','u','a'].includes(key)) || key === 'printscreen' || key === 'f12';
+    if (blocked) blockEvent(e, 'This readiness shell blocks save, print, copy and inspect actions.');
+  }, true);
+
+  document.getElementById('btnDashboard').addEventListener('click', ()=>{ window.open('pages/dashboard.html','_blank','noopener,width=1200,height=800'); });
+  document.getElementById('btnReport').addEventListener('click', ()=>{ window.open('pages/report.html', '_blank'); });
+  document.getElementById('btnSpider').addEventListener('click', ()=>{ persistSpider(); window.open('pages/spider.html', '_blank'); });
+
+  document.getElementById('btnNew').addEventListener('click', ()=>{
+    const name = prompt('Start a new audit. Enter a name:', `Audit ${new Date().toISOString().slice(0,10)}`);
+    if (name === null) return;
+    const scores = {}; const sheets = {};
+    categories.forEach(c => { scores[c.key]=0; sheets[c.key]={ans:{}, cmt:{}}; });
+    state = { auditName: name || 'Untitled audit', activeKey: categories[0].key, scores, sheets };
+    saveState();
+    setAuditName(state.auditName);
+    window.SR_SCORES = { labels: SR_LABELS, values: Array(12).fill(0) };
+    persistSpider();
+    renderNav(); renderTracker(); renderOverall();
+    loadCategory(state.activeKey);
+    showMessage('New Audit Created','Audit state reset',`Working audit reset to <strong>${state.auditName}</strong>.`);
+  });
+
+  document.getElementById('btnSaveAudit').addEventListener('click', ()=>{
+    const audits = readAudits();
+    const name = prompt('Save audit as:', state.auditName || `Audit ${new Date().toISOString().slice(0,10)}`);
+    if (name === null || !name.trim()) return;
+    state.auditName = name.trim();
+    saveState(); setAuditName(state.auditName);
+    audits[name] = { savedAt: new Date().toISOString(), state };
+    writeAudits(audits);
+    showMessage('Audit Saved','Snapshot stored',`Saved audit <strong>${name}</strong> to local storage.`);
+  });
+
+  document.getElementById('btnLoadAudit').addEventListener('click', ()=>{
+    const audits = readAudits();
+    const names = Object.keys(audits);
+    if (names.length === 0){ showMessage('No Saved Audits','Nothing to load','No saved audits were found in local storage.'); return; }
+    const pick = prompt(`Type the audit name to load:\n- ${names.join('\n- ')}`);
+    if (pick === null || !audits[pick]) return;
+    const snap = audits[pick].state;
+    if (!snap || !snap.scores || !snap.sheets){ showMessage('Invalid Audit','Load failed','The selected audit snapshot is not valid.'); return; }
+    state = snap; saveState(); setAuditName(state.auditName || pick);
+    window.SR_SCORES = { labels: SR_LABELS, values: categories.map(c => Number(state.scores[c.key]||0)) };
+    persistSpider();
+    renderNav(); renderTracker(); renderOverall();
+    loadCategory(state.activeKey || categories[0].key);
+    showMessage('Audit Loaded','Snapshot restored',`Loaded audit <strong>${state.auditName || pick}</strong>.`);
+  });
+
+  const wallieButtons = wallieHead.querySelectorAll('.wallie-btn');
+  wallieButtons.forEach((btn) => {
+    btn.addEventListener('pointerdown', (e) => e.stopPropagation());
+    btn.addEventListener('mousedown', (e) => e.stopPropagation());
+    btn.addEventListener('click', (e) => e.stopPropagation());
+  });
+  function syncWallieMinButton(){
+    const minBtn = document.getElementById('wallieMinBtn');
+    if (!minBtn) return;
+    minBtn.textContent = wallieShell.classList.contains('minimised') ? '▢' : '_';
+    minBtn.title = wallieShell.classList.contains('minimised') ? 'Restore Wallie' : 'Minimise Wallie';
+  }
+  function showWallie(){ wallieShell.classList.add('show'); wallieShell.classList.remove('minimised'); wallieShell.style.height=''; wallieToggle.style.display='none'; syncWallieMinButton(); }
+  function hideWallie(event){ if(event){event.preventDefault();event.stopPropagation();} wallieShell.classList.remove('show'); wallieShell.classList.remove('minimised'); wallieShell.style.height=''; wallieToggle.style.display='inline-flex'; syncWallieMinButton(); }
+  function minimiseWallie(event){ if(event){event.preventDefault();event.stopPropagation();} wallieShell.classList.add('show'); const isMin = wallieShell.classList.toggle('minimised'); wallieToggle.style.display='none'; wallieShell.style.height = isMin ? 'auto' : ''; syncWallieMinButton(); }
+  window.showWallie = showWallie;
+  window.hideWallie = hideWallie;
+  window.minimiseWallie = minimiseWallie;
+
+  let dragData = { active:false, x:0, y:0, left:0, top:0 };
+  wallieHead.addEventListener('pointerdown', (e) => {
+    dragData.active = true;
+    const rect = wallieShell.getBoundingClientRect();
+    dragData.x = e.clientX; dragData.y = e.clientY; dragData.left = rect.left; dragData.top = rect.top;
+    wallieShell.style.left = rect.left + 'px'; wallieShell.style.top = rect.top + 'px'; wallieShell.style.right = 'auto'; wallieShell.style.bottom = 'auto';
+    wallieHead.setPointerCapture(e.pointerId);
+  });
+  wallieHead.addEventListener('pointermove', (e) => {
+    if (!dragData.active) return;
+    const dx = e.clientX - dragData.x, dy = e.clientY - dragData.y;
+    const maxLeft = window.innerWidth - wallieShell.offsetWidth - 8; const maxTop = window.innerHeight - wallieShell.offsetHeight - 8;
+    const nextLeft = Math.max(8, Math.min(maxLeft, dragData.left + dx)); const nextTop = Math.max(8, Math.min(maxTop, dragData.top + dy));
+    wallieShell.style.left = nextLeft + 'px'; wallieShell.style.top = nextTop + 'px';
+  });
+  const stopDrag = () => { dragData.active = false; };
+  wallieHead.addEventListener('pointerup', stopDrag); wallieHead.addEventListener('pointercancel', stopDrag);
+
+  window.addEventListener('message', function(ev){
+    if (!ev.data) return;
+    if (ev.data.type === 'sr:getScores') ev.source?.postMessage({ type:'sr:scores', payload: window.SR_SCORES }, '*');
+  });
+
+  function init(){
+    setAuditName(state.auditName || 'Unsaved audit');
+    categories.forEach((c, i)=>{
+      const v = Number(state.scores[c.key]||0);
+      if (v > 0) window.SR_SCORES.values[i] = Number(v.toFixed(2));
+    });
+    persistSpider();
+    renderNav(); renderTracker(); renderOverall(); syncWallieMinButton();
+    loadCategory(state.activeKey || categories[0].key);
+  }
+  init();
+</script>
+</body>
+</html>

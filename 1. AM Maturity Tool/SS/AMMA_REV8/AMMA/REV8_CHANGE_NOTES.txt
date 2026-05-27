@@ -1,0 +1,21 @@
+AM24Seven AMMA REV8 Change Notes
+
+1. AMIP table professional wrap patch
+- Replaced long editable cells with wrapped textarea controls for Element, Source Question, Required Artefact, Recommended Action and Evidence/Comments.
+- Removed oversized select controls from long narrative fields.
+- Standardised table cell wrapping, line height, padding and auto-growing field heights.
+- Reduced horizontal crowding while retaining structured columns and table export compatibility.
+
+2. Local file load/save patch
+- Main assessment Save now creates a portable JSON assessment file and still stores a browser copy.
+- Main assessment Load now opens a user-selected JSON file from the local machine.
+- AMIP Save now creates a portable JSON AMIP file and still stores a browser copy.
+- AMIP Load now opens a user-selected JSON AMIP file from the local machine.
+- AMIP includes a Load Browser Copy button for previously saved localStorage work.
+
+3. Export destination patch
+- AMIP CSV and PDF export now use the browser file-save picker where supported.
+- Summary Report PDF export now uses the browser file-save picker where supported.
+- Fallback remains standard browser download when the File System Access API is unavailable.
+
+Note: selectable save folders require a Chromium browser running on HTTPS or localhost. File:// or unsupported browsers fall back to the normal Downloads behaviour.

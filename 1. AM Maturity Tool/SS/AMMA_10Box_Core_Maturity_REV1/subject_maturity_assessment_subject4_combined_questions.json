@@ -1,0 +1,182 @@
+[
+  {
+    "id": "C12",
+    "boxNo": 4,
+    "box": "Strategy & Planning",
+    "subjectNo": "7.5.1",
+    "element": "Demand Analysis",
+    "workbookRow": 16,
+    "lens": "Core Maturity",
+    "focus": "Assess whether demand analysis is defined, applied, measured and improved as part of strategy & planning, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for demand analysis?",
+    "evidencePrompts": [
+      "Current documented approach for Demand Analysis",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C13",
+    "boxNo": 4,
+    "box": "Strategy & Planning",
+    "subjectNo": "7.5.2",
+    "element": "Sustainable Development",
+    "workbookRow": 17,
+    "lens": "Core Maturity",
+    "focus": "Assess whether sustainable development is defined, applied, measured and improved as part of strategy & planning, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for sustainable development?",
+    "evidencePrompts": [
+      "Current documented approach for Sustainable Development",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C14",
+    "boxNo": 4,
+    "box": "Strategy & Planning",
+    "subjectNo": "7.5.3",
+    "element": "Asset Management Strategy and Objectives",
+    "workbookRow": 18,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset management strategy and objectives is defined, applied, measured and improved as part of strategy & planning, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset management strategy and objectives?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Management Strategy and Objectives",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C15",
+    "boxNo": 4,
+    "box": "Strategy & Planning",
+    "subjectNo": "7.5.4",
+    "element": "Planning",
+    "workbookRow": 19,
+    "lens": "Core Maturity",
+    "focus": "Assess whether planning is defined, applied, measured and improved as part of strategy & planning, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for planning?",
+    "evidencePrompts": [
+      "Current documented approach for Planning",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C16",
+    "boxNo": 4,
+    "box": "Strategy & Planning",
+    "subjectNo": "7.5.5",
+    "element": "Shutdown & Outage Strategy & Planning",
+    "workbookRow": 20,
+    "lens": "Core Maturity",
+    "focus": "Assess whether shutdown & outage strategy & planning is defined, applied, measured and improved as part of strategy & planning, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for shutdown & outage strategy & planning?",
+    "evidencePrompts": [
+      "Current documented approach for Shutdown & Outage Strategy & Planning",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C17",
+    "boxNo": 4,
+    "box": "Strategy & Planning",
+    "subjectNo": "7.5.6",
+    "element": "Contingency Planning & Resilience Analysis",
+    "workbookRow": 21,
+    "lens": "Core Maturity",
+    "focus": "Assess whether contingency planning & resilience analysis is defined, applied, measured and improved as part of strategy & planning, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for contingency planning & resilience analysis?",
+    "evidencePrompts": [
+      "Current documented approach for Contingency Planning & Resilience Analysis",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C18",
+    "boxNo": 4,
+    "box": "Strategy & Planning",
+    "subjectNo": "7.5.7",
+    "element": "Resource Strategy and Management",
+    "workbookRow": 22,
+    "lens": "Core Maturity",
+    "focus": "Assess whether resource strategy and management is defined, applied, measured and improved as part of strategy & planning, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for resource strategy and management?",
+    "evidencePrompts": [
+      "Current documented approach for Resource Strategy and Management",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C19",
+    "boxNo": 4,
+    "box": "Strategy & Planning",
+    "subjectNo": "7.5.8",
+    "element": "Supply Chain Management",
+    "workbookRow": 23,
+    "lens": "Core Maturity",
+    "focus": "Assess whether supply chain management is defined, applied, measured and improved as part of strategy & planning, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for supply chain management?",
+    "evidencePrompts": [
+      "Current documented approach for Supply Chain Management",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C20",
+    "boxNo": 4,
+    "box": "Strategy & Planning",
+    "subjectNo": "7.5.9",
+    "element": "Life Cycle Value Realization",
+    "workbookRow": 24,
+    "lens": "Core Maturity",
+    "focus": "Assess whether life cycle value realization is defined, applied, measured and improved as part of strategy & planning, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for life cycle value realization?",
+    "evidencePrompts": [
+      "Current documented approach for Life Cycle Value Realization",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C21",
+    "boxNo": 4,
+    "box": "Strategy & Planning",
+    "subjectNo": "7.5.10",
+    "element": "Asset Costing and Valuation",
+    "workbookRow": 25,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset costing and valuation is defined, applied, measured and improved as part of strategy & planning, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset costing and valuation?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Costing and Valuation",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  }
+]

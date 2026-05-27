@@ -1,0 +1,562 @@
+[
+  {
+    "element": "6.1 Systems Engineering",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for systems thinking and engineering controls across the asset lifecycle, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for systems engineering is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for systems engineering is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for systems engineering is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for systems engineering is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for systems engineering is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for systems thinking and engineering controls across the asset lifecycle, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for systems engineering is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for systems engineering is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for systems engineering is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for systems engineering is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for systems engineering is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve systems thinking and engineering controls across the asset lifecycle, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for systems engineering is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for systems engineering is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for systems engineering is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for systems engineering is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for systems engineering is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is systems thinking and engineering controls across the asset lifecycle consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for systems engineering is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for systems engineering is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for systems engineering is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for systems engineering is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for systems engineering is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.1 Systems Engineering",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for systems thinking and engineering controls across the asset lifecycle measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for systems engineering is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for systems engineering is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for systems engineering is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for systems engineering is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for systems engineering is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for creation, acquisition, commissioning and operational readiness of assets, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset creation & acquisition is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset creation & acquisition is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset creation & acquisition is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset creation & acquisition is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset creation & acquisition is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for creation, acquisition, commissioning and operational readiness of assets, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset creation & acquisition is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset creation & acquisition is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset creation & acquisition is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset creation & acquisition is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset creation & acquisition is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve creation, acquisition, commissioning and operational readiness of assets, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset creation & acquisition is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset creation & acquisition is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset creation & acquisition is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset creation & acquisition is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset creation & acquisition is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is creation, acquisition, commissioning and operational readiness of assets consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset creation & acquisition is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset creation & acquisition is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset creation & acquisition is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset creation & acquisition is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset creation & acquisition is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.2 Asset Creation & Acquisition",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for creation, acquisition, commissioning and operational readiness of assets measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset creation & acquisition is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset creation & acquisition is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset creation & acquisition is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset creation & acquisition is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset creation & acquisition is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for reliability, availability, maintainability and supportability integration, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for integrated reliability is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for integrated reliability is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for integrated reliability is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for integrated reliability is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for integrated reliability is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for reliability, availability, maintainability and supportability integration, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for integrated reliability is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for integrated reliability is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for integrated reliability is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for integrated reliability is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for integrated reliability is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve reliability, availability, maintainability and supportability integration, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for integrated reliability is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for integrated reliability is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for integrated reliability is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for integrated reliability is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for integrated reliability is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliability, availability, maintainability and supportability integration consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for integrated reliability is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for integrated reliability is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for integrated reliability is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for integrated reliability is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for integrated reliability is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.3 Integrated Reliability",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for reliability, availability, maintainability and supportability integration measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for integrated reliability is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for integrated reliability is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for integrated reliability is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for integrated reliability is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for integrated reliability is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for operational control and asset use to achieve service outcomes, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset operation is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset operation is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset operation is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset operation is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset operation is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for operational control and asset use to achieve service outcomes, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset operation is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset operation is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset operation is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset operation is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset operation is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve operational control and asset use to achieve service outcomes, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset operation is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset operation is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset operation is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset operation is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset operation is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is operational control and asset use to achieve service outcomes consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset operation is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset operation is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset operation is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset operation is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset operation is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.4 Asset Operation",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for operational control and asset use to achieve service outcomes measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset operation is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset operation is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset operation is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset operation is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset operation is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for maintenance strategies, planning, execution and control, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for maintenance delivery is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for maintenance delivery is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for maintenance delivery is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for maintenance delivery is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for maintenance delivery is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for maintenance strategies, planning, execution and control, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for maintenance delivery is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for maintenance delivery is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for maintenance delivery is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for maintenance delivery is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for maintenance delivery is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve maintenance strategies, planning, execution and control, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for maintenance delivery is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for maintenance delivery is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for maintenance delivery is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for maintenance delivery is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for maintenance delivery is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is maintenance strategies, planning, execution and control consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for maintenance delivery is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for maintenance delivery is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for maintenance delivery is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for maintenance delivery is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for maintenance delivery is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.5 Maintenance Delivery",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for maintenance strategies, planning, execution and control measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for maintenance delivery is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for maintenance delivery is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for maintenance delivery is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for maintenance delivery is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for maintenance delivery is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for incident preparedness, response, learning and restoration, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for incident management and response is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for incident management and response is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for incident management and response is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for incident management and response is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for incident management and response is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for incident preparedness, response, learning and restoration, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for incident management and response is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for incident management and response is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for incident management and response is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for incident management and response is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for incident management and response is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve incident preparedness, response, learning and restoration, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for incident management and response is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for incident management and response is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for incident management and response is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for incident management and response is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for incident management and response is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is incident preparedness, response, learning and restoration consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for incident management and response is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for incident management and response is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for incident management and response is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for incident management and response is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for incident management and response is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.6 Incident Management and Response",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for incident preparedness, response, learning and restoration measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for incident management and response is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for incident management and response is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for incident management and response is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for incident management and response is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for incident management and response is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for repurposing, retirement, disposal and end-of-life value decisions, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset repurposing or disposal is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset repurposing or disposal is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset repurposing or disposal is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset repurposing or disposal is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset repurposing or disposal is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for repurposing, retirement, disposal and end-of-life value decisions, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset repurposing or disposal is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset repurposing or disposal is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset repurposing or disposal is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset repurposing or disposal is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset repurposing or disposal is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve repurposing, retirement, disposal and end-of-life value decisions, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset repurposing or disposal is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset repurposing or disposal is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset repurposing or disposal is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset repurposing or disposal is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset repurposing or disposal is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is repurposing, retirement, disposal and end-of-life value decisions consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset repurposing or disposal is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset repurposing or disposal is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset repurposing or disposal is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset repurposing or disposal is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset repurposing or disposal is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.7 Asset Repurposing or Disposal",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for repurposing, retirement, disposal and end-of-life value decisions measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for asset repurposing or disposal is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for asset repurposing or disposal is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for asset repurposing or disposal is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for asset repurposing or disposal is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for asset repurposing or disposal is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for supply chain, contracts, spares, services and supplier performance, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for supply chain management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for supply chain management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for supply chain management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for supply chain management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for supply chain management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for supply chain, contracts, spares, services and supplier performance, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for supply chain management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for supply chain management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for supply chain management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for supply chain management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for supply chain management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve supply chain, contracts, spares, services and supplier performance, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for supply chain management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for supply chain management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for supply chain management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for supply chain management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for supply chain management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is supply chain, contracts, spares, services and supplier performance consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for supply chain management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for supply chain management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for supply chain management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for supply chain management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for supply chain management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  },
+  {
+    "element": "6.8 Supply Chain Management",
+    "theme": "IAM 10-Box: Life Cycle Delivery",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for supply chain, contracts, spares, services and supplier performance measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Life Cycle Delivery capability for supply chain management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Life Cycle Delivery capability for supply chain management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Life Cycle Delivery capability for supply chain management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Life Cycle Delivery capability for supply chain management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Life Cycle Delivery capability for supply chain management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Life Cycle Delivery"
+  }
+]

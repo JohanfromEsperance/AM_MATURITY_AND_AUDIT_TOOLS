@@ -1,0 +1,56 @@
+[
+  {
+    "id": "C37",
+    "boxNo": 9,
+    "box": "Review & Continual Improvement",
+    "subjectNo": "7.10.1",
+    "element": "Monitoring",
+    "workbookRow": 41,
+    "lens": "Core Maturity",
+    "focus": "Assess whether monitoring is defined, applied, measured and improved as part of review & continual improvement, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for monitoring?",
+    "evidencePrompts": [
+      "Current documented approach for Monitoring",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C38",
+    "boxNo": 9,
+    "box": "Review & Continual Improvement",
+    "subjectNo": "7.10.2",
+    "element": "Continuous Improvement",
+    "workbookRow": 42,
+    "lens": "Core Maturity",
+    "focus": "Assess whether continuous improvement is defined, applied, measured and improved as part of review & continual improvement, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for continuous improvement?",
+    "evidencePrompts": [
+      "Current documented approach for Continuous Improvement",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C39",
+    "boxNo": 9,
+    "box": "Review & Continual Improvement",
+    "subjectNo": "7.10.3",
+    "element": "Management of Change",
+    "workbookRow": 43,
+    "lens": "Core Maturity",
+    "focus": "Assess whether management of change is defined, applied, measured and improved as part of review & continual improvement, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for management of change?",
+    "evidencePrompts": [
+      "Current documented approach for Management of Change",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  }
+]

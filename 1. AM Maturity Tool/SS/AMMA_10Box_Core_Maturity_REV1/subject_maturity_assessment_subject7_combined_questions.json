@@ -1,0 +1,110 @@
+[
+  {
+    "id": "C30",
+    "boxNo": 7,
+    "box": "Information Management",
+    "subjectNo": "7.8.1",
+    "element": "Asset Management Data and Information Strategy",
+    "workbookRow": 34,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset management data and information strategy is defined, applied, measured and improved as part of information management, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset management data and information strategy?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Management Data and Information Strategy",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C31",
+    "boxNo": 7,
+    "box": "Information Management",
+    "subjectNo": "7.8.2",
+    "element": "Knowledge Management",
+    "workbookRow": 35,
+    "lens": "Core Maturity",
+    "focus": "Assess whether knowledge management is defined, applied, measured and improved as part of information management, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for knowledge management?",
+    "evidencePrompts": [
+      "Current documented approach for Knowledge Management",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C32",
+    "boxNo": 7,
+    "box": "Information Management",
+    "subjectNo": "7.8.3",
+    "element": "Asset Data and Information Standards",
+    "workbookRow": 36,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset data and information standards is defined, applied, measured and improved as part of information management, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset data and information standards?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Data and Information Standards",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C33",
+    "boxNo": 7,
+    "box": "Information Management",
+    "subjectNo": "7.8.4",
+    "element": "Asset Management Data and Information Management",
+    "workbookRow": 37,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset management data and information management is defined, applied, measured and improved as part of information management, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset management data and information management?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Management Data and Information Management",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C34",
+    "boxNo": 7,
+    "box": "Information Management",
+    "subjectNo": "7.8.5",
+    "element": "Asset Management Data and Information Systems",
+    "workbookRow": 38,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset management data and information systems is defined, applied, measured and improved as part of information management, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset management data and information systems?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Management Data and Information Systems",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C35",
+    "boxNo": 7,
+    "box": "Information Management",
+    "subjectNo": "7.8.6",
+    "element": "Configuration Management",
+    "workbookRow": 39,
+    "lens": "Core Maturity",
+    "focus": "Assess whether configuration management is defined, applied, measured and improved as part of information management, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for configuration management?",
+    "evidencePrompts": [
+      "Current documented approach for Configuration Management",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  }
+]

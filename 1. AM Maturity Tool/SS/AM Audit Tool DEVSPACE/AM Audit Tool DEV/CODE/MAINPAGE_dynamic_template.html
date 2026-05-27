@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AM8760 - Asset Management</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const rightSidebar = document.querySelector(".sidebar-right");
+    const mainContent = document.querySelector(".main-content");
+
+    const sidebarData = {
+        "subject1": [
+            { text: "1.1 Organisational Purpose and Context", path: "contextandstakeholders/context.html" },
+            { text: "1.2 Stakeholder Engagement", path: "contextandstakeholders/stakholdermanagement.html" },
+            { text: "1.3 Asset Costing & Valuation", path: "contextandstakeholders/assetvalue.html" },
+            { text: "Audit Tool", path: "contextandstakeholders/subject1_Audit_tool.html" },
+
+        ],
+        "subject2": [
+            { text: "2.1 Asset Managemnet Policy", path: "governance/AMP.html" },
+            { text: "2.2 Asset Managemnet System", path: "governance/AMP.html" },
+            { text: "2.3 Asset Managment Assurance and Audit", path: "governance/AMP.html" },
+            { text: "2.4 Technical Standards and Legislation", path: "governance/AMP.html" },
+            { text: "2.5 Management of Change", path: "governance/AMP.html" },
+
+        ],
+        "subject3": [
+            { text: "3.1 Asset Management Strategy and Objectives", path: "assetmanagementplanning/amp.html" },
+            { text: "3.2 Demand Analysis", path: "assetmanagementplanning/amp.html" },
+            { text: "3.3 Sustainable Development", path: "assetmanagementplanning/amp.html" },
+            { text: "3.4 Planning", path: "assetmanagementplanning/amp.html" },
+            { text: "3.5 Decision Making", path: "assetmanagementplanning/amp.html" },
+            { text: "3.6 Life Cycle Value Realisation", path: "assetmanagementplanning/amp.html" },
+            { text: "3.7 Resourcing Stratgey and Management", path: "assetmanagementplanning/amp.html" },
+            { text: "3.8 Shutdown and Outage Strategy and Planning", path: "assetmanagementplanning/amp.html" },
+
+        ],
+        "subject4": [
+            { text: "4.1 Asset Managment Leadership", path: "leadershipandpeople/amp.html" },
+            { text: "4.2 Organisational Arrangements", path: "leadershipandpeople/amp.html" },
+            { text: "4.3 Organisational Culture", path: "leadershipandpeople/amp.html" },
+            { text: "4.4 Competence Management", path: "leadershipandpeople/amp.html" },
+            { text: "4.5 Organisational Change Management", path: "leadershipandpeople/amp.html" },
+            { text: "4.6 Knowledge Management", path: "leadershipandpeople/amp.html" },
+
+          ],
+          "subject5": [
+            { text: "5.1 Asset Management Data & Information Strategy", path: "dataandinformation/amp.html" },
+            { text: "5.2 Asset Management Data & Information Standards", path: "dataandinformation/amp.html" },
+            { text: "5.3 Asset Management Data & Information Management", path: "dataandinformation/amp.html" },
+            { text: "5.4 Asset Management Data & Information Systems ", path: "dataandinformation/amp.html" },
+            { text: "5.5 Configuration Management", path: "dataandinformation/amp.html" },
+
+          ],
+          "subject6": [
+            { text: "6.1 Systems Engineering", path: "delivery/amp.html" },
+            { text: "6.2 Asset Creation & Acquisition ", path: "delivery/amp.html" },
+            { text: "6.3 Integrated Reliability", path: "delivery/amp.html" },
+            { text: "6.4 Asset Operation", path: "delivery/amp.html" },
+            { text: "6.5 Maintenance Delivery", path: "delivery/amp.html" },
+            { text: "6.6 Incident Management and Response", path: "delivery/amp.html" },
+            { text: "6.7 Asset Repurposing or Disposal ", path: "delivery/amp.html" },
+            { text: "6.8 Supply Chain Management ", path: "delivery/amp.html" },
+
+        ],
+        "subject7": [
+            { text: "7.1 Outcomes and Impacts", path: "valuerealisation/amp.html" },
+            { text: "7.2 Monitoring", path: "valuerealisation/amp.html" },
+            { text: "7.3 Continuous Improvement ", path: "valuerealisation/amp.html" },
+        ],
+        
+    };
+    // LEFT: Click logic to build right-hand and load default main content
+    document.querySelectorAll(".sidebar-left .responsive-link").forEach(function (leftBtn) {
+        leftBtn.addEventListener("click", function (e) {
+            e.preventDefault();
+
+            const section = this.getAttribute("data-section");
+            const defaultPagePath = this.getAttribute("data-page-path");
+
+            if (sidebarData[section]) {
+                generateRightSidebar(sidebarData[section]);
+            }
+
+            if (defaultPagePath && mainContent) {
+                fetch(defaultPagePath)
+                    .then(res => {
+                        if (!res.ok) throw new Error("HTTP error " + res.status);
+                        return res.text();
+                    })
+                    .then(html => {
+                        mainContent.innerHTML = html;
+                    })
+                    .catch(err => {
+                        console.error("Main content load failed:", err);
+                        mainContent.innerHTML = "<p>Error loading main content.</p>";
+                    });
+            }
+        });
+    });
+    // RIGHT: Regenerate and rebind links
+    function generateRightSidebar(items) {
+        rightSidebar.innerHTML = '<h2 class="responsive-text">Asset Management Landscape Elements</h2>';
+        items.forEach(function (item) {
+            const a = document.createElement("a");
+            a.className = "responsive-link";
+            a.href = "#";
+            a.setAttribute("data-path", item.path);
+            a.innerText = item.text;
+            rightSidebar.appendChild(a);
+        });
+        bindRightSidebarLinks();
+    }
+    function bindRightSidebarLinks() {
+        document.querySelectorAll(".sidebar-right .responsive-link").forEach(function (link) {
+            link.addEventListener("click", function (e) {
+                e.preventDefault();
+                const filePath = this.getAttribute("data-path");
+                if (filePath && mainContent) {
+                    fetch(filePath)
+                        .then(res => {
+                            if (!res.ok) throw new Error("HTTP error " + res.status);
+                            return res.text();
+                        })
+                        .then(html => {
+                            mainContent.innerHTML = html;
+                        })
+                        .catch(err => {
+                            console.error("Right-hand content load failed:", err);
+                            mainContent.innerHTML = "<p>Error loading right-hand content.</p>";
+                        });
+                }
+            });
+        });
+    }
+});
+</script>
+
+
+<body>
+  <header>
+    <img src="SPA new LOGOG.png" class="logo left-logo" alt="Left Logo">
+    <h2 class="header-title">AM8760 - Asset Management Auditing</h2>
+    <h2 class="header-subtitle">Asset Management System Audit Tool</h2>
+    <img src="SPA new LOGOG.png" class="logo right-logo" alt="Right Logo">
+  </header>
+
+    <nav>
+        <a href="MAINPAGE_dynamic_template.html" class="responsive-link">Home</a>
+        <a href="#" data-page-id="am8760-overview">AM8760 Overview</a>
+        <a href="#" data-page-id="Subject1Audittool">Audit Tool</a>
+        <a href="#" data-page-id="samp">Strategic Asset Management Plan</a>
+        <a href="#" data-page-id="kpi">Key Performance Indicators</a>
+        <a href="#" data-page-id="financial">Financial Report</a>
+        <a href="#" data-page-id="state-of-asset">State of the Asset</a>
+        <a href="#" data-page-id="risk">5X5 Risk Assessment</a>
+        <a href="#" data-page-id="capex">Capital Investment Decision Making</a>
+        <a href="#" data-page-id="training">GFMAM Training Overview</a>
+        <a href="#" data-page-id="training2">AM8760-Training Day 1</a>
+        <a href="#" data-page-id="training3">AM8760-Training Day 2</a>
+        <a href="#" data-page-id="DAM1">Digital Asset Management Elements</a>
+        <a href="#" data-page-id="DAM2">Digital Asset Management Index</a>
+      </nav>
+
+  <div class="container">
+    <div class="sidebar-left">
+      <h2 class="responsive-text">Asset Management Subjects</h2>
+            <a href="#" class="responsive-link" data-section="overview" data-page-path="overview/overview.html">Asset Management Landscape Overview</a>
+          <a href="#" class="responsive-link" data-section="subject1" data-page-path="contextandstakeholders/subject1.html">Context and Stakeholders</a>
+          <a href="#" class="responsive-link" data-section="subject2" data-page-path="governance/subject2.html">Governance</a>
+          <a href="#" class="responsive-link" data-section="subject3" data-page-path="assetmanagementplanning/subject3.html">Asset Management Planning</a>
+          <a href="#" class="responsive-link" data-section="subject4" data-page-path="leadershipandpeople/subject4.html">Leadership and People</a>
+          <a href="#" class="responsive-link" data-section="subject5" data-page-path="dataandinformation/subject5.html">Data and Information</a>
+          <a href="#" class="responsive-link" data-section="subject6" data-page-path="delivery/subject6.html">Delivery</a>
+          <a href="#" class="responsive-link" data-section="subject7" data-page-path="valuerealisation/subject7.html">Value Realisation</a>
+         
+    </div>
+    <div class="main-content" id="mainContent">
+       <div class="main-content">
+        <!-- Images Container -->
+            <div style="width: 100%; display: flex; justify-content: space-around; align-items: center; margin-bottom: 20px;">
+                <img src="pages/am8760 methodology.png" alt="Description of Image 1" style="width: 80%; height: auto; max-height: 60vh;">
+            </div>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:14.0pt;font-family:"Aptos",sans-serif;'><strong>Welcome to the Port AMIMS AM8760 Training Program</strong></p>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Introduction to AM8760</strong></p>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'>AM8760 is a comprehensive integrated training simulation designed to simulate the complexities and intricacies of asset management within the context of the Port AMIMS, a fictitious yet meticulously crafted port facility. The game&rsquo;s primary objective is to provide an immersive learning experience that aligns with the principles and standards outlined in ISO 55000 and the GFMAM (Global Forum on Maintenance and Asset Management) Asset Management Landscape. By engaging in this game, participants will gain a deep understanding of asset management strategies, risk management, compliance, and lifecycle cost analysis, all within a dynamic and interactive environment.</p>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Asset Classes</strong></p>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'>The training program conist of several theoretical moduels and is integrated with an asset intensive Port environment with a variety of asset classes, each critical to the operations of a port facility. These asset classes include:</p>
+            <ol style="margin-bottom:0cm;margin-top:0cm;" start="1" type="1">
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Bulk Material Handling</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Storage Sheds</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Rail Infrastructure</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Ship Loader/Unloader</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Dust Suppression Systems</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Weighbridges</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Security Systems</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Wharves, Berths, and Jetties</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Breakwaters</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Navigational Aids</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Channels</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>ICT Tangible Assets</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>ICT Intangible Assets</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Human Resources Management</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Power</strong></li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Utilities</strong></li>
+            </ol>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'>Each asset class is meticulously detailed, covering their key components, functions, lifecycle costing, criticality levels, risk management strategies, sustainability, and compliance measures.</p>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Port AMIMS Board Game</strong></p>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'>The Port AMIMS board game serves as a realistic simulation where players are tasked with managing the various asset classes within a bustling port environment. The game is structured around several key activities:</p>
+            <ul style="margin-bottom:0cm;margin-top:0cm;" type="disc">
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Asset Description and Hierarchy</strong>: Understanding the structural and functional components of each asset class.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Risk Analysis and Management</strong>: Identifying, assessing, and mitigating risks associated with each asset class.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Failure Mode and Effects Analysis (FMEA)</strong>: Conducting FMEA to identify potential failure modes and their impacts.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Preventive and Corrective Maintenance</strong>: Planning and executing maintenance activities to ensure asset reliability and availability.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Lifecycle Costing and Whole of Life (WOL) Analysis</strong>: Evaluating the total cost of ownership and implementing cost-effective asset management strategies.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Event Scenarios</strong>: Responding to random event scenarios that simulate real-world challenges and decision-making processes.</li>
+            </ul>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Overall Learning Experience</strong></p>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'>Participants in the AM8760 board game will engage in an end-to-end learning experience that covers the full spectrum of asset management. The game is designed to be both educational and engaging, providing participants with practical insights into the principles of asset management as outlined in ISO 55000 and the GFMAM Asset Management Landscape.</p>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Key Learning Objectives</strong></p>
+            <ol style="margin-bottom:0cm;margin-top:0cm;" start="1" type="1">
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Understanding Asset Management Principles</strong>: Participants will gain a comprehensive understanding of asset management principles, including the importance of maintaining asset value through regular maintenance and upgrades.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Risk Management</strong>: Players will learn to identify, assess, and mitigate risks associated with asset ownership and operation, ensuring that assets continue to deliver value.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Compliance and Regulatory Standards</strong>: The game emphasizes the importance of regulatory compliance, including safety and environmental measures, and aligns with ISO 55001 standards.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Strategic Investment Decisions</strong>: Participants will learn to make strategic investment decisions to enhance asset performance and efficiency, balancing short-term costs with long-term benefits.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Human Resources Management</strong>: The game covers the role of human resources in asset management, including employee training, development, and effective negotiation and conflict resolution.</li>
+            </ol>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>End-to-End Benefits</strong></p>
+            <ol style="margin-bottom:0cm;margin-top:0cm;" start="1" type="1">
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Holistic Understanding of Asset Management</strong>: By simulating the management of various asset classes, participants will develop a holistic understanding of the complexities involved in asset management.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Enhanced Decision-Making Skills</strong>: The game&rsquo;s focus on strategic decision-making, risk management, and compliance will enhance participants&apos; decision-making skills in real-world scenarios.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Practical Application of Standards</strong>: Aligning the game with ISO 55000 and the GFMAM Asset Management Landscape ensures that participants are well-versed in industry standards and best practices.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Team Collaboration and Leadership</strong>: The game encourages teamwork and collaboration, providing opportunities for participants to develop leadership and communication skills.</li>
+                <li style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Comprehensive Learning Experience</strong>: The interactive nature of the game, combined with detailed asset descriptions, risk analysis, and event scenarios, ensures a comprehensive and engaging learning experience.</li>
+            </ol>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'><strong>Conclusion</strong></p>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'>AM8760 is more than just a board game; it is a robust educational tool designed to provide participants with a deep and practical understanding of asset management. By simulating the operations of the Port AMIMS, the game offers a realistic and immersive learning experience that aligns with industry standards and best practices. Participants will leave the game with enhanced knowledge, decision-making skills, and a comprehensive understanding of the principles and strategies necessary for effective asset management in any real-world scenario</p>
+            <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;font-size:11.0pt;font-family:"Aptos",sans-serif;'>&nbsp;</p></div>
+           </div>
+
+          <div class="sidebar-right">
+              <h2 class="responsive-text">Asset Management Landscape Elements</h2>
+
+          </div>
+     </div>
+
+  <footer class="footer">
+    <div class="footer-content"></div>
+    <hr class="footer-line">
+    <p class="footer-text">&copy; Work in Progress</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

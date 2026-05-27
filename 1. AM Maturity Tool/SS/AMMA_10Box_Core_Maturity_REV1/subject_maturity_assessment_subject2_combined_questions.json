@@ -1,0 +1,92 @@
+[
+  {
+    "id": "C3",
+    "boxNo": 2,
+    "box": "Leadership & Governance",
+    "subjectNo": "7.3.1",
+    "element": "Asset Management Leadership",
+    "workbookRow": 7,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset management leadership is defined, applied, measured and improved as part of leadership & governance, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset management leadership?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Management Leadership",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C4",
+    "boxNo": 2,
+    "box": "Leadership & Governance",
+    "subjectNo": "7.3.2",
+    "element": "Asset Management Policy",
+    "workbookRow": 8,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset management policy is defined, applied, measured and improved as part of leadership & governance, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset management policy?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Management Policy",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C5",
+    "boxNo": 2,
+    "box": "Leadership & Governance",
+    "subjectNo": "7.3.3",
+    "element": "Asset Management System",
+    "workbookRow": 9,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset management system is defined, applied, measured and improved as part of leadership & governance, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset management system?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Management System",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C6",
+    "boxNo": 2,
+    "box": "Leadership & Governance",
+    "subjectNo": "7.3.4",
+    "element": "Asset Management Assurance and Audit",
+    "workbookRow": 10,
+    "lens": "Core Maturity",
+    "focus": "Assess whether asset management assurance and audit is defined, applied, measured and improved as part of leadership & governance, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for asset management assurance and audit?",
+    "evidencePrompts": [
+      "Current documented approach for Asset Management Assurance and Audit",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  },
+  {
+    "id": "C7",
+    "boxNo": 2,
+    "box": "Leadership & Governance",
+    "subjectNo": "7.3.5",
+    "element": "Technical Standards and Legislation",
+    "workbookRow": 11,
+    "lens": "Core Maturity",
+    "focus": "Assess whether technical standards and legislation is defined, applied, measured and improved as part of leadership & governance, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for technical standards and legislation?",
+    "evidencePrompts": [
+      "Current documented approach for Technical Standards and Legislation",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  }
+]

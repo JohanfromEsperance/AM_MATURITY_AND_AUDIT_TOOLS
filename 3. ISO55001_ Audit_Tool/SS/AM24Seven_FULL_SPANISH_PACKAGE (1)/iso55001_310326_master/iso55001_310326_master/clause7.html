@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Cláusula 7 — Soporte (ISO 55001 Auditoría)</title>
+<style>  html{height:auto;min-height:100vh;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+    overflow-x:hidden;
+    overflow-y:hidden;
+  }
+:root{
+    /* Theme */
+    --bg:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --chip:#f3f4f6; --chip2:#eceef1; --ok:#16a34a; --warn:#f59e0b; --bad:#ef4444;
+
+    /* Section tints for Clause 7 */
+    --sect7_1:#e9f6ff; /* 7.1 Resources */
+    --sect7_2:#edf9ee; /* 7.2 Competence */
+    --sect7_3:#fff6e6; /* 7.3 Awareness */
+    --sect7_4:#efe9ff; /* 7.4 Communication */
+    --sect7_5:#ffeef0; /* 7.5 Documented Information */
+    --sect7_6:#e8fff7; /* 7.6 Data & Knowledge */
+
+    /* Layout */
+    --top-offset:72px;
+    --content-width:90vw; --maxw:1480px;
+    --wrap-pad-x:16px; --wrap-pad-y:16px;
+
+    /* Type */
+    --fs-base:clamp(13px,1.25vw,15px);
+    --fs-h1:clamp(18px,2.2vw,22px);
+    --fs-h2:clamp(16px,1.8vw,19px);
+    --fs-meta:clamp(11px,1.05vw,12px);
+  }
+
+  *{box-sizing:border-box}
+  html,.wrap{
+    width:min(100%,var(--content-width),var(--maxw));
+    margin:0 auto;
+    padding:var(--wrap-pad-y) var(--wrap-pad-x);
+  }
+
+  .top-actions{
+    position:sticky; top:0; z-index:4;
+    background:var(--bg);
+    padding:8px 0 10px;
+    border-bottom:1px solid var(--line);
+  }
+  .btn{
+    appearance:none;
+    border:1px solid var(--line);
+    background:var(--chip);
+    color:var(--ink);
+    padding:8px 12px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-right:8px;
+  }
+  .btn:hover{background:var(--chip2)}
+  .btn.danger{border-color:#ef9a9a;background:#ffecec}
+  .btn.print{border-color:#b6c3ff;background:#eef1ff}
+  .pill{
+    display:inline-block;
+    background:#fafafa;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:6px 10px;
+    font-size:var(--fs-meta);
+    color:var(--muted);
+    margin-left:6px;
+  }
+
+  .clause-banner{
+    margin:14px 0 18px;
+    padding:14px 16px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    background:#fff;
+    font-weight:700;
+    font-size:var(--fs-h1);
+  }
+  .crumbs{
+    font-size:var(--fs-meta);
+    color:var(--muted);
+    margin-top:6px;
+  }
+
+  .section{
+    border:1px solid var(--line);
+    border-radius:14px;
+    overflow:hidden;
+    margin:18px 0;
+    background:var(--panel);
+  }
+  .section .qwrap{display:none;}
+  .section.open .qwrap{display:block;}
+  .sect-head{
+    position:sticky; top:var(--top-offset); z-index:1;
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    padding:12px 16px 16px;
+    border-bottom:1px solid var(--line);
+    background:inherit;
+  }
+  .sect-title{font-weight:800;font-size:var(--fs-h2)}
+  .sect-subtitle{font-size:var(--fs-meta);color:var(--muted)}
+  .badge{font-size:var(--fs-meta);color:var(--muted)}
+
+  .tint-7-1 .sect-head{background:var(--sect7_1)}
+  .tint-7-2 .sect-head{background:var(--sect7_2)}
+  .tint-7-3 .sect-head{background:var(--sect7_3)}
+  .tint-7-4 .sect-head{background:var(--sect7_4)}
+  .tint-7-5 .sect-head{background:var(--sect7_5)}
+  .tint-7-6 .sect-head{background:var(--sect7_6)}
+
+  .qwrap{
+    margin-top:0;
+    padding-top:0;
+    transition:padding-top 120ms ease;
+  }
+
+  .q{
+    border-top:1px solid var(--line);
+    padding:12px 16px;
+    display:grid;
+    gap:8px;
+    grid-template-columns:1fr max-content;
+    align-items:start;
+  }
+  .q:nth-child(odd){background:#fafafa}
+  .crumb{font-size:var(--fs-meta);color:var(--muted)}
+  .q-meta{
+    display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+    margin-top:8px;
+  }
+  .q-code{
+    font-weight:700;
+    background:#fff;
+    border:1px solid var(--line);
+    padding:2px 6px;
+    border-radius:6px;
+  }
+  .q-text{
+    font-weight:600;
+    line-height:1.38;
+    font-size:clamp(13px,1.35vw,16px);
+  }
+  .help{
+    width:22px;height:22px;
+    border-radius:50%;
+    border:1px solid var(--line);
+    background:#fff;
+    cursor:pointer;
+    display:inline-grid;
+    place-items:center;
+    font-weight:800;
+    color:#4b5563;
+  }
+
+  .rate{
+    display:flex; gap:10px; align-items:center; justify-self:end;
+  }
+  .rate label{
+    display:flex; gap:6px; align-items:center;
+    padding:4px 8px;
+    border:1px solid var(--line);
+    border-radius:8px;
+    background:#fff;
+    cursor:pointer;
+    font-size:var(--fs-base);
+  }
+  .rate input{accent-color:var(--ok)}
+  .rate .c{border-color:var(--ok);color:#065f46}
+  .rate .pc{border-color:var(--warn);color:#7c2d12}
+  .rate .nc{border-color:var(--bad);color:#991b1b}
+
+  .hr{height:1px;background:var(--line);margin:10px 0}
+
+  .notes{
+    grid-column:1 / -1;
+    display:grid;
+    gap:6px;
+  }
+  .notes textarea{
+    width:100%;
+    min-height:92px;
+    resize:vertical;
+    padding:10px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    background:#fff;
+    font:var(--fs-base)/1.45 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  }
+
+  .modal-backdrop{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.3);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:50;
+  }
+  .modal{
+    background:#fff;
+    border-radius:14px;
+    border:1px solid var(--line);
+    max-width:680px;
+    width:92%;
+    padding:16px;
+  }
+  .modal h3{margin:0 0 8px;font-size:var(--fs-h2)}
+  .def-grid{display:grid;gap:8px}
+  .def{
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:10px;
+    background:#fafafa;
+  }
+  .def.c{border-left:6px solid var(--ok)}
+  .def.pc{border-left:6px solid var(--warn)}
+  .def.nc{border-left:6px solid var(--bad)}
+  .modal .btns{
+    display:flex;
+    justify-content:flex-end;
+    gap:8px;
+    margin-top:10px;
+  }
+
+
+  /* Question-level accordion: all questions start collapsed; one open per sub-clause */
+  .q{display:block;padding:0;overflow:hidden}
+  .q-head{width:100%;border:0;background:transparent;color:var(--ink);text-align:left;cursor:pointer;padding:12px 16px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+  .q-head:hover{background:rgba(15,118,110,.06)}
+  .q-head-main{min-width:0;display:grid;gap:7px}
+  .q-toggle{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;min-width:30px;height:30px;display:inline-grid;place-items:center;font-weight:900;color:#0f766e}
+  .q-body{display:none;padding:0 16px 14px 16px;grid-template-columns:1fr max-content;gap:12px;align-items:start}
+  .q.open .q-body{display:grid}
+  .q.open .q-toggle{background:#0f766e;color:#fff;border-color:#0f766e}
+  .q .hr{margin:0 0 10px 0}
+  @media print{
+    .top-actions,.help,.btn,.modal-backdrop{display:none!important}
+    .section{break-inside:avoid}
+    textarea{border:1px solid #999}
+  }
+  @media (max-width:720px){
+    .q{grid-template-columns:1fr}
+    .rate{justify-self:start}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top-actions">
+<button class="btn" id="saveBtn">Guardar Section</button>
+<button class="btn danger" id="clearBtn">Clear Section</button>
+<button class="btn print" id="printBtn">Print Section</button>
+<span class="pill" id="progressPill">Finalización: 0%</span>
+<span class="pill" id="auditIdPill">Auditoría: default</span>
+</div>
+<div class="clause-banner">
+    Cláusula 7 — Soporte
+    <div class="crumbs">Cláusula → Cláusula Title → Sub-clause → Sub-clause Title → Pregunta Code</div>
+</div>
+<!-- 7.1 Resources -->
+<section class="section tint-7-1" data-subclause="7.1">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 7.1 → Resources</div>
+<div class="sect-subtitle">7.1 — Resources</div>
+</div>
+<div class="badge">Sub-clause 7.1</div>
+</div>
+<div class="qwrap" id="q-7-1"></div>
+</section>
+<!-- 7.2 Competence -->
+<section class="section tint-7-2" data-subclause="7.2">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 7.2 → Competence</div>
+<div class="sect-subtitle">7.2 — Competence</div>
+</div>
+<div class="badge">Sub-clause 7.2</div>
+</div>
+<div class="qwrap" id="q-7-2"></div>
+</section>
+<!-- 7.3 Awareness -->
+<section class="section tint-7-3" data-subclause="7.3">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 7.3 → Awareness</div>
+<div class="sect-subtitle">7.3 — Awareness</div>
+</div>
+<div class="badge">Sub-clause 7.3</div>
+</div>
+<div class="qwrap" id="q-7-3"></div>
+</section>
+<!-- 7.4 Communication -->
+<section class="section tint-7-4" data-subclause="7.4">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 7.4 → Communication</div>
+<div class="sect-subtitle">7.4 — Communication</div>
+</div>
+<div class="badge">Sub-clause 7.4</div>
+</div>
+<div class="qwrap" id="q-7-4"></div>
+</section>
+<!-- 7.5 Documented Information -->
+<section class="section tint-7-5" data-subclause="7.5">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 7.5 → Documented Information (Control)</div>
+<div class="sect-subtitle">7.5 — Documented Information (Control)</div>
+</div>
+<div class="badge">Sub-clause 7.5</div>
+</div>
+<div class="qwrap" id="q-7-5"></div>
+</section>
+<!-- 7.6 Data & Knowledge -->
+<section class="section tint-7-6" data-subclause="7.6">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 7.6 → Data &amp; Knowledge Management</div>
+<div class="sect-subtitle">7.6 — Data &amp; Knowledge Management</div>
+</div>
+<div class="badge">Sub-clause 7.6</div>
+</div>
+<div class="qwrap" id="q-7-6"></div>
+</section>
+</div>
+<!-- Help Modal -->
+<div class="modal-backdrop" id="modal">
+<div aria-labelledby="modalTitle" aria-modal="true" class="modal" role="dialog">
+<h3 id="modalTitle">Pregunta Guía</h3>
+<div class="def-grid" id="modalBody"></div>
+<div class="btns">
+<button class="btn" id="closeModal">Close</button>
+</div>
+</div>
+</div>
+<script>
+/* ===== Clause meta ===== */
+const CLAUSE_NUMBER = "7";
+const CLAUSE_TITLE  = "Support";
+const SUB_TITLES = {
+  "7.1":"Resources",
+  "7.2":"Competence",
+  "7.3":"Awareness",
+  "7.4":"Communication",
+  "7.5":"Documented Information (Control)",
+  "7.6":"Data & Knowledge Management"
+};
+
+/* ===== Questions (from your original Clause 7 file) ===== */
+const DATA = [
+  /* 7.1 Resources */
+  {id:"7.1.1",sub:"7.1",
+   text:"Are resources (people, facilities, tools, budget, time) planned and available to operate and improve the AMS?",
+   defs:{
+     c:"Resourcing plan aligned to SAMP/AMP; budgets and FTEs approved; constraints tracked.",
+     pc:"Resourcing partially planned or intermittently funded.",
+     nc:"No clear resourcing for AMS activities."
+   },
+   evidence:["Resourcing plan","Budget approvals","Hiring/training plan"]},
+  {id:"7.1.2",sub:"7.1",
+   text:"Are external providers/contractors resourced, competent, and governed to meet AMS requirements?",
+   defs:{
+     c:"Sourcing strategy, prequalification, and contract KPIs ensure AMS outcomes.",
+     pc:"Contractors used but governance/KPIs incomplete.",
+     nc:"No defined criteria to ensure AMS requirements via contractors."
+   },
+   evidence:["Sourcing strategy","Prequal records","Contract KPIs/SLAs","Performance reviews"]},
+
+  /* 7.2 Competence */
+  {id:"7.2.1",sub:"7.2",
+   text:"Are competency requirements defined for AMS roles (technical, leadership, assurance)?",
+   defs:{
+     c:"Competency profiles defined and mapped to roles across lifecycle.",
+     pc:"Some roles defined; competency profiles incomplete.",
+     nc:"No competency requirements for AMS roles."
+   },
+   evidence:["Competency matrix","Role descriptions","Training framework"]},
+  {id:"7.2.2",sub:"7.2",
+   text:"Is competence evaluated and maintained (training, assessment, certification, mentoring)?",
+   defs:{
+     c:"Evaluation cadence; gap actions tracked; records maintained.",
+     pc:"Training occurs but gaps not systematically addressed.",
+     nc:"No formal competence evaluation/maintenance."
+   },
+   evidence:["Training plan","Assessment records","Certifications","Mentoring logs"]},
+  {id:"7.2.3",sub:"7.2",
+   text:"Are critical tasks performed by competent and authorised personnel (incl. contractors)?",
+   defs:{
+     c:"Authorisation matrix tied to competence; audits verify.",
+     pc:"Authorisations exist but not consistently tied to competence.",
+     nc:"No control on authorisation vs competence."
+   },
+   evidence:["Authorisation matrix","Contractor competence files","Audit results"]},
+
+  /* 7.3 Awareness */
+  {id:"7.3.1",sub:"7.3",
+   text:"Are people aware of the AM Policy, objectives, their contribution, and implications of non-conformance?",
+   defs:{
+     c:"Awareness program with evidence (surveys/briefings).",
+     pc:"Communications occur; awareness not verified.",
+     nc:"No evidence of awareness."
+   },
+   evidence:["Induction/comms material","Pulse survey","Toolbox talks"]},
+  {id:"7.3.2",sub:"7.3",
+   text:"Is awareness refreshed for change (new risks, standards, systems, processes)?",
+   defs:{
+     c:"Change triggers drive targeted refresh; records maintained.",
+     pc:"Ad-hoc refresh with limited targeting.",
+     nc:"No defined refresh mechanism."
+   },
+   evidence:["Change log","Comms calendar","Attendance records"]},
+
+  /* 7.4 Communication */
+  {id:"7.4.1",sub:"7.4",
+   text:"Are internal and external communications defined (what, when, who, how) for AMS topics?",
+   defs:{
+     c:"Comms plan with stakeholder mapping, channels, cadence.",
+     pc:"Some AMS communications occur but plan is incomplete.",
+     nc:"No structured AMS communications."
+   },
+   evidence:["Comms plan","Stakeholder map","Channel matrix"]},
+  {id:"7.4.2",sub:"7.4",
+   text:"Are communications effective (feedback loops, escalations, learning capture)?",
+   defs:{
+     c:"Effectiveness measured; feedback resolves issues; learnings shared.",
+     pc:"Feedback occurs but not measured/closed.",
+     nc:"No feedback/learning mechanisms."
+   },
+   evidence:["Feedback logs","Retrospectives","Lessons-learned repo"]},
+
+  /* 7.5 Documented Information */
+  {id:"7.5.1",sub:"7.5",
+   text:"Is documented information required by the AMS controlled (creation, approval, revision, access, retention, disposal)?",
+   defs:{
+     c:"Document control procedure implemented across media; audit evidence available.",
+     pc:"Procedure exists but inconsistent implementation.",
+     nc:"No effective document control."
+   },
+   evidence:["Doc control procedure","DMS/SharePoint config","Audit samples"]},
+  {id:"7.5.2",sub:"7.5",
+   text:"Are records legible, traceable, protected, and retrievable for the retention period?",
+   defs:{
+     c:"Records schedule; security/backup; retrieval tested.",
+     pc:"Records exist; retention or retrieval controls weak.",
+     nc:"Records unreliable or not retrievable."
+   },
+   evidence:["Records register","Backup policy","Retrieval test evidence"]},
+  {id:"7.5.3",sub:"7.5",
+   text:"Are engineering and technical standards/specifications controlled and available at point-of-use?",
+   defs:{
+     c:"Standards library with change control and access at point-of-use.",
+     pc:"Library exists but not reliably updated or accessible.",
+     nc:"No control of standards/specifications."
+   },
+   evidence:["Standards register","Point-of-use delivery","Change notices"]},
+
+  /* 7.6 Data & Knowledge */
+  {id:"7.6.1",sub:"7.6",
+   text:"Are asset data requirements defined by lifecycle stage (what data, quality, ownership, sources)?",
+   defs:{
+     c:"Data requirements catalogue with owners and quality rules.",
+     pc:"Some data defined; quality/ownership unclear.",
+     nc:"No defined asset data requirements."
+   },
+   evidence:["Data requirements (DACMP)","Data ownership matrix","DQ rules"]},
+  {id:"7.6.2",sub:"7.6",
+   text:"Is data quality managed (validation, completeness, accuracy, timeliness) with KPIs and remediation?",
+   defs:{
+     c:"DQ KPIs monitored; remediation backlog tracked to closure.",
+     pc:"Checks exist but KPIs/remediation inconsistent.",
+     nc:"No systematic data quality management."
+   },
+   evidence:["DQ dashboard","Issue backlog","Remediation logs"]},
+  {id:"7.6.3",sub:"7.6",
+   text:"Is there a master data and taxonomy model (asset hierarchy, classes, coding) aligned to ISO 14224/industry where relevant?",
+   defs:{
+     c:"Authoritative master data model used across systems; governed.",
+     pc:"Model exists but not authoritative or inconsistently used.",
+     nc:"No master data/taxonomy model."
+   },
+   evidence:["Asset hierarchy","Class library","Governance minutes"]},
+  {id:"7.6.4",sub:"7.6",
+   text:"Is critical knowledge captured and shared (procedures, troubleshooting, lessons learned)?",
+   defs:{
+     c:"Knowledge capture and reuse process with searchable repository.",
+     pc:"Knowledge captured sporadically; discoverability limited.",
+     nc:"No knowledge capture/sharing mechanism."
+   },
+   evidence:["Knowledge base","LL register","Procedure updates"]},
+];
+
+/* ===== Containers ===== */
+const containers = {
+  "7.1": document.getElementById("q-7-1"),
+  "7.2": document.getElementById("q-7-2"),
+  "7.3": document.getElementById("q-7-3"),
+  "7.4": document.getElementById("q-7-4"),
+  "7.5": document.getElementById("q-7-5"),
+  "7.6": document.getElementById("q-7-6"),
+};
+
+/* ===== Render helpers (same pattern as Clause 4/5/6) ===== */
+function qRowHTML(q){
+  const name=`rate_${q.id}`;
+  const clauseCrumb=`Clause ${CLAUSE_NUMBER} — ${CLAUSE_TITLE}`;
+  const subCrumb=`${q.sub} — ${SUB_TITLES[q.sub]||""}`;
+  const qCrumb=`Q ${q.id}`;
+  return `<div class="q" data-qid="${q.id}">
+    <div class="q-head" role="button" tabindex="0" aria-expanded="false">
+      <span class="q-head-main">
+        <span class="crumb">${clauseCrumb} &nbsp;›&nbsp; ${subCrumb} &nbsp;›&nbsp; <strong class="q-code">${qCrumb}</strong></span>
+        <span class="q-meta"><span class="q-text">${q.text}</span><button type="button" class="help" title="Guidance" data-help="${q.id}">?</button></span>
+      </span>
+      <span class="q-toggle" aria-hidden="true">+</span>
+    </div>
+    <div class="q-body">
+      <div>
+        <div class="hr"></div>
+        <div class="notes"><label for="notes_${q.id}">Notes</label><textarea id="notes_${q.id}" placeholder="Type auditor notes, observations, references, filenames…"></textarea></div>
+      </div>
+      <div class="rate" role="group" aria-label="Conformance rating">
+        <label class="nc"><input type="radio" name="${name}" value="NC"> NC</label>
+        <label class="pc"><input type="radio" name="${name}" value="PC"> PC</label>
+        <label class="c"><input type="radio" name="${name}" value="C"> C</label>
+      </div>
+    </div>
+  </div>`;
+}
+
+function render(){
+  Object.values(containers).forEach(el => el.innerHTML = "");
+  DATA.forEach(q => {
+    if (containers[q.sub]) containers[q.sub].insertAdjacentHTML("beforeend", qRowHTML(q));
+  });
+  restoreState();
+  hookHelpButtons();
+  applyStickyClearance();
+  emitProgress();
+  emitHeight();
+  hookChangeEvents();
+  hookQuestionAccordions();
+}
+
+/* ===== Help modal ===== */
+const modal      = document.getElementById("modal");
+const modalBody  = document.getElementById("modalBody");
+const modalTitle = document.getElementById("modalTitle");
+
+document.getElementById("closeModal").onclick = () => modal.style.display = "none";
+
+function openHelp(q){
+  modalTitle.textContent = `Guidance — Q ${q.id}`;
+  modalBody.innerHTML = `
+    <div class="def c"><strong>Conforming (C):</strong> ${q.defs.c}</div>
+    <div class="def pc"><strong>Partially Conforming (PC):</strong> ${q.defs.pc}</div>
+    <div class="def nc"><strong>Non-Conforming (NC):</strong> ${q.defs.nc}</div>
+    <div class="def"><strong>Evidence checklist:</strong> ${q.evidence.join(", ")}</div>
+  `;
+  modal.style.display = "flex";
+}
+
+function hookHelpButtons(){
+  document.querySelectorAll('[data-help]').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const id = btn.getAttribute('data-help');
+      const q = DATA.find(x=>x.id===id);
+      if (q) openHelp(q);
+    });
+  });
+}
+
+/* ===== Storage (namespaced by auditId) ===== */
+let auditId = "default";
+const auditIdPill = document.getElementById("auditIdPill");
+
+function storageKey(){
+  return `iso55001_audit_${auditId}_clause7`;
+}
+
+function getState(){
+  const s = {};
+  DATA.forEach(q => s[q.id] = {rate:null, notes:""});
+  document.querySelectorAll('.q input[type="radio"]:checked').forEach(r=>{
+    const qid = r.name.replace("rate_","");
+    if (s[qid]) s[qid].rate = r.value;
+  });
+  document.querySelectorAll('.q textarea').forEach(t=>{
+    const qid = t.id.replace("notes_","");
+    if (s[qid]) s[qid].notes = t.value.trim();
+  });
+  return s;
+}
+
+function setState(state){
+  DATA.forEach(q=>{
+    const v = state[q.id] || {};
+    if (v.rate){
+      const r = document.querySelector(
+        `input[name="rate_${q.id}"][value="${v.rate}"]`
+      );
+      if (r) r.checked = true;
+    }
+    if (typeof v.notes === "string"){
+      const t = document.getElementById(`notes_${q.id}`);
+      if (t) t.value = v.notes;
+    }
+  });
+}
+
+/* ---------- DASHBOARD SNAPSHOT (for dashboard.html) ---------- */
+/* Writes per-question state + code (e.g. "Q 7.2.3") into
+   localStorage.iso55001_audit_answers for use by the dashboard. */
+function updateAnswersSnapshot(){
+  const st = getState();
+  let answers = {};
+  try{
+    answers = JSON.parse(localStorage.getItem("iso55001_audit_answers") || "{}") || {};
+  }catch(e){
+    answers = {};
+  }
+
+  answers["7"] = DATA.map(q=>{
+    const rec = st[q.id] || {};
+    return {
+      code: "Q " + q.id,           // e.g. "Q 7.2.1"
+      state: rec.rate || "NA",    // C / PC / NC / NA
+      notes: rec.notes || ""
+    };
+  });
+
+  localStorage.setItem("iso55001_audit_answers", JSON.stringify(answers));
+}
+/* ------------------------------------------------------------- */
+
+function saveState(localOnly=false){
+  localStorage.setItem(storageKey(), JSON.stringify(getState()));
+  updateAnswersSnapshot();          // keep dashboard snapshot up to date
+  updateCompletionPill();
+  emitProgress();
+  if (!localOnly){
+    postParent({type:"clause:saved", clause:"7", auditId});
+  }
+}
+
+function clearState(){
+  localStorage.removeItem(storageKey());
+  DATA.forEach(q=>{
+    document.querySelectorAll(`input[name="rate_${q.id}"]`).forEach(r=>r.checked=false);
+    const t = document.getElementById(`notes_${q.id}`);
+    if (t) t.value = "";
+  });
+  updateAnswersSnapshot();          // reset snapshot as well
+  updateCompletionPill();
+  emitProgress();
+}
+
+function restoreState(){
+  const raw = localStorage.getItem(storageKey());
+  if (!raw){ updateCompletionPill(); return; }
+  try{ setState(JSON.parse(raw)); }catch(e){}
+  updateCompletionPill();
+}
+
+/* ===== Completion & pills ===== */
+const progressPill = document.getElementById("progressPill");
+
+function calcCompletion(){
+  const st = getState();
+  const total = DATA.length;
+  let answered=0, c=0, pc=0, nc=0;
+  Object.values(st).forEach(v=>{
+    if (v.rate){
+      answered++;
+      if (v.rate==="C")  c++;
+      if (v.rate==="PC") pc++;
+      if (v.rate==="NC") nc++;
+    }
+  });
+  return {
+    pct: Math.round(answered/total*100),
+    dist:{
+      c: Math.round(c/total*100),
+      pc:Math.round(pc/total*100),
+      nc:Math.round(nc/total*100)
+    }
+  };
+}
+
+function updateCompletionPill(){
+  progressPill.textContent = `Completion: ${calcCompletion().pct}%`;
+}
+
+/* ===== Sticky-head clearance ===== */
+function applyStickyClearance(){
+  document.querySelectorAll(".section").forEach(sec=>{
+    const head = sec.querySelector(".sect-head");
+    const wrap = sec.querySelector(".qwrap");
+    if (!head || !wrap) return;
+    const h = head.offsetHeight || 0;
+    wrap.style.paddingTop = (h+4) + "px";
+  });
+}
+
+/* ===== Parent comms for iframe integration ===== */
+function postParent(payload){
+  try{
+    if (window.parent && window.parent !== window){
+      window.parent.postMessage(payload, "*");
+    }
+  }catch(e){}
+}
+
+function emitProgress(){
+  const {pct, dist} = calcCompletion();
+  postParent({type:"clause:progress", clause:"7", completion:pct, dist});
+}
+
+function emitHeight(){
+  const h = Math.max(
+    720,
+    document.body.scrollHeight,
+    document.documentElement.scrollHeight,
+    document.body.offsetHeight,
+    document.documentElement.offsetHeight
+  );
+  postParent({type:"clause:height", h});
+}
+
+/* ===== Message listener from parent ===== */
+window.addEventListener("message",(ev)=>{
+  const msg = ev.data || {};
+  if (!msg || typeof msg !== "object") return;
+
+  switch(msg.type){
+    case "audit:setId":
+      auditId = msg.auditId || "default";
+      auditIdPill.textContent = `Audit: ${auditId}`;
+      restoreState();
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight,30);
+      break;
+
+    case "audit:new":
+      clearState();
+      saveState(true);
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight,30);
+      break;
+
+    case "audit:load":
+      if (msg.auditId){
+        auditId = msg.auditId;
+        auditIdPill.textContent = `Audit: ${auditId}`;
+      }
+      restoreState();
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight,30);
+      break;
+
+    case "audit:save":
+      saveState(false);
+      setTimeout(emitHeight,30);
+      break;
+  }
+});
+
+/* ===== Local buttons & change hooks ===== */
+document.getElementById("saveBtn").onclick = ()=> saveState(false);
+document.getElementById("clearBtn").onclick = ()=>{
+  if (confirm("Clear ratings and notes for Clause 7?")){
+    clearState();
+  }
+};
+document.getElementById("printBtn").onclick = ()=> window.print();
+
+function hookChangeEvents(){
+  // Ratings
+  document.querySelectorAll(".q input[type='radio']").forEach(r=>{
+    r.addEventListener("change", ()=>{
+      updateCompletionPill();
+      emitProgress();
+      updateAnswersSnapshot();      // keep dashboard snapshot live
+    });
+  });
+  // Notes – just resize height in parent
+  document.querySelectorAll(".q textarea").forEach(t=>{
+    t.addEventListener("input", ()=>{ setTimeout(emitHeight,50); });
+  });
+}
+
+/* ===== Init ===== */
+function init(){
+  render();
+
+  window.addEventListener("resize", ()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+
+  const ro = new ResizeObserver(()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+  document.querySelectorAll(".sect-head").forEach(h=>ro.observe(h));
+
+  const mo = new MutationObserver(()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+  document.querySelectorAll(".section").forEach(s=>{
+    mo.observe(s,{childList:true,subtree:true});
+  });
+
+  if (document.fonts && document.fonts.ready){
+    document.fonts.ready.then(()=>{
+      applyStickyClearance();
+      emitHeight();
+    });
+  }
+
+  postParent({type:"clause:ready", clause:"7"});
+  emitProgress();
+  emitHeight();
+}
+
+init();
+(function(){
+  const sections = Array.from(document.querySelectorAll('.section[data-subclause]'));
+  if (!sections.length) return;
+  const heads = sections.map(sec => sec.querySelector('.sect-head')).filter(Boolean);
+
+  // Start with all sections closed
+  sections.forEach(sec => sec.classList.remove('open'));
+
+  heads.forEach(head => {
+    if (!head) return;
+    head.style.cursor = 'pointer';
+    head.addEventListener('click', () => {
+      const sec = head.closest('.section');
+      if (!sec) return;
+      const isOpen = sec.classList.contains('open');
+
+      // Close all sections
+      sections.forEach(s => s.classList.remove('open'));
+      if (typeof closeAllQuestions === 'function') closeAllQuestions(document);
+
+      // Toggle clicked section
+      if (!isOpen) {
+        sec.classList.add('open');
+      }
+
+      // Recalculate sticky offsets and height for parent frame
+      try {
+        if (typeof applyStickyClearance === 'function') applyStickyClearance();
+        if (typeof emitHeight === 'function') emitHeight();
+      } catch(e){}
+    });
+  });
+})();
+
+</script>
+</body>
+</html>
+function hookQuestionAccordions(){
+  document.querySelectorAll('.q').forEach(q=&gt;{
+    q.classList.remove('open');
+    const head=q.querySelector('.q-head');
+    const toggle=q.querySelector('.q-toggle');
+    if(!head || head.dataset.accordionReady==='1') return;
+    head.dataset.accordionReady='1';
+    function toggleQuestion(ev){
+      if(ev &amp;&amp; ev.target &amp;&amp; ev.target.closest('.help')) return;
+      const row=head.closest('.q');
+      const wrap=row ? row.closest('.qwrap') : null;
+      const wasOpen=row.classList.contains('open');
+      if(wrap){
+        wrap.querySelectorAll('.q.open').forEach(openRow=&gt;{
+          openRow.classList.remove('open');
+          const h=openRow.querySelector('.q-head');
+          const t=openRow.querySelector('.q-toggle');
+          if(h) h.setAttribute('aria-expanded','false');
+          if(t) t.textContent='+';
+        });
+      }
+      if(!wasOpen){
+        row.classList.add('open');
+        head.setAttribute('aria-expanded','true');
+        if(toggle) toggle.textContent='−';
+      }
+      try{ if(typeof emitHeight==='function') setTimeout(emitHeight,20); }catch(e){}
+    }
+    head.addEventListener('click', toggleQuestion);
+    head.addEventListener('keydown',(ev)=&gt;{
+      if(ev.key==='Enter' || ev.key===' '){
+        ev.preventDefault();
+        toggleQuestion(ev);
+      }
+    });
+  });
+}
+
+function closeAllQuestions(scope){
+  (scope||document).querySelectorAll('.q.open').forEach(row=&gt;{
+    row.classList.remove('open');
+    const h=row.querySelector('.q-head');
+    const t=row.querySelector('.q-toggle');
+    if(h) h.setAttribute('aria-expanded','false');
+    if(t) t.textContent='+';
+  });
+}
+

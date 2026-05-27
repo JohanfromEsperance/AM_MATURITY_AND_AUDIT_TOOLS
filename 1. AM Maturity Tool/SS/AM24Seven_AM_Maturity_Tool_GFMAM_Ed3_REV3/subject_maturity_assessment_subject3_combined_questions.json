@@ -1,0 +1,587 @@
+[
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for asset management strategy, objectives and alignment to organisational objectives?",
+    "options": [
+      "1 - Initial / Reactive: Asset management strategy and measurable objectives is unclear or undocumented; intent is mostly reactive and not visibly linked to clear translation of organisational strategy into asset portfolio outcomes.",
+      "2 - Developing / Structured: Intent for asset management strategy and measurable objectives is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset management strategy and measurable objectives, with defined objectives, artefacts and expected outcomes for Asset Management Planning.",
+      "4 - Integrated / Managed: Direction for asset management strategy and measurable objectives is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset management strategy and measurable objectives is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for asset management strategy, objectives and alignment to organisational objectives?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset management strategy and measurable objectives; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset management strategy and measurable objectives exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset management strategy and measurable objectives are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset management strategy and measurable objectives is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset management strategy and measurable objectives is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve asset management strategy, objectives and alignment to organisational objectives?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset management strategy and measurable objectives; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset management strategy and measurable objectives is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as SAMP, AM objectives, line of sight maps, performance targets and governance reviews is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset management strategy and measurable objectives is available and used for routine planning, execution and assurance; typical artefacts include SAMP, AM objectives, line of sight maps, performance targets and governance reviews.",
+      "4 - Integrated / Managed: Information for asset management strategy and measurable objectives is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset management strategy and measurable objectives is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise clear translation of organisational strategy into asset portfolio outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "Implementation and integration",
+    "question": "Is asset management strategy, objectives and alignment to organisational objectives consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset management strategy and measurable objectives is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset management strategy and measurable objectives is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset management strategy and measurable objectives is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset management strategy and measurable objectives is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset management strategy and measurable objectives is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves clear translation of organisational strategy into asset portfolio outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for asset management strategy, objectives and alignment to organisational objectives measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset management strategy and measurable objectives is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset management strategy and measurable objectives is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset management strategy and measurable objectives is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset management strategy and measurable objectives is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to clear translation of organisational strategy into asset portfolio outcomes.",
+      "5 - Optimised / Value-led: Performance of asset management strategy and measurable objectives is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for future demand, service needs, utilisation and demand scenarios?",
+    "options": [
+      "1 - Initial / Reactive: Demand forecasting and service need translation is unclear or undocumented; intent is mostly reactive and not visibly linked to fit-for-purpose capacity, service and investment timing.",
+      "2 - Developing / Structured: Intent for demand forecasting and service need translation is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for demand forecasting and service need translation, with defined objectives, artefacts and expected outcomes for Asset Management Planning.",
+      "4 - Integrated / Managed: Direction for demand forecasting and service need translation is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for demand forecasting and service need translation is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for future demand, service needs, utilisation and demand scenarios?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for demand forecasting and service need translation; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for demand forecasting and service need translation exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for demand forecasting and service need translation are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for demand forecasting and service need translation is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for demand forecasting and service need translation is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve future demand, service needs, utilisation and demand scenarios?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for demand forecasting and service need translation; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for demand forecasting and service need translation is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as demand scenarios, utilisation data, customer growth assumptions and capacity modelling is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for demand forecasting and service need translation is available and used for routine planning, execution and assurance; typical artefacts include demand scenarios, utilisation data, customer growth assumptions and capacity modelling.",
+      "4 - Integrated / Managed: Information for demand forecasting and service need translation is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for demand forecasting and service need translation is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise fit-for-purpose capacity, service and investment timing."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "Implementation and integration",
+    "question": "Is future demand, service needs, utilisation and demand scenarios consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Demand forecasting and service need translation is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Demand forecasting and service need translation is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Demand forecasting and service need translation is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Demand forecasting and service need translation is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Demand forecasting and service need translation is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves fit-for-purpose capacity, service and investment timing."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for future demand, service needs, utilisation and demand scenarios measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of demand forecasting and service need translation is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of demand forecasting and service need translation is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of demand forecasting and service need translation is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of demand forecasting and service need translation is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to fit-for-purpose capacity, service and investment timing.",
+      "5 - Optimised / Value-led: Performance of demand forecasting and service need translation is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for sustainability, environmental, social and long term stewardship considerations?",
+    "options": [
+      "1 - Initial / Reactive: Sustainable development and long-term environmental/social outcomes is unclear or undocumented; intent is mostly reactive and not visibly linked to long-term value, resilience and responsible asset stewardship.",
+      "2 - Developing / Structured: Intent for sustainable development and long-term environmental/social outcomes is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for sustainable development and long-term environmental/social outcomes, with defined objectives, artefacts and expected outcomes for Asset Management Planning.",
+      "4 - Integrated / Managed: Direction for sustainable development and long-term environmental/social outcomes is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for sustainable development and long-term environmental/social outcomes is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for sustainability, environmental, social and long term stewardship considerations?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for sustainable development and long-term environmental/social outcomes; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for sustainable development and long-term environmental/social outcomes exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for sustainable development and long-term environmental/social outcomes are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for sustainable development and long-term environmental/social outcomes is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for sustainable development and long-term environmental/social outcomes is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve sustainability, environmental, social and long term stewardship considerations?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for sustainable development and long-term environmental/social outcomes; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for sustainable development and long-term environmental/social outcomes is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as sustainability targets, climate assumptions, emissions data, resilience and community impact evidence is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for sustainable development and long-term environmental/social outcomes is available and used for routine planning, execution and assurance; typical artefacts include sustainability targets, climate assumptions, emissions data, resilience and community impact evidence.",
+      "4 - Integrated / Managed: Information for sustainable development and long-term environmental/social outcomes is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for sustainable development and long-term environmental/social outcomes is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise long-term value, resilience and responsible asset stewardship."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "Implementation and integration",
+    "question": "Is sustainability, environmental, social and long term stewardship considerations consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Sustainable development and long-term environmental/social outcomes is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Sustainable development and long-term environmental/social outcomes is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Sustainable development and long-term environmental/social outcomes is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Sustainable development and long-term environmental/social outcomes is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Sustainable development and long-term environmental/social outcomes is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves long-term value, resilience and responsible asset stewardship."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for sustainability, environmental, social and long term stewardship considerations measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of sustainable development and long-term environmental/social outcomes is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of sustainable development and long-term environmental/social outcomes is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of sustainable development and long-term environmental/social outcomes is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of sustainable development and long-term environmental/social outcomes is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to long-term value, resilience and responsible asset stewardship.",
+      "5 - Optimised / Value-led: Performance of sustainable development and long-term environmental/social outcomes is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for integrated asset management planning across horizons and portfolios?",
+    "options": [
+      "1 - Initial / Reactive: Asset management planning across lifecycle horizons is unclear or undocumented; intent is mostly reactive and not visibly linked to deliverable plans that balance cost, risk, performance and timing.",
+      "2 - Developing / Structured: Intent for asset management planning across lifecycle horizons is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset management planning across lifecycle horizons, with defined objectives, artefacts and expected outcomes for Asset Management Planning.",
+      "4 - Integrated / Managed: Direction for asset management planning across lifecycle horizons is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset management planning across lifecycle horizons is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for integrated asset management planning across horizons and portfolios?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset management planning across lifecycle horizons; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset management planning across lifecycle horizons exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset management planning across lifecycle horizons are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset management planning across lifecycle horizons is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset management planning across lifecycle horizons is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve integrated asset management planning across horizons and portfolios?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset management planning across lifecycle horizons; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset management planning across lifecycle horizons is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as AMPs, work plans, investment plans, shutdown plans, renewal plans and resource forecasts is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset management planning across lifecycle horizons is available and used for routine planning, execution and assurance; typical artefacts include AMPs, work plans, investment plans, shutdown plans, renewal plans and resource forecasts.",
+      "4 - Integrated / Managed: Information for asset management planning across lifecycle horizons is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset management planning across lifecycle horizons is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise deliverable plans that balance cost, risk, performance and timing."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "Implementation and integration",
+    "question": "Is integrated asset management planning across horizons and portfolios consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset management planning across lifecycle horizons is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset management planning across lifecycle horizons is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset management planning across lifecycle horizons is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset management planning across lifecycle horizons is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset management planning across lifecycle horizons is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves deliverable plans that balance cost, risk, performance and timing."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for integrated asset management planning across horizons and portfolios measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset management planning across lifecycle horizons is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset management planning across lifecycle horizons is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset management planning across lifecycle horizons is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset management planning across lifecycle horizons is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to deliverable plans that balance cost, risk, performance and timing.",
+      "5 - Optimised / Value-led: Performance of asset management planning across lifecycle horizons is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.5 Decision-Making",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for decision criteria, trade-offs, optimisation and transparent investment choices?",
+    "options": [
+      "1 - Initial / Reactive: Asset management decision-making and trade-off logic is unclear or undocumented; intent is mostly reactive and not visibly linked to transparent, defensible and value-based decisions.",
+      "2 - Developing / Structured: Intent for asset management decision-making and trade-off logic is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for asset management decision-making and trade-off logic, with defined objectives, artefacts and expected outcomes for Asset Management Planning.",
+      "4 - Integrated / Managed: Direction for asset management decision-making and trade-off logic is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for asset management decision-making and trade-off logic is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.5 Decision-Making",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for decision criteria, trade-offs, optimisation and transparent investment choices?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for asset management decision-making and trade-off logic; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for asset management decision-making and trade-off logic exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for asset management decision-making and trade-off logic are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for asset management decision-making and trade-off logic is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for asset management decision-making and trade-off logic is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.5 Decision-Making",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve decision criteria, trade-offs, optimisation and transparent investment choices?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for asset management decision-making and trade-off logic; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for asset management decision-making and trade-off logic is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as decision criteria, option evaluation, risk/cost/performance analysis and approval records is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for asset management decision-making and trade-off logic is available and used for routine planning, execution and assurance; typical artefacts include decision criteria, option evaluation, risk/cost/performance analysis and approval records.",
+      "4 - Integrated / Managed: Information for asset management decision-making and trade-off logic is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for asset management decision-making and trade-off logic is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise transparent, defensible and value-based decisions."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.5 Decision-Making",
+    "theme": "Implementation and integration",
+    "question": "Is decision criteria, trade-offs, optimisation and transparent investment choices consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Asset management decision-making and trade-off logic is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Asset management decision-making and trade-off logic is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Asset management decision-making and trade-off logic is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Asset management decision-making and trade-off logic is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Asset management decision-making and trade-off logic is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves transparent, defensible and value-based decisions."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.5 Decision-Making",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for decision criteria, trade-offs, optimisation and transparent investment choices measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of asset management decision-making and trade-off logic is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of asset management decision-making and trade-off logic is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of asset management decision-making and trade-off logic is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of asset management decision-making and trade-off logic is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to transparent, defensible and value-based decisions.",
+      "5 - Optimised / Value-led: Performance of asset management decision-making and trade-off logic is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.6 Life cycle Value Realization",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for whole life value delivery across cost, risk, performance and opportunity?",
+    "options": [
+      "1 - Initial / Reactive: Lifecycle value realisation and whole-life optimisation is unclear or undocumented; intent is mostly reactive and not visibly linked to optimised value from asset creation, operation, maintenance and disposal.",
+      "2 - Developing / Structured: Intent for lifecycle value realisation and whole-life optimisation is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for lifecycle value realisation and whole-life optimisation, with defined objectives, artefacts and expected outcomes for Asset Management Planning.",
+      "4 - Integrated / Managed: Direction for lifecycle value realisation and whole-life optimisation is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for lifecycle value realisation and whole-life optimisation is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.6 Life cycle Value Realization",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for whole life value delivery across cost, risk, performance and opportunity?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for lifecycle value realisation and whole-life optimisation; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for lifecycle value realisation and whole-life optimisation exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for lifecycle value realisation and whole-life optimisation are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for lifecycle value realisation and whole-life optimisation is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for lifecycle value realisation and whole-life optimisation is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.6 Life cycle Value Realization",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve whole life value delivery across cost, risk, performance and opportunity?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for lifecycle value realisation and whole-life optimisation; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for lifecycle value realisation and whole-life optimisation is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as lifecycle cost models, benefits maps, option comparisons, value measures and benefits tracking is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for lifecycle value realisation and whole-life optimisation is available and used for routine planning, execution and assurance; typical artefacts include lifecycle cost models, benefits maps, option comparisons, value measures and benefits tracking.",
+      "4 - Integrated / Managed: Information for lifecycle value realisation and whole-life optimisation is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for lifecycle value realisation and whole-life optimisation is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise optimised value from asset creation, operation, maintenance and disposal."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.6 Life cycle Value Realization",
+    "theme": "Implementation and integration",
+    "question": "Is whole life value delivery across cost, risk, performance and opportunity consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Lifecycle value realisation and whole-life optimisation is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Lifecycle value realisation and whole-life optimisation is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Lifecycle value realisation and whole-life optimisation is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Lifecycle value realisation and whole-life optimisation is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Lifecycle value realisation and whole-life optimisation is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves optimised value from asset creation, operation, maintenance and disposal."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.6 Life cycle Value Realization",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for whole life value delivery across cost, risk, performance and opportunity measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of lifecycle value realisation and whole-life optimisation is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of lifecycle value realisation and whole-life optimisation is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of lifecycle value realisation and whole-life optimisation is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of lifecycle value realisation and whole-life optimisation is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to optimised value from asset creation, operation, maintenance and disposal.",
+      "5 - Optimised / Value-led: Performance of lifecycle value realisation and whole-life optimisation is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for people, funding, materials, technology and partner resources?",
+    "options": [
+      "1 - Initial / Reactive: Resourcing strategy for people, services, spares, funding and capability is unclear or undocumented; intent is mostly reactive and not visibly linked to available capability to deliver asset management plans.",
+      "2 - Developing / Structured: Intent for resourcing strategy for people, services, spares, funding and capability is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for resourcing strategy for people, services, spares, funding and capability, with defined objectives, artefacts and expected outcomes for Asset Management Planning.",
+      "4 - Integrated / Managed: Direction for resourcing strategy for people, services, spares, funding and capability is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for resourcing strategy for people, services, spares, funding and capability is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for people, funding, materials, technology and partner resources?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for resourcing strategy for people, services, spares, funding and capability; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for resourcing strategy for people, services, spares, funding and capability exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for resourcing strategy for people, services, spares, funding and capability are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for resourcing strategy for people, services, spares, funding and capability is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for resourcing strategy for people, services, spares, funding and capability is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve people, funding, materials, technology and partner resources?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for resourcing strategy for people, services, spares, funding and capability; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for resourcing strategy for people, services, spares, funding and capability is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as resource plans, workforce models, contractor strategies, spares strategies and budget evidence is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for resourcing strategy for people, services, spares, funding and capability is available and used for routine planning, execution and assurance; typical artefacts include resource plans, workforce models, contractor strategies, spares strategies and budget evidence.",
+      "4 - Integrated / Managed: Information for resourcing strategy for people, services, spares, funding and capability is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for resourcing strategy for people, services, spares, funding and capability is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise available capability to deliver asset management plans."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "Implementation and integration",
+    "question": "Is people, funding, materials, technology and partner resources consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Resourcing strategy for people, services, spares, funding and capability is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Resourcing strategy for people, services, spares, funding and capability is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Resourcing strategy for people, services, spares, funding and capability is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Resourcing strategy for people, services, spares, funding and capability is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Resourcing strategy for people, services, spares, funding and capability is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves available capability to deliver asset management plans."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for people, funding, materials, technology and partner resources measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of resourcing strategy for people, services, spares, funding and capability is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of resourcing strategy for people, services, spares, funding and capability is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of resourcing strategy for people, services, spares, funding and capability is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of resourcing strategy for people, services, spares, funding and capability is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to available capability to deliver asset management plans.",
+      "5 - Optimised / Value-led: Performance of resourcing strategy for people, services, spares, funding and capability is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for planned outage, shutdown and turnaround strategy and readiness?",
+    "options": [
+      "1 - Initial / Reactive: Shutdown and outage strategy, scope control and readiness is unclear or undocumented; intent is mostly reactive and not visibly linked to controlled outage delivery with safe, reliable restart and value capture.",
+      "2 - Developing / Structured: Intent for shutdown and outage strategy, scope control and readiness is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for shutdown and outage strategy, scope control and readiness, with defined objectives, artefacts and expected outcomes for Asset Management Planning.",
+      "4 - Integrated / Managed: Direction for shutdown and outage strategy, scope control and readiness is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for shutdown and outage strategy, scope control and readiness is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for planned outage, shutdown and turnaround strategy and readiness?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for shutdown and outage strategy, scope control and readiness; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for shutdown and outage strategy, scope control and readiness exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for shutdown and outage strategy, scope control and readiness are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for shutdown and outage strategy, scope control and readiness is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for shutdown and outage strategy, scope control and readiness is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve planned outage, shutdown and turnaround strategy and readiness?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for shutdown and outage strategy, scope control and readiness; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for shutdown and outage strategy, scope control and readiness is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as shutdown strategies, readiness gates, integrated schedules, risk reviews and close-out reports is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for shutdown and outage strategy, scope control and readiness is available and used for routine planning, execution and assurance; typical artefacts include shutdown strategies, readiness gates, integrated schedules, risk reviews and close-out reports.",
+      "4 - Integrated / Managed: Information for shutdown and outage strategy, scope control and readiness is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for shutdown and outage strategy, scope control and readiness is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise controlled outage delivery with safe, reliable restart and value capture."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "Implementation and integration",
+    "question": "Is planned outage, shutdown and turnaround strategy and readiness consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Shutdown and outage strategy, scope control and readiness is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Shutdown and outage strategy, scope control and readiness is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Shutdown and outage strategy, scope control and readiness is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Shutdown and outage strategy, scope control and readiness is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Shutdown and outage strategy, scope control and readiness is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves controlled outage delivery with safe, reliable restart and value capture."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for planned outage, shutdown and turnaround strategy and readiness measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of shutdown and outage strategy, scope control and readiness is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of shutdown and outage strategy, scope control and readiness is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of shutdown and outage strategy, scope control and readiness is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of shutdown and outage strategy, scope control and readiness is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to controlled outage delivery with safe, reliable restart and value capture.",
+      "5 - Optimised / Value-led: Performance of shutdown and outage strategy, scope control and readiness is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for business continuity, contingencies, resilience and recovery planning?",
+    "options": [
+      "1 - Initial / Reactive: Contingency planning, resilience and business continuity for assets is unclear or undocumented; intent is mostly reactive and not visibly linked to ability to absorb disruption, recover and sustain critical services.",
+      "2 - Developing / Structured: Intent for contingency planning, resilience and business continuity for assets is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for contingency planning, resilience and business continuity for assets, with defined objectives, artefacts and expected outcomes for Asset Management Planning.",
+      "4 - Integrated / Managed: Direction for contingency planning, resilience and business continuity for assets is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for contingency planning, resilience and business continuity for assets is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for business continuity, contingencies, resilience and recovery planning?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for contingency planning, resilience and business continuity for assets; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for contingency planning, resilience and business continuity for assets exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for contingency planning, resilience and business continuity for assets are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for contingency planning, resilience and business continuity for assets is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for contingency planning, resilience and business continuity for assets is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve business continuity, contingencies, resilience and recovery planning?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for contingency planning, resilience and business continuity for assets; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for contingency planning, resilience and business continuity for assets is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as resilience assessments, contingency plans, recovery objectives, exercises and scenario testing is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for contingency planning, resilience and business continuity for assets is available and used for routine planning, execution and assurance; typical artefacts include resilience assessments, contingency plans, recovery objectives, exercises and scenario testing.",
+      "4 - Integrated / Managed: Information for contingency planning, resilience and business continuity for assets is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for contingency planning, resilience and business continuity for assets is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise ability to absorb disruption, recover and sustain critical services."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "Implementation and integration",
+    "question": "Is business continuity, contingencies, resilience and recovery planning consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Contingency planning, resilience and business continuity for assets is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Contingency planning, resilience and business continuity for assets is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Contingency planning, resilience and business continuity for assets is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Contingency planning, resilience and business continuity for assets is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Contingency planning, resilience and business continuity for assets is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves ability to absorb disruption, recover and sustain critical services."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "3.9 Contingency Planning & Resilience Analysis",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for business continuity, contingencies, resilience and recovery planning measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of contingency planning, resilience and business continuity for assets is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of contingency planning, resilience and business continuity for assets is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of contingency planning, resilience and business continuity for assets is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of contingency planning, resilience and business continuity for assets is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to ability to absorb disruption, recover and sustain critical services.",
+      "5 - Optimised / Value-led: Performance of contingency planning, resilience and business continuity for assets is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  }
+]

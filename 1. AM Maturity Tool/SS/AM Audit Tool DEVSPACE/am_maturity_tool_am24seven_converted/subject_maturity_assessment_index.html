@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AM24Seven | Asset Management Maturity Tool</title>
+  <link rel="stylesheet" href="subject_maturity_assessment_style.css" />
+  <style>
+    :root {
+      --aa-ink: #24303a;
+      --aa-teal: #51e0c2;
+      --aa-teal-dark: #009688;
+      --aa-cream: #f5f0ea;
+      --aa-grey: #dde3ea;
+      --aa-border: #c5cdd6;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+
+    body {
+      font-family: 'Lexend Sans', sans-serif;
+      background: var(--aa-cream);
+      color: var(--aa-ink);
+      overflow: hidden;
+    }
+
+    .am24-shell {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    .am24-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 24px;
+      background: linear-gradient(90deg, #24303a, #3b4b59);
+      color: #ffffff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+    }
+
+    .am24-title h1 {
+      margin: 4px 0 0 0;
+      font-size: 20px;
+      letter-spacing: 0.03em;
+    }
+
+    .am24-eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      opacity: 0.8;
+    }
+
+    .am24-header-meta {
+      font-size: 12px;
+      opacity: 0.9;
+    }
+
+    .am24-layout {
+      flex: 1 1 auto;
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      min-height: 0;
+    }
+
+    .am24-sidebar {
+      background: #24303a;
+      color: #f5f0ea;
+      padding: 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      border-right: 1px solid #1a232b;
+      overflow-y: auto;
+    }
+
+    .sidebar-group-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      opacity: 0.8;
+      margin: 10px 4px 4px;
+    }
+
+    .sidebar-btn {
+      width: 100%;
+      text-align: left;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.06);
+      background: rgba(255,255,255,0.03);
+      color: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.05s ease, border-color 0.15s ease;
+    }
+
+    .sidebar-btn:hover {
+      background: rgba(81,224,194,0.15);
+      border-color: rgba(81,224,194,0.6);
+      transform: translateY(-1px);
+    }
+
+    .sidebar-btn.secondary {
+      background: transparent;
+      border-style: dashed;
+      border-color: rgba(255,255,255,0.18);
+      font-size: 12px;
+    }
+
+    .sidebar-link {
+      text-decoration: none;
+    }
+
+    .am24-main {
+      padding: 16px 24px 20px;
+      background: radial-gradient(circle at top left, #ffffff 0, #f5f0ea 55%, #ece4d8 100%);
+      overflow: auto;
+      position: relative;
+    }
+
+    #sub-header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding: 8px 10px;
+      background: rgba(255,255,255,0.9);
+      border-radius: 10px;
+      border: 1px solid var(--aa-border);
+      font-size: 11px;
+    }
+
+    #sub-header span {
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: #f0f4f8;
+      border: 1px solid #dde3ea;
+    }
+
+    #main-content {
+      background: rgba(255,255,255,0.96);
+      border-radius: 12px;
+      border: 1px solid var(--aa-border);
+      padding: 16px 18px 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      min-height: 260px;
+    }
+
+    /* Make existing question blocks sit neatly in the viewer */
+    .question-block {
+      background-color: #f9fafb;
+    }
+
+    /* Overlay shell for AM24Seven-style popups */
+    .am24-overlay {
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+    }
+
+    .am24-overlay-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+    }
+
+    .am24-overlay-panel {
+      position: relative;
+      max-width: 900px;
+      width: 90%;
+      max-height: 80vh;
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+      padding: 18px 20px 22px;
+      overflow: auto;
+      border: 1px solid var(--aa-border);
+      z-index: 1;
+    }
+
+    .overlay-close {
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      border: none;
+      background: transparent;
+      font-size: 20px;
+      cursor: pointer;
+      color: #666;
+    }
+
+    .overlay-close:hover {
+      color: #000;
+    }
+
+    @media (max-width: 900px) {
+      .am24-layout {
+        grid-template-columns: 210px minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .am24-layout {
+        grid-template-columns: 1fr;
+      }
+      .am24-sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        border-right: none;
+        border-bottom: 1px solid #1a232b;
+      }
+      .sidebar-group-label {
+        flex-basis: 100%;
+      }
+      .am24-main {
+        padding-top: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="am24-shell">
+    <header class="am24-header">
+      <div class="am24-title">
+        <div class="am24-eyebrow">Asset Academy · AM24Seven</div>
+        <h1>Asset Management Maturity Assessment</h1>
+      </div>
+      <div class="am24-header-meta">
+        Transforming vision to value · ISO 55001 &amp; GFMAM aligned
+      </div>
+    </header>
+
+    <div class="am24-layout">
+      <aside class="am24-sidebar">
+        <div class="sidebar-group-label">Subjects</div>
+        <button class="sidebar-btn" onclick="loadSubject(1)">Subject 1 – Context &amp; Purpose</button>
+        <button class="sidebar-btn" onclick="loadSubject(2)">Subject 2 – Leadership &amp; Stakeholders</button>
+        <button class="sidebar-btn" onclick="loadSubject(3)">Subject 3 – Asset Strategy &amp; Planning</button>
+        <button class="sidebar-btn" onclick="loadSubject(4)">Subject 4 – Asset Lifecycle Delivery</button>
+        <button class="sidebar-btn" onclick="loadSubject(5)">Subject 5 – Asset Information &amp; Data</button>
+        <button class="sidebar-btn" onclick="loadSubject(6)">Subject 6 – Risk, Performance &amp; Assurance</button>
+        <button class="sidebar-btn" onclick="loadSubject(7)">Subject 7 – Improvement &amp; Innovation</button>
+
+        <div class="sidebar-group-label">Reports &amp; views</div>
+        <button class="sidebar-btn" onclick="loadEmbeddedReport()">Summary report in viewer</button>
+        <a class="sidebar-link" href="summary_report.html" target="_blank" rel="noopener">
+          <button class="sidebar-btn secondary">Summary report (full PDF/export)</button>
+        </a>
+        <a class="sidebar-link" href="subject_maturity_spider.html" target="_blank" rel="noopener">
+          <button class="sidebar-btn secondary">Subject Maturity spider chart</button>
+        </a>
+
+        <div class="sidebar-group-label">Training &amp; saved files</div>
+        <button class="sidebar-btn" onclick="showSavedTrainingSummary()">Training saved files</button>
+
+        <div class="sidebar-group-label">Navigation</div>
+        <a class="sidebar-link" href="https://asset-academy.com" target="_blank" rel="noopener">
+          <button class="sidebar-btn secondary">📋 Back to The Asset Academy</button>
+        </a>
+      </aside>
+
+      <main class="am24-main">
+        <div id="sub-header">
+          <span id="progress-1">Subject 1: 0%</span>
+          <span id="progress-2">Subject 2: 0%</span>
+          <span id="progress-3">Subject 3: 0%</span>
+          <span id="progress-4">Subject 4: 0%</span>
+          <span id="progress-5">Subject 5: 0%</span>
+          <span id="progress-6">Subject 6: 0%</span>
+          <span id="progress-7">Subject 7: 0%</span>
+        </div>
+        <div id="main-content"></div>
+      </main>
+    </div>
+  </div>
+
+  <!-- AM24Seven-style overlay shell (available for any page that wants it) -->
+  <div id="am24-overlay" class="am24-overlay">
+    <div class="am24-overlay-backdrop" onclick="closeOverlay()"></div>
+    <div class="am24-overlay-panel">
+      <button class="overlay-close" onclick="closeOverlay()">×</button>
+      <div id="overlay-body"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="subject_maturity_assessment_script.js"></script>
+</body>
+</html>

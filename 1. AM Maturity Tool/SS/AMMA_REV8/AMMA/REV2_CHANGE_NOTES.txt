@@ -1,0 +1,24 @@
+AM24Seven AM Maturity Tool - REV2 Change Notes
+
+Scope:
+- Preserved the existing assessment workflow, local storage, CSV export, summary report and charting logic.
+- Replaced repeated generic maturity descriptors with context-specific 1 to 5 rating anchors for all 200 questions.
+- Added topical rating descriptors for each GFMAM Landscape Ed.3 element and each question theme:
+  1. Direction and intent
+  2. Governance and accountability
+  3. Information and evidence
+  4. Implementation and integration
+  5. Performance and improvement
+- Added a rating-basis prompt to each question to remind users that scoring considers capability, governance, evidence, integration, performance, adaptability and value.
+- Improved option display layout with rating badge plus descriptor text.
+- Improved mobile display so rating descriptors stack cleanly on small screens.
+
+Source basis:
+- GFMAM Asset Management Landscape Third Edition, 2024.
+- GFMAM Guidelines for Assessing Asset Management Maturity, 2021.
+- GFMAM Position Statement on Asset Management Maturity, 2021.
+- GFMAM Maintenance Framework, Second Edition, 2021.
+- Public GFMAM/IAM pages reviewed for current Landscape and maturity positioning.
+
+Copyright note:
+- Descriptors are original Asset Academy wording, written to align with the GFMAM subject structure and maturity principles without copying source text.

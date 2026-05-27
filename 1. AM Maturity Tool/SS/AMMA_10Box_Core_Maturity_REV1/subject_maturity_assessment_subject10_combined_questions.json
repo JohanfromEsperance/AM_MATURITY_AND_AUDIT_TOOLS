@@ -1,0 +1,20 @@
+[
+  {
+    "id": "C40",
+    "boxNo": 10,
+    "box": "Value & Outcomes",
+    "subjectNo": "7.11.1",
+    "element": "Outcomes & Impacts",
+    "workbookRow": 44,
+    "lens": "Core Maturity",
+    "focus": "Assess whether outcomes & impacts is defined, applied, measured and improved as part of value & outcomes, with evidence that it supports asset management objectives and value delivery.",
+    "assessmentQuestion": "To what extent can the organisation demonstrate an effective and repeatable capability for outcomes & impacts?",
+    "evidencePrompts": [
+      "Current documented approach for Outcomes & Impacts",
+      "Assigned owner, accountable role and governance forum",
+      "Evidence of use in planning, delivery or decision making",
+      "Performance measures, review outputs or improvement actions",
+      "Records showing consistency across functions or asset classes"
+    ]
+  }
+]

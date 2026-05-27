@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Clause 6 — Planificación (ISO 55001 Auditoría)</title>
+<style>  html{height:auto;min-height:100vh;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+    overflow-x:hidden;
+    overflow-y:hidden;
+  }
+:root{
+    /* Theme */
+    --bg:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --chip:#f3f4f6; --chip2:#eceef1; --ok:#16a34a; --warn:#f59e0b; --bad:#ef4444;
+
+    /* Section tints for Clause 6 */
+    --sect6_1:#e8f6ff; /* 6.1 Actions to address risks & opportunities */
+    --sect6_2:#f1fff1; /* 6.2 Asset management objectives */
+    --sect6_3:#fff4e8; /* 6.3 Planning to achieve objectives / change */
+
+    /* Layout */
+    --top-offset:72px;
+    --content-width:90vw; --maxw:1480px;
+    --wrap-pad-x:16px; --wrap-pad-y:16px;
+
+    /* Type */
+    --fs-base:clamp(13px,1.25vw,15px);
+    --fs-h1:clamp(18px,2.2vw,22px);
+    --fs-h2:clamp(16px,1.8vw,19px);
+    --fs-meta:clamp(11px,1.05vw,12px);
+  }
+
+  *{box-sizing:border-box}
+  html,.wrap{width:min(100%,var(--content-width),var(--maxw));margin:0 auto;padding:var(--wrap-pad-y) var(--wrap-pad-x)}
+  .top-actions{position:sticky;top:0;z-index:4;background:var(--bg);padding:8px 0 10px;border-bottom:1px solid var(--line)}
+  .btn{appearance:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);padding:8px 12px;border-radius:10px;cursor:pointer;margin-right:8px}
+  .btn:hover{background:var(--chip2)} .btn.danger{border-color:#ef9a9a;background:#ffecec} .btn.print{border-color:#b6c3ff;background:#eef1ff}
+  .pill{display:inline-block;background:#fafafa;border:1px solid var(--line);border-radius:999px;padding:6px 10px;font-size:var(--fs-meta);color:var(--muted);margin-left:6px}
+
+  .clause-banner{margin:14px 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;font-weight:700;font-size:var(--fs-h1)}
+  .crumbs{font-size:var(--fs-meta);color:var(--muted);margin-top:6px}
+
+  .section{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:18px 0;background:var(--panel)}
+  .section .qwrap{display:none;}
+  .section.open .qwrap{display:block;}
+  .sect-head{position:sticky;top:var(--top-offset);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px 16px;border-bottom:1px solid var(--line);background:inherit;z-index:1}
+  .sect-title{font-weight:800;font-size:var(--fs-h2)}
+  .sect-subtitle{font-size:var(--fs-meta);color:var(--muted)}
+  .badge{font-size:var(--fs-meta);color:var(--muted)}
+  .tint-6-1 .sect-head{background:var(--sect6_1)}
+  .tint-6-2 .sect-head{background:var(--sect6_2)}
+  .tint-6-3 .sect-head{background:var(--sect6_3)}
+
+  .qwrap{margin-top:0;padding-top:0;transition:padding-top 120ms ease}
+
+  .q{border-top:1px solid var(--line);padding:12px 16px;display:grid;gap:8px;grid-template-columns:1fr max-content;align-items:start}
+  .q:nth-child(odd){background:#fafafa}
+  .crumb{font-size:var(--fs-meta);color:var(--muted)}
+  .q-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+  .q-code{font-weight:700;background:#fff;border:1px solid var(--line);padding:2px 6px;border-radius:6px}
+  .q-text{font-weight:600;line-height:1.38;font-size:clamp(13px,1.35vw,16px)}
+  .help{width:22px;height:22px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;display:inline-grid;place-items:center;font-weight:800;color:#4b5563}
+
+  .rate{display:flex;gap:10px;align-items:center;justify-self:end}
+  .rate label{display:flex;gap:6px;align-items:center;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;font-size:var(--fs-base)}
+  .rate input{accent-color:var(--ok)}
+  .rate .c{border-color:var(--ok);color:#065f46}
+  .rate .pc{border-color:var(--warn);color:#7c2d12}
+  .rate .nc{border-color:var(--bad);color:#991b1b}
+
+  .hr{height:1px;background:var(--line);margin:10px 0}
+  .notes{grid-column:1/-1;display:grid;gap:6px}
+  .notes textarea{width:100%;min-height:92px;resize:vertical;padding:10px;border:1px solid var(--line);border-radius:10px;background:#fff;font:var(--fs-base)/1.45 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif}
+
+  .modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.3);display:none;align-items:center;justify-content:center;z-index:50}
+  .modal{background:#fff;border-radius:14px;border:1px solid var(--line);max-width:680px;width:92%;padding:16px}
+  .modal h3{margin:0 0 8px}.def-grid{display:grid;gap:8px}
+  .def{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fafafa}
+  .def.c{border-left:6px solid var(--ok)} .def.pc{border-left:6px solid var(--warn)} .def.nc{border-left:6px solid var(--bad)}
+  .modal .btns{display:flex;justify-content:flex-end;gap:8px;margin-top:10px}
+
+
+  /* Question-level accordion: all questions start collapsed; one open per sub-clause */
+  .q{display:block;padding:0;overflow:hidden}
+  .q-head{width:100%;border:0;background:transparent;color:var(--ink);text-align:left;cursor:pointer;padding:12px 16px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+  .q-head:hover{background:rgba(15,118,110,.06)}
+  .q-head-main{min-width:0;display:grid;gap:7px}
+  .q-toggle{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;min-width:30px;height:30px;display:inline-grid;place-items:center;font-weight:900;color:#0f766e}
+  .q-body{display:none;padding:0 16px 14px 16px;grid-template-columns:1fr max-content;gap:12px;align-items:start}
+  .q.open .q-body{display:grid}
+  .q.open .q-toggle{background:#0f766e;color:#fff;border-color:#0f766e}
+  .q .hr{margin:0 0 10px 0}
+  @media print{.top-actions,.help,.btn,.modal-backdrop{display:none!important}.section{break-inside:avoid}textarea{border:1px solid #999}}
+  @media (max-width:720px){.q{grid-template-columns:1fr}.rate{justify-self:start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top-actions">
+<button class="btn" id="saveBtn">Guardar Section</button>
+<button class="btn danger" id="clearBtn">Clear Section</button>
+<button class="btn print" id="printBtn">Print Section</button>
+<span class="pill" id="progressPill">Completion: 0%</span>
+<span class="pill" id="auditIdPill">Auditoría: default</span>
+</div>
+<div class="clause-banner">
+    Clause 6 — Planificación
+    <div class="crumbs">Clause → Clause Title → Sub-clause → Sub-clause Title → Pregunta Code</div>
+</div>
+ 6.1 Acciones to address risks &amp; opportunities 
+<section class="section tint-6-1" data-subclause="6.1">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 6.1 → Acciones to Address Risks &amp; Opportunities</div>
+<div class="sect-subtitle">6.1 — Acciones to Address Risks &amp; Opportunities</div>
+</div>
+<div class="badge">Sub-clause 6.1</div>
+</div>
+<div class="qwrap" id="q-6-1"></div>
+</section>
+<!-- 6.2 Asset management objectives -->
+<section class="section tint-6-2" data-subclause="6.2">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 6.2 → Gestión de Activos Objectives</div>
+<div class="sect-subtitle">6.2 — Gestión de Activos Objectives</div>
+</div>
+<div class="badge">Sub-clause 6.2</div>
+</div>
+<div class="qwrap" id="q-6-2"></div>
+</section>
+ 6.3 Planificación to achieve objectives (incl. change planning) 
+<section class="section tint-6-3" data-subclause="6.3">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 6.3 → Planificación to Achieve Objectives &amp; Change</div>
+<div class="sect-subtitle">6.3 — Planificación to Achieve Objectives &amp; Change</div>
+</div>
+<div class="badge">Sub-clause 6.3</div>
+</div>
+<div class="qwrap" id="q-6-3"></div>
+</section>
+</div>
+ Ayuda Modal 
+<div class="modal-backdrop" id="modal">
+<div aria-labelledby="modalTitle" aria-modal="true" class="modal" role="dialog">
+<h3 id="modalTitle">Pregunta Guía</h3>
+<div class="def-grid" id="modalBody"></div>
+<div class="btns"><button class="btn" id="closeModal">Cerrar</button></div>
+</div>
+</div>
+<script>
+/* ===== Clause meta ===== */
+const CLAUSE_NUMBER="6", CLAUSE_TITLE="Planning";
+const SUB_TITLES={
+  "6.1":"Actions to Address Risks & Opportunities",
+  "6.2":"Asset Management Objectives",
+  "6.3":"Planning to Achieve Objectives & Change"
+};
+
+/* ===== Question set ===== */
+const DATA=[
+  /* 6.1 Risks & Opportunities */
+  {id:"6.1.1",sub:"6.1",
+   text:"Is there a defined method to identify, assess, and treat AMS risks and opportunities (incl. cost–risk–performance trade-offs)?",
+   defs:{c:"Documented methodology aligned with enterprise risk; consistently applied to AMS decisions.",
+         pc:"Method exists but application is inconsistent or lacks CRP linkage.",
+         nc:"No defined method for AMS risks/opportunities."},
+   evidence:["Risk framework","Risk register (AMS view)","Treatment plan","CRP criteria"]},
+  {id:"6.1.2",sub:"6.1",
+   text:"Are regulatory and compliance risks integrated into the AMS risk profile and plans?",
+   defs:{c:"Compliance obligations are mapped to risks and linked to actions/controls.",
+         pc:"Obligations identified but not systematically linked to AMS risks/actions.",
+         nc:"Compliance risks not visible within AMS risk profile."},
+   evidence:["Obligations register","Risk maps","Compliance action logs"]},
+  {id:"6.1.3",sub:"6.1",
+   text:"Are risk/opportunity reviews performed at planned intervals and triggered by context/condition changes?",
+   defs:{c:"Cadence and triggers defined; reviews drive updates to SAMP/AMP and budget.",
+         pc:"Periodic review occurs without clear triggers or action linkage.",
+         nc:"No routine review of AMS risk/opportunities."},
+   evidence:["Review calendar","Change triggers","Update records (SAMP/AMP/Budget)"]},
+  {id:"6.1.4",sub:"6.1",
+   text:"Are risk acceptance criteria and decision rights defined (who can accept what level of risk)?",
+   defs:{c:"Risk acceptance thresholds and delegations documented and used.",
+         pc:"Partial thresholds; usage inconsistent.",
+         nc:"No defined acceptance criteria/authority."},
+   evidence:["Delegations/DoA","Risk matrix thresholds","Acceptance records"]},
+
+  /* 6.2 Objectives */
+  {id:"6.2.1",sub:"6.2",
+   text:"Are asset management objectives established, measurable, and aligned with organisational purpose, value, and stakeholder needs?",
+   defs:{c:"SMART objectives traceable to purpose/value/stakeholders.",
+         pc:"Objectives exist but not measurable or traceability is weak.",
+         nc:"No defined asset management objectives."},
+   evidence:["SAMP objectives","Traceability map","Stakeholder crosswalk"]},
+  {id:"6.2.2",sub:"6.2",
+   text:"Do objectives include performance, risk, cost/financial, compliance, and resilience where relevant?",
+   defs:{c:"Balanced set covers performance, risk, cost, compliance, resilience.",
+         pc:"Coverage is partial or not balanced.",
+         nc:"Objectives omit key dimensions."},
+   evidence:["Objective list","KPI framework","Resilience measures"]},
+  {id:"6.2.3",sub:"6.2",
+   text:"Are KPIs/targets defined with data owners and methods of measurement/assurance?",
+   defs:{c:"KPI definitions with owners, calculation rules, and assurance methods.",
+         pc:"KPIs exist but owners or rules unclear; limited assurance.",
+         nc:"No defined KPIs or ownership."},
+   evidence:["KPI dictionary","Data ownership matrix","Assurance plan"]},
+  {id:"6.2.4",sub:"6.2",
+   text:"Are objectives cascaded into AMP/work programs and contractor requirements?",
+   defs:{c:"Objectives flow into plans, budgets, and contract KPIs/SLAs.",
+         pc:"Partial cascade; contracts or work programs not aligned.",
+         nc:"No evidence of cascade to plans/contracts."},
+   evidence:["AMPs","Budget packs","Contract KPIs/SLAs"]},
+
+  /* 6.3 Planning to achieve objectives & change */
+  {id:"6.3.1",sub:"6.3",
+   text:"Are plans to achieve objectives established with resources, responsibilities, schedules, and risk controls?",
+   defs:{c:"Time-phased plans with resources/owners and linked risk controls.",
+         pc:"Plans exist but resourcing or controls are not defined.",
+         nc:"No executable plans for objectives."},
+   evidence:["Delivery plans","Resource plans","Risk registers/controls"]},
+  {id:"6.3.2",sub:"6.3",
+   text:"Is there a Management of Change (MoC) process for planned changes affecting assets/AMS?",
+   defs:{c:"MoC defined with impact/risk assessment, approvals, and verification.",
+         pc:"MoC exists but used inconsistently or lacks verification.",
+         nc:"No MoC process for AMS changes."},
+   evidence:["MoC procedure","Change log","Verification/closure records"]},
+  {id:"6.3.3",sub:"6.3",
+   text:"Are interdependencies (operations, projects, finance, HSE, IT/OT) considered when planning?",
+   defs:{c:"Interdependency mapping with integrated schedules/interfaces.",
+         pc:"Some coordination but interfaces not fully defined.",
+         nc:"Interdependencies not considered in planning."},
+   evidence:["Interface register","Integrated schedule","RACI / governance"]},
+  {id:"6.3.4",sub:"6.3",
+   text:"Do plans include monitoring and adaptation triggers (leading/lagging indicators, thresholds)?",
+   defs:{c:"Trigger thresholds and indicators defined; plans adapt when breached.",
+         pc:"Indicators exist but thresholds or adaptation rules unclear.",
+         nc:"No monitoring/adaptation triggers in plans."},
+   evidence:["Indicator pack","Action thresholds","Plan update records"]},
+  {id:"6.3.5",sub:"6.3",
+   text:"Are lifecycle financials (OPEX/CAPEX, whole-life cost) integrated into planning and prioritisation?",
+   defs:{c:"WLC used in prioritisation with budget alignment and sensitivity checks.",
+         pc:"Costs considered but not whole-life or not driving priorities.",
+         nc:"Financials not integrated in planning decisions."},
+   evidence:["WLC models","Portfolio prioritisation","Budget linkage"]},
+];
+
+/* ===== Containers ===== */
+const containers={
+  "6.1":document.getElementById("q-6-1"),
+  "6.2":document.getElementById("q-6-2"),
+  "6.3":document.getElementById("q-6-3")
+};
+
+/* ===== Render helpers ===== */
+function qRowHTML(q){
+  const name=`rate_${q.id}`;
+  const clauseCrumb=`Clause ${CLAUSE_NUMBER} — ${CLAUSE_TITLE}`;
+  const subCrumb=`${q.sub} — ${SUB_TITLES[q.sub]||""}`;
+  const qCrumb=`Q ${q.id}`;
+  return `<div class="q" data-qid="${q.id}">
+    <div class="q-head" role="button" tabindex="0" aria-expanded="false">
+      <span class="q-head-main">
+        <span class="crumb">${clauseCrumb} &nbsp;›&nbsp; ${subCrumb} &nbsp;›&nbsp; <strong class="q-code">${qCrumb}</strong></span>
+        <span class="q-meta"><span class="q-text">${q.text}</span><button type="button" class="help" title="Guidance" data-help="${q.id}">?</button></span>
+      </span>
+      <span class="q-toggle" aria-hidden="true">+</span>
+    </div>
+    <div class="q-body">
+      <div>
+        <div class="hr"></div>
+        <div class="notes"><label for="notes_${q.id}">Notes</label><textarea id="notes_${q.id}" placeholder="Type auditor notes, observations, references, filenames…"></textarea></div>
+      </div>
+      <div class="rate" role="group" aria-label="Conformance rating">
+        <label class="nc"><input type="radio" name="${name}" value="NC"> NC</label>
+        <label class="pc"><input type="radio" name="${name}" value="PC"> PC</label>
+        <label class="c"><input type="radio" name="${name}" value="C"> C</label>
+      </div>
+    </div>
+  </div>`;
+}
+
+function render(){
+  Object.values(containers).forEach(el=>el.innerHTML="");
+  DATA.forEach(q=>containers[q.sub].insertAdjacentHTML("beforeend", qRowHTML(q)));
+  restoreState();
+  hookHelpButtons();
+  applyStickyClearance();
+  emitProgress();
+  emitHeight();
+  hookChangeEvents();
+  hookQuestionAccordions();
+}
+
+/* ===== Help modal ===== */
+const modal=document.getElementById("modal"),
+      modalBody=document.getElementById("modalBody"),
+      modalTitle=document.getElementById("modalTitle");
+document.getElementById("closeModal").onclick=()=>modal.style.display="none";
+
+function openHelp(q){
+  modalTitle.textContent=`Guidance — Q ${q.id}`;
+  modalBody.innerHTML=`<div class="def c"><strong>Conforming (C):</strong> ${q.defs.c}</div>
+  <div class="def pc"><strong>Partially Conforming (PC):</strong> ${q.defs.pc}</div>
+  <div class="def nc"><strong>Non-Conforming (NC):</strong> ${q.defs.nc}</div>
+  <div class="def"><strong>Evidence checklist:</strong> ${q.evidence.join(", ")}</div>`;
+  modal.style.display="flex";
+}
+
+function hookHelpButtons(){
+  document.querySelectorAll('[data-help]').forEach(b=>{
+    b.addEventListener('click',()=>{
+      const id=b.getAttribute('data-help');
+      const q=DATA.find(x=>x.id===id);
+      if(q) openHelp(q);
+    });
+  });
+}
+
+/* ===== Storage, namespaced by audit id ===== */
+
+function hookQuestionAccordions(){
+  document.querySelectorAll('.q').forEach(q=>{
+    q.classList.remove('open');
+    const head=q.querySelector('.q-head');
+    const toggle=q.querySelector('.q-toggle');
+    if(!head || head.dataset.accordionReady==='1') return;
+    head.dataset.accordionReady='1';
+    function toggleQuestion(ev){
+      if(ev && ev.target && ev.target.closest('.help')) return;
+      const row=head.closest('.q');
+      const wrap=row ? row.closest('.qwrap') : null;
+      const wasOpen=row.classList.contains('open');
+      if(wrap){
+        wrap.querySelectorAll('.q.open').forEach(openRow=>{
+          openRow.classList.remove('open');
+          const h=openRow.querySelector('.q-head');
+          const t=openRow.querySelector('.q-toggle');
+          if(h) h.setAttribute('aria-expanded','false');
+          if(t) t.textContent='+';
+        });
+      }
+      if(!wasOpen){
+        row.classList.add('open');
+        head.setAttribute('aria-expanded','true');
+        if(toggle) toggle.textContent='−';
+      }
+      try{ if(typeof emitHeight==='function') setTimeout(emitHeight,20); }catch(e){}
+    }
+    head.addEventListener('click', toggleQuestion);
+    head.addEventListener('keydown',(ev)=>{
+      if(ev.key==='Enter' || ev.key===' '){
+        ev.preventDefault();
+        toggleQuestion(ev);
+      }
+    });
+  });
+}
+
+function closeAllQuestions(scope){
+  (scope||document).querySelectorAll('.q.open').forEach(row=>{
+    row.classList.remove('open');
+    const h=row.querySelector('.q-head');
+    const t=row.querySelector('.q-toggle');
+    if(h) h.setAttribute('aria-expanded','false');
+    if(t) t.textContent='+';
+  });
+}
+let auditId="default";
+const auditIdPill=document.getElementById('auditIdPill');
+function storageKey(){return `iso55001_audit_${auditId}_clause6`;}
+
+function getState(){
+  const s={};
+  DATA.forEach(q=>s[q.id]={rate:null,notes:""});
+  document.querySelectorAll('.q input[type="radio"]:checked').forEach(r=>{
+    const qid=r.name.replace("rate_","");
+    if(s[qid]) s[qid].rate=r.value;
+  });
+  document.querySelectorAll('.q textarea').forEach(t=>{
+    const qid=t.id.replace("notes_","");
+    if(s[qid]) s[qid].notes=t.value.trim();
+  });
+  return s;
+}
+
+function setState(state){
+  DATA.forEach(q=>{
+    const s=state[q.id]||{};
+    if(s.rate){
+      const r=document.querySelector(`input[name="rate_${q.id}"][value="${s.rate}"]`);
+      if(r) r.checked=true;
+    }
+    if(typeof s.notes==="string"){
+      const t=document.getElementById(`notes_${q.id}`);
+      if(t) t.value=s.notes;
+    }
+  });
+}
+
+/* ---------- DASHBOARD SNAPSHOT (for dashboard.html) ---------- */
+/* Writes per-question state + code (e.g. "Q 6.1.2") into
+   localStorage.iso55001_audit_answers for use by the dashboard. */
+function updateAnswersSnapshot(){
+  const st = getState();
+  let answers = {};
+  try{
+    answers = JSON.parse(localStorage.getItem('iso55001_audit_answers') || '{}') || {};
+  }catch(e){
+    answers = {};
+  }
+
+  // This clause's answers go under key "6"
+  answers["6"] = DATA.map(q=>{
+    const rec = st[q.id] || {};
+    return {
+      code: "Q " + q.id,
+      state: rec.rate || "NA",
+      notes: rec.notes || ""
+    };
+  });
+
+  localStorage.setItem('iso55001_audit_answers', JSON.stringify(answers));
+}
+/* ------------------------------------------------------------- */
+
+function saveState(localOnly=false){
+  localStorage.setItem(storageKey(), JSON.stringify(getState()));
+  updateAnswersSnapshot();          // keep dashboard snapshot up to date
+  updateCompletionPill();
+  emitProgress();
+  if(!localOnly) postParent({type:'clause:saved', clause:'6', auditId});
+}
+
+function clearState(){
+  localStorage.removeItem(storageKey());
+  DATA.forEach(q=>{
+    document.querySelectorAll(`input[name="rate_${q.id}"]`).forEach(r=>r.checked=false);
+    const t=document.getElementById(`notes_${q.id}`);
+    if(t) t.value="";
+  });
+  updateAnswersSnapshot();          // reset snapshot as well
+  updateCompletionPill();
+  emitProgress();
+}
+
+function restoreState(){
+  const raw=localStorage.getItem(storageKey());
+  if(!raw){updateCompletionPill();return;}
+  try{setState(JSON.parse(raw));}catch(e){}
+  updateCompletionPill();
+}
+
+const progressPill=document.getElementById("progressPill");
+
+function calcCompletion(){
+  const st=getState(), total=DATA.length;
+  let ans=0,c=0,pc=0,nc=0;
+  Object.values(st).forEach(v=>{
+    if(v.rate){
+      ans++;
+      if(v.rate==='C')c++;
+      if(v.rate==='PC')pc++;
+      if(v.rate==='NC')nc++;
+    }
+  });
+  return {
+    pct:Math.round(ans/total*100),
+    dist:{
+      c:Math.round(c/total*100),
+      pc:Math.round(pc/total*100),
+      nc:Math.round(nc/total*100)
+    }
+  };
+}
+
+function updateCompletionPill(){
+  progressPill.textContent=`Completion: ${calcCompletion().pct}%`;
+}
+
+/* ===== Sticky clearance & sizing ===== */
+function applyStickyClearance(){
+  document.querySelectorAll('.section').forEach(sec=>{
+    const head=sec.querySelector('.sect-head'),
+          wrap=sec.querySelector('.qwrap');
+    if(!head||!wrap)return;
+    const h=head.offsetHeight||0;
+    wrap.style.paddingTop=(h+4)+'px';
+  });
+}
+
+/* ===== Parent comms ===== */
+function postParent(p){
+  try{
+    window.parent&&window.parent!==window&&window.parent.postMessage(p,'*');
+  }catch(e){}
+}
+
+function emitProgress(){
+  const {pct,dist}=calcCompletion();
+  postParent({type:'clause:progress', clause:'6', completion:pct, dist});
+}
+
+function emitHeight(){
+  const h=Math.max(
+    720,
+    document.body.scrollHeight,
+    document.documentElement.scrollHeight,
+    document.body.offsetHeight,
+    document.documentElement.offsetHeight
+  );
+  postParent({type:'clause:height', h});
+}
+
+window.addEventListener('message',(ev)=>{
+  const msg=ev.data||{};
+  if(!msg||typeof msg!=='object') return;
+
+  switch(msg.type){
+    case 'audit:setId':
+      auditId=msg.auditId||'default';
+      auditIdPill.textContent=`Audit: ${auditId}`;
+      restoreState();
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight,30);
+      break;
+
+    case 'audit:new':
+      clearState();
+      saveState(true);
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight,30);
+      break;
+
+    case 'audit:load':
+      if(msg.auditId){
+        auditId=msg.auditId;
+        auditIdPill.textContent=`Audit: ${auditId}`;
+      }
+      restoreState();
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight,30);
+      break;
+
+    case 'audit:save':
+      saveState(false);
+      setTimeout(emitHeight,30);
+      break;
+  }
+});
+
+/* ===== Local UI handlers ===== */
+document.getElementById("saveBtn").onclick=()=>saveState(false);
+document.getElementById("clearBtn").onclick=()=>{
+  if(confirm("Clear ratings and notes for Clause 6?")) clearState();
+};
+document.getElementById("printBtn").onclick=()=>window.print();
+
+function hookChangeEvents(){
+  document.querySelectorAll('.q input[type="radio"]').forEach(r=>
+    r.addEventListener('change',()=>{
+      updateCompletionPill();
+      emitProgress();
+      updateAnswersSnapshot();  // keep dashboard snapshot live
+    })
+  );
+  document.querySelectorAll('.q textarea').forEach(t=>
+    t.addEventListener('input',()=>{setTimeout(emitHeight,50)})
+  );
+}
+
+/* ===== Init ===== */
+function init(){
+  render();
+
+  window.addEventListener('resize',()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+
+  const ro=new ResizeObserver(()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+  document.querySelectorAll('.sect-head').forEach(h=>ro.observe(h));
+
+  const mo=new MutationObserver(()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+  document.querySelectorAll('.section').forEach(s=>
+    mo.observe(s,{childList:true,subtree:true})
+  );
+
+  if(document.fonts&&document.fonts.ready){
+    document.fonts.ready.then(()=>{
+      applyStickyClearance();
+      emitHeight();
+    });
+  }
+
+  postParent({type:'clause:ready', clause:'6'});
+  emitProgress();
+  emitHeight();
+}
+init();
+(function(){
+  const sections = Array.from(document.querySelectorAll('.section[data-subclause]'));
+  if (!sections.length) return;
+  const heads = sections.map(sec => sec.querySelector('.sect-head')).filter(Boolean);
+
+  // Start with all sections closed
+  sections.forEach(sec => sec.classList.remove('open'));
+
+  heads.forEach(head => {
+    if (!head) return;
+    head.style.cursor = 'pointer';
+    head.addEventListener('click', () => {
+      const sec = head.closest('.section');
+      if (!sec) return;
+      const isOpen = sec.classList.contains('open');
+
+      // Close all sections
+      sections.forEach(s => s.classList.remove('open'));
+      if (typeof closeAllQuestions === 'function') closeAllQuestions(document);
+
+      // Toggle clicked section
+      if (!isOpen) {
+        sec.classList.add('open');
+      }
+
+      // Recalculate sticky offsets and height for parent frame
+      try {
+        if (typeof applyStickyClearance === 'function') applyStickyClearance();
+        if (typeof emitHeight === 'function') emitHeight();
+      } catch(e){}
+    });
+  });
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>12. Commissioning</title>
+  <style>
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:#24303A;margin:0;padding:12px}
+    h1{margin:4px 0 10px;font-size:1.4rem;display:flex;gap:10px;align-items:center}
+    .btn{border:1px solid #DADFE6;background:#fff;border-radius:10px;padding:.45rem .7rem;font-weight:600;cursor:pointer}
+    .controls{display:flex;gap:8px;margin:6px 0 12px}
+    .icon-info{width:22px;height:22px;border-radius:50%;border:1px solid #DADFE6;background:#fff;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+    dialog{border:1px solid #DADFE6;border-radius:12px;padding:0;max-width:720px;width:calc(100% - 24px)}
+    .dlg-hd{padding:.8rem 1rem;border-bottom:1px solid #DADFE6;font-weight:800}
+    .dlg-bd{padding:1rem}
+    .dlg-ft{padding:.8rem 1rem;border-top:1px solid #DADFE6;display:flex;justify-content:flex-end}
+    .legend{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:.5rem 0 1rem}
+    .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid #DADFE6;border-radius:10px;padding:.25rem .5rem;background:#fff}
+    .sw{width:14px;height:14px;border-radius:4px;display:inline-block}
+    .g1{background:#FFD6D6}.g2{background:#FFE4C9}.g3{background:#FFF6C9}.g4{background:#DCF8D6}.g5{background:#CFF6D1}
+    .qmeta{font-size:.8rem;color:#6B7A85;margin-top:.25rem}
+    .qrow{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center}
+    .qid{font-weight:800;width:3.2rem;display:inline-block}
+    .radios label{margin-right:8px}
+    textarea{width:100%;min-height:56px;border:1px solid #DADFE6;border-radius:8px;padding:8px}
+    .question{padding:.5rem 0;border-bottom:1px dashed #e7ebf0}
+  </style>
+</head>
+<body>
+
+  <h1>12. Commissioning
+    <button class="icon-info" id="evBtn" title="What counts as evidence?">i</button>
+  </h1>
+
+  <div class="controls">
+    <button class="btn" id="saveBtn">Save</button>
+    <button class="btn" id="clearBtn">Clear</button>
+    <button class="btn" id="printBtn">Print</button>
+  </div>
+
+  <div class="legend">
+    <span class="chip"><span class="sw g1"></span>1 Not in place</span>
+    <span class="chip"><span class="sw g2"></span>2 Partial</span>
+    <span class="chip"><span class="sw g3"></span>3 Largely</span>
+    <span class="chip"><span class="sw g4"></span>4 With evidence</span>
+    <span class="chip"><span class="sw g5"></span>5 Optimised</span>
+  </div>
+
+  <!-- Evidence pop-over -->
+  <dialog id="evDlg">
+    <div class="dlg-hd">Evidence levels (Commissioning)</div>
+    <div class="dlg-bd">
+      <table style="width:100%;border-collapse:collapse">
+        <thead>
+          <tr>
+            <th style="text-align:left;border:1px solid #E6EAF0;padding:.5rem;background:#F7F9FC;width:70px">Score</th>
+            <th style="text-align:left;border:1px solid #E6EAF0;padding:.5rem;background:#F7F9FC">Meaning</th>
+            <th style="text-align:left;border:1px solid #E6EAF0;padding:.5rem;background:#F7F9FC">Typical evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td style="border:1px solid #E6EAF0;padding:.5rem"><b>1</b></td>
+              <td style="border:1px solid #E6EAF0;padding:.5rem">Not in place</td>
+              <td style="border:1px solid #E6EAF0;padding:.5rem">No plan/coord/team; no supplies; no timeline; no ramp-up; no decommissioning or safety approach.</td></tr>
+          <tr><td style="border:1px solid #E6EAF0;padding:.5rem"><b>2</b></td>
+              <td style="border:1px solid #E6EAF0;padding:.5rem">Partial</td>
+              <td style="border:1px solid #E6EAF0;padding:.5rem">Draft plan; coordinator identified; skeleton team list; rough supplies; draft schedule; ad-hoc safety coverage.</td></tr>
+          <tr><td style="border:1px solid #E6EAF0;padding:.5rem"><b>3</b></td>
+              <td style="border:1px solid #E6EAF0;padding:.5rem">Largely in place</td>
+              <td style="border:1px solid #E6EAF0;padding:.5rem">Approved plan & timeline; team rostered; materials confirmed; ramp-up curve drafted; decommissioning steps listed.</td></tr>
+          <tr><td style="border:1px solid #E6EAF0;padding:.5rem"><b>4</b></td>
+              <td style="border:1px solid #E6EAF0;padding:.5rem">Fully + evidence</td>
+              <td style="border:1px solid #E6EAF0;padding:.5rem">Gate-reviewed plan; named coordinator; full team with attendance; stock & logistics locked; safety procedures active.</td></tr>
+          <tr><td style="border:1px solid #E6EAF0;padding:.5rem"><b>5</b></td>
+              <td style="border:1px solid #E6EAF0;padding:.5rem">Optimised</td>
+              <td style="border:1px solid #E6EAF0;padding:.5rem">Digital commissioning control room; KPI ramp dashboards; progressive decommissioning playbook; live risk controls.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="dlg-ft"><button class="btn" id="evClose">Close</button></div>
+  </dialog>
+
+  <div id="questions"></div>
+
+  <script>
+    /* Questions 12.1–12.8 (IDs q12_1..q12_8) */
+    const Q = [
+      [1, "Has a Decommissioning and Commissioning Plan been developed?"],
+      [2, "Has a dedicated Commissioning Coordinator been assigned?"],
+      [3, "Has a dedicated Commissioning Team been assigned with an Attendance Plan?"],
+      [4, "Have Operational supplies and resources been arranged? Including concentrate / ore?"],
+      [5, "Has a Decommissioing Commissioning Timeline (Ramp-up and Ramp-down cyles) been developed?"],
+      [6, "Has an operational ramp up schedule been developed?  Operations will not start at 100% efficiency?"],
+      [7, "Has progressive decommissioning procedures been developed?"],
+      [8, "Safety Planning during  progressive commissioning"]
+    ];
+
+    // Render
+    (function render(){
+      var box = document.getElementById('questions');
+      var html = '';
+      Q.forEach(function(row){
+        var n=row[0], text=row[1], id='q12_'+n;
+        html += ''
+          + '<div class="question" data-id="'+id+'" data-qnum="'+n+'">'
+          +   '<div class="qtext"><span class="qid">12.'+n+'</span> '+text+'</div>'
+          +   '<div class="qrow">'
+          +     '<div class="radios">'
+          +       '<label title="No plan / no proof"><input type="radio" name="'+id+'" value="1"> 1</label>'
+          +       '<label title="Draft / informal evidence"><input type="radio" name="'+id+'" value="2"> 2</label>'
+          +       '<label title="Documented & partly used"><input type="radio" name="'+id+'" value="3"> 3</label>'
+          +       '<label title="Approved + audit trail"><input type="radio" name="'+id+'" value="4"> 4</label>'
+          +       '<label title="Embedded & improving"><input type="radio" name="'+id+'" value="5"> 5</label>'
+          +     '</div>'
+          +     '<div><textarea name="'+id+'_c" placeholder="Comments, evidence, links..."></textarea></div>'
+          +   '</div>'
+          +   '<div class="qmeta">Hint: 1 No plan • 2 Draft • 3 Documented & partly used • 4 Approved + evidence • 5 Embedded & improving</div>'
+          + '</div>';
+      });
+      box.innerHTML = html;
+    })();
+
+    // Evidence dialog
+    evBtn.onclick  = function(){ evDlg.showModal(); };
+    evClose.onclick = function(){ evDlg.close(); };
+
+    // Save / Clear
+    saveBtn.onclick = function(){
+      document.body.dispatchEvent(new Event('change',{bubbles:true}));
+      alert('Saved Commissioning responses.');
+    };
+    clearBtn.onclick = function(){
+      if(!confirm('Clear all answers?')) return;
+      document.querySelectorAll('input[type="radio"]').forEach(function(r){ r.checked=false; });
+      document.querySelectorAll('textarea').forEach(function(t){ t.value=''; });
+      document.body.dispatchEvent(new Event('change',{bubbles:true}));
+    };
+
+    // Print (DOM-only)
+    printBtn.onclick = function(){
+      var rows = Array.from(document.querySelectorAll('.question')).map(function(q){
+        var qnum = q.getAttribute('data-qnum');
+        var id = q.getAttribute('data-id');
+        var txt = (q.querySelector('.qtext').textContent || '').replace(/^\s*12\.\d+\s*/,'').trim();
+        var picked = q.querySelector('input[type="radio"]:checked');
+        var score = picked ? picked.value : '';
+        var cmt = (q.querySelector('textarea[name="'+id+'_c"]')||{value:''}).value;
+        return {qnum:qnum, text:txt, score:score, comment:cmt};
+      });
+      var scores = rows.map(function(r){return Number(r.score)||0;}).filter(function(v){return v>0;});
+      var avg = scores.length ? (scores.reduce(function(a,b){return a+b;},0)/scores.length) : 0;
+
+      var w = window.open('', '_blank'); var d = w.document;
+
+      var style = d.createElement('style');
+      style.textContent = 'body{font-family:Inter,system-ui,Segoe UI,Arial;margin:24px;color:#111}'
+        +'h1{margin:0 0 8px}.meta{color:#555;margin-bottom:14px}'
+        +'table{width:100%;border-collapse:collapse}'
+        +'th,td{border:1px solid #ddd;padding:8px;vertical-align:top}'
+        +'th{background:#f5f7fa;text-align:left}'
+        +'@page{margin:16mm}';
+      d.head.appendChild(style);
+
+      var h1 = d.createElement('h1'); h1.textContent = 'Shutdown Readiness — Commissioning'; d.body.appendChild(h1);
+      var meta = d.createElement('div'); meta.className='meta';
+      meta.textContent = 'Generated: '+new Date().toLocaleString()+' | Average score: '+avg.toFixed(2)+' / 5';
+      d.body.appendChild(meta);
+
+      var table = d.createElement('table');
+      var thead = d.createElement('thead'); var trh = d.createElement('tr');
+      ['#','Assessment Criteria','Score','Comments / Evidence'].forEach(function(h,i){
+        var th = d.createElement('th'); th.textContent=h;
+        if(i===0) th.style.width='60px';
+        if(i===2){ th.style.width='80px'; th.style.textAlign='center'; }
+        trh.appendChild(th);
+      });
+      thead.appendChild(trh); table.appendChild(thead);
+
+      var tbody = d.createElement('tbody');
+      rows.forEach(function(r){
+        var tr=d.createElement('tr');
+        var td1=d.createElement('td'); td1.textContent='12.'+r.qnum;
+        var td2=d.createElement('td'); td2.textContent=r.text;
+        var td3=d.createElement('td'); td3.textContent=r.score||''; td3.style.textAlign='center';
+        var td4=d.createElement('td'); td4.textContent=r.comment||'';
+        tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tr.appendChild(td4);
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody); d.body.appendChild(table);
+
+      setTimeout(function(){ try{ w.focus(); w.print(); }catch(e){} }, 200);
+    };
+  </script>
+
+  <!-- persistence hook back to the canvas -->
+  <script src="_helper.js"></script>
+</body>
+</html>

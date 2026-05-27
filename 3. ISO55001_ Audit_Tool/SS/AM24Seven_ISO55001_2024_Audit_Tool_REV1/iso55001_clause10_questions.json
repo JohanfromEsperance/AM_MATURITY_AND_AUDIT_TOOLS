@@ -1,0 +1,149 @@
+[
+  {
+    "element": "10.1 Continual improvement",
+    "theme": "ISO 55001:2024 Clause 10 - Improvement",
+    "clause": "10.",
+    "subClause": "10.1",
+    "questionNo": "ISO-59",
+    "question": "Can the organisation demonstrate, with objective evidence, that it demonstrate that it continuously improves the suitability, adequacy, and effectiveness of its assets, asset management and asset management system in providing value to the organization in accordance with ISO 55001:2024 clause 10.1 (Continual improvement)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 10.1 Continual improvement is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 10.1 Continual improvement are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 10.1 Continual improvement is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 10.1 Continual improvement is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 10.1 Continual improvement is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 10.1 Continual improvement: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Continual improvement register, preventive/predictive action records and benefits realisation evidence",
+    "auditPrompts": "",
+    "whyItMatters": "There is usually an expectation from stakeholders (e.g. Regulators, Customers, Investors) that organizations continually improve their asset management practices so they can deliver increased value.",
+    "questionGuidance": "Evaluating evidence against this question needs to be considered in the context of responses to other questions, as there are requirements to continually improve the asset management system throughout ISO 55001, e.g. Clause 4.4, Clause 5.1, Clause 5.2(d), Clause 6.1, Clause 7.1, Clause 9.3(e), and Clause 9.3.3. Also, ISO 55002 provides additional guidance, e.g. Clause 10.4.1, Clause 10.4.2, Clause 10.4.3, and Clause 10.4.4. Ultimately, the assessor should be checking how the organization has established, implemented and maintained processes and (as applicable) procedures for the continual improvement of its assets, asset management and the asset management system."
+  },
+  {
+    "element": "10.2 Nonconformity and corrective action",
+    "theme": "ISO 55001:2024 Clause 10 - Improvement",
+    "clause": "10.",
+    "subClause": "10.2",
+    "questionNo": "ISO-60",
+    "question": "Can the organisation demonstrate, with objective evidence, that it when a nonconformity or incident occurs in relation to its assets, asset management or asset management system, does the organization respond consistently and systematically, and (as applicable) take action to control and correct it, and deal with the consequences in accordance with ISO 55001:2024 clause 10.2 (Nonconformity and corrective action)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 10.2 Nonconformity and corrective action is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 10.2 Nonconformity and corrective action are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 10.2 Nonconformity and corrective action is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 10.2 Nonconformity and corrective action is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 10.2 Nonconformity and corrective action is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 10.2 Nonconformity and corrective action: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Nonconformity and corrective action procedure, RCA record, action closeout and effectiveness verification",
+    "auditPrompts": "",
+    "whyItMatters": "Failure to adequately respond to a non-conformity or incident, to control the consequences, or to prevent future related occurrence, has the potential to expose an organization to unwanted business impact. If the impact on stakeholders is significant, this can result in detrimental reputational impact for the organization.",
+    "questionGuidance": "By definition, an incident is a more significant nonconformity which results in damage or other loss. The asset management system should cater for the management of asset-related incidents or emergency situations through emergency response and business continuity planning. ISO 55001 Clause 10.2 Nonconformity and corrective action identifies general requirements related to the management of nonconformity and corrective actions. ISO 55002 Clause 10.2 Nonconformity and corrective action identifies general guidelines related to the management of nonconformity and corrective actions."
+  },
+  {
+    "element": "10.2 Nonconformity and corrective action",
+    "theme": "ISO 55001:2024 Clause 10 - Improvement",
+    "clause": "10.",
+    "subClause": "10.2",
+    "questionNo": "ISO-61",
+    "question": "Can the organisation demonstrate, with objective evidence, that it following the occurrence of a nonconformity or incident, does the organization evaluate and document the need for action and available options to eliminate the cause(s) so as to ensure that it does not recur or occur elsewhere in accordance with ISO 55001:2024 clause 10.2 (Nonconformity and corrective action)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 10.2 Nonconformity and corrective action is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 10.2 Nonconformity and corrective action are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 10.2 Nonconformity and corrective action is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 10.2 Nonconformity and corrective action is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 10.2 Nonconformity and corrective action is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 10.2 Nonconformity and corrective action: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Nonconformity and corrective action procedure, RCA record, action closeout and effectiveness verification",
+    "auditPrompts": "• Does the organization review nonconformities and incidents? • Does the organization determine root causes of nonconformities and incidents? • Does the organization determine if similar nonconformities exist or could occur elsewhere and take action to control them? • Does the organization hold the nature of nonconformities and incidents as documented information?",
+    "whyItMatters": "It is important that organizations learn from nonconformities or incidents so that these do not occur or recur elsewhere within their portfolio of assets, asset management practices or their asset management system. They should also, in conformity to ISO 55001, evaluate the available options to eliminate the cause of the nonconformities or incident.",
+    "questionGuidance": "When assessing this question refer to ISO 55002 Clause 10.2 which identifies the approach an organization should take for the investigation of nonconformities and incidents to establish their root cause, so that appropriate corrective actions can be evaluated across assets, asset management and asset systems."
+  },
+  {
+    "element": "10.2 Nonconformity and corrective action",
+    "theme": "ISO 55001:2024 Clause 10 - Improvement",
+    "clause": "10.",
+    "subClause": "10.2",
+    "questionNo": "ISO-62",
+    "question": "Can the organisation demonstrate, with objective evidence, that it following evaluations which have determined there is a need for corrective or preventative actions, does the organization implement and document the identified actions, ensure these actions are appropriate to the effects of the nonconformity or incident, and record the results of these actions in accordance with ISO 55001:2024 clause 10.2 (Nonconformity and corrective action)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 10.2 Nonconformity and corrective action is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 10.2 Nonconformity and corrective action are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 10.2 Nonconformity and corrective action is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 10.2 Nonconformity and corrective action is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 10.2 Nonconformity and corrective action is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 10.2 Nonconformity and corrective action: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Monitoring and measurement plan, KPI dashboard, analysis records and management review inputs",
+    "auditPrompts": "• Does the organization review the effectiveness of any corrective or preventive action taken? • Does the organization make changes to the assets, asset management and asset management system if the need for this is identified? • Does the organization hold actions taken and the results of any corrective or preventative action as documented information?",
+    "whyItMatters": "The implementation of evaluated corrective or preventive actions is important if an organization is to prevent occurrence or recurrence of an incident/nonconformity. Experiencing a repeat incident/nonconformity due to suitable actions not being implemented will be regarded unfavorably by Stakeholders, and the impact of repeat events can escalate dramatically which can lead to severe consequences for organizations and their management.",
+    "questionGuidance": "When assessing this question, refer to ISO 55002 Clause 10.1.c which identifies processes for implementing and monitoring corrective actions. ISO 55002 Clause 10.2 also identifies processes for implementing and monitoring corrective actions."
+  },
+  {
+    "element": "10.3 Predictive action",
+    "theme": "ISO 55001:2024 Clause 10 - Improvement",
+    "clause": "10.",
+    "subClause": "10.3",
+    "questionNo": "ISO-63",
+    "question": "Can the organisation demonstrate, with objective evidence, that it establish processes to predict the need for decisions relating to assets, asset management and the asset management system in accordance with ISO 55001:2024 clause 10.3 (Predictive action)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 10.3 Predictive action is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 10.3 Predictive action are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 10.3 Predictive action is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 10.3 Predictive action is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 10.3 Predictive action is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 10.3 Predictive action: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management decision-making framework, value criteria and decision records",
+    "auditPrompts": "• Does the organization consider the need to determine occurrences and impacts of nonconformities and opportunities for improvement when establishing processes to predict the need for decisions? • Does the organization consider the need to determine optimal intervention points when establishing processes to predict the need for decisions? • Does the organization consider the need to identify the inputs needed to determine the relationship of asset condition to performance, opportunity, risk and cost when establishing processes to predict the need for decisions? • Does the organization consider the need to determine asset depreciation and financial value when establishing processes to predict the need for decisions?",
+    "whyItMatters": "Predictive asset management is important because it enhances the ability to anticipate and prevent asset failures, optimize maintenance activities, and improve overall asset performance and lifecycle management.",
+    "questionGuidance": "When assessing this question, refer to ISO 55001 Clause 10.3 which describes the requirements to implement the predictive actions. ISO 55002 Clause 10.3 describes the guidelines to implement the predictive actions. Ultimately the assessor should be looking for evidence of, for example, the use of predictive data and modelling, and using trend analysis and minor non-conformities, which can be predictors of more significant failures, e.g. ‘near misses’ being a predictor for accidents."
+  },
+  {
+    "element": "10.3 Predictive action",
+    "theme": "ISO 55001:2024 Clause 10 - Improvement",
+    "clause": "10.",
+    "subClause": "10.3",
+    "questionNo": "ISO-64",
+    "question": "Can the organisation demonstrate, with objective evidence, that it apply the requirements of ISO 55001 Clause 10.2 and integrate these actions in its asset management planning when nonconformities or opportunities for improvement are identified in accordance with ISO 55001:2024 clause 10.3 (Predictive action)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 10.3 Predictive action is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 10.3 Predictive action are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 10.3 Predictive action is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 10.3 Predictive action is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 10.3 Predictive action is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 10.3 Predictive action: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Opportunity register, evaluation criteria, improvement pipeline and benefit tracking record",
+    "auditPrompts": "",
+    "whyItMatters": "Actions following from potential nonconformity should be integrated in a structured manner in the broader planning for asset management activities to ensure actions are carried out and feedback loop is closed (PDCA)",
+    "questionGuidance": "The requirement for an organization to plan, implement and control the processes needed to implement corrective and preventive actions is also within the scope of ISO 55001 Clause 8.1. Relevant evidence gathered against ISO 55001 Clause 8.1 should also be considered here."
+  },
+  {
+    "element": "10.3 Predictive action",
+    "theme": "ISO 55001:2024 Clause 10 - Improvement",
+    "clause": "10.",
+    "subClause": "10.3",
+    "questionNo": "ISO-65",
+    "question": "Can the organisation demonstrate, with objective evidence, that it report to relevant stakeholders on the long-term effects of decisions made based on predictive actions regarding assets and asset management performance in accordance with ISO 55001:2024 clause 10.3 (Predictive action)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 10.3 Predictive action is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 10.3 Predictive action are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 10.3 Predictive action is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 10.3 Predictive action is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 10.3 Predictive action is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 10.3 Predictive action: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Stakeholder needs and expectations register, communication plan and requirement traceability matrix",
+    "auditPrompts": "",
+    "whyItMatters": "Reporting to stakeholders is vital to maintain trust, ensure transparency, align goals, and enable informed decisions.",
+    "questionGuidance": "ISO 55002 Clause 4.2 describes the importance to understanding of stakeholder needs, and in ISO 55002 Clause 4.2.5. Stakeholders generally should be informed about the decisions that can affect them and should be given an opportunity to provide input into decisions that can have an impact on them. Failure to both communicate and consult in an appropriate way about asset management activities can in itself constitute a risk, because it could later prevent an organization from fulfilling its objectives."
+  }
+]

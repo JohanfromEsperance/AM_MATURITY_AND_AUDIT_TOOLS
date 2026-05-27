@@ -1,0 +1,245 @@
+<!-- Save this file as pages/management.html and it will load inside the main canvas -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Management Questionnaire — Shutdown Readiness</title>
+  <style>
+    :root{
+      --ink:#24303A; --muted:#6B7A85; --edge:#DADFE6; --card:#FFFFFF;
+      --g1:#FFD6D6; --g2:#FFE4C9; --g3:#FFF6C9; --g4:#DCF8D6; --g5:#CFF6D1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial; color:var(--ink)}
+    h1{margin:.2rem 0 .6rem 0; font-size:1.4rem}
+    .toolbar{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:10px}
+    .btn{cursor:pointer; border:1px solid var(--edge); background:#fff; color:var(--ink); padding:.45rem .7rem; border-radius:10px; font-weight:600}
+    .pill{padding:.25rem .5rem; border:1px solid var(--edge); border-radius:999px; background:#fff; color:#233; font-size:.8rem}
+    .legend{display:flex; gap:6px; flex-wrap:wrap; align-items:center}
+    .chip{display:inline-flex; align-items:center; gap:6px; border:1px solid var(--edge); border-radius:10px; padding:.25rem .5rem;}
+    .chip .sw{width:14px; height:14px; border-radius:4px; display:inline-block}
+
+    details{border:1px solid var(--edge); border-radius:12px; background:var(--card); margin:8px 0}
+    summary{cursor:pointer; list-style:none; padding:.7rem .9rem; font-weight:800; user-select:none}
+    summary::-webkit-details-marker{display:none}
+    .panel{padding:.6rem .9rem .9rem .9rem; border-top:1px dashed var(--edge)}
+
+    .question{border:1px solid var(--edge); border-radius:10px; padding:.6rem .6rem; margin:.5rem 0; background:#fff}
+    .qtext{font-weight:600; margin-bottom:.4rem}
+    .qrow{display:grid; grid-template-columns: auto 1fr; gap:10px; align-items:center}
+    .radios label{margin-right:8px}
+    textarea{width:100%; min-height:60px; border:1px solid var(--edge); border-radius:8px; padding:8px; resize:vertical}
+    .rubric{font-size:.8rem; color:var(--muted); margin-top:.35rem}
+
+    .kpis{display:flex; gap:10px; align-items:center; margin:10px 0}
+    .kpi{border:1px solid var(--edge); border-radius:10px; padding:.4rem .6rem; background:#fff}
+    .bar{height:10px; border:1px solid var(--edge); border-radius:999px; background:#fff; overflow:hidden}
+    .bar>div{height:100%; width:0}
+
+    .g1{background:var(--g1)} .g2{background:var(--g2)} .g3{background:var(--g3)} .g4{background:var(--g4)} .g5{background:var(--g5)}
+
+    @media print{ .toolbar{display:none} details{break-inside:avoid} }
+  </style>
+</head>
+<body>
+  <h1>1. Management Questionnaire</h1>
+  <div class="toolbar">
+    <button class="btn" id="btnSave">Save</button>
+    <button class="btn" id="btnClear">Clear</button>
+    <button class="btn" id="btnPrint">Print</button>
+    <span class="pill">Average score: <strong id="avgOut">0.0/5</strong></span>
+    <div class="bar" style="width:220px"><div id="avgFill"></div></div>
+    <div class="legend">
+      <span class="chip"><span class="sw g1"></span>1 Not in place</span>
+      <span class="chip"><span class="sw g2"></span>2 Partially in place</span>
+      <span class="chip"><span class="sw g3"></span>3 Largely in place</span>
+      <span class="chip"><span class="sw g4"></span>4 Fully in place (evidence)</span>
+      <span class="chip"><span class="sw g5"></span>5 Optimised & improving</span>
+    </div>
+  </div>
+
+  <!-- Accordion: 14 headers, 3 questions each -->
+  <div id="accordion"></div>
+
+  <script>
+    // Define 14 sections with 3 questions each (tailored to shutdown management best practice)
+    const sections = [
+      { h:'1 Governance & Accountability', qs:[
+        'Executive sponsor appointed with decision authority for the shutdown?',
+        'Defined roles, RACI and accountabilities signed-off across Ops, Maintenance, HSE, Projects?',
+        'Assurance plan defined (what gets reviewed, by whom, and when)?'] },
+      { h:'2 Objectives & Scope Definition', qs:[
+        'SMART shutdown objectives documented and communicated?',
+        'Scope freeze completed with change control in place?',
+        'Critical assets/work defined with acceptance criteria?'] },
+      { h:'3 Stakeholder Engagement', qs:[
+        'Stakeholder map with owners, frequency, and messages?',
+        'Operations alignment achieved for access windows and constraints?',
+        'Regulatory notifications/permits identified and scheduled?'] },
+      { h:'4 Risk Management', qs:[
+        'Consolidated risk register with L×C ratings and owners?',
+        'Top risks have mitigations, triggers, and contingency actions?',
+        'Permit strategy and isolations reviewed for high-risk tasks?'] },
+      { h:'5 Readiness Gates & Assurance', qs:[
+        'Gate criteria (G0–G8) baselined and understood by leads?',
+        'Planned readiness reviews booked with action close-out?',
+        'Evidence pack structure defined (where artifacts are stored)?'] },
+      { h:'6 Schedule & Critical Path', qs:[
+        'Level 3 schedule built with critical path and float identified?',
+        'Pre-start enablement tasks sequenced and linked to gates?',
+        'Progress measurement method agreed (rules of credit, updates)?'] },
+      { h:'7 Budget & Cost Control', qs:[
+        'Budget established with allowances for risk and contingency?',
+        'Cost tracking cadence and coding structure agreed with Finance?',
+        'Change control for scope/time/cost impacts defined?'] },
+      { h:'8 Resource & Workforce Planning', qs:[
+        'Internal resource plan aligned to peaks and shifts?',
+        'Competency and onboarding plan for all roles?',
+        'Accommodation, facilities, and welfare provisions confirmed?'] },
+      { h:'9 Health, Safety, Environment', qs:[
+        'HSE plan tailored to shutdown risks and legal duties?',
+        'SIMOPS and interface risks assessed and approved?',
+        'Emergency response drills and equipment readiness?'] },
+      { h:'10 Materials & Spares', qs:[
+        'Long-lead and critical spares verified and on-hand/confirmed?',
+        'Kitting strategy in place with pick-faces and staging areas?',
+        'Defective-on-arrival and QA receipt process defined?'] },
+      { h:'11 Contractor Management', qs:[
+        'Contracts in place with scope, KPIs, and risk allocation?',
+        'Inductions, JHAs, SWMS, and insurances verified?',
+        'Interface plan for supervisors, permits, and toolbox talks?'] },
+      { h:'12 Quality Management', qs:[
+        'ITPs and hold/witness points embedded in the schedule?',
+        'Welding/NDT/pressure test plans aligned to standards?',
+        'Defect capture, NCR, and punchlist process ready?'] },
+      { h:'13 Communications & Change Control', qs:[
+        'Daily comms plan (tier meetings, dashboards, and reports)?',
+        'Single source of truth and document control defined?',
+        'Formal MOC/change control with impact assessment?'] },
+      { h:'14 Handover & Closeout', qs:[
+        'Start-up criteria, performance tests, and sign-off defined?',
+        'Clean handover pack template (as-left, certificates, permits)?',
+        'Lessons learned capture with ownership and tracking?'] }
+    ];
+
+    // Build accordion
+    const root = document.getElementById('accordion');
+    let qIndex = 0;
+    sections.forEach((s,si)=>{
+      const det = document.createElement('details');
+      if(si===0) det.open = true;
+      const sum = document.createElement('summary'); sum.textContent = s.h;
+      const panel = document.createElement('div'); panel.className = 'panel';
+      s.qs.forEach((text,qi)=>{
+        qIndex++;
+        const qname = `q${si+1}_${qi+1}`;
+        const q = document.createElement('div'); q.className = 'question'; q.dataset.qname = qname;
+        q.innerHTML = `
+          <div class="qtext">${text}</div>
+          <div class="qrow">
+            <div class="radios">
+              ${[1,2,3,4,5].map(v=>`<label title="${rubricText(v)}"><input type="radio" name="${qname}" value="${v}"> ${v}</label>`).join('')}
+            </div>
+            <div><textarea name="${qname}_c" placeholder="Comments, evidence, links..."></textarea></div>
+          </div>
+          <div class="rubric">${rubricLine()}</div>
+        `;
+        panel.appendChild(q);
+      });
+      det.appendChild(sum); det.appendChild(panel); root.appendChild(det);
+    });
+
+    function rubricText(v){
+      return (
+        v==1? 'Not in place' :
+        v==2? 'Partially in place' :
+        v==3? 'Largely in place' :
+        v==4? 'Fully in place (evidence)' :
+        'Optimised & improving'
+      );
+    }
+    function rubricLine(){
+      return 'Scoring guide: 1 Not in place · 2 Partial · 3 Largely · 4 Fully with evidence · 5 Optimised & improving';
+    }
+
+    // Scoring, persistence, and parent integration
+    const LS_KEY = 'sr_mgmt_answers_v1';
+
+    function readAnswers(){
+      const answers = {};
+      sections.forEach((s,si)=> s.qs.forEach((_,qi)=>{
+        const qn = `q${si+1}_${qi+1}`;
+        const checked = document.querySelector(`input[type="radio"][name="${qn}"]:checked`);
+        const comment = document.querySelector(`textarea[name="${qn}_c"]`)?.value || '';
+        answers[qn] = {v: checked? Number(checked.value) : 0, c: comment};
+      }));
+      return answers;
+    }
+
+    function calcAverage(ans){
+      const vals = Object.values(ans).map(x=>x.v).filter(v=>v>0);
+      if(!vals.length) return 0;
+      return vals.reduce((a,b)=>a+b,0)/vals.length;
+    }
+
+    function applyAnswers(ans){
+      Object.entries(ans).forEach(([qn, obj])=>{
+        if(obj && obj.v){
+          const radio = document.querySelector(`input[type="radio"][name="${qn}"][value="${obj.v}"]`);
+          if(radio) radio.checked = true;
+        }
+        if(obj){
+          const ta = document.querySelector(`textarea[name="${qn}_c"]`);
+          if(ta) ta.value = obj.c || '';
+        }
+      });
+    }
+
+    function render(){
+      const ans = readAnswers();
+      const avg = calcAverage(ans);
+      // header mini KPI inside the page
+      document.getElementById('avgOut').textContent = avg.toFixed(1) + '/5';
+      const pct = Math.round((avg/5)*100);
+      const fill = document.getElementById('avgFill');
+      fill.style.width = pct + '%';
+      fill.className = ''; // reset
+      fill.classList.add(pct<30? 'g1' : pct<50? 'g2' : pct<70? 'g3' : pct<90? 'g4' : 'g5');
+      // send to parent for RH bar and top overall
+      try{ parent.reportCategoryScore && parent.reportCategoryScore('management', avg, 5); }catch(e){}
+      // persist
+      localStorage.setItem(LS_KEY, JSON.stringify(ans));
+      // expose for spider/report downstream
+      window.__MGMT_RESULTS__ = { average: avg, percent: pct, answers: ans };
+    }
+
+    function clearAll(){
+      document.querySelectorAll('input[type="radio"]').forEach(r=> r.checked = false);
+      document.querySelectorAll('textarea').forEach(t=> t.value = '');
+      localStorage.removeItem(LS_KEY);
+      render();
+    }
+
+    // Events
+    document.body.addEventListener('change', e=>{
+      if(e.target.matches('input[type="radio"], textarea')) render();
+    });
+    document.getElementById('btnSave').addEventListener('click',()=> render());
+    document.getElementById('btnClear').addEventListener('click',()=> clearAll());
+    document.getElementById('btnPrint').addEventListener('click',()=> window.print());
+
+    // Load persisted answers if present
+    try{
+      const saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
+      if(saved) applyAnswers(saved);
+    }catch(e){}
+
+    // Initial render
+    render();
+
+    // Optional: public getter for host app
+    window.getManagementResults = () => window.__MGMT_RESULTS__;
+  </script>
+</body>
+</html>

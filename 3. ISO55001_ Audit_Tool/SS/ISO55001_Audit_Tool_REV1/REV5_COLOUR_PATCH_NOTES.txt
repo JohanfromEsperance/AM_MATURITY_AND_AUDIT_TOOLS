@@ -1,0 +1,7 @@
+REV5 Colour Patch
+- Added subject and element numbering to the assessment question header display.
+- Updated the Element Spider labels to retain GFMAM element numbering.
+- Colour coded the Element Spider by all seven GFMAM subject groups.
+- Added a colour key below the Element Spider.
+- Added subject-coloured tags to the detailed element maturity table.
+- Preserved existing scoring, local storage, summary report, PDF export and navigation behaviour.

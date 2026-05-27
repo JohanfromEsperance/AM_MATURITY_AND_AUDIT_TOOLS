@@ -1,0 +1,15 @@
+AM24Seven AM Maturity Tool - REV6
+Generated: 2026-05-01
+
+REV6 changes:
+- Added AMIP - Asset Management Improvement Plan page.
+- Added Generate AMIP button to top menu and left menu.
+- AMIP generates conditional actions from low-scored and unanswered questions.
+- AMIP includes user-defined plan input fields, six-month delivery timeline, editable owner/month/due date/status/comments fields.
+- AMIP can save/load locally, export CSV and export PDF.
+- Added AI Advisor floating JotForm embed across tool pages.
+- Added browser-based copy/print/context-menu hardening and watermark deterrent.
+- Preserved existing maturity scoring, subject spider, element spider, summary report and CSV functions.
+
+Note:
+Browser hardening deters casual copy/print actions but cannot fully prevent screenshots or external capture tools on an end-user device.

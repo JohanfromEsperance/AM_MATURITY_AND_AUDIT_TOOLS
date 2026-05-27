@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>2. Safety</title>
+<link rel="stylesheet" href="_accordion.css" />
+<style>
+body { font-family: Inter, system-ui, Segoe UI, Roboto, Arial; color:#24303A; margin:0; padding:12px; }
+h1 { margin:4px 0 10px; font-size:1.4rem; display:flex; gap:10px; align-items:center; }
+.controls { display:flex; gap:8px; margin:6px 0 12px; }
+.btn { border:1px solid #DADFE6; background:#fff; border-radius:10px; padding:.45rem .7rem; cursor:pointer; font-weight:600; }
+.legend { display:flex; gap:6px; flex-wrap:wrap; margin:.5rem 0 1rem; }
+.chip{ display:inline-flex; align-items:center; gap:6px; border:1px solid #DADFE6; border-radius:10px; padding:.25rem .5rem; background:#fff; }
+.sw{ width:14px; height:14px; border-radius:4px; display:inline-block; }
+.g1{background:#FFD6D6}.g2{background:#FFE4C9}.g3{background:#FFF6C9}.g4{background:#DCF8D6}.g5{background:#CFF6D1}
+.q { border:1px solid #DADFE6; border-radius:10px; background:#fff; padding:.7rem .8rem; margin:.5rem 0; }
+.qhead{ display:flex; gap:10px; align-items:baseline; margin-bottom:.4rem; }
+.qid{ font-weight:800; width:3.2rem; }
+.qtext{ font-weight:600; flex:1; }
+.row{ display:grid; grid-template-columns:auto 1fr; gap:10px; }
+textarea{ width:100%; min-height:56px; border:1px solid #DADFE6; border-radius:8px; padding:8px; }
+.icon-info{ width:22px; height:22px; border-radius:50%; font-weight:800; border:1px solid #DADFE6; background:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center; }
+dialog{ border:1px solid #DADFE6; border-radius:12px; padding:0; max-width:700px; }
+.dlg-hd{ padding:.8rem 1rem; border-bottom:1px solid #DADFE6; font-weight:800; }
+.dlg-bd{ padding:1rem; }
+.dlg-ft{ padding:.8rem 1rem; border-top:1px solid #DADFE6; display:flex; justify-content:flex-end; }
+</style>
+</head>
+
+<body>
+
+<h1>2. Safety <button class="icon-info" id="openEvidence">i</button></h1>
+
+<div class="controls">
+  <button class="btn" id="saveBtn">Save</button>
+  <button class="btn" id="clearBtn">Clear</button>
+  <button class="btn" id="printBtn">Print</button>
+</div>
+
+<div class="legend">
+  <span class="chip"><span class="sw g1"></span>1 Not in place</span>
+  <span class="chip"><span class="sw g2"></span>2 Partial</span>
+  <span class="chip"><span class="sw g3"></span>3 Largely</span>
+  <span class="chip"><span class="sw g4"></span>4 With evidence</span>
+  <span class="chip"><span class="sw g5"></span>5 Optimised</span>
+</div>
+
+
+<!-- Evidence Modal -->
+<dialog id="evidenceDlg">
+  <div class="dlg-hd">Shutdown Evidence Levels</div>
+  <div class="dlg-bd">
+    <ul>
+      <li><b>1</b> No plan / verbal only</li>
+      <li><b>2</b> Draft / informal notes</li>
+      <li><b>3</b> Documented + partly used</li>
+      <li><b>4</b> Approved + evidence + logs</li>
+      <li><b>5</b> System embedded + KPIs + improvement</li>
+    </ul>
+  </div>
+  <div class="dlg-ft"><button class="btn" id="closeEvidence">Close</button></div>
+</dialog>
+
+<div id="list"></div>
+
+<script>
+// renderer for question blocks
+function q(id, text){
+  let radios = [1,2,3,4,5].map(v=>`
+    <label><input type="radio" name="${id}" value="${v}"> ${v}</label>
+  `).join('');
+  return `
+  <div class="q">
+    <div class="qhead">
+      <div class="qid">${id.replace('q','').replace('_','.')}</div>
+      <div class="qtext">${text}</div>
+    </div>
+    <div class="row">
+      <div>${radios}</div>
+      <div><textarea name="${id}_c"></textarea></div>
+    </div>
+  </div>`;
+}
+
+const qs = [
+"Have Safety Success factors been tabled?",
+"Has comprehensive Safety Management Plan (SMP) been developed?",
+"Have Safety Resources been assigned for 24 coverage?",
+"Has Confined Space Documentation been planned and resourced?",
+"Have Safe Access To Site documents been planned and resourced?",
+"Have Workpacks 'method statements' been reviewed for safety?",
+"Has Isolation Plan been developed?",
+"Has Deisolation Plan been developed?",
+"Has progressive decommissioning procedures been developed?",
+"Has a daily SAFETY communication Plan been developed?",
+"Has daily reporting of near misses been planned?",
+"Has 'Safety in Design' been planned?",
+"Has an Emergency Response Plan been developed?",
+"Have Site Inductions been planned off-site?",
+"Have Contractors been issued Safety Packs?",
+"Have Contractors acknowledged receipt?",
+"Is Safety included in all meeting agendas?",
+"Has a Fatigue Management Plan been developed?",
+"Has a regime of site inductions been developed?",
+"Is there sufficient PPE in store?",
+"Has a Safety Audit schedule been developed?",
+"Have all personnel been trained in incident reporting?",
+"Has a Start-Up safety meeting been planned?",
+"Are there identified noisy areas?",
+"Has an Environmental Response Plan been developed?",
+"Has a Hazardous Waste Plan been developed?",
+"Have local emergency services been notified?",
+"Have all environmental disposal permits been planned?",
+"Power lead management in place?",
+"Barricade management in place?"
+];
+
+document.getElementById('list').innerHTML =
+  qs.map((t,i)=>q(`q2_${i+1}`,t)).join('');
+
+// Evidence dialog
+const dlg = document.getElementById('evidenceDlg');
+document.getElementById('openEvidence').onclick = ()=> dlg.showModal();
+document.getElementById('closeEvidence').onclick = ()=> dlg.close();
+
+// Save
+document.getElementById('saveBtn').onclick = ()=>{
+  list.dispatchEvent(new Event('change',{bubbles:true}));
+  alert("Saved Safety answers");
+};
+
+// Clear
+document.getElementById('clearBtn').onclick = ()=>{
+  if(!confirm("Clear Safety answers?")) return;
+  document.querySelectorAll('input[type=radio]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value='');
+  list.dispatchEvent(new Event('change',{bubbles:true}));
+};
+
+// Print
+document.getElementById('printBtn').onclick = ()=>{
+  const rows = qs.map((t,i)=>{
+    let id = `q2_${i+1}`;
+    let score = document.querySelector(`input[name="${id}"]:checked`);
+    let c = document.querySelector(`textarea[name="${id}_c"]`)?.value || '';
+    return { id, t, score: score?score.value:"", c:c.replace(/</g,"&lt;") };
+  });
+
+  let html = `
+  <h2>Shutdown Readiness — Safety</h2>
+  <table border=1 cellspacing=0 cellpadding=6 style="width:100%; font-family:Arial; border-collapse:collapse;">
+  <tr><th>ID</th><th>Criteria</th><th>Score</th><th>Comments</th></tr>
+  ${rows.map(r=>`
+    <tr>
+      <td>${r.id.replace('q','').replace('_','.')}</td>
+      <td>${r.t}</td>
+      <td style="text-align:center">${r.score}</td>
+      <td>${r.c}</td>
+    </tr>`).join('')}
+  </table>
+  <script>window.onload = window.print;<\/script>`;
+
+  let w = window.open('', '_blank');
+  w.document.write(html);
+  w.document.close();
+};
+</script>
+
+<script src="_helper.js"></script>
+</body>
+</html>

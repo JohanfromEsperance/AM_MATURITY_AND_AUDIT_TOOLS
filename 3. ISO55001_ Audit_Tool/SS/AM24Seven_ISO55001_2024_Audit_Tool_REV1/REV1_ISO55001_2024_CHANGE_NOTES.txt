@@ -1,0 +1,7 @@
+REV1 ISO 55001:2024 Audit Tool Conversion
+- Converted IAM/GFMAM maturity tool format into ISO 55001:2024 audit structure.
+- Rebuilt question model into Clauses 4-10 using the supplied ISO workbook as the source example.
+- Rephrased audit questions and rating descriptors to avoid copying source text while preserving intent.
+- Retained Asset Academy theme, scoring, save/load, spider charts, summary report, AMIP, CSV/PDF export and AI Advisor.
+- Added ISO 55001 Audit Guide page with scoring basis and Harvard-style references.
+- Updated AMIP artefact defaults and action defaults for ISO 55001 audit findings.

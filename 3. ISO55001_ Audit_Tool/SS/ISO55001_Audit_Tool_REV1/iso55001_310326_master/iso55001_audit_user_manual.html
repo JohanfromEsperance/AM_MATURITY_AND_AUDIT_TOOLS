@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>ISO 55001 Audit Tool — User Manual</title>
+  <style>
+    :root{
+      /* Match site theme */
+      --cream:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+      --chip:#f3f4f6; --chip2:#eceef1;
+      --maxw:1480px; --content:90vw;
+
+      /* Type scale */
+      --fs-base:clamp(13px,1.2vw,15px);
+      --fs-h1:clamp(18px,2.2vw,22px);
+      --fs-h2:clamp(15px,1.8vw,18px);
+      --fs-meta:clamp(11px,1.05vw,12px);
+    }
+    *{box-sizing:border-box}
+    html,body{height:auto;min-height:100vh}
+    body{
+      margin:0; background:var(--cream); color:var(--ink);
+      font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+      overflow-x:hidden; overflow-y:visible;
+    }
+
+    .wrap{width:min(100%,var(--content),var(--maxw)); margin:0 auto; padding:14px 16px 24px}
+    .topbar{
+      position:sticky; top:0; z-index:5; display:flex; gap:8px; align-items:center;
+      background:var(--cream); border-bottom:1px solid var(--line); padding:8px 0 10px;
+    }
+    .btn{appearance:none; border:1px solid var(--line); background:var(--chip); color:var(--ink);
+         padding:8px 12px; border-radius:10px; cursor:pointer}
+    .btn:hover{background:var(--chip2)}
+    .btn.danger{background:#ffecec; border-color:#ef9a9a}
+    .btn.print{background:#eef1ff; border-color:#b6c3ff}
+    .pill{display:inline-block; background:#fafafa; border:1px solid var(--line);
+          color:var(--muted); padding:6px 10px; border-radius:999px; font-size:var(--fs-meta)}
+
+    h1{font-size:var(--fs-h1); margin:10px 0 12px}
+    p{margin:8px 0; color:#374151}
+    ul{margin:8px 0 12px 1.4rem; padding:0}
+    li{margin:4px 0}
+    .note{color:var(--muted); font-size:var(--fs-meta)}
+
+    /* Accordion */
+    .acc{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel); margin:12px 0}
+    .acc + .acc{margin-top:10px}
+    .acc-h{
+      width:100%; text-align:left; background:var(--panel); border:0; border-bottom:1px solid var(--line);
+      display:flex; gap:10px; align-items:center; padding:12px 14px; cursor:pointer; font-weight:700; font-size:var(--fs-h2)
+    }
+    .acc-h:focus{outline:2px solid var(--chip2)}
+    .acc-h .tag{font-size:var(--fs-meta); color:var(--muted); font-weight:600; margin-left:auto}
+    .acc-c{padding:12px 14px; display:none}
+    .acc.open .acc-c{display:block}
+    .acc.open .acc-h{background:#fafafa}
+
+    @media (max-width:720px){
+      .topbar{flex-wrap:wrap}
+      .pill{margin-top:6px}
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <button class="btn" id="expandAll">Expand all</button>
+    <button class="btn" id="collapseAll">Collapse all</button>
+    <button class="btn print" id="printBtn">Print</button>
+    <button class="btn danger" id="closeBtn">Close</button>
+    <span class="pill">ISO 55001:2024 — Audit User Manual</span>
+  </div>
+
+  <h1>ISO 55001 Audit Tool — User Manual</h1>
+  <p class="note">
+    This manual explains how to use the AM24Seven ISO 55001 audit viewer to plan, execute and review
+    an internal audit of your Asset Management System (AMS). It assumes familiarity with ISO 55001,
+    ISO 55000/55002, and the general audit guidance in ISO 19011, and focuses on how to apply those
+    concepts using this specific tool.
+  </p>
+
+  <!-- 1. Introduction -->
+  <section class="acc" id="sec1">
+    <button class="acc-h">
+      <span>1. Introduction to the ISO 55001 Audit Tool</span>
+      <span class="tag">Purpose, audience and key concepts</span>
+    </button>
+    <div class="acc-c">
+      <p>
+        The ISO 55001 Audit Tool is a structured, clause-based viewer designed to support
+        internal and external assessments of an organisation’s Asset Management System.
+        It mirrors the structure of ISO 55001 clauses 4–10 and allows auditors to move
+        rapidly between context, leadership, planning, support, operation, performance
+        evaluation and improvement requirements while keeping a consistent visual layout.
+      </p>
+      <p>
+        The tool is intended for use by:
+      </p>
+      <ul>
+        <li><strong>Lead auditors</strong> – planning and controlling the overall audit programme.</li>
+        <li><strong>Co‑auditors and subject matter experts</strong> – testing specific clauses or subject areas.</li>
+        <li><strong>Asset owners, maintainers and functional leaders</strong> – preparing for audits and
+            understanding what will be tested.</li>
+        <li><strong>Assurance, risk and governance teams</strong> – reviewing AMS maturity, gaps and trends over time.</li>
+      </ul>
+      <p>
+        The viewer combines several elements:
+      </p>
+      <ul>
+        <li>
+          <strong>Overview and Summary pages</strong> that show the AMS structure at a glance and
+          describe how clauses 4–10 relate to one another.
+        </li>
+        <li>
+          <strong>Clause-by-clause “Context &amp; Principles” pages</strong> that explain the intent of each clause
+          and provide structured prompts for what good practice and typical evidence look like.
+        </li>
+        <li>
+          <strong>Sub‑clause accordions</strong> that organise detailed questions under each requirement so that
+          you can work methodically without being overwhelmed by text.
+        </li>
+        <li>
+          <strong>Question codes</strong> that uniquely identify each question so you can cross‑reference evidence,
+          findings and corrective actions in your own audit logs and reports.
+        </li>
+        <li>
+          <strong>Viewer integration and scroll handling</strong> so that clause pages automatically size
+          themselves inside the AM24Seven content frame without creating double scroll bars.
+        </li>
+      </ul>
+      <p>
+        This tool does <strong>not</strong> replace the ISO 55001 standard or professional judgement.
+        Always have access to the current ISO 55001 text, your organisational Asset Management
+        Policy, SAMP and AMPs, and use the tool as a structured guide for collecting and testing
+        audit evidence.
+      </p>
+    </div>
+  </section>
+
+  <!-- 2. Preparing for an ISO 55001 Audit -->
+  <section class="acc" id="sec2">
+    <button class="acc-h">
+      <span>2. Preparing for an ISO 55001 Audit</span>
+      <span class="tag">Scope, plan and setup</span>
+    </button>
+    <div class="acc-c">
+      <p>
+        Effective use of the audit tool starts well before you open the first clause page.
+        Preparation should follow recognised audit guidance such as ISO 19011 and your own
+        organisational audit procedures. At a minimum, complete the following steps.
+      </p>
+      <h3>2.1 Define audit objectives, scope and criteria</h3>
+      <ul>
+        <li>
+          Clarify <strong>why</strong> you are auditing: certification readiness, surveillance,
+          internal assurance, gap analysis against ISO 55001:2024, or post‑implementation review.
+        </li>
+        <li>
+          Define the <strong>scope boundaries</strong>: legal entities, sites, asset portfolios,
+          contracts and outsourced activities that will be included or excluded.
+        </li>
+        <li>
+          Confirm your <strong>audit criteria</strong>: ISO 55001 requirements, internal policies,
+          SAMP and AMPs, regulatory obligations, and any client‑specific requirements.
+        </li>
+      </ul>
+
+      <h3>2.2 Build the audit programme and plan</h3>
+      <ul>
+        <li>
+          Develop an <strong>audit programme</strong> covering clauses 4–10, ensuring that
+          high‑risk subject areas (e.g. safety, environmental compliance, critical assets) receive
+          appropriate depth and sampling.
+        </li>
+        <li>
+          Prepare a <strong>detailed audit plan</strong> with dates, times, interviewees,
+          locations (or online sessions), and which clauses will be tested in each session.
+        </li>
+        <li>
+          Allocate <strong>auditors and technical specialists</strong> to clauses or subject
+          areas in line with their competence and independence requirements.
+        </li>
+      </ul>
+
+      <h3>2.3 Assemble the document and data pack</h3>
+      <p>
+        Before fieldwork, request or gather the core artefacts you will reference during the audit.
+        Typical examples include:
+      </p>
+      <ul>
+        <li>Asset Management Policy, SAMP and key AMPs.</li>
+        <li>Organisational and asset management context analyses and stakeholder maps.</li>
+        <li>Risk frameworks, risk registers, opportunity registers and decision‑making criteria.</li>
+        <li>Organisational structure, roles, competencies and training records relevant to asset management.</li>
+        <li>Work management procedures, PMO / maintenance strategies and reliability analyses.</li>
+        <li>Performance dashboards, KPIs, management review packs and improvement registers.</li>
+        <li>Evidence of outsourced activities, service contracts and supplier performance monitoring.</li>
+      </ul>
+
+      <h3>2.4 Configure the tool for use</h3>
+      <ul>
+        <li>
+          Open <strong>index.html</strong> in a modern browser on a desktop or large tablet.
+          The tool is optimised for a width of approximately 1280px inside the AM24Seven content viewer.
+        </li>
+        <li>
+          Ensure that <strong>browser local storage</strong> and cookies are enabled if your
+          configuration of the tool uses saving and re‑loading of audit data.
+        </li>
+        <li>
+          Avoid using private/incognito windows if you rely on local storage to retain audit progress
+          between sessions on the same machine.
+        </li>
+      </ul>
+
+      <h3>2.5 Set up audit records and reporting</h3>
+      <ul>
+        <li>
+          Decide where you will record findings, ratings and evidence references
+          (e.g. an audit workbook, AM24Seven export, or an audit management system).
+        </li>
+        <li>
+          Align your <strong>finding codes</strong> (NC, OFI, Conform, Not Applicable, etc.) and
+          <strong>risk ratings</strong> with your organisation’s assurance framework.
+        </li>
+        <li>
+          Establish how you will use the tool’s <strong>question codes</strong> in your own
+          non‑conformance register so that each issue can be traced back to a specific clause and question.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. Using the Clause Viewer and Navigation -->
+  <section class="acc" id="sec3">
+    <button class="acc-h">
+      <span>3. Using the Clause Viewer and Navigation</span>
+      <span class="tag">Layout and movement between pages</span>
+    </button>
+    <div class="acc-c">
+      <p>
+        The ISO 55001 audit tool is built around a <strong>central content viewer</strong> that
+        loads different HTML pages (overview, summary, clause pages and this manual) without
+        leaving the main AM24Seven framework. Understanding how navigation works will make
+        your audit flow much smoother.
+      </p>
+
+      <h3>3.1 Main index layout</h3>
+      <ul>
+        <li>
+          The <strong>top navigation bar</strong> provides access to implementation topics and
+          other AM24Seven tools. When you click the “User Manual” button, this page opens inside
+          the content viewer.
+        </li>
+        <li>
+          The <strong>left‑hand navigation menu</strong> lists the ISO 55001 clauses and related
+          pages (Overview, Summary, Clause 4–10 Context &amp; Principles, and any additional tools
+          you have wired in).
+        </li>
+        <li>
+          The <strong>central content viewer</strong> loads the selected page within an iframe.
+          Our scroll‑height patch automatically resizes the inner page and sends its height to the
+          parent window so that you only see <strong>one vertical scrollbar</strong> for the content.
+        </li>
+      </ul>
+
+      <h3>3.2 Opening and closing pages</h3>
+      <ul>
+        <li>
+          Clicking a menu item on the left loads that page into the viewer. The frame title and
+          breadcrumb at the top of the content indicate which clause you are viewing.
+        </li>
+        <li>
+          Each content page includes a <strong>Close</strong> button in the top bar. This sends a
+          message back to the index page to close the viewer or return to the default landing page,
+          depending on your configuration.
+        </li>
+        <li>
+          Use the browser’s own <strong>Back</strong> button only for navigation outside the
+          AM24Seven viewer (for example, if you followed an external hyperlink). For normal clause
+          navigation, rely on the sidebar and top buttons.
+        </li>
+      </ul>
+
+      <h3>3.3 Using Overview and Summary during audit planning</h3>
+      <ul>
+        <li>
+          Start with the <strong>Overview</strong> page to remind the team how clauses 4–10 fit
+          together and how the AMS is expected to create value through the cost‑risk‑performance
+          balance.
+        </li>
+        <li>
+          Use the <strong>Summary</strong> page to brief auditees. It provides a
+          concise narrative for each clause that can be used in kick‑off meetings and close‑out
+          sessions.
+        </li>
+        <li>
+          During the audit, you can quickly jump between Overview, Summary and detailed clause
+          pages to clarify <strong>intent</strong> versus <strong>evidence</strong>.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. Conducting Clause-by-Clause Assessments -->
+  <section class="acc" id="sec4">
+    <button class="acc-h">
+      <span>4. Conducting Clause-by-Clause Assessments</span>
+      <span class="tag">Evidence, sampling and ratings</span>
+    </button>
+    <div class="acc-c">
+      <p>
+        Each clause page is organised into sub‑clause accordions that guide you through the
+        requirements in a consistent way. Use them as the backbone of your audit trail so that
+        every finding can be linked to a specific ISO 55001 requirement.
+      </p>
+
+      <h3>4.1 Working from clause 4 to clause 10</h3>
+      <ul>
+        <li>
+          Start with <strong>Clause 4 – Context of the organisation</strong> to confirm scope,
+          stakeholders and AMS boundaries before moving into leadership, planning and delivery.
+        </li>
+        <li>
+          Progress through clauses in logical order or follow a risk‑based sequence that focuses
+          first on high‑impact clauses (e.g. risk management, asset information, operations and
+          performance evaluation).
+        </li>
+        <li>
+          For each clause, read the <strong>context narrative</strong> at the top of the page,
+          which explains how the requirement contributes to cost‑risk‑performance and value
+          creation in asset‑intensive organisations.
+        </li>
+      </ul>
+
+      <h3>4.2 Gathering evidence</h3>
+      <p>
+        For each sub‑clause, use the questions and prompts to guide your evidence collection.
+        Apply a mix of:
+      </p>
+      <ul>
+        <li><strong>Document review</strong> – policies, plans, procedures, records and data extracts.</li>
+        <li><strong>Interviews</strong> – with leadership, asset owners, maintainers, planners,
+            operators, finance, HSE and other stakeholders.</li>
+        <li><strong>Observation and walkthroughs</strong> – control rooms, maintenance workshops,
+            field inspections and system demonstrations.</li>
+      </ul>
+      <p>
+        Evidence should be <strong>sufficient, reliable and relevant</strong>. Avoid relying on
+        a single data point or interview; instead, triangulate findings from multiple sources.
+      </p>
+
+      <h3>4.3 Rating conformity and recording findings</h3>
+      <ul>
+        <li>
+          For each question, decide whether the requirement is <strong>Conformant</strong>,
+          <strong>Partially conformant</strong>, <strong>Non‑conformant</strong> or
+          <strong>Not applicable</strong>, using your organisation’s own rating scale.
+        </li>
+        <li>
+          Capture <strong>evidence references</strong> alongside the question code
+          (e.g. “AMP‑Port‑01 §4.2, Work Instruction WM‑23, interview with Maintenance Planner,
+          CMMS screenshot 2025‑03‑18”). 
+        </li>
+        <li>
+          Where you identify a non‑conformity or significant opportunity for improvement,
+          record it in your <strong>audit findings register</strong> with the corresponding
+          clause and question code so that it flows through to corrective actions.
+        </li>
+      </ul>
+
+      <h3>4.4 Using a risk‑based lens</h3>
+      <p>
+        ISO 55001 and ISO 19011 both expect audits to be <strong>risk‑based</strong>. As you move
+        through the clause pages, continuously assess the potential impact of gaps on safety,
+        environment, service performance, cost and reputation.
+      </p>
+      <ul>
+        <li>
+          Spend more time on requirements that are closely linked to critical assets,
+          regulatory obligations or major value drivers.
+        </li>
+        <li>
+          Use your organisation’s risk matrix to prioritise which findings require immediate
+          corrective action and which can be handled through continual improvement plans.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. Using Sub-clause Accordions -->
+  <section class="acc" id="sec5">
+    <button class="acc-h">
+      <span>5. Using Sub-clause Accordions</span>
+      <span class="tag">Navigation, layout and help content</span>
+    </button>
+    <div class="acc-c">
+      <p>
+        Sub‑clause accordions are the core user‑interface pattern in the audit tool. They are
+        designed to keep pages readable while still giving you detailed guidance and prompts for
+        each requirement.
+      </p>
+
+      <h3>5.1 Accordion behaviour</h3>
+      <ul>
+        <li>
+          When a clause page loads inside the viewer, <strong>all accordions start closed</strong>
+          so that you see a clean list of headings.
+        </li>
+        <li>
+          Click any heading bar to open that sub‑clause. The tool automatically closes any other
+          open accordion so that only <strong>one section is open at a time</strong>, reducing
+          scrolling and helping you focus.
+        </li>
+        <li>
+          Use the <strong>Expand all</strong> and <strong>Collapse all</strong> buttons in the
+          top bar if you want to scan the full content or print a complete clause page.
+        </li>
+      </ul>
+
+      <h3>5.2 Header format and labelling</h3>
+      <p>
+        Each sub‑clause header follows a consistent naming pattern to support traceability:
+      </p>
+      <ul>
+        <li>
+          The <strong>main white header at the top</strong> of the page shows
+          “Clause → Clause Title → Sub‑clause Title → Question Code” as a reminder of the
+          structure used in your audit records.
+        </li>
+        <li>
+          Each coloured accordion bar uses wording such as
+          <strong>“Sub‑clause 4.2 → Context of the Organisation”</strong> together with a
+          tag on the right showing the formal sub‑clause number (e.g. “Sub‑clause 4.2”).
+        </li>
+        <li>
+          This visual pattern is repeated for clauses 4 through 10 so that auditors quickly
+          recognise where they are in the standard, even when switching between pages.
+        </li>
+      </ul>
+
+      <h3>5.3 Help icons and process diagrams (where provided)</h3>
+      <ul>
+        <li>
+          Some thematic pages (e.g. lifecycle costing, event handling, work management) include
+          a <strong>question‑mark icon</strong> in the accordion header.
+        </li>
+        <li>
+          Clicking the icon opens a <strong>.png process diagram</strong> from the WordPress
+          media library. Use these diagrams to brief auditees on the model or process being
+          assessed before you ask detailed questions.
+        </li>
+        <li>
+          Close the diagram using its built‑in close button or the browser back function,
+          then continue working through the accordion content.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. Using the Question Code System -->
+  <section class="acc" id="sec6">
+    <button class="acc-h">
+      <span>6. Using the Question Code System</span>
+      <span class="tag">Traceability and evidence management</span>
+    </button>
+    <div class="acc-c">
+      <p>
+        Every question in the audit tool is assigned a <strong>unique question code</strong>.
+        These codes are the backbone of your audit trail and should be used consistently in all
+        audit documentation, findings registers and improvement logs.
+      </p>
+
+      <h3>6.1 Structure of question codes</h3>
+      <p>
+        While your exact coding scheme may vary, a typical pattern is:
+      </p>
+      <ul>
+        <li><strong>Clause number</strong> (e.g. 4, 5, 6 … 10).</li>
+        <li><strong>Sub‑clause number</strong> (e.g. 4.1, 4.2, 5.3).</li>
+        <li><strong>Sequence identifier</strong> within the sub‑clause (e.g. Q01, Q02, Q03).</li>
+      </ul>
+      <p>
+        For example, <strong>“6.2‑Q03”</strong> might refer to the third question under
+        clause 6.2 on asset management objectives and planning.
+      </p>
+
+      <h3>6.2 Using codes during the audit</h3>
+      <ul>
+        <li>
+          Quote the question code whenever you record evidence notes, interview summaries,
+          observations or system screenshots. This makes it easy to reconstruct the audit
+          trail later.
+        </li>
+        <li>
+          When raising a <strong>non‑conformity</strong> or <strong>opportunity for
+          improvement</strong>, reference the primary question code plus any secondary
+          codes that were also relevant.
+        </li>
+        <li>
+          In multi‑site audits, use the same question codes across all locations so that
+          you can compare how different parts of the organisation perform against the
+          same requirement.
+        </li>
+      </ul>
+
+      <h3>6.3 Linking to corrective actions and management review</h3>
+      <ul>
+        <li>
+          Ensure your <strong>corrective action register</strong> includes the ISO 55001
+          clause and question code for each issue. This gives clear line‑of‑sight from
+          requirement → question → finding → action → verification.
+        </li>
+        <li>
+          During <strong>management review</strong>, summarise performance by clause and
+          question themes, highlighting recurring codes that indicate systemic issues
+          (e.g. multiple findings around asset information or risk evaluation).
+        </li>
+        <li>
+          When closing actions, confirm that the original question can now be answered
+          positively based on objective evidence, and update your audit records accordingly.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. Exporting, Reporting and Review -->
+  <section class="acc" id="sec7">
+    <button class="acc-h">
+      <span>7. Exporting, Reporting and Review</span>
+      <span class="tag">Outputs, hand‑over and continual improvement</span>
+    </button>
+    <div class="acc-c">
+      <p>
+        The final step is to turn the detailed clause assessments into clear, usable outputs
+        for management, asset owners and future audits. The audit tool provides several
+        functions that support this.
+      </p>
+
+      <h3>7.1 Printing and PDF export</h3>
+      <ul>
+        <li>
+          Use the <strong>Print</strong> button in the top bar of any page (Overview, Summary,
+          clause pages or this manual) to trigger the browser’s print dialogue.
+        </li>
+        <li>
+          Select <strong>“Save as PDF”</strong> (or equivalent) as the destination printer.
+          Adjust scale or margins if needed so that the content fits neatly on A4 or Letter.
+        </li>
+        <li>
+          Save PDFs for each clause or a combined selection of pages and attach them to your
+          audit record or electronic quality management system.
+        </li>
+      </ul>
+
+      <h3>7.2 Using saved audits (where configured)</h3>
+      <p>
+        If your implementation of the tool includes <strong>save and load</strong> options,
+        they typically rely on browser local storage:
+      </p>
+      <ul>
+        <li>
+          Use the <strong>Save</strong> or <strong>Save audit</strong> function at key
+          milestones (e.g. end of each audit day or clause) to preserve your ratings and notes.
+        </li>
+        <li>
+          Saved data is usually tied to the <strong>same browser and device</strong>. Clearing
+          site data or using a different browser may remove access to previous saves, so always
+          export critical outputs to PDF or your central audit system.
+        </li>
+      </ul>
+
+      <h3>7.3 Building the audit report</h3>
+      <ul>
+        <li>
+          Summarise <strong>overall conformity</strong> by clause and theme, using the question
+          codes to group findings logically.
+        </li>
+        <li>
+          Highlight <strong>strengths and good practices</strong> as well as non‑conformities
+          and opportunities for improvement.
+        </li>
+        <li>
+          Provide a concise summary of <strong>risk implications</strong> for any significant
+          gaps, linking back to organisational objectives, stakeholder needs and asset
+          performance expectations.
+        </li>
+      </ul>
+
+      <h3>7.4 Feeding into continual improvement</h3>
+      <ul>
+        <li>
+          Ensure that each non‑conformity and major OFI is transferred into the organisation’s
+          <strong>corrective and preventive action process</strong>, including root‑cause
+          analysis and follow‑up verification.
+        </li>
+        <li>
+          Use the audit results to inform updates to the <strong>SAMP, AMPs, risk registers,
+          asset information strategies and lifecycle plans</strong> so that learning is
+          embedded in the AMS.
+        </li>
+        <li>
+          Plan the next audit cycle based on the current findings, focusing future audits on
+          areas of higher risk, significant change, or previous non‑conformities.
+        </li>
+      </ul>
+
+      <p>
+        Used in this way, the ISO 55001 Audit Tool becomes more than a checklist. It provides
+        a reusable, transparent structure for demonstrating assurance, supporting certification,
+        and, most importantly, driving better cost‑risk‑performance outcomes across the asset
+        lifecycle.
+      </p>
+    </div>
+  </section>
+</div>
+
+<script>
+/* ---------- Accordion behaviours ---------- */
+function setOpen(el, open){
+  el.classList.toggle('open', !!open);
+}
+function expandAll(){
+  document.querySelectorAll('.acc').forEach(a=>setOpen(a,true));
+  emitHeightSoon();
+}
+function collapseAll(){
+  document.querySelectorAll('.acc').forEach(a=>setOpen(a,false));
+  emitHeightSoon();
+}
+
+document.getElementById('expandAll').onclick = expandAll;
+document.getElementById('collapseAll').onclick = collapseAll;
+document.getElementById('printBtn').onclick = () => window.print();
+document.getElementById('closeBtn').onclick = () => postParent({type:'summary:close'});
+
+/* ---------- Parent messaging for fit ---------- */
+function postParent(p){
+  try{
+    if(window.parent && window.parent !== window){
+      window.parent.postMessage(p, '*');
+    }
+  }catch(e){}
+}
+function emitHeight(){
+  const h = Math.max(
+    720,
+    document.body.scrollHeight, document.documentElement.scrollHeight,
+    document.body.offsetHeight, document.documentElement.offsetHeight
+  );
+  postParent({type:'summary:height', h});
+}
+let emitTimer = null;
+function emitHeightSoon(){
+  clearTimeout(emitTimer);
+  emitTimer = setTimeout(emitHeight, 40);
+}
+
+window.addEventListener('resize', emitHeightSoon);
+if(document.fonts && document.fonts.ready){
+  document.fonts.ready.then(emitHeightSoon);
+}
+if('ResizeObserver' in window){
+  new ResizeObserver(emitHeightSoon).observe(document.body);
+}
+
+/* ---------- Init ---------- */
+(function init(){
+  const accs = Array.from(document.querySelectorAll('.acc'));
+  // All accordions start closed; clicking a header opens that one and closes others
+  accs.forEach(acc => setOpen(acc, false));
+
+  document.querySelectorAll('.acc-h').forEach(h => {
+    h.addEventListener('click', () => {
+      const acc = h.parentElement;
+      const isOpen = acc.classList.contains('open');
+      accs.forEach(a => setOpen(a, false));
+      setOpen(acc, !isOpen);
+      emitHeightSoon();
+    });
+  });
+
+  postParent({type:'summary:ready'});
+  emitHeightSoon();
+})();
+</script>
+</body>
+</html>

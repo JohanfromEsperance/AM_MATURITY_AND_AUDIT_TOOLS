@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Clause Element Spider Chart - AM24Seven</title>
+<style>
+:root{--cream:#f7f3e8;--paper:#fffdfa;--ink:#1f2937;--muted:#64748b;--line:#d7dee8;--teal:#0f766e;--teal2:#14b8a6;--dark:#0f3f3b;--soft:#eef8f7}
+*{box-sizing:border-box}body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);margin:0;background:linear-gradient(135deg,#f7f3e8,#eef8f7)}
+.wrap{width:100%;max-width:1900px;margin:0 auto;padding:clamp(8px,1.6vw,22px);min-height:100vh}.card{background:rgba(255,253,250,.96);border:1px solid var(--line);border-radius:18px;padding:clamp(14px,2vw,24px);box-shadow:0 18px 50px rgba(31,41,55,.08);min-height:calc(100vh - 44px)}
+.head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:12px}h1{margin:0;font-size:clamp(22px,3vw,34px);color:var(--dark)}h2{color:var(--dark);margin-top:26px}.sub{color:var(--muted);margin-top:6px}.toolbar{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--teal);background:var(--teal);color:#fff;border-radius:11px;padding:.6rem .9rem;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}.btn.secondary{background:#fff;color:var(--teal)}
+.canvasBox{width:100%;height:min(78vh,920px);min-height:540px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;overflow:hidden}canvas{width:100%;height:100%;display:block}.kpirow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.kpi{border:1px solid var(--line);border-left:5px solid var(--teal2);border-radius:14px;background:#fff;padding:10px}.kpi strong{display:block;font-size:22px;color:var(--dark)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}th{background:#0f766e;color:#fff;text-align:left;padding:9px;font-size:12px}td{border-top:1px solid var(--line);padding:9px;vertical-align:top}.notice{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:12px;padding:10px;margin:12px 0}.small{font-size:12px;color:var(--muted)}
+.legend{display:grid;grid-template-columns:repeat(7,minmax(130px,1fr));gap:8px;margin:12px 0 18px}.legendItem{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px;font-size:12px;font-weight:800}.swatch{width:18px;height:18px;border-radius:6px;display:inline-block;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}.subjectTag{display:inline-block;border-radius:999px;padding:3px 8px;color:#fff;font-weight:800;font-size:11px}
+@media(max-width:1180px){.kpirow{grid-template-columns:repeat(2,1fr)}.legend{grid-template-columns:repeat(3,1fr)}}@media(max-width:780px){.kpirow{grid-template-columns:1fr}.legend{grid-template-columns:1fr}.canvasBox{height:70vh;min-height:430px}.toolbar .btn{width:100%;justify-content:center}}@media print{.toolbar{display:none}.card{box-shadow:none;border:0}.wrap{padding:0}body{background:#fff}.canvasBox,table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="card">
+<div class="head">
+<div><h1>ISO 55001:2024 Hybrid Auditoría Tool (ISO/GFMAM Elements)</h1><div class="sub" id="meta">Detailed element spider loading…</div></div>
+<div class="toolbar">
+<button class="btn" id="btnRefresh">Refresh Chart</button>
+<button class="btn secondary" id="btnSave">Guardar PNG</button>
+<a class="btn secondary" href="subject_maturity_spider.html">ISO Clause Spider</a>
+<a class="btn secondary" href="summary_report.html">Resumen Report</a>
+<a class="btn secondary" href="amip_improvement_plan.html">Generate AMIP</a>
+<a class="btn secondary" href="subject_maturity_assessment_index.html">Return to Tool</a>
+</div>
+</div>
+<div class="kpirow" id="kpis"></div>
+<div id="notice"></div>
+<div class="canvasBox"><canvas id="elementSpider"></canvas></div>
+<div class="legend" id="subjectLegend"></div>
+<h2>Element maturity profile</h2>
+<p class="sub">Scores are aggregated by each ISO/GFMAM Landscape Ed.3 element. This diagnostic view shows the lowest scoring elements first.</p>
+<table id="elementTable"><thead><tr><th>Subject Group</th><th>Element</th><th>Answered</th><th>Average</th><th>Interpretation</th></tr></thead><tbody></tbody></table>
+</div></div>
+<script>
+const SUBJECTS=[
+ {id:1,name:'Clause 4 Context of the Organisation',file:'subject_maturity_assessment_subject1_combined_questions.json'},
+ {id:2,name:'Clause 5 Leadership',file:'subject_maturity_assessment_subject2_combined_questions.json'},
+ {id:3,name:'Clause 6 Planning',file:'subject_maturity_assessment_subject3_combined_questions.json'},
+ {id:4,name:'Clause 7 Support',file:'subject_maturity_assessment_subject4_combined_questions.json'},
+ {id:5,name:'Clause 8 Operation',file:'subject_maturity_assessment_subject5_combined_questions.json'},
+ {id:6,name:'Clause 9 Performance Evaluation',file:'subject_maturity_assessment_subject6_combined_questions.json'},
+ {id:7,name:'Clause 10 Improvement',file:'subject_maturity_assessment_subject7_combined_questions.json'}
+];
+const SUBJECT_COLOURS = {
+  1: { stroke:'#ff5a1f', fill:'rgba(255,90,31,.16)' },
+  2: { stroke:'#ec008c', fill:'rgba(236,0,140,.14)' },
+  3: { stroke:'#22c80e', fill:'rgba(34,200,14,.14)' },
+  4: { stroke:'#7c3aed', fill:'rgba(124,58,237,.13)' },
+  5: { stroke:'#0284c7', fill:'rgba(2,132,199,.14)' },
+  6: { stroke:'#f59e0b', fill:'rgba(245,158,11,.15)' },
+  7: { stroke:'#0f766e', fill:'rgba(15,118,110,.16)' }
+};
+function subjectColour(id){ return SUBJECT_COLOURS[id] || { stroke:'#0f766e', fill:'rgba(15,118,110,.12)' }; }
+function renderLegend(){
+  const el=document.getElementById('subjectLegend');
+  if(!el) return;
+  el.innerHTML = SUBJECTS.map(s=>`<div class="legendItem"><span class="swatch" style="background:${subjectColour(s.id).stroke}"></span><span>${s.id}. ${esc(s.name)}</span></div>`).join('');
+}
+function esc(s){return String(s??'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));}
+function responseKey(id){return `subject${id}Responses`;}
+function getResponses(id){try{return JSON.parse(localStorage.getItem(responseKey(id))||'[]')||[]}catch(e){return[]}}
+async function getQuestions(s){
+  try{
+    const r = await fetch(s.file,{cache:'no-store'});
+    if(!r.ok) throw new Error('fetch failed');
+    return await r.json();
+  }catch(e){
+    try{return JSON.parse(localStorage.getItem(`subject${s.id}Questions`)||'[]')||[]}catch(_){return[]}
+  }
+}
+function avg(vals){const arr=vals.map(Number).filter(v=>v>0);return arr.length?arr.reduce((a,b)=>a+b,0)/arr.length:0}
+function interp(v){if(!v)return 'Not assessed'; if(v<2)return 'Reactive / fragile'; if(v<3)return 'Developing / inconsistent'; if(v<4)return 'Established / repeatable'; if(v<4.5)return 'Integrated / managed'; return 'Optimised / value-led';}
+async function buildElements(){
+  const elements=[];
+  for(const s of SUBJECTS){
+    const questions = await getQuestions(s);
+    const responses = getResponses(s.id);
+    const sourceRows = questions.length ? questions : responses;
+    const rows = sourceRows.map((q,i)=>{
+      const resp = responses[i] || {};
+      return Object.assign({}, q, resp, { rating: resp.rating || '' });
+    });
+    const grouped = {};
+    rows.forEach(r=>{
+      const el = r.element || `${s.id}.x Unclassified`;
+      if(!grouped[el]) grouped[el] = [];
+      grouped[el].push(r);
+    });
+    Object.entries(grouped).forEach(([element,rs])=>{
+      elements.push({
+        subject:s.name,
+        subjectId:s.id,
+        element,
+        answered:rs.filter(r=>Number(r.rating)>0).length,
+        total:rs.length,
+        score:Number(avg(rs.map(r=>r.rating)).toFixed(2))
+      });
+    });
+  }
+  return elements;
+}
+function shortLabel(t){return String(t).replace(/Asset Management /g,'AM ').replace(/ and /g,' & ');}
+function wrapLabel(ctx,text,x,y,maxWidth,lineHeight){const words=String(text).split(' ');let line='',lines=[];for(const word of words){const test=line?line+' '+word:word;if(ctx.measureText(test).width>maxWidth&&line){lines.push(line);line=word}else line=test}lines.push(line);lines.slice(0,3).forEach((l,i)=>ctx.fillText(l,x,y+(i-(Math.min(lines.length,3)-1)/2)*lineHeight));}
+function drawRadar(canvasId,labels,values,subjectIds){
+  const canvas=document.getElementById(canvasId),ctx=canvas.getContext('2d'),wrap=canvas.parentElement;
+  const ratio=window.devicePixelRatio||1,w=Math.max(320,wrap.clientWidth-24),h=Math.max(360,wrap.clientHeight-24);
+  canvas.width=w*ratio; canvas.height=h*ratio; ctx.setTransform(ratio,0,0,ratio,0,0); ctx.clearRect(0,0,w,h);
+  const cx=w/2,cy=h/2+18,R=Math.min(w,h)*0.31,n=Math.max(labels.length,1);
+  ctx.textAlign='center'; ctx.textBaseline='middle';
+  const ranges=[]; let start=0;
+  for(const s of SUBJECTS){ const count = subjectIds.filter(id=>Number(id)===s.id).length; if(count>0){ ranges.push({ subject:s, start, end:start+count-1 }); start += count; } }
+  ranges.forEach(range=>{ const col=subjectColour(range.subject.id); const a1=-Math.PI/2 + (range.start-0.5)*2*Math.PI/n; const a2=-Math.PI/2 + (range.end+0.5)*2*Math.PI/n; ctx.beginPath(); ctx.moveTo(cx,cy); ctx.arc(cx,cy,R+6,a1,a2,false); ctx.closePath(); ctx.fillStyle=col.fill; ctx.fill(); });
+  for(let level=5;level>=1;level--){
+    ctx.beginPath();
+    for(let i=0;i<n;i++){const a=-Math.PI/2+i*2*Math.PI/n,r=R*level/5,x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r;i?ctx.lineTo(x,y):ctx.moveTo(x,y)}
+    ctx.closePath(); ctx.fillStyle='rgba(255,255,255,.34)'; ctx.fill(); ctx.strokeStyle='rgba(15,118,110,.22)'; ctx.stroke(); ctx.fillStyle='#475569'; ctx.font='10px Arial'; ctx.fillText(String(level),cx+8,cy-R*level/5);
+  }
+  for(let i=0;i<n;i++){
+    const sid=Number(subjectIds[i])||0, col=subjectColour(sid); const a=-Math.PI/2+i*2*Math.PI/n;
+    ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(cx+Math.cos(a)*R,cy+Math.sin(a)*R); ctx.strokeStyle=col.stroke; ctx.globalAlpha=.33; ctx.lineWidth=1.1; ctx.stroke(); ctx.globalAlpha=1;
+    ctx.fillStyle=col.stroke; ctx.font=n>30?'9px Arial':'10px Arial'; const lx=cx+Math.cos(a)*(R+98),ly=cy+Math.sin(a)*(R+64); wrapLabel(ctx,labels[i],lx,ly,n>30?92:112,10);
+  }
+  ctx.beginPath(); values.forEach((v,i)=>{const a=-Math.PI/2+i*2*Math.PI/n,r=R*Math.max(0,Math.min(5,Number(v)||0))/5,x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r;i?ctx.lineTo(x,y):ctx.moveTo(x,y)}); ctx.closePath(); ctx.fillStyle='rgba(15,118,110,.16)'; ctx.fill();
+  for(let i=0;i<n;i++){ const j=(i+1)%n; const a1=-Math.PI/2+i*2*Math.PI/n, r1=R*Math.max(0,Math.min(5,Number(values[i])||0))/5; const a2=-Math.PI/2+j*2*Math.PI/n, r2=R*Math.max(0,Math.min(5,Number(values[j])||0))/5; ctx.beginPath(); ctx.moveTo(cx+Math.cos(a1)*r1, cy+Math.sin(a1)*r1); ctx.lineTo(cx+Math.cos(a2)*r2, cy+Math.sin(a2)*r2); ctx.strokeStyle=subjectColour(Number(subjectIds[i])||0).stroke; ctx.lineWidth=2.6; ctx.stroke(); }
+  values.forEach((v,i)=>{ const a=-Math.PI/2+i*2*Math.PI/n,r=R*Math.max(0,Math.min(5,Number(v)||0))/5,x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r; const col=subjectColour(Number(subjectIds[i])||0).stroke; ctx.beginPath();ctx.arc(x,y,3.8,0,Math.PI*2);ctx.fillStyle=col;ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.2;ctx.stroke(); });
+}
+async function render(){
+  try{
+    const rows = await buildElements();
+    const labels = rows.map(r=>shortLabel(r.element));
+    const values = rows.map(r=>r.score);
+    const subjectIds = rows.map(r=>r.subjectId);
+    renderLegend();
+    drawRadar('elementSpider',labels,values,subjectIds);
+    const answered=rows.reduce((a,r)=>a+r.answered,0), total=rows.reduce((a,r)=>a+r.total,0), scored=rows.filter(r=>r.score>0);
+    const overall=avg(rows.map(r=>r.score));
+    document.getElementById('meta').textContent=`Updated ${new Date().toLocaleString()} • ${rows.length} ISO/GFMAM elements • detailed diagnostic spider`;
+    document.getElementById('kpis').innerHTML=`<div class="kpi"><strong>${rows.length}</strong><span>ISO/GFMAM elements</span></div><div class="kpi"><strong>${overall.toFixed(2)}</strong><span>Average element maturity</span></div><div class="kpi"><strong>${answered}/${total}</strong><span>Questions answered</span></div><div class="kpi"><strong>${scored.length}</strong><span>Elements scored</span></div>`;
+    document.querySelector('#elementTable tbody').innerHTML=rows.slice().sort((a,b)=>a.score-b.score||a.element.localeCompare(b.element)).map(r=>`<tr><td><span class="subjectTag" style="background:${subjectColour(r.subjectId).stroke}">${r.subjectId}. ${esc(r.subject)}</span></td><td><strong>${esc(r.element)}</strong></td><td>${r.answered}/${r.total}</td><td>${r.score.toFixed(2)}</td><td>${interp(r.score)}</td></tr>`).join('');
+    document.getElementById('notice').innerHTML = answered ? '' : '<div class="notice">No assessment responses were found. The chart is showing all ISO/GFMAM elements with zero scores. Return to the tool, complete ratings, then refresh this page.</div>';
+  }catch(err){
+    document.getElementById('notice').innerHTML = `<div class="notice"><strong>Element spider failed to load.</strong><br>${esc(err.message||err)}</div>`;
+    console.error(err);
+  }
+}
+document.getElementById('btnRefresh').onclick=render;
+document.getElementById('btnSave').onclick=()=>{const a=document.createElement('a');a.href=document.getElementById('elementSpider').toDataURL('image/png');a.download=`AM24Seven-Element-Maturity-Spider-${new Date().toISOString().slice(0,10)}.png`;a.click();};
+let resizeTimer=null; window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(render,150);});
+render();
+</script>
+<script src="site_hardening.js"></script>
+<script src="ai_advisor.js"></script>
+</body>
+</html>

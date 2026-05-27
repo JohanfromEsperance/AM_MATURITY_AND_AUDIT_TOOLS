@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>AM8760 Summary Informe</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f9f9f9;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background: #003366;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #eef5ff;
+    }
+    #radarChart {
+      margin-top: 20px;
+      max-width: 100%;
+      max-height: 400px;
+    }
+    .actions {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:20;background:#fffdfa;border-bottom:1px solid #d7dee8;padding:10px;text-align:center"><a href="amip_improvement_plan.html" style="display:inline-block;border:1px solid #0f766e;background:#0f766e;color:#fff;border-radius:10px;padding:8px 12px;text-decoration:none;font-weight:800">Generar AMIP</a> <a href="subject_maturity_assessment_index.html" style="display:inline-block;border:1px solid #0f766e;background:#fff;color:#0f766e;border-radius:10px;padding:8px 12px;text-decoration:none;font-weight:800">Return to Tool</a></div>
+<div class="container">
+<h2 style="text-align:center;">AM8760 Summary Informe</h2>
+<table id="summaryTable">
+<thead>
+<tr>
+<th>Subject</th>
+<th>Preguntas</th>
+<th>Answered</th>
+<th>Average Rating</th>
+<th>Finalización (%)</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+<div class="actions">
+<button onclick="loadRadarChart()">📊 Generate Spider Chart</button>
+</div>
+<canvas id="radarChart"></canvas>
+</div>
+<script src="radar_chart.js"></script>
+<script>
+    function loadSummaryTable() {
+      const tbody = document.querySelector("#summaryTable tbody");
+      tbody.innerHTML = "";
+
+      for (let i = 1; i <= 7; i++) {
+        let data = [];
+        try {
+          data = JSON.parse(localStorage.getItem(`subject${i}Responses`)) || [];
+        } catch (e) {
+          console.error("Invalid JSON for subject " + i, e);
+        }
+
+        if (data.length === 0) continue;
+
+        const answered = data.filter(r => r.rating).length;
+        const total = data.length;
+        const ratingSum = data.reduce((sum, r) => sum + parseInt(r.rating || 0), 0);
+        const avg = answered ? (ratingSum / total).toFixed(2) : "0.00";
+        const percent = ((answered / total) * 100).toFixed(0);
+
+        const row = document.createElement("tr");
+        row.innerHTML = `
+          <td>Subject ${i}</td>
+          <td>${total}</td>
+          <td>${answered}</td>
+          <td>${avg}</td>
+          <td>${percent}%</td>
+        `;
+        tbody.appendChild(row);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", loadSummaryTable);
+  </script>
+<script src="site_hardening.js"></script>
+<script src="ai_advisor.js"></script>
+</body>
+</html>

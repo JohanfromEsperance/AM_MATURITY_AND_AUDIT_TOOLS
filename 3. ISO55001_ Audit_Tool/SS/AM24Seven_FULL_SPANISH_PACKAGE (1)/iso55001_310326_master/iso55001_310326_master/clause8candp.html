@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Cláusula 8 — Operación (ISO 55001) — Context &amp; Purpose</title>
+<style>
+  :root{
+    /* Match site theme */
+    --cream:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --chip:#f3f4f6; --chip2:#eceef1;
+    --maxw:1480px; --content:90vw;
+
+    /* Type scale */
+    --fs-base:clamp(13px,1.2vw,15px);
+    --fs-h1:clamp(18px,2.2vw,22px);
+    --fs-h2:clamp(15px,1.8vw,18px);
+    --fs-meta:clamp(11px,1.05vw,12px);
+  }
+  *{box-sizing:border-box}
+  html,body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+  body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+
+  .wrap{width:min(100%,var(--content),var(--maxw)); margin:0 auto; padding:14px 16px 24px}
+  .topbar{
+    position:sticky; top:0; z-index:5; display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+    background:var(--cream); border-bottom:1px solid var(--line); padding:8px 0 10px;
+  }
+  .btn{appearance:none; border:1px solid var(--line); background:var(--chip); color:var(--ink);
+       padding:8px 12px; border-radius:10px; cursor:pointer}
+  .btn:hover{background:var(--chip2)}
+  .btn.danger{background:#ffecec; border-color:#ef9a9a}
+  .btn.print{background:#eef1ff; border-color:#b6c3ff}
+  .pill{display:inline-block; background:#fafafa; border:1px solid var(--line);
+        color:var(--muted); padding:6px 10px; border-radius:999px; font-size:var(--fs-meta)}
+
+  h1{font-size:var(--fs-h1); margin:10px 0 12px}
+  h2{font-size:var(--fs-h2); margin:10px 0 8px}
+  p{margin:8px 0; color:#374151}
+  ul{margin:6px 0 6px 18px}
+  li{margin:4px 0}
+
+  /* Accordion */
+  .acc{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel); margin:12px 0}
+  .acc + .acc{margin-top:10px}
+  .acc-h{
+    width:100%; text-align:left; background:var(--panel); border:0; border-bottom:1px solid var(--line);
+    display:flex; gap:10px; align-items:center; padding:12px 14px; cursor:pointer; font-weight:700; font-size:var(--fs-h2)
+  }
+  .acc-h:focus{outline:2px solid var(--chip2)}
+  .acc-h .tag{font-size:var(--fs-meta); color:var(--muted); font-weight:600; margin-left:auto}
+  .acc-c{padding:12px 14px; display:none}
+  .acc.open .acc-c{display:block}
+  .acc.open .acc-h{background:#fafafa}
+
+  .grid{display:grid; gap:12px}
+  .callout{border:1px dashed var(--line); border-radius:10px; padding:10px; background:#fff}
+  .note{color:var(--muted); font-size:var(--fs-meta)}
+
+  @media print{
+    .topbar{display:none!important}
+    body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+    .acc-c{display:block!important}
+    .acc-h{background:#fff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="topbar">
+<button class="btn" id="expandAll">Expand all</button>
+<button class="btn" id="collapseAll">Collapse all</button>
+<button class="btn print" id="printBtn">Print</button>
+<button class="btn danger" id="closeBtn">Close</button>
+<span class="pill">Cláusula 8 — Operación (ISO 55001:2024)</span>
+</div>
+<h1>Cláusula 8 — Operación</h1>
+<p class="note">This Context &amp; Purpose panel frames the execution layer of the AMS: operational planning &amp; control, change management, control of external providers, and asset performance management. Guía paraphrases ISO 55002 and maps to GFMAM subjects for cross-framework alignment. :contentReference[oaicite:1]{index=1}</p>
+ 1) Cláusula Overview 
+<section class="acc">
+<button class="acc-h">
+      1) Cláusula Overview
+      <span class="tag">Operaciónal Control • MoC • External Providers • Performance</span>
+</button>
+<div class="acc-c">
+<p>Cláusula 8 translates leadership direction (Cláusula 5) and risk-based plans (Cláusula 6) into day-to-day actions that produce safe, reliable, and cost-effective asset performance. It defines how operations are planned, controlled, changed, and measured. :contentReference[oaicite:2]{index=2}</p>
+</div>
+</section>
+<!-- 2) Purpose -->
+<section class="acc">
+<button class="acc-h">
+      2) Purpose of Cláusula 8
+      <span class="tag">Consistent Delivery • Risk Control • Alignment to Objectives</span>
+</button>
+<div class="acc-c">
+<ul>
+<li>Establish consistent operational processes and controls to deliver lifecycle plans. :contentReference[oaicite:3]{index=3}</li>
+<li>Manage operational and lifecycle risks proactively and transparently. :contentReference[oaicite:4]{index=4}</li>
+<li>Ensure external providers contribute to AMS outcomes and compliance. :contentReference[oaicite:5]{index=5}</li>
+<li>Use condition, reliability, and performance insights to steer actions. :contentReference[oaicite:6]{index=6}</li>
+</ul>
+</div>
+</section>
+<!-- 3) Sub-clauses & Best-practice Indicators -->
+<section class="acc">
+<button class="acc-h">
+      3) Sub-clause Detail &amp; Best-Practice Indicators
+      <span class="tag">8.1 • 8.2 • 8.3 • 8.4</span>
+</button>
+<div class="acc-c">
+<div class="grid">
+<div class="callout" id="8-1">
+<h2>8.1 Operaciónal Planificación and Control</h2>
+<p><strong>Intent:</strong> Execute activities through planned, standardised processes aligned with AMS/SAMP/AMPs. :contentReference[oaicite:7]{index=7}</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Define operational processes, resources, and control mechanisms; integrate risk assessment and lifecycle planning; maintain documented procedures; standardise execution across teams. :contentReference[oaicite:8]{index=8}</p>
+<ul>
+<li>Documented procedures for operations, maintenance, inspections, and lifecycle interventions. :contentReference[oaicite:9]{index=9}</li>
+<li>Work planning/scheduling aligned to criticality and risk; WOs integrated in CMMS/EAM. :contentReference[oaicite:10]{index=10}</li>
+<li>Operaciónal risk assessments for key tasks; clear escalation triggers. :contentReference[oaicite:11]{index=11}</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Groups 4 &amp; 3 — O&amp;M, Process Control, Asset Performance Management, Risk Management.</p>
+</div>
+<div class="callout" id="8-2">
+<h2>8.2 Management of Change (MoC)</h2>
+<p><strong>Intent:</strong> Evaluate, approve, control, and verify changes to assets, operations, processes, systems, or organisation. :contentReference[oaicite:12]{index=12}</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Assess impacts on performance, risk, compliance, resources, competence, and stakeholders; document approvals, communication, implementation, and post-change evaluation. :contentReference[oaicite:13]{index=13}</p>
+<ul>
+<li>Formal MoC procedure linked to risk management; cross-functional reviews. :contentReference[oaicite:14]{index=14}</li>
+<li>Changes recorded in MoC register or CMMS/EAM; training and comms completed pre-go-live. :contentReference[oaicite:15]{index=15}</li>
+<li>Post-implementation review confirming effectiveness; unintended effects captured. :contentReference[oaicite:16]{index=16}</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Groups 4 &amp; 3 — Management of Change, Governance, Risk Control.</p>
+</div>
+<div class="callout" id="8-3">
+<h2>8.3 Management of Externally Provided Processes, Products, and Services</h2>
+<p><strong>Intent:</strong> Ensure contractors and suppliers meet AMS requirements and support AM objectives. :contentReference[oaicite:17]{index=17}</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Define requirements, performance expectations, qualification checks, control of outsourced processes, and verification/traceability integrated with AMS controls. :contentReference[oaicite:18]{index=18}</p>
+<ul>
+<li>Supplier qualification/competency criteria; contracted service levels aligned to AM objectives. :contentReference[oaicite:19]{index=19}</li>
+<li>KPIs and reviews for contractors; audits/compliance checks evidenced. :contentReference[oaicite:20]{index=20}</li>
+<li>Outsourced activities integrated and traceable in CMMS/EAM; subcontractor control in place. :contentReference[oaicite:21]{index=21}</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Groups 6 &amp; 4 — Contract &amp; Supplier Management, Performance Monitoring, Compliance Assurance.</p>
+</div>
+<div class="callout" id="8-4">
+<h2>8.4 Management of Asset Performance</h2>
+<p><strong>Intent:</strong> Monitor, analyse, and control asset condition, reliability, and risk to achieve objectives. :contentReference[oaicite:22]{index=22}</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Use structured performance analysis, condition monitoring, reliability engineering (e.g., RCM, FMEA, RCA), and forecasting; align with KPIs, lifecycle models, and risk-based decisions. :contentReference[oaicite:23]{index=23}</p>
+<ul>
+<li>KPIs for availability, reliability, utilisation, cost, and risk; dashboards integrated with CMMS/EAM. :contentReference[oaicite:24]{index=24}</li>
+<li>Condition monitoring (manual/sensor-based); predictive techniques (vibration, oil, thermography, SCADA). :contentReference[oaicite:25]{index=25}</li>
+<li>Reliability tools applied (RCM, FMEA, RCA, Weibull); actions tracked to closure. :contentReference[oaicite:26]{index=26}</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Groups 4 &amp; 5 — Asset Performance Management, Condition Evaluación, Reliability Engineering, Predictive Analysis.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4) Best-practice conformance profile -->
+<section class="acc">
+<button class="acc-h">
+      4) Best-Practice Conformance Profile (Panel Summary)
+      <span class="tag">Conforme • Partial • Non-conforming</span>
+</button>
+<div class="acc-c">
+<h2>Conforme organisations</h2>
+<ul>
+<li>Controlled operational processes; integrated planning, scheduling, and risk control. :contentReference[oaicite:27]{index=27}</li>
+<li>Robust MoC with pre-change evaluation and post-change verification. :contentReference[oaicite:28]{index=28}</li>
+<li>External providers governed via qualification, KPIs, and audits; integration with AMS. :contentReference[oaicite:29]{index=29}</li>
+<li>Strong performance analytics and predictive insights embedded in operations. :contentReference[oaicite:30]{index=30}</li>
+</ul>
+<h2>Partially conforming organisations</h2>
+<ul>
+<li>Operaciónal processes documented but inconsistently applied; risk treatment uneven. :contentReference[oaicite:31]{index=31}</li>
+<li>MoC exists but is not consistently followed or verified. :contentReference[oaicite:32]{index=32}</li>
+<li>Contractor control inconsistent; performance data incomplete or under-analysed. :contentReference[oaicite:33]{index=33}</li>
+</ul>
+<h2>Non-conforming organisations</h2>
+<ul>
+<li>No operational planning or controls; changes uncontrolled. :contentReference[oaicite:34]{index=34}</li>
+<li>No oversight of external providers; no performance monitoring or KPIs. :contentReference[oaicite:35]{index=35}</li>
+</ul>
+</div>
+</section>
+<p class="note">Use this page with Cláusula-8 audit questions to validate execution discipline across operations, MoC, external provider control, and asset performance management. :contentReference[oaicite:36]{index=36}</p>
+</div>
+<script>
+/* ---------- Accordion behaviours ---------- */
+function setOpen(el, open){ el.classList.toggle('open', !!open); }
+function expandAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,true)); emitHeightSoon(); }
+function collapseAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,false)); emitHeightSoon(); }
+
+document.getElementById('expandAll').onclick=expandAll;
+document.getElementById('collapseAll').onclick=collapseAll;
+document.getElementById('printBtn').onclick=()=>window.print();
+document.getElementById('closeBtn').onclick=()=>postParent({type:'summary:close'});
+
+/* ---------- Parent messaging for fit ---------- */
+function postParent(p){ try{ window.parent && window.parent!==window && window.parent.postMessage(p,'*'); }catch(e){} }
+function emitHeight(){
+  const h=Math.max(720,
+    document.body.scrollHeight, document.documentElement.scrollHeight,
+    document.body.offsetHeight, document.documentElement.offsetHeight);
+  postParent({type:'summary:height', h});
+}
+let emitTimer=null;
+function emitHeightSoon(){ clearTimeout(emitTimer); emitTimer=setTimeout(emitHeight, 40); }
+window.addEventListener('resize', emitHeightSoon);
+if(document.fonts && document.fonts.ready){ document.fonts.ready.then(emitHeightSoon); }
+new ResizeObserver(emitHeightSoon).observe(document.body);
+
+/* ---------- Init ---------- */
+(function init(){
+  const accs=[...document.querySelectorAll('.acc')];
+
+  // Default: all sections closed on load
+  accs.forEach(a => setOpen(a, false));
+
+  // Toggle with "one open at a time" behaviour
+  document.querySelectorAll('.acc-h').forEach(h => h.addEventListener('click', () => {
+    const a = h.parentElement;
+    const isOpen = a.classList.contains('open');
+
+    // Close all first
+    accs.forEach(x => setOpen(x, false));
+
+    // If the clicked one was previously closed, open it; if it was open, leave all closed
+    if (!isOpen) {
+      setOpen(a, true);
+    }
+
+    emitHeightSoon();
+  }));
+
+  postParent({type:'summary:ready'});
+  emitHeightSoon();
+})();
+
+</script>
+</body>
+</html>

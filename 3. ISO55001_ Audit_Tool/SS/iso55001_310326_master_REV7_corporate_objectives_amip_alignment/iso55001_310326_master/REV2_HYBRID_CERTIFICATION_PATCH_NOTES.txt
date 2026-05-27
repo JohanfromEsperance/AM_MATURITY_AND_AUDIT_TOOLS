@@ -1,0 +1,25 @@
+AM24Seven ISO 55001:2024 Hybrid Audit Tool - REV2 Certification Patch
+
+Patch scope:
+1. AMIP report table wrapping improved.
+   - Element, question, artefact, action, owner and comments columns now wrap inside table width.
+   - Select controls now fit column width.
+   - Long words and long ISO/evidence text no longer overflow out of table cells.
+
+2. Certification outcome selector added to every question.
+   - C - Conforming
+   - PC - Partial conforming
+   - NC - Not conforming
+   - Maturity scoring remains separate from certification outcome.
+
+3. New Certification Audit Outcome Report added.
+   - certification_audit_report.html
+   - Groups findings into NC, PC and C sections.
+   - Includes dashboard KPIs, report inputs, save/load snapshot, CSV export, PDF export and return navigation.
+
+4. Navigation updated.
+   - Main top toolbar includes Certification Report button.
+   - Left navigation includes Certification Audit Report.
+   - AMIP toolbar links to Certification Audit Report.
+
+Open subject_maturity_assessment_index.html with VS Code Live Server.

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Clause 10 — Improvement (ISO 55001) — Context &amp; Purpose</title>
+<style>
+  :root{
+    /* Site theme (cream + greyscale) */
+    --cream:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --chip:#f3f4f6; --chip2:#eceef1;
+    --maxw:1480px; --content:90vw;
+
+    /* Type scale */
+    --fs-base:clamp(13px,1.2vw,15px);
+    --fs-h1:clamp(18px,2.2vw,22px);
+    --fs-h2:clamp(15px,1.8vw,18px);
+    --fs-meta:clamp(11px,1.05vw,12px);
+  }
+  *{box-sizing:border-box}
+  html,body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+  body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+
+  .wrap{width:min(100%,var(--content),var(--maxw)); margin:0 auto; padding:14px 16px 24px}
+  .topbar{
+    position:sticky; top:0; z-index:5; display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+    background:var(--cream); border-bottom:1px solid var(--line); padding:8px 0 10px;
+  }
+
+  .btn{appearance:none; border:1px solid var(--line); background:var(--chip); color:var(--ink);
+       padding:8px 12px; border-radius:10px; cursor:pointer}
+  .btn:hover{background:var(--chip2)}
+  .btn.danger{background:#ffecec; border-color:#ef9a9a}
+  .btn.print{background:#eef1ff; border-color:#b6c3ff}
+  .pill{display:inline-block; background:#fafafa; border:1px solid var(--line);
+        color:var(--muted); padding:6px 10px; border-radius:999px; font-size:var(--fs-meta)}
+
+  h1{font-size:var(--fs-h1); margin:10px 0 12px}
+  h2{font-size:var(--fs-h2); margin:10px 0 8px}
+  p{margin:8px 0; color:#374151}
+  ul{margin:6px 0 6px 18px}
+  li{margin:4px 0}
+
+  /* Accordion */
+  .acc{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel); margin:12px 0}
+  .acc + .acc{margin-top:10px}
+  .acc-h{
+    width:100%; text-align:left; background:var(--panel); border:0; border-bottom:1px solid var(--line);
+    display:flex; gap:10px; align-items:center; padding:12px 14px; cursor:pointer; font-weight:700; font-size:var(--fs-h2)
+  }
+  .acc-h:focus{outline:2px solid var(--chip2)}
+  .acc-h .tag{font-size:var(--fs-meta); color:var(--muted); font-weight:600; margin-left:auto}
+  .acc-c{padding:12px 14px; display:none}
+  .acc.open .acc-c{display:block}
+  .acc.open .acc-h{background:#fafafa}
+
+  .grid{display:grid; gap:12px}
+  .callout{border:1px dashed var(--line); border-radius:10px; padding:10px; background:#fff}
+  .note{color:var(--muted); font-size:var(--fs-meta)}
+
+  @media print{
+    .topbar{display:none!important}
+    body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+    .acc-c{display:block!important}
+    .acc-h{background:#fff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="topbar">
+<button class="btn" id="expandAll">Expand all</button>
+<button class="btn" id="collapseAll">Collapse all</button>
+<button class="btn print" id="printBtn">Print</button>
+<button class="btn danger" id="closeBtn">Cerrar</button>
+<span class="pill">Clause 10 — Improvement (ISO 55001:2024)</span>
+</div>
+<h1>Clause 10 — Improvement</h1>
+<p class="note">
+    This Context &amp; Purpose panel covers the AMS improvement engine: general improvement, nonconformity &amp; corrective action, and predictive action (new emphasis in ISO 55001:2024). Guía below paraphrases ISO 55002 and maps to GFMAM subjects for cross-framework alignment. :contentReference[oaicite:1]{index=1}
+  </p>
+<!-- 1) Clause Overview -->
+<section class="acc">
+<button class="acc-h">
+      1) Clause Overview
+      <span class="tag">Continual Improvement • NC &amp; CA • Predictive Action</span>
+</button>
+<div class="acc-c">
+<p>Clause 10 establishes how the organisation learns from problems, prevents recurrence, anticipates potential issues, and continually uplifts AMS maturity and asset performance. It closes the loop between performance evaluation (Clause 9) and planning/operation (Clauses 6–8) by converting insight into sustained improvement. :contentReference[oaicite:2]{index=2}</p>
+</div>
+</section>
+<!-- 2) Purpose -->
+<section class="acc">
+<button class="acc-h">
+      2) Purpose of Clause 10
+      <span class="tag">Learning • Prevention • Evolution</span>
+</button>
+<div class="acc-c">
+<ul>
+<li>Identify and implement improvement opportunities across AMS and lifecycle delivery.</li>
+<li>Detect, analyse, correct, and verify nonconformities to prevent recurrence.</li>
+<li>Apply predictive actions to prevent potential nonconformities using data/analytics.</li>
+<li>Demonstrate closed-loop learning and enhancement across SAMP, AMPs, and governance.</li>
+</ul>
+</div>
+</section>
+<!-- 3) Sub-clauses & Best-practice Indicators -->
+<section class="acc">
+<button class="acc-h">
+      3) Sub-clause Detail &amp; Best-Practice Indicators
+      <span class="tag">10.1 • 10.2 • 10.3</span>
+</button>
+<div class="acc-c">
+<div class="grid">
+<div class="callout" id="10-1">
+<h2>10.1 General Improvement</h2>
+<p><strong>Intent:</strong> Identify and implement opportunities for continual improvement of AMS, processes, and outcomes.</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Establish mechanisms to detect/evaluate improvements (performance analysis, audits, risk reviews, stakeholder input, lessons learned, innovation) and integrate them into planning and decision-making. :contentReference[oaicite:8]{index=8}</p>
+<p><strong>Best-practice indicators:</strong></p>
+<ul>
+<li>Documented CI framework with clear intake, prioritisation, and governance. </li>
+<li>Improvements linked to KPI/risk insights; embedded into SAMP/AMP updates.</li>
+<li>Evidencia of implementation and periodic effectiveness review.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Groups 7 &amp; 3 — Continuous Improvement, Desempeño Monitoring, Lessons Learned, Gobernanza.</p>
+</div>
+<div class="callout" id="10-2">
+<h2>10.2 Nonconformity and Corrective Action</h2>
+<p><strong>Intent:</strong> Ensure nonconformities are identified, recorded, analysed, corrected, and prevented from recurring.</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Use structured processes for NC capture, root-cause analysis, action planning, implementation, and verification; link sources (audits, incidents, risk trends, performance deviations) into one managed pipeline. :contentReference[oaicite:14]{index=14}</p>
+<p><strong>Best-practice indicators:</strong></p>
+<ul>
+<li>Formal NC management workflow and categorisation taxonomy.</li>
+<li>Consistent RCA tools (5-Why, fishbone, fault tree); actions tracked to closure.</li>
+<li>Effectiveness verification evidenced; trends analysed for systemic issues.</li>
+<li>Insights feed planning, risk registers, training, and standards updates.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Groups 6 &amp; 7 — Compliance &amp; Assurance, Root Cause Analysis, Corrective Action, Monitoring &amp; Review. </p>
+</div>
+<div class="callout" id="10-3">
+<h2>10.3 Predictive Action (ISO 55001:2024 emphasis)</h2>
+<p><strong>Intent:</strong> Proactively identify and implement actions to prevent potential nonconformities before they occur.</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Apply predictive/analytical methods and historical data (condition monitoring, reliability models, statistical analysis, modelling) to detect emerging failures or deviations early; integrate with risk/planning/performance processes. :contentReference[oaicite:21]{index=21}</p>
+<p><strong>Best-practice indicators:</strong></p>
+<ul>
+<li>Predictive analytics in use (sensor/SCADA data, degradation models, ML where appropriate).</li>
+<li>Forecast-based interventions scheduled; predictive triggers in CMMS/EAM workflows.</li>
+<li>Documented evidence of avoided NCs via predictive action.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Groups 4, 5, 7 — Asset Desempeño Management, Datos &amp; Information Quality, Predictive Analysis, Continuous Improvement.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4) Best-practice conformance profile -->
+<section class="acc">
+<button class="acc-h">
+      4) Best-Practice Conformance Profile (Panel Resumen)
+      <span class="tag">Conforming • Partial • Non-conforming</span>
+</button>
+<div class="acc-c">
+<h2>Conforming organisations</h2>
+<ul>
+<li>Embedded culture of improvement/innovation; structured CI pipeline.</li>
+<li>Robust NC management with evidenced RCA, action closure, and effectiveness checks.</li>
+<li>Predictive insights routinely steer plans/operations; feedback loops visible in SAMP/AMP, risk register, and KPIs.</li>
+</ul>
+<h2>Partially conforming organisations</h2>
+<ul>
+<li>Improvements reactive or isolated; RCA incomplete; actions not tracked to closure. </li>
+<li>Predictive tools exist but are under-utilised; weak integration with planning.</li>
+</ul>
+<h2>Non-conforming organisations</h2>
+<ul>
+<li>No structured improvement process; NCs undocumented or ignored; no predictive capability. :contentReference[oaicite:31]{index=31}</li>
+</ul>
+</div>
+</section>
+<p class="note">Use this page with Clause-10 audit questions to test the organisation’s ability to learn, correct, and anticipate — converting evidence into sustainable performance uplift. :contentReference[oaicite:32]{index=32}</p>
+</div>
+<script>
+/* ---------- Accordion behaviours ---------- */
+function setOpen(el, open){ el.classList.toggle('open', !!open); }
+function expandAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,true)); emitHeightSoon(); }
+function collapseAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,false)); emitHeightSoon(); }
+
+document.getElementById('expandAll').onclick=expandAll;
+document.getElementById('collapseAll').onclick=collapseAll;
+document.getElementById('printBtn').onclick=()=>window.print();
+document.getElementById('closeBtn').onclick=()=>postParent({type:'summary:close'});
+
+/* ---------- Parent messaging for fit ---------- */
+function postParent(p){ try{ window.parent && window.parent!==window && window.parent.postMessage(p,'*'); }catch(e){} }
+function emitHeight(){
+  const h=Math.max(720,
+    document.body.scrollHeight, document.documentElement.scrollHeight,
+    document.body.offsetHeight, document.documentElement.offsetHeight);
+  postParent({type:'summary:height', h});
+}
+let emitTimer=null;
+function emitHeightSoon(){ clearTimeout(emitTimer); emitTimer=setTimeout(emitHeight, 40); }
+window.addEventListener('resize', emitHeightSoon);
+if(document.fonts && document.fonts.ready){ document.fonts.ready.then(emitHeightSoon); }
+new ResizeObserver(emitHeightSoon).observe(document.body);
+
+/* ---------- Init ---------- */
+(function init(){
+  const accs=[...document.querySelectorAll('.acc')];
+
+  // Default: all sections closed on load
+  accs.forEach(a => setOpen(a, false));
+
+  // Toggle with "one open at a time" behaviour
+  document.querySelectorAll('.acc-h').forEach(h => h.addEventListener('click', () => {
+    const a = h.parentElement;
+    const isOpen = a.classList.contains('open');
+
+    // Close all first
+    accs.forEach(x => setOpen(x, false));
+
+    // If the clicked one was previously closed, open it; if it was open, leave all closed
+    if (!isOpen) {
+      setOpen(a, true);
+    }
+
+    emitHeightSoon();
+  }));
+
+  postParent({type:'summary:ready'});
+  emitHeightSoon();
+})();
+
+</script>
+</body>
+</html>

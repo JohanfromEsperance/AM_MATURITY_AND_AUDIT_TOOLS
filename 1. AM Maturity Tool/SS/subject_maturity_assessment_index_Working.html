@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AM8760 Audit Assessment</title>
+  <link rel="stylesheet" href="subject_maturity_assessment_style.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Lexend Sans', sans-serif;
+    }
+    header {
+      background: #003366;
+      color: white;
+      padding: 10px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav {
+      background: #005b99;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      position: sticky;
+      top: 60px;
+      z-index: 999;
+    }
+    #sub-header {
+      background: #e6f2ff;
+      text-align: center;
+      padding: 10px;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      position: sticky;
+      top: 108px;
+      z-index: 998;
+    }
+    #main-content {
+      padding: 20px;
+    }
+    button {
+      padding: 8px 12px;
+      border: none;
+      background: #007acc;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #005f99;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AM8760 Audit Maturity Assessment</h1>
+  </header>
+  <nav>
+    <button onclick="loadSubject(1)">Subject 1</button>
+    <button onclick="loadSubject(2)">Subject 2</button>
+    <button onclick="loadSubject(3)">Subject 3</button>
+    <button onclick="loadSubject(4)">Subject 4</button>
+    <button onclick="loadSubject(5)">Subject 5</button>
+    <button onclick="loadSubject(6)">Subject 6</button>
+    <button onclick="loadSubject(7)">Subject 7</button>
+  </nav>
+  <div id="sub-header">
+    <span id="progress-1">Subject 1: 0%</span>
+    <span id="progress-2">Subject 2: 0%</span>
+    <span id="progress-3">Subject 3: 0%</span>
+    <span id="progress-4">Subject 4: 0%</span>
+    <span id="progress-5">Subject 5: 0%</span>
+    <span id="progress-6">Subject 6: 0%</span>
+    <span id="progress-7">Subject 7: 0%</span>
+  </div>
+  <main id="main-content"></main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="subject_maturity_assessment_script.js"></script>
+</body>
+</html>

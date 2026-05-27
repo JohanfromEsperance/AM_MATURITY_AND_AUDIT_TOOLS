@@ -1,0 +1,42 @@
+{
+  "appTitle": "AM24Seven Herramienta Híbrida de Auditoría ISO 55001:2024",
+  "subtitle": "Evaluación de madurez, evidencia, certificación y plan de mejora AMIP en español latinoamericano.",
+  "buttons": {
+    "new": "Nuevo",
+    "save": "Guardar",
+    "load": "Cargar",
+    "summary": "Informe Resumen",
+    "cert": "Informe de Certificación",
+    "amip": "Generar AMIP",
+    "subjectSpider": "Radar por Cláusula",
+    "elementSpider": "Radar por Elemento",
+    "csv": "Exportar CSV",
+    "pdf": "Exportar PDF",
+    "home": "Inicio",
+    "objectives": "Objetivos Corporativos"
+  },
+  "maturity": [
+    "1 - Reactivo / No Conforme",
+    "2 - En Desarrollo / Parcialmente Conforme",
+    "3 - Establecido / Conforme",
+    "4 - Integrado / Gestionado",
+    "5 - Optimizado / Orientado al Valor"
+  ],
+  "certOptions": [
+    "C - Conforme",
+    "PC - Parcialmente Conforme",
+    "NC - No Conforme"
+  ],
+  "themes": [
+    "seguridad",
+    "riesgo",
+    "cumplimiento",
+    "desempeño",
+    "confiabilidad",
+    "costo",
+    "datos",
+    "personas",
+    "sostenibilidad",
+    "valor para partes interesadas"
+  ]
+}

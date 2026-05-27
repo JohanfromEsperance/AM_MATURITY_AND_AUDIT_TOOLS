@@ -1,0 +1,362 @@
+<!-- 
+YOAST SEO SETUP
+Focus keyphrase: ISO 55001:2024 Hybrid Audit Tool
+Keyphrase synonyms: ISO 55001 audit tool, ISO 55001:2024 audit, asset management audit tool, hybrid asset management audit, AM24Seven audit tool
+SEO title: ISO 55001:2024 Hybrid Audit Tool | AM24Seven REV2
+Slug: iso-55001-2024-hybrid-audit-tool
+Meta description: Launching the AM24Seven ISO 55001:2024 Hybrid Audit Tool with C/PC/NC audit outcomes, GFMAM maturity overlay, AMIP reporting and evidence-based assurance.
+Social title: New ISO 55001:2024 Hybrid Audit Tool for Asset Management Assurance
+Social description: The Asset Academy launches the AM24Seven REV2 Hybrid Audit Tool, combining ISO 55001:2024 certification outcomes with GFMAM maturity insight and AMIP improvement reporting.
+Recommended excerpt: A practical release article introducing the AM24Seven ISO 55001:2024 Hybrid Audit Tool and its new certification, maturity and improvement reporting capability.
+-->
+
+<article class="aa-blog-launch" id="iso-55001-2024-hybrid-audit-tool">
+  <style>
+    .aa-blog-launch{
+      --aa-teal:#0f766e;
+      --aa-teal-dark:#0b5f59;
+      --aa-ink:#111827;
+      --aa-body:#253047;
+      --aa-muted:#64748b;
+      --aa-line:#d8e2e6;
+      --aa-soft:#f8fafc;
+      --aa-soft2:#eef7f6;
+      --aa-cream:#fbfaf6;
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;
+      color:var(--aa-body);
+      max-width:1180px;
+      margin:0 auto;
+      line-height:1.65;
+      font-size:17px;
+    }
+    .aa-blog-launch *{box-sizing:border-box;}
+    .aa-blog-launch a{color:var(--aa-teal-dark);font-weight:800;text-decoration:underline;text-underline-offset:3px;}
+    .aa-blog-launch .hero{
+      background:linear-gradient(135deg,#fff 0%,var(--aa-cream) 45%,var(--aa-soft2) 100%);
+      border:1px solid var(--aa-line);
+      border-radius:22px;
+      padding:32px 28px;
+      box-shadow:0 16px 36px rgba(15,23,42,.08);
+      margin:0 0 22px;
+    }
+    .aa-blog-launch .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      background:var(--aa-teal);
+      color:#fff;
+      border-radius:999px;
+      padding:7px 12px;
+      font-size:13px;
+      font-weight:900;
+      text-transform:uppercase;
+      letter-spacing:.4px;
+      margin-bottom:14px;
+    }
+    .aa-blog-launch h1{
+      color:var(--aa-ink);
+      font-size:clamp(34px,5vw,52px);
+      line-height:1.05;
+      margin:0 0 14px;
+      font-weight:950;
+      letter-spacing:-.7px;
+    }
+    .aa-blog-launch .lead{
+      font-size:20px;
+      max-width:940px;
+      color:#334155;
+      margin:0;
+    }
+    .aa-blog-launch .punch{
+      margin-top:18px;
+      padding:15px 18px;
+      border-left:7px solid var(--aa-teal);
+      background:#fff;
+      border-radius:14px;
+      color:var(--aa-ink);
+      font-weight:900;
+    }
+    .aa-blog-launch .cta-row{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:22px;
+    }
+    .aa-blog-launch .btn{
+      display:inline-flex;
+      justify-content:center;
+      align-items:center;
+      border-radius:14px;
+      padding:12px 16px;
+      border:1px solid var(--aa-teal);
+      background:var(--aa-teal);
+      color:#fff!important;
+      text-decoration:none;
+      font-weight:900;
+    }
+    .aa-blog-launch .btn.alt{
+      background:#fff;
+      color:var(--aa-teal-dark)!important;
+    }
+    .aa-blog-launch .note{
+      font-size:14px;
+      color:var(--aa-muted);
+      margin-top:10px;
+    }
+    .aa-blog-launch section{
+      background:#fff;
+      border:1px solid var(--aa-line);
+      border-radius:18px;
+      padding:24px;
+      margin:18px 0;
+    }
+    .aa-blog-launch h2{
+      color:var(--aa-ink);
+      font-size:28px;
+      line-height:1.18;
+      margin:0 0 12px;
+      font-weight:950;
+    }
+    .aa-blog-launch h3{
+      color:var(--aa-ink);
+      font-size:21px;
+      margin:18px 0 8px;
+      font-weight:900;
+    }
+    .aa-blog-launch p{margin:10px 0;}
+    .aa-blog-launch ul{margin:12px 0 12px 22px;padding:0;}
+    .aa-blog-launch li{margin:7px 0;}
+    .aa-blog-launch .grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+      margin:16px 0;
+    }
+    .aa-blog-launch .grid.two{grid-template-columns:repeat(2,1fr);}
+    .aa-blog-launch .card{
+      background:var(--aa-soft);
+      border:1px solid #e2e8f0;
+      border-radius:16px;
+      padding:16px;
+    }
+    .aa-blog-launch .card strong{
+      display:block;
+      color:var(--aa-ink);
+      font-size:16px;
+      margin-bottom:7px;
+    }
+    .aa-blog-launch .audit-flow{
+      counter-reset:step;
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:12px;
+      margin-top:16px;
+    }
+    .aa-blog-launch .step{
+      background:linear-gradient(180deg,#ffffff 0%,#f8fafc 100%);
+      border:1px solid #dbe5ea;
+      border-radius:16px;
+      padding:14px;
+      position:relative;
+    }
+    .aa-blog-launch .step:before{
+      counter-increment:step;
+      content:counter(step);
+      display:inline-flex;
+      width:30px;
+      height:30px;
+      align-items:center;
+      justify-content:center;
+      background:var(--aa-teal);
+      color:#fff;
+      border-radius:50%;
+      font-weight:950;
+      margin-bottom:8px;
+    }
+    .aa-blog-launch .step b{
+      display:block;
+      color:var(--aa-ink);
+      margin-bottom:5px;
+    }
+    .aa-blog-launch .callout{
+      background:linear-gradient(135deg,#f0fdfa 0%,#ffffff 70%);
+      border:1px solid #99f6e4;
+      border-left:7px solid var(--aa-teal);
+      border-radius:18px;
+      padding:18px;
+      margin:18px 0 0;
+      color:#12333a;
+      font-weight:750;
+    }
+    .aa-blog-launch table{
+      width:100%;
+      border-collapse:collapse;
+      margin:16px 0;
+      font-size:15px;
+      table-layout:fixed;
+    }
+    .aa-blog-launch th,.aa-blog-launch td{
+      border:1px solid #dbe5ea;
+      padding:12px;
+      vertical-align:top;
+      overflow-wrap:anywhere;
+      word-break:normal;
+    }
+    .aa-blog-launch th{
+      background:#f1f5f9;
+      color:var(--aa-ink);
+      text-align:left;
+      font-weight:900;
+    }
+    .aa-blog-launch .references{
+      font-size:15px;
+      color:#475569;
+    }
+    .aa-blog-launch .seo-box{
+      background:#0f172a;
+      color:#e5edf5;
+      border-radius:18px;
+      padding:20px;
+      margin:18px 0;
+      font-size:15px;
+    }
+    .aa-blog-launch .seo-box h2{color:#fff;font-size:22px;}
+    .aa-blog-launch .seo-box code{
+      background:rgba(255,255,255,.1);
+      padding:2px 6px;
+      border-radius:6px;
+      color:#fff;
+    }
+    @media(max-width:900px){
+      .aa-blog-launch{font-size:16px;}
+      .aa-blog-launch .grid,.aa-blog-launch .grid.two,.aa-blog-launch .audit-flow{grid-template-columns:1fr;}
+      .aa-blog-launch section,.aa-blog-launch .hero{padding:20px;}
+    }
+  </style>
+
+  <header class="hero">
+    <div class="eyebrow">AM24Seven REV2 Hybrid Release</div>
+    <h1>ISO 55001:2024 Hybrid Audit Tool: from audit checklist to improvement engine</h1>
+    <p class="lead">The Asset Academy has released the AM24Seven <strong>ISO 55001:2024 Hybrid Audit Tool</strong>, a practical online workspace that combines certification-style audit outcomes, GFMAM maturity insight, evidence capture, AMIP reporting and executive-ready dashboards.</p>
+    <div class="punch">The change is simple but important: the tool now separates certification conformance from maturity improvement so leaders can see what must be fixed for ISO 55001 and what should be improved to strengthen asset management capability.</div>
+    <div class="cta-row">
+      <a class="btn" href="https://asset-academy.com/am24seven-iso55001-2024-online-audit-tool/" target="_blank" rel="noopener">Open The Asset Academy</a>
+      <a class="btn alt" href="#what-changed">Read what changed</a>
+      <a class="btn alt" href="#iso-55001-audit-steps">Review the ISO 55001 audit steps</a>
+    </div>
+    <p class="note">Authors note: If you are not registered you can register and have free access or contact johan@asset-academy.com</p>
+  </header>
+
+  <section id="what-changed">
+    <h2>What changed in the ISO 55001:2024 Hybrid Audit Tool?</h2>
+    <p>The previous landing page introduced the online ISO 55001:2024 audit workspace as a structured way to assess an Asset Management System, capture evidence, show conformance, and turn audit work into decision-ready reporting. This new REV2 release keeps that purpose and expands the tool into a stronger hybrid model for assurance and improvement.</p>
+    <p>The <strong>ISO 55001:2024 Hybrid Audit Tool</strong> now uses ISO 55001 Clauses 4 to 10 as the audit backbone, adds a C / PC / NC certification outcome selector for each question, retains the AM24Seven maturity scoring logic, and adds separate reporting for certification outcomes and Asset Management Improvement Plans.</p>
+
+    <div class="grid">
+      <div class="card"><strong>Certification audit outcome</strong>Each question can be classified as Conforming, Partially Conforming, or Non-conforming. This creates a clean audit-style result for leadership and assurance teams.</div>
+      <div class="card"><strong>GFMAM maturity overlay</strong>The assessment also shows maturity themes linked to asset management capability, not just minimum compliance.</div>
+      <div class="card"><strong>AMIP improvement reporting</strong>Audit findings, weak evidence and maturity opportunities can be turned into a practical improvement plan.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why the ISO 55001:2024 Hybrid Audit Tool matters</h2>
+    <p>ISO 55001 is not meant to be a paperwork exercise. A useful Asset Management System should help an organisation make better asset decisions, balance cost, risk and performance, and demonstrate that asset-related activities are controlled, aligned and effective.</p>
+    <p>The Institute of Asset Management explains asset management as balancing costs, opportunities and risks against desired asset performance to achieve organisational objectives. That is the practical idea behind this tool. It helps users connect audit evidence to the management system, the operating model and the improvement work needed to deliver value.</p>
+    <p>The Global Forum on Maintenance and Asset Management has also positioned the Asset Management Landscape as a shared view of the discipline, with the third edition adding stronger emphasis on governance and value realisation. The REV2 hybrid design reflects that direction by showing both conformance and capability.</p>
+    <div class="callout">Certification tells you whether the system conforms. Maturity tells you whether the system is strong enough to perform. Improvement planning tells you what to do next.</div>
+  </section>
+
+  <section id="iso-55001-audit-steps">
+    <h2>ISO 55001 audit steps built into the tool</h2>
+    <p>The <strong>ISO 55001:2024 Hybrid Audit Tool</strong> supports a practical audit workflow that can be used for readiness reviews, internal audits, surveillance preparation, recertification support and improvement planning.</p>
+    <div class="audit-flow">
+      <div class="step"><b>Prepare</b>Define the scope, organisation, audit team, sites, asset classes and intended audit approach.</div>
+      <div class="step"><b>Select</b>Choose the ISO 55001 clauses, sections or full audit coverage required for the review.</div>
+      <div class="step"><b>Assess</b>Answer the audit questions and select C, PC or NC for each relevant requirement.</div>
+      <div class="step"><b>Evidence</b>Capture notes, examples, document references, artefacts and audit rationale.</div>
+      <div class="step"><b>Score</b>Apply the hybrid maturity scale and calculate clause, subject and element performance.</div>
+      <div class="step"><b>Analyse</b>Use dashboards, spider charts and grouped reports to identify patterns and priority gaps.</div>
+      <div class="step"><b>Report</b>Generate the certification outcome report and AMIP improvement report.</div>
+      <div class="step"><b>Improve</b>Convert audit findings into improvement actions, owners, priorities and follow-up cycles.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certification outcome and AMIP report: two different views</h2>
+    <p>A key change in the REV2 <strong>ISO 55001:2024 Hybrid Audit Tool</strong> is that it now produces two complementary outputs. This avoids mixing certification judgement with broader improvement maturity.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Report</th>
+          <th>Purpose</th>
+          <th>Primary users</th>
+          <th>Typical decision</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Certification Audit Outcome Report</strong></td>
+          <td>Shows all Conforming, Partially Conforming and Non-conforming outcomes by question and clause.</td>
+          <td>Auditors, executives, asset managers and assurance teams.</td>
+          <td>Is the organisation ready for certification, surveillance or formal audit response?</td>
+        </tr>
+        <tr>
+          <td><strong>AMIP Improvement Report</strong></td>
+          <td>Turns weak evidence, gaps and maturity opportunities into an improvement pathway.</td>
+          <td>Asset management leaders, implementation teams, consultants and improvement owners.</td>
+          <td>What should be improved, prioritised, owned and tracked next?</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>How C, PC and NC scoring improves audit clarity</h2>
+    <p>The new C / PC / NC selector gives the <strong>ISO 55001:2024 Hybrid Audit Tool</strong> a clearer certification audit structure.</p>
+    <div class="grid">
+      <div class="card"><strong>C: Conforming</strong>The requirement is satisfied and supported by suitable evidence. The process is sufficiently defined, implemented and demonstrable.</div>
+      <div class="card"><strong>PC: Partially conforming</strong>The intent is partly met, but evidence, consistency, deployment, ownership, integration or effectiveness is incomplete.</div>
+      <div class="card"><strong>NC: Non-conforming</strong>The requirement is not met, not demonstrated, or not controlled well enough to provide audit confidence.</div>
+    </div>
+    <p>This provides a direct line from the question, to the evidence, to the audit judgement, to the report. It also gives leadership a fast way to see where certification risk exists.</p>
+  </section>
+
+  <section>
+    <h2>Why the GFMAM overlay remains important</h2>
+    <p>Pure conformance reporting is useful, but it can be too narrow if the organisation wants real asset management uplift. The GFMAM overlay helps users interpret whether a gap is connected to governance, strategy, lifecycle delivery, risk, information, people, value or continual improvement.</p>
+    <p>This is why the <strong>ISO 55001:2024 Hybrid Audit Tool</strong> is not just an audit checklist. It is an asset management learning and implementation tool. It supports internal teams who need to understand why a gap exists and what capability must be strengthened to close it sustainably.</p>
+    <p>Professional bodies such as the Institute of Asset Management, the Asset Management Council and GFMAM continue to provide useful reference points for asset management knowledge, capability and professional development. The Asset Academy tool is designed to support practical application of those principles in real operating environments.</p>
+  </section>
+
+  <section>
+    <h2>Who should use the ISO 55001:2024 Hybrid Audit Tool?</h2>
+    <ul>
+      <li>Organisations preparing for ISO 55001 certification readiness.</li>
+      <li>Certified organisations preparing for surveillance or recertification audits.</li>
+      <li>Asset managers responsible for Asset Management System implementation.</li>
+      <li>Internal auditors needing a repeatable evidence-based audit process.</li>
+      <li>Consultants supporting clients across ports, mining, utilities, infrastructure, energy and heavy industry.</li>
+      <li>Executives who need a visible link between audit findings, risk, performance and improvement priorities.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>The Asset Academy view</h2>
+    <p>The Asset Academy sees asset management as a practical management discipline, not a document library. The system must help people make better decisions across the full asset lifecycle. It must connect strategy to work. It must make risk visible. It must make evidence easier to find. It must help teams improve.</p>
+    <p>The <strong>ISO 55001:2024 Hybrid Audit Tool</strong> is designed around that view. It gives organisations a structured way to audit the system, explain the outcome, identify the improvement work and track progress over time.</p>
+    <div class="callout">The goal is not to pass an audit once. The goal is to build an Asset Management System that keeps creating value 24 hours a day, 7 days a week.</div>
+  </section>
+
+  <section>
+    <h2>Useful external asset management references</h2>
+    <p>The following public sources are useful follow-up references when using the <strong>ISO 55001:2024 Hybrid Audit Tool</strong>:</p>
+    <ul class="references">
+      <li><a href="https://www.iso.org/home.html" target="_blank" rel="noopener">International Organization for Standardization</a> for ISO standards context.</li>
+      <li><a href="https://gfmam.org/publications/asset-management-landscape-v30" target="_blank" rel="noopener">GFMAM Asset Management Landscape, Third Edition</a> for the global asset management landscape.</li>
+      <li><a href="https://theiam.org/what-is-asset-management" target="_blank" rel="noopener">Institute of Asset Management: What is Asset Management?</a> for a concise professional explanation of asset management.</li>
+      <li><a href="https://theiam.org/" target="_blank" rel="noopener">The Institute of Asset Management</a> for international asset management knowledge and professional development.</li>
+      <li><a href="https://web.amcouncil.com.au/certification/" target="_blank" rel="noopener">Asset Management Council certification information</a> for Australian asset management certification pathways.</li>
+    </ul>
+  </section>
+</article>

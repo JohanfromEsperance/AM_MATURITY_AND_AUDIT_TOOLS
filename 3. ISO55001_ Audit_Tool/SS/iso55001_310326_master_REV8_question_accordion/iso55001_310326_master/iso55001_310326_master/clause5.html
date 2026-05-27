@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Clause 5 — Leadership (ISO 55001 Audit)</title>
+<style>  html{height:auto;min-height:100vh;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+    overflow-x:hidden;
+    overflow-y:hidden;
+  }
+:root{
+    /* Theme */
+    --bg:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --chip:#f3f4f6; --chip2:#eceef1; --ok:#16a34a; --warn:#f59e0b; --bad:#ef4444;
+
+    /* Section tints (unique for Clause 5) */
+    --sect5_1:#e9f8ff; /* 5.1 */
+    --sect5_2:#fff6e7; /* 5.2 */
+    --sect5_3:#edf9ee; /* 5.3 */
+
+    /* Layout knobs */
+    --top-offset:72px;
+    --content-width:90vw; --maxw:1480px;
+    --wrap-pad-x:16px; --wrap-pad-y:16px;
+
+    /* Typography */
+    --fs-base:clamp(13px,1.25vw,15px);
+    --fs-h1:  clamp(18px,2.2vw,22px);
+    --fs-h2:  clamp(16px,1.8vw,19px);
+    --fs-meta:clamp(11px,1.05vw,12px);
+  }
+
+  *{box-sizing:border-box}
+  html,.wrap{ width:min(100%,var(--content-width),var(--maxw)); margin:0 auto; padding:var(--wrap-pad-y) var(--wrap-pad-x); }
+
+  .top-actions{position:sticky; top:0; z-index:4; background:var(--bg);
+    padding:8px 0 10px; border-bottom:1px solid var(--line);}
+  .btn{appearance:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);
+       padding:8px 12px;border-radius:10px;cursor:pointer;margin-right:8px}
+  .btn:hover{background:var(--chip2)}
+  .btn.danger{border-color:#ef9a9a;background:#ffecec}
+  .btn.print{border-color:#b6c3ff;background:#eef1ff}
+  .pill{display:inline-block;background:#fafafa;border:1px solid var(--line);border-radius:999px;
+        padding:6px 10px;font-size:var(--fs-meta);color:var(--muted);margin-left:6px}
+
+  .clause-banner{margin:14px 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;
+                 font-weight:700;font-size:var(--fs-h1)}
+  .crumbs{font-size:var(--fs-meta);color:var(--muted);margin-top:6px}
+
+  .section{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:18px 0;background:var(--panel)}
+  .section .qwrap{display:none;}
+  .section.open .qwrap{display:block;}
+  .sect-head{
+    position:sticky; top:var(--top-offset);
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    padding:12px 16px 16px; border-bottom:1px solid var(--line);
+    background:inherit; z-index:1;
+  }
+  .sect-title{font-weight:800;font-size:var(--fs-h2)}
+  .sect-subtitle{font-size:var(--fs-meta);color:var(--muted)}
+  .badge{font-size:var(--fs-meta);color:var(--muted)}
+  .tint-5-1 .sect-head{background:var(--sect5_1)}
+  .tint-5-2 .sect-head{background:var(--sect5_2)}
+  .tint-5-3 .sect-head{background:var(--sect5_3)}
+
+  .qwrap{margin-top:0;padding-top:0;transition:padding-top 120ms ease;}
+
+  .q{border-top:1px solid var(--line);padding:12px 16px;display:grid;gap:8px;
+     grid-template-columns:1fr max-content; align-items:start;}
+  .q:nth-child(odd){background:#fafafa}
+  .crumb{font-size:var(--fs-meta); color:var(--muted)}
+  .q-meta{display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top:8px}
+  .q-code{font-weight:700; background:#fff; border:1px solid var(--line); padding:2px 6px; border-radius:6px}
+  .q-text{font-weight:600; line-height:1.38; font-size:clamp(13px,1.35vw,16px)}
+  .help{width:22px;height:22px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;
+        display:inline-grid;place-items:center;font-weight:800;color:#4b5563}
+
+  .rate{display:flex; gap:10px; align-items:center; justify-self:end}
+  .rate label{display:flex;gap:6px;align-items:center;padding:4px 8px;border:1px solid var(--line);
+              border-radius:8px;background:#fff;cursor:pointer;font-size:var(--fs-base)}
+  .rate input{accent-color:var(--ok)}
+  .rate .c{border-color:var(--ok); color:#065f46}
+  .rate .pc{border-color:var(--warn); color:#7c2d12}
+  .rate .nc{border-color:var(--bad); color:#991b1b}
+
+  .hr{height:1px;background:var(--line);margin:10px 0}
+
+  .notes{grid-column:1 / -1; display:grid; gap:6px}
+  .notes label{font-weight:600}
+  .notes textarea{
+    width:100%; min-height:92px; resize:vertical; padding:10px;
+    border:1px solid var(--line); border-radius:10px; background:#fff;
+    font:var(--fs-base)/1.45 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  }
+
+  .modal-backdrop{position:fixed; inset:0; background:rgba(0,0,0,.3); display:none; align-items:center; justify-content:center; z-index:50}
+  .modal{background:#fff; border-radius:14px; border:1px solid var(--line); max-width:680px; width:92%; padding:16px}
+  .modal h3{margin:0 0 8px; font-size:var(--fs-h2)}
+  .def-grid{display:grid; gap:8px}
+  .def{border:1px solid var(--line); border-radius:10px; padding:10px; background:#fafafa; font-size:var(--fs-base)}
+  .def.c{border-left:6px solid var(--ok)}
+  .def.pc{border-left:6px solid var(--warn)}
+  .def.nc{border-left:6px solid var(--bad)}
+  .modal .btns{display:flex; justify-content:flex-end; gap:8px; margin-top:10px}
+
+
+  /* Question-level accordion: all questions start collapsed; one open per sub-clause */
+  .q{display:block;padding:0;overflow:hidden}
+  .q-head{width:100%;border:0;background:transparent;color:var(--ink);text-align:left;cursor:pointer;padding:12px 16px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+  .q-head:hover{background:rgba(15,118,110,.06)}
+  .q-head-main{min-width:0;display:grid;gap:7px}
+  .q-toggle{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;min-width:30px;height:30px;display:inline-grid;place-items:center;font-weight:900;color:#0f766e}
+  .q-body{display:none;padding:0 16px 14px 16px;grid-template-columns:1fr max-content;gap:12px;align-items:start}
+  .q.open .q-body{display:grid}
+  .q.open .q-toggle{background:#0f766e;color:#fff;border-color:#0f766e}
+  .q .hr{margin:0 0 10px 0}
+  @media print{
+    .top-actions,.help,.btn,.modal-backdrop{display:none!important}
+    .section{break-inside:avoid}
+    textarea{border:1px solid #999}
+  }
+  @media (max-width:720px){
+    .q{grid-template-columns:1fr}
+    .rate{justify-self:start}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top-actions">
+<button class="btn" id="saveBtn">Save Section</button>
+<button class="btn danger" id="clearBtn">Clear Section</button>
+<button class="btn print" id="printBtn">Print Section</button>
+<span class="pill" id="progressPill">Completion: 0%</span>
+<span class="pill" id="auditIdPill" title="Active audit id">Audit: default</span>
+</div>
+<div class="clause-banner">
+    Clause 5 — Leadership
+    <div class="crumbs">Clause → Clause Title → Sub-clause → Sub-clause Title → Question Code</div>
+</div>
+<!-- 5.1 -->
+<section class="section tint-5-1" data-subclause="5.1">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 5.1 → Leadership &amp; Commitment</div>
+<div class="sect-subtitle">5.1 — Leadership &amp; Commitment</div>
+</div>
+<div class="badge">Sub-clause 5.1</div>
+</div>
+<div class="qwrap" id="q-5-1"></div>
+</section>
+<!-- 5.2 -->
+<section class="section tint-5-2" data-subclause="5.2">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 5.2 → Policy</div>
+<div class="sect-subtitle">5.2 — Policy</div>
+</div>
+<div class="badge">Sub-clause 5.2</div>
+</div>
+<div class="qwrap" id="q-5-2"></div>
+</section>
+<!-- 5.3 -->
+<section class="section tint-5-3" data-subclause="5.3">
+<div class="sect-head">
+<div>
+<div class="sect-title">→ Sub-clause 5.3 → Organisational Roles, Responsibilities &amp; Authorities</div>
+<div class="sect-subtitle">5.3 — Organisational Roles, Responsibilities &amp; Authorities</div>
+</div>
+<div class="badge">Sub-clause 5.3</div>
+</div>
+<div class="qwrap" id="q-5-3"></div>
+</section>
+</div>
+<!-- Help Modal -->
+<div class="modal-backdrop" id="modal">
+<div aria-labelledby="modalTitle" aria-modal="true" class="modal" role="dialog">
+<h3 id="modalTitle">Question Guidance</h3>
+<div class="def-grid" id="modalBody"></div>
+<div class="btns"><button class="btn" id="closeModal">Close</button></div>
+</div>
+</div>
+<script>
+/* ===== Clause meta ===== */
+const CLAUSE_NUMBER = "5";
+const CLAUSE_TITLE  = "Leadership";
+const SUB_TITLES = {
+  "5.1":"Leadership & Commitment",
+  "5.2":"Policy",
+  "5.3":"Organisational Roles, Responsibilities & Authorities"
+};
+
+/* ===== Questions (leadership-focused) ===== */
+const DATA = [
+  // 5.1 Leadership & Commitment
+  { id:"5.1.1", sub:"5.1",
+    text:"Do top management demonstrate accountability for the AMS achieving intended outcomes?",
+    defs:{ c:"Leadership minutes, dashboards and reviews show accountability for AMS outcomes and performance.",
+           pc:"Some oversight is visible but accountability is not consistently demonstrated.",
+           nc:"No evidence of leadership accountability for AMS outcomes."},
+    evidence:["Leadership review minutes","AMS KPIs dashboard","Action logs"]
+  },
+  { id:"5.1.2", sub:"5.1",
+    text:"Is the AMS integrated with business processes (strategy, budgeting, risk, projects)?",
+    defs:{ c:"Documented integration points; evidence of routine use in planning/budgeting and risk.",
+           pc:"Some linkages exist but are informal or inconsistently used.",
+           nc:"No clear integration with business processes."},
+    evidence:["SAMP ↔ corporate plan map","Budget linkage","Enterprise risk crosswalk"]
+  },
+  { id:"5.1.3", sub:"5.1",
+    text:"Has leadership ensured resources (people, capability, tools) for the AMS are available?",
+    defs:{ c:"Resource plan and funding approved; roles staffed; capability roadmap active.",
+           pc:"Resourcing partially defined or intermittently funded.",
+           nc:"No clear resourcing for AMS."},
+    evidence:["Resourcing plan","Budget approvals","Recruitment/assignment records"]
+  },
+  { id:"5.1.4", sub:"5.1",
+    text:"Does leadership communicate the importance of effective asset management and conforming to the AMS requirements?",
+    defs:{ c:"Planned communication from executives; staff awareness confirmed.",
+           pc:"Ad-hoc messages; limited feedback/evidence of staff awareness.",
+           nc:"No leadership communication on AMS importance."},
+    evidence:["CEO/GM comms","Town hall decks","Pulse survey/awareness results"]
+  },
+  { id:"5.1.5", sub:"5.1",
+    text:"Are roles empowered to support continual improvement and innovation in the AMS?",
+    defs:{ c:"Mandate and channels for improvement; actions tracked to closure.",
+           pc:"Improvements occur but not empowered or tracked systematically.",
+           nc:"No mechanism for AMS improvement initiatives."},
+    evidence:["CI register","Maturity roadmap","Innovation pipeline"]
+  },
+
+  // 5.2 Policy
+  { id:"5.2.1", sub:"5.2",
+    text:"Is there an Asset Management Policy approved by top management and aligned to organisational purpose and context?",
+    defs:{ c:"Current, approved AM Policy aligned to purpose/context and stakeholder needs.",
+           pc:"Policy exists but outdated or weak alignment.",
+           nc:"No approved AM Policy."},
+    evidence:["AM Policy","Approval record","Context linkage"]
+  },
+  { id:"5.2.2", sub:"5.2",
+    text:"Does the policy set commitments for meeting requirements, managing risk, continual improvement, and value delivery?",
+    defs:{ c:"Policy includes commitments to requirements, risk, improvement, and value.",
+           pc:"Some commitments stated but incomplete or vague.",
+           nc:"Commitments absent."},
+    evidence:["Policy text","Risk/CI references","Value definition cross-ref"]
+  },
+  { id:"5.2.3", sub:"5.2",
+    text:"Is the policy communicated, understood, and applied within the organisation and available to relevant stakeholders?",
+    defs:{ c:"Communication plan and evidence of understanding; external availability where relevant.",
+           pc:"Communicated but understanding/application not confirmed.",
+           nc:"Not communicated or unavailable."},
+    evidence:["Comms records","Induction content","External posting (if applicable)"]
+  },
+
+  // 5.3 Roles, Responsibilities & Authorities
+  { id:"5.3.1", sub:"5.3",
+    text:"Are roles, responsibilities, and authorities for AMS established, documented, and communicated?",
+    defs:{ c:"RACI/role descriptions defined and communicated; staff acknowledge responsibilities.",
+           pc:"Roles exist but not fully documented/communicated.",
+           nc:"Roles/authorities not defined."},
+    evidence:["RACI matrix","Role descriptions","Briefing records"]
+  },
+  { id:"5.3.2", sub:"5.3",
+    text:"Is there a designated AM accountable leader and governance structure (e.g., AMS steering committee)?",
+    defs:{ c:"Named accountable leader; governance forums with agendas and minutes.",
+           pc:"Accountable lead identified but forums irregular or undocumented.",
+           nc:"No clear accountability or governance forums."},
+    evidence:["Org chart","SteerCo ToR","Meeting minutes"]
+  },
+  { id:"5.3.3", sub:"5.3",
+    text:"Are authorities to make AM decisions defined (e.g., lifecycle investment, risk acceptance, standards)?",
+    defs:{ c:"Decision rights defined with thresholds and escalation paths; used in practice.",
+           pc:"Partial decision rights; thresholds unclear.",
+           nc:"No defined decision authorities."},
+    evidence:["Delegations matrix","CAPEX gates","Risk acceptance authority"]
+  },
+  { id:"5.3.4", sub:"5.3",
+    text:"Are responsibilities for ensuring AMS performance reporting and management review assigned?",
+    defs:{ c:"Owners assigned; reporting cadence defined and executed.",
+           pc:"Owners named but cadence not reliable.",
+           nc:"No assigned responsibility for AMS reporting/review."},
+    evidence:["KPI ownership list","Reporting calendar","Management review pack"]
+  }
+];
+
+/* ===== Rendering ===== */
+const containers = {
+  "5.1": document.getElementById("q-5-1"),
+  "5.2": document.getElementById("q-5-2"),
+  "5.3": document.getElementById("q-5-3")
+};
+
+function qRowHTML(q){
+  const name=`rate_${q.id}`;
+  const clauseCrumb=`Clause ${CLAUSE_NUMBER} — ${CLAUSE_TITLE}`;
+  const subCrumb=`${q.sub} — ${SUB_TITLES[q.sub]||""}`;
+  const qCrumb=`Q ${q.id}`;
+  return `<div class="q" data-qid="${q.id}">
+    <div class="q-head" role="button" tabindex="0" aria-expanded="false">
+      <span class="q-head-main">
+        <span class="crumb">${clauseCrumb} &nbsp;›&nbsp; ${subCrumb} &nbsp;›&nbsp; <strong class="q-code">${qCrumb}</strong></span>
+        <span class="q-meta"><span class="q-text">${q.text}</span><button type="button" class="help" title="Guidance" data-help="${q.id}">?</button></span>
+      </span>
+      <span class="q-toggle" aria-hidden="true">+</span>
+    </div>
+    <div class="q-body">
+      <div>
+        <div class="hr"></div>
+        <div class="notes"><label for="notes_${q.id}">Notes</label><textarea id="notes_${q.id}" placeholder="Type auditor notes, observations, references, filenames…"></textarea></div>
+      </div>
+      <div class="rate" role="group" aria-label="Conformance rating">
+        <label class="nc"><input type="radio" name="${name}" value="NC"> NC</label>
+        <label class="pc"><input type="radio" name="${name}" value="PC"> PC</label>
+        <label class="c"><input type="radio" name="${name}" value="C"> C</label>
+      </div>
+    </div>
+  </div>`;
+}
+
+function render(){
+  Object.values(containers).forEach(el=>el.innerHTML="");
+  DATA.forEach(q=>{ containers[q.sub].insertAdjacentHTML("beforeend", qRowHTML(q)); });
+  restoreState();
+  hookHelpButtons();
+  applyStickyClearance();
+  emitProgress();
+  emitHeight();
+  hookChangeEvents();
+  hookQuestionAccordions();
+}
+
+/* ===== Help modal ===== */
+const modal = document.getElementById("modal");
+const modalBody = document.getElementById("modalBody");
+const modalTitle = document.getElementById("modalTitle");
+document.getElementById("closeModal").onclick = ()=> modal.style.display="none";
+
+function openHelp(q){
+  modalTitle.textContent = `Guidance — Q ${q.id}`;
+  modalBody.innerHTML = `
+    <div class="def c"><strong>Conforming (C):</strong> ${q.defs.c}</div>
+    <div class="def pc"><strong>Partially Conforming (PC):</strong> ${q.defs.pc}</div>
+    <div class="def nc"><strong>Non-Conforming (NC):</strong> ${q.defs.nc}</div>
+    <div class="def"><strong>Evidence checklist:</strong> ${q.evidence.join(", ")}</div>
+  `;
+  modal.style.display="flex";
+}
+
+function hookHelpButtons(){
+  document.querySelectorAll('[data-help]').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const id = btn.getAttribute('data-help');
+      const q = DATA.find(x=>x.id===id);
+      if(q) openHelp(q);
+    });
+  });
+}
+
+/* ===== Storage (namespaced by auditId) ===== */
+let auditId = "default";
+const auditIdPill = document.getElementById('auditIdPill');
+function storageKey(){ return `iso55001_audit_${auditId}_clause5`; }
+
+function getState(){
+  const state = {};
+  DATA.forEach(q=>{ state[q.id] = { rate:null, notes:"" }; });
+  document.querySelectorAll('.q input[type="radio"]:checked').forEach(r=>{
+    const qid = r.name.replace("rate_","");
+    if(state[qid]) state[qid].rate = r.value;
+  });
+  document.querySelectorAll('.q textarea').forEach(t=>{
+    const qid = t.id.replace("notes_","");
+    if(state[qid]) state[qid].notes = t.value.trim();
+  });
+  return state;
+}
+
+function setState(state){
+  DATA.forEach(q=>{
+    const s = state[q.id] || {};
+    if(s.rate){
+      const r = document.querySelector(`input[name="rate_${q.id}"][value="${s.rate}"]`);
+      if(r) r.checked = true;
+    }
+    if(typeof s.notes === "string"){
+      const t = document.getElementById(`notes_${q.id}`); if(t) t.value = s.notes;
+    }
+  });
+}
+
+/* ---------- DASHBOARD SNAPSHOT (for dashboard.html) ---------- */
+/* Writes per-question state + code (e.g. "Q 5.1.2") into
+   localStorage.iso55001_audit_answers for use by the dashboard. */
+function updateAnswersSnapshot(){
+  const st = getState();
+  let answers = {};
+  try{
+    answers = JSON.parse(localStorage.getItem('iso55001_audit_answers') || '{}') || {};
+  }catch(e){
+    answers = {};
+  }
+
+  // This clause's answers go under key "5"
+  answers["5"] = DATA.map(q=>{
+    const rec = st[q.id] || {};
+    return {
+      code: "Q " + q.id,
+      state: rec.rate || "NA",
+      notes: rec.notes || ""
+    };
+  });
+
+  localStorage.setItem('iso55001_audit_answers', JSON.stringify(answers));
+}
+/* ------------------------------------------------------------- */
+
+function saveState(localOnly=false){
+  localStorage.setItem(storageKey(), JSON.stringify(getState()));
+  updateAnswersSnapshot();          // keep dashboard snapshot up to date
+  updateCompletionPill();
+  emitProgress();
+  if(!localOnly) postParent({type:'clause:saved', clause:'5', auditId});
+}
+
+function clearState(){
+  localStorage.removeItem(storageKey());
+  DATA.forEach(q=>{
+    document.querySelectorAll(`input[name="rate_${q.id}"]`).forEach(r=>r.checked=false);
+    const t = document.getElementById(`notes_${q.id}`); if(t) t.value="";
+  });
+  updateAnswersSnapshot();          // reset snapshot as well
+  updateCompletionPill();
+  emitProgress();
+}
+
+function restoreState(){
+  const raw = localStorage.getItem(storageKey());
+  if(!raw) { updateCompletionPill(); return; }
+  try{ setState(JSON.parse(raw)); }catch(e){}
+  updateCompletionPill();
+}
+
+const progressPill = document.getElementById("progressPill");
+function updateCompletionPill(){
+  const {pct} = calcCompletion();
+  progressPill.textContent = `Completion: ${pct}%`;
+}
+
+/* ===== Completion & distribution ===== */
+function calcCompletion(){
+  const state = getState();
+  const total = DATA.length;
+  let answered = 0, c=0, pc=0, nc=0;
+  for(const s of Object.values(state)){
+    if(s.rate){
+      answered++;
+      if(s.rate==='C') c++;
+      if(s.rate==='PC') pc++;
+      if(s.rate==='NC') nc++;
+    }
+  }
+  const pct = Math.round(answered/total*100);
+  const dist = {
+    c:  Math.round(c/total*100),
+    pc: Math.round(pc/total*100),
+    nc: Math.round(nc/total*100)
+  };
+  return {pct, dist};
+}
+
+/* ===== Sticky-header clearance ===== */
+function applyStickyClearance(){
+  document.querySelectorAll('.section').forEach(sec=>{
+    const head = sec.querySelector('.sect-head');
+    const wrap = sec.querySelector('.qwrap');
+    if(!head || !wrap) return;
+    const h = head.offsetHeight || 0;
+    wrap.style.paddingTop = (h + 4) + 'px';
+  });
+}
+
+/* ===== Iframe messaging helpers ===== */
+function postParent(payload){
+  try{ window.parent && window.parent !== window && window.parent.postMessage(payload, '*'); }catch(e){}
+}
+function emitProgress(){
+  const {pct, dist} = calcCompletion();
+  postParent({type:'clause:progress', clause:'5', completion:pct, dist});
+}
+function emitHeight(){
+  const h = Math.max(
+    720,
+    document.body.scrollHeight,
+    document.documentElement.scrollHeight,
+    document.body.offsetHeight,
+    document.documentElement.offsetHeight
+  );
+  postParent({type:'clause:height', h});
+}
+
+/* ===== Parent message handling ===== */
+window.addEventListener('message', (ev)=>{
+  const msg = ev.data || {};
+  if(!msg || typeof msg !== 'object') return;
+
+  switch(msg.type){
+    case 'audit:setId':
+      auditId = msg.auditId || 'default';
+      auditIdPill.textContent = `Audit: ${auditId}`;
+      restoreState();
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight, 30);
+      break;
+
+    case 'audit:new':
+      clearState();
+      saveState(true);
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight, 30);
+      break;
+
+    case 'audit:load':
+      if(msg.auditId){
+        auditId = msg.auditId;
+        auditIdPill.textContent = `Audit: ${auditId}`;
+      }
+      restoreState();
+      applyStickyClearance();
+      emitProgress();
+      setTimeout(emitHeight, 30);
+      break;
+
+    case 'audit:save':
+      saveState(false);
+      setTimeout(emitHeight, 30);
+      break;
+  }
+});
+
+/* ===== Change listeners to keep parent in sync ===== */
+function hookChangeEvents(){
+  document.querySelectorAll('.q input[type="radio"]').forEach(r=>{
+    r.addEventListener('change', ()=>{
+      updateCompletionPill();
+      emitProgress();
+      updateAnswersSnapshot();  // keep dashboard snapshot live
+    });
+  });
+  document.querySelectorAll('.q textarea').forEach(t=>{
+    t.addEventListener('input', ()=>{ setTimeout(emitHeight, 50); });
+  });
+}
+
+/* ===== Local buttons (standalone) ===== */
+document.getElementById("saveBtn").onclick = ()=> saveState(false);
+document.getElementById("clearBtn").onclick = ()=>{
+  if(confirm("Clear ratings and notes for Clause 5?")) clearState();
+};
+document.getElementById("printBtn").onclick = ()=> window.print();
+
+/* ===== Init ===== */
+function init(){
+  render();
+
+  window.addEventListener('resize', ()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+
+  const ro = new ResizeObserver(()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+  document.querySelectorAll('.sect-head').forEach(h=>ro.observe(h));
+
+  const mo = new MutationObserver(()=>{
+    applyStickyClearance();
+    emitHeight();
+  });
+  document.querySelectorAll('.section').forEach(s=>mo.observe(s, {childList:true, subtree:true}));
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(()=>{
+      applyStickyClearance();
+      emitHeight();
+    });
+  }
+
+  postParent({type:'clause:ready', clause:'5'});
+  emitProgress();
+  emitHeight();
+}
+init();
+(function(){
+  const sections = Array.from(document.querySelectorAll('.section[data-subclause]'));
+  if (!sections.length) return;
+  const heads = sections.map(sec => sec.querySelector('.sect-head')).filter(Boolean);
+
+  // Start with all sections closed
+  sections.forEach(sec => sec.classList.remove('open'));
+
+  heads.forEach(head => {
+    if (!head) return;
+    head.style.cursor = 'pointer';
+    head.addEventListener('click', () => {
+      const sec = head.closest('.section');
+      if (!sec) return;
+      const isOpen = sec.classList.contains('open');
+
+      // Close all sections
+      sections.forEach(s => s.classList.remove('open'));
+      if (typeof closeAllQuestions === 'function') closeAllQuestions(document);
+
+      // Toggle clicked section
+      if (!isOpen) {
+        sec.classList.add('open');
+      }
+
+      // Recalculate sticky offsets and height for parent frame
+      try {
+        if (typeof applyStickyClearance === 'function') applyStickyClearance();
+        if (typeof emitHeight === 'function') emitHeight();
+      } catch(e){}
+    });
+  });
+})();
+
+</script>
+</body>
+</html>
+function hookQuestionAccordions(){
+  document.querySelectorAll('.q').forEach(q=>{
+    q.classList.remove('open');
+    const head=q.querySelector('.q-head');
+    const toggle=q.querySelector('.q-toggle');
+    if(!head || head.dataset.accordionReady==='1') return;
+    head.dataset.accordionReady='1';
+    function toggleQuestion(ev){
+      if(ev && ev.target && ev.target.closest('.help')) return;
+      const row=head.closest('.q');
+      const wrap=row ? row.closest('.qwrap') : null;
+      const wasOpen=row.classList.contains('open');
+      if(wrap){
+        wrap.querySelectorAll('.q.open').forEach(openRow=>{
+          openRow.classList.remove('open');
+          const h=openRow.querySelector('.q-head');
+          const t=openRow.querySelector('.q-toggle');
+          if(h) h.setAttribute('aria-expanded','false');
+          if(t) t.textContent='+';
+        });
+      }
+      if(!wasOpen){
+        row.classList.add('open');
+        head.setAttribute('aria-expanded','true');
+        if(toggle) toggle.textContent='−';
+      }
+      try{ if(typeof emitHeight==='function') setTimeout(emitHeight,20); }catch(e){}
+    }
+    head.addEventListener('click', toggleQuestion);
+    head.addEventListener('keydown',(ev)=>{
+      if(ev.key==='Enter' || ev.key===' '){
+        ev.preventDefault();
+        toggleQuestion(ev);
+      }
+    });
+  });
+}
+
+function closeAllQuestions(scope){
+  (scope||document).querySelectorAll('.q.open').forEach(row=>{
+    row.classList.remove('open');
+    const h=row.querySelector('.q-head');
+    const t=row.querySelector('.q-toggle');
+    if(h) h.setAttribute('aria-expanded','false');
+    if(t) t.textContent='+';
+  });
+}
+

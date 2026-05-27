@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Asset Academy – Newsletter Accordion</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+        }
+
+        .accordion {
+            max-width: 1250px;
+            margin: 0 auto;
+        }
+
+        .accordion-item {
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-bottom: 8px;
+            overflow: hidden;
+            background: #f9f9f9;
+        }
+
+        .accordion-header {
+            width: 100%;
+            text-align: left;
+            padding: 10px 14px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            background: #1ea89f;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #ffffff;
+        }
+
+        .accordion-header:hover {
+            background: #16948c;
+        }
+
+        .accordion-header span.label {
+            flex: 1;
+            text-align: left;
+        }
+
+        .accordion-header span.icon {
+            margin-left: 10px;
+            font-size: 0.9rem;
+            transition: transform 0.2s ease;
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.25s ease-out;
+            background: #ffffff;
+            padding: 0 14px;
+        }
+
+        .accordion-content-inner {
+            padding: 10px 0 12px 0;
+            font-size: 0.9rem;
+            text-align: justify;
+        }
+
+        .accordion-header.active {
+            background: #c7deda;
+            color: #000000;
+        }
+
+        .accordion-header.active span.icon {
+            transform: rotate(90deg);
+        }
+
+        .accordion-content-inner p {
+            margin: 4px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="accordion" id="newsletterAccordion">
+
+    <!-- 1. Strengthening Knowledge Across Asset and Shutdown Management -->
+    <div class="accordion-item">
+        <button class="accordion-header">
+            <span class="label">Strengthening Knowledge Across Asset and Shutdown Management</span>
+            <span class="icon">&#9654;</span>
+        </button>
+        <div class="accordion-content">
+            <div class="accordion-content-inner">
+                <p>
+                    Subscribing to The Asset Academy newsletter provides a reliable source of knowledge for professionals
+                    working in asset intensive environments. The newsletter delivers insights that support capability
+                    development in both Asset Management and Shutdown Management. It draws on practical experience across
+                    mining, ports, energy and heavy industry. In addition, it highlights relevant trends, recognised
+                    standards and proven methods that influence how organisations manage their assets. This creates a
+                    consistent learning resource that supports clear thinking and practical application.
+                </p>
+                <p>
+                    The content is designed to help individuals strengthen their understanding of asset management
+                    principles while staying informed about real world challenges. Moreover, it supports professionals
+                    who want to improve operational readiness, enhance planning processes and deliver safer, more reliable
+                    outcomes. The combination of insight, structure and practical relevance makes the newsletter a
+                    valuable tool for continuous improvement.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Insights That Support Better Decisions -->
+    <div class="accordion-item">
+        <button class="accordion-header">
+            <span class="label">Insights That Support Better Decisions</span>
+            <span class="icon">&#9654;</span>
+        </button>
+        <div class="accordion-content">
+            <div class="accordion-content-inner">
+                <p>
+                    Each edition presents structured and actionable information that helps professionals apply asset
+                    management and shutdown practices with confidence. Therefore, readers can stay informed on important
+                    concepts related to ISO 55000, the Global Forum for Maintenance and Asset Management Landscape and
+                    modern approaches to shutdown readiness. Topics may include asset lifecycle planning, risk assessment,
+                    reliability improvement, digital asset management and the role of leadership in asset decision making.
+                </p>
+                <p>
+                    Furthermore, the newsletter highlights the value of digital tools that support maturity assessment,
+                    performance evaluation and operational review. These tools enable readers to understand their current
+                    capability and identify opportunities for improvement. As a result, the information helps teams make
+                    better decisions, strengthen alignment and support more predictable operational performance.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Access to Tools, Training and Emerging Industry Trends -->
+    <div class="accordion-item">
+        <button class="accordion-header">
+            <span class="label">Access to Tools, Training and Emerging Industry Trends</span>
+            <span class="icon">&#9654;</span>
+        </button>
+        <div class="accordion-content">
+            <div class="accordion-content-inner">
+                <p>
+                    The newsletter provides early access to training releases, professional development opportunities and
+                    new digital tools developed by The Asset Academy. These resources include Asset Management Training
+                    modules, shutdown improvement tools and structured templates that support planning and operational
+                    control. In addition, readers receive updates on the AM24Seven framework, online audit capabilities
+                    and practical guidance for implementing asset management processes.
+                </p>
+                <p>
+                    Each issue is carefully curated by subject matter experts and delivered directly to your inbox. It
+                    presents clear explanations, practical examples and insights drawn from real operations.
+                    Consequently, you gain access to relevant and timely information that strengthens capability, reduces
+                    risk and supports long term value creation across the asset life cycle.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Why Subscribe to The Asset Academy Newsletter -->
+    <div class="accordion-item">
+        <button class="accordion-header">
+            <span class="label">Why Subscribe to The Asset Academy Newsletter</span>
+            <span class="icon">&#9654;</span>
+        </button>
+        <div class="accordion-content">
+            <div class="accordion-content-inner">
+                <p>
+                    By joining our community, you stay connected to essential knowledge that supports professional growth
+                    and organisational improvement.
+                </p>
+                <p>
+                    Subscribing to The Asset Academy newsletter keeps you informed with relevant insights that support
+                    capability development in both Asset Management and Shutdown Management. The newsletter draws on
+                    experience from mining, ports, energy and heavy industry. In addition, it highlights emerging
+                    practices, proven methods and important trends that influence how organisations manage their physical
+                    assets. This approach ensures that you receive information that is practical, credible and aligned
+                    with recognised global frameworks.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+(function () {
+    const headers = document.querySelectorAll('#newsletterAccordion .accordion-header');
+
+    headers.forEach(header => {
+        header.addEventListener('click', () => {
+            const isActive = header.classList.contains('active');
+            const content = header.nextElementSibling;
+
+            // Close all items
+            headers.forEach(h => {
+                h.classList.remove('active');
+                const c = h.nextElementSibling;
+                if (c && c.classList.contains('accordion-content')) {
+                    c.style.maxHeight = 0;
+                }
+            });
+
+            // If the clicked one was not active, open it
+            if (!isActive) {
+                header.classList.add('active');
+                if (content && content.classList.contains('accordion-content')) {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                }
+            }
+        });
+    });
+
+    // All sections start closed – nothing opened by default
+})();
+</script>
+
+</body>
+</html>

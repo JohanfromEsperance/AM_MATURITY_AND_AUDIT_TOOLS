@@ -1,0 +1,45 @@
+
+<h2>AM8760 Summary Report</h2>
+<table id="summaryTable">
+  <thead>
+    <tr>
+      <th>Subject</th>
+      <th>Questions</th>
+      <th>Answered</th>
+      <th>Average Rating</th>
+      <th>Completion (%)</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+<script>
+  document.addEventListener("DOMContentLoaded", loadSummaryTable);
+  function loadSummaryTable() {
+    const tbody = document.querySelector("#summaryTable tbody");
+    if (!tbody) return;
+
+    tbody.innerHTML = "";
+
+    for (let i = 1; i <= 7; i++) {
+      const data = JSON.parse(localStorage.getItem(`subject${i}Responses`));
+      if (!data || data.length === 0) continue;
+
+      const total = data.length;
+      const answered = data.filter(r => r.rating).length;
+      const ratingSum = data.reduce((sum, r) => sum + parseInt(r.rating || 0), 0);
+      const avg = answered ? (ratingSum / total).toFixed(2) : "0.00";
+      const percent = ((answered / total) * 100).toFixed(0);
+
+      const row = document.createElement("tr");
+      row.innerHTML = `
+        <td>Subject ${i}</td>
+        <td>${total}</td>
+        <td>${answered}</td>
+        <td>${avg}</td>
+        <td>${percent}%</td>
+      `;
+      tbody.appendChild(row);
+    }
+  }
+  if (document.readyState === "complete") loadSummaryTable();
+</script>

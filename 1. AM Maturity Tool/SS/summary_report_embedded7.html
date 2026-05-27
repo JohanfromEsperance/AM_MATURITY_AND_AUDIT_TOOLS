@@ -1,0 +1,128 @@
+
+<div style="max-width: 900px; margin: 20px auto; padding: 10px;">
+  <h2 style="text-align: center; color: #003366;">AM8760 Summary Report</h2>
+
+  <div id="report-content">
+    <table id="summaryTable" style="width: 100%; border-collapse: collapse; border: 2px solid #003366;">
+      <thead>
+        <tr style="background-color: #cce0ff;">
+          <th style="border: 1px solid #003366; padding: 10px;">Subject</th>
+          <th style="border: 1px solid #003366; padding: 10px; text-align: center;">Questions</th>
+          <th style="border: 1px solid #003366; padding: 10px; text-align: center;">Answered</th>
+          <th style="border: 1px solid #003366; padding: 10px; text-align: center;">Average Rating</th>
+          <th style="border: 1px solid #003366; padding: 10px; text-align: center;">Completion (%)</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <canvas id="radarChart" style="margin-top: 30px; width:100%; max-height:400px;"></canvas>
+
+    <div style="text-align:center; margin-top:20px;">
+      <button onclick="generateRadarChart()">📊 Generate Spider Chart</button>
+      <button onclick="exportPDF()">📄 Export Report as PDF</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script>
+  let radarChartInstance;
+
+  function loadSummaryTable() {
+    const tbody = document.querySelector("#summaryTable tbody");
+    if (!tbody) return;
+
+    tbody.innerHTML = "";
+
+    const rowColors = ["#ffffff", "#f2f9ff", "#e6f2ff", "#edf7ff", "#d9eaff", "#f0f8ff", "#e0f0ff"];
+
+    for (let i = 1; i <= 7; i++) {
+      let data;
+      try {
+        data = JSON.parse(localStorage.getItem(`subject${i}Responses`)) || [];
+      } catch (e) {
+        data = [];
+        console.error("Error parsing subject" + i + " data:", e);
+      }
+      if (data.length === 0) continue;
+
+      const total = data.length;
+      const answered = data.filter(r => r.rating).length;
+      const ratingSum = data.reduce((sum, r) => sum + parseInt(r.rating || 0), 0);
+      const avg = answered ? (ratingSum / total).toFixed(2) : "0.00";
+      const percent = ((answered / total) * 100).toFixed(0);
+
+      const row = document.createElement("tr");
+      row.style.backgroundColor = rowColors[(i - 1) % rowColors.length];
+      row.innerHTML = `
+        <td style="border: 1px solid #003366; padding: 10px;">Subject ${i}</td>
+        <td style="border: 1px solid #003366; padding: 10px; text-align: center;">${total}</td>
+        <td style="border: 1px solid #003366; padding: 10px; text-align: center;">${answered}</td>
+        <td style="border: 1px solid #003366; padding: 10px; text-align: center;">${avg}</td>
+        <td style="border: 1px solid #003366; padding: 10px; text-align: center;">${percent}%</td>
+      `;
+      tbody.appendChild(row);
+    }
+  }
+
+  function generateRadarChart() {
+    const labels = [];
+    const data = [];
+
+    for (let i = 1; i <= 7; i++) {
+      const subject = JSON.parse(localStorage.getItem(\`subject\${i}Responses\`));
+      if (!subject || subject.length === 0) continue;
+      const answered = subject.filter(r => r.rating).length;
+      const total = subject.length;
+      const ratingSum = subject.reduce((sum, r) => sum + parseInt(r.rating || 0), 0);
+      const avg = answered ? (ratingSum / total).toFixed(2) : "0.00";
+      labels.push(\`Subject \${i}\`);
+      data.push(avg);
+    }
+
+    const ctx = document.getElementById("radarChart").getContext("2d");
+    if (radarChartInstance) radarChartInstance.destroy();
+    radarChartInstance = new Chart(ctx, {
+      type: 'radar',
+      data: {
+        labels: labels,
+        datasets: [{
+          label: 'Average Rating',
+          data: data,
+          fill: true,
+          borderColor: 'rgba(54, 162, 235, 1)',
+          backgroundColor: 'rgba(54, 162, 235, 0.2)',
+          pointBackgroundColor: 'rgba(54, 162, 235, 1)'
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { position: 'top' },
+          title: { display: true, text: 'Subject Maturity Spider Chart' }
+        },
+        scales: {
+          r: {
+            min: 0,
+            max: 5,
+            ticks: { stepSize: 1 }
+          }
+        }
+      }
+    });
+  }
+
+  function exportPDF() {
+    const element = document.getElementById("report-content");
+    html2pdf().from(element).save("AM8760_Report.pdf");
+  }
+
+  if (document.readyState !== "loading") {
+    loadSummaryTable();
+  } else {
+    document.addEventListener("DOMContentLoaded", loadSummaryTable);
+  }
+</script>

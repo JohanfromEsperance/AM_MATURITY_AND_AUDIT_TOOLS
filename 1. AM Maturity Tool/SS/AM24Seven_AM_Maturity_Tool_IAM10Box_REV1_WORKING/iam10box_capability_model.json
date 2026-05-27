@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Purpose & Context",
+    "desc": "Organisational purpose, context, stakeholders and line of sight to value.",
+    "file": "iam10box_capability1_questions.json"
+  },
+  {
+    "id": 2,
+    "name": "Leadership & Governance",
+    "desc": "Policy, leadership, governance, assurance, standards and the AM system.",
+    "file": "iam10box_capability2_questions.json"
+  },
+  {
+    "id": 3,
+    "name": "Organisation & People",
+    "desc": "Structure, culture, competence, change and knowledge.",
+    "file": "iam10box_capability3_questions.json"
+  },
+  {
+    "id": 4,
+    "name": "Strategy & Planning",
+    "desc": "Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy.",
+    "file": "iam10box_capability4_questions.json"
+  },
+  {
+    "id": 5,
+    "name": "Asset Management Decision-making",
+    "desc": "Decision criteria, lifecycle trade-offs and cost-risk-performance optimisation.",
+    "file": "iam10box_capability5_questions.json"
+  },
+  {
+    "id": 6,
+    "name": "Life Cycle Delivery",
+    "desc": "Creation, acquisition, systems engineering, reliability, operations, maintenance, incidents, disposal and supply chain.",
+    "file": "iam10box_capability6_questions.json"
+  },
+  {
+    "id": 7,
+    "name": "Information Management",
+    "desc": "Data and information strategy, standards, systems, governance and configuration.",
+    "file": "iam10box_capability7_questions.json"
+  },
+  {
+    "id": 8,
+    "name": "Risk Management",
+    "desc": "Risk, contingency, resilience and control effectiveness.",
+    "file": "iam10box_capability8_questions.json"
+  },
+  {
+    "id": 9,
+    "name": "Review & Continual Improvement",
+    "desc": "Monitoring, audit, review, improvement and management of change.",
+    "file": "iam10box_capability9_questions.json"
+  },
+  {
+    "id": 10,
+    "name": "Value & Outcomes",
+    "desc": "Outcomes, impacts, asset costing, valuation and benefits realisation.",
+    "file": "iam10box_capability10_questions.json"
+  }
+]

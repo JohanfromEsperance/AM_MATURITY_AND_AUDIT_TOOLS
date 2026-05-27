@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AM8760 Audit Assessment</title>
+  <link rel="stylesheet" href="subject_maturity_assessment_style.css" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 5;
+      height: 100%;
+      font-family: 'Lexend Sans', sans-serif;
+      overflow: hidden;
+    }
+
+    header {
+      background-color: rgba(16, 95, 105, 0.6); /* 0.0 to 1.0 for opacity */
+      color: white;
+      padding: 10px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      background-color: rgba(16, 95, 105, 0.8); /* 0.0 to 1.0 for opacity */
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      position: sticky;
+      top: 52px;
+      z-index: 999;
+    }
+
+    #sub-header {
+      background-color: rgba(16, 95, 105, 0.3); /* 0.0 to 1.0 for opacity */
+      text-align: center;
+      padding: 10px;
+      font-weight: bold;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      position: sticky;
+      top: 104px;
+      z-index: 998;
+    }
+
+    #container {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    #main-content {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px;
+      background:  #f5f0ea;
+    }
+
+    button {
+      padding: 8px 12px;
+      border: none;
+      background: #51e0c2;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #005f99;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <header>
+      <h1>AM8760 Audit Maturity Assessment</h1>
+    </header>
+    <nav>
+      <button onclick="loadSubject(1)">Subject 1</button>
+      <button onclick="loadSubject(2)">Subject 2</button>
+      <button onclick="loadSubject(3)">Subject 3</button>
+      <button onclick="loadSubject(4)">Subject 4</button>
+      <button onclick="loadSubject(5)">Subject 5</button>
+      <button onclick="loadSubject(6)">Subject 6</button>
+      <button onclick="loadSubject(7)">Subject 7</button>
+
+      <!-- Summary report in new page -->
+      <a href="summary_report.html" target="_blank">
+        <button>📋 Open Summary Report in New Page</button>
+      </a>
+
+      <!-- NEW: Subject Maturity Spider chart in new page -->
+      <a href="subject_maturity_spider.html" target="_blank">
+        <button>🕸 Subject Maturity Spider</button>
+      </a>
+
+      <!-- Back to main site -->
+      <a href="https://791.07e.myftpupload.com/" target="_blank">
+        <button>📋 BACK to The Asset Academy</button>
+      </a>
+    </nav>
+
+    <div id="sub-header">
+      <span id="progress-1">Subject 1: 0%</span>
+      <span id="progress-2">Subject 2: 0%</span>
+      <span id="progress-3">Subject 3: 0%</span>
+      <span id="progress-4">Subject 4: 0%</span>
+      <span id="progress-5">Subject 5: 0%</span>
+      <span id="progress-6">Subject 6: 0%</span>
+      <span id="progress-7">Subject 7: 0%</span>
+    </div>
+    <main id="main-content"></main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="subject_maturity_assessment_script.js"></script>
+</body>
+</html>

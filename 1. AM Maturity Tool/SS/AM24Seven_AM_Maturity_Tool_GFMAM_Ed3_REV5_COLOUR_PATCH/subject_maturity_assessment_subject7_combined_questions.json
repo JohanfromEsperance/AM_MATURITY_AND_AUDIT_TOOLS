@@ -1,0 +1,197 @@
+[
+  {
+    "element": "7.1 Outcomes and Impacts",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for measurement of outcomes, value and impacts for stakeholders?",
+    "options": [
+      "1 - Initial / Reactive: Outcomes, impacts and value measurement is unclear or undocumented; intent is mostly reactive and not visibly linked to visible achievement of intended asset management outcomes.",
+      "2 - Developing / Structured: Intent for outcomes, impacts and value measurement is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for outcomes, impacts and value measurement, with defined objectives, artefacts and expected outcomes for Value Realization.",
+      "4 - Integrated / Managed: Direction for outcomes, impacts and value measurement is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for outcomes, impacts and value measurement is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.1 Outcomes and Impacts",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for measurement of outcomes, value and impacts for stakeholders?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for outcomes, impacts and value measurement; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for outcomes, impacts and value measurement exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for outcomes, impacts and value measurement are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for outcomes, impacts and value measurement is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for outcomes, impacts and value measurement is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.1 Outcomes and Impacts",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve measurement of outcomes, value and impacts for stakeholders?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for outcomes, impacts and value measurement; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for outcomes, impacts and value measurement is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as benefits maps, outcome measures, stakeholder impact evidence and value reports is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for outcomes, impacts and value measurement is available and used for routine planning, execution and assurance; typical artefacts include benefits maps, outcome measures, stakeholder impact evidence and value reports.",
+      "4 - Integrated / Managed: Information for outcomes, impacts and value measurement is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for outcomes, impacts and value measurement is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise visible achievement of intended asset management outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.1 Outcomes and Impacts",
+    "theme": "Implementation and integration",
+    "question": "Is measurement of outcomes, value and impacts for stakeholders consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Outcomes, impacts and value measurement is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Outcomes, impacts and value measurement is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Outcomes, impacts and value measurement is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Outcomes, impacts and value measurement is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Outcomes, impacts and value measurement is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves visible achievement of intended asset management outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.1 Outcomes and Impacts",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for measurement of outcomes, value and impacts for stakeholders measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of outcomes, impacts and value measurement is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of outcomes, impacts and value measurement is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of outcomes, impacts and value measurement is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of outcomes, impacts and value measurement is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to visible achievement of intended asset management outcomes.",
+      "5 - Optimised / Value-led: Performance of outcomes, impacts and value measurement is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for monitoring of performance, condition, risk, controls and value delivery?",
+    "options": [
+      "1 - Initial / Reactive: Monitoring, measurement, analysis and performance visibility is unclear or undocumented; intent is mostly reactive and not visibly linked to early insight into performance, risk and improvement priorities.",
+      "2 - Developing / Structured: Intent for monitoring, measurement, analysis and performance visibility is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for monitoring, measurement, analysis and performance visibility, with defined objectives, artefacts and expected outcomes for Value Realization.",
+      "4 - Integrated / Managed: Direction for monitoring, measurement, analysis and performance visibility is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for monitoring, measurement, analysis and performance visibility is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for monitoring of performance, condition, risk, controls and value delivery?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for monitoring, measurement, analysis and performance visibility; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for monitoring, measurement, analysis and performance visibility exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for monitoring, measurement, analysis and performance visibility are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for monitoring, measurement, analysis and performance visibility is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for monitoring, measurement, analysis and performance visibility is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve monitoring of performance, condition, risk, controls and value delivery?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for monitoring, measurement, analysis and performance visibility; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for monitoring, measurement, analysis and performance visibility is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as KPIs, dashboards, leading indicators, asset health measures and review routines is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for monitoring, measurement, analysis and performance visibility is available and used for routine planning, execution and assurance; typical artefacts include KPIs, dashboards, leading indicators, asset health measures and review routines.",
+      "4 - Integrated / Managed: Information for monitoring, measurement, analysis and performance visibility is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for monitoring, measurement, analysis and performance visibility is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise early insight into performance, risk and improvement priorities."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "Implementation and integration",
+    "question": "Is monitoring of performance, condition, risk, controls and value delivery consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Monitoring, measurement, analysis and performance visibility is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Monitoring, measurement, analysis and performance visibility is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Monitoring, measurement, analysis and performance visibility is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Monitoring, measurement, analysis and performance visibility is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Monitoring, measurement, analysis and performance visibility is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves early insight into performance, risk and improvement priorities."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for monitoring of performance, condition, risk, controls and value delivery measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of monitoring, measurement, analysis and performance visibility is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of monitoring, measurement, analysis and performance visibility is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of monitoring, measurement, analysis and performance visibility is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of monitoring, measurement, analysis and performance visibility is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to early insight into performance, risk and improvement priorities.",
+      "5 - Optimised / Value-led: Performance of monitoring, measurement, analysis and performance visibility is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for structured improvement, lessons learned and capability uplift?",
+    "options": [
+      "1 - Initial / Reactive: Continuous improvement and learning system is unclear or undocumented; intent is mostly reactive and not visibly linked to sustained improvement in value, resilience and capability.",
+      "2 - Developing / Structured: Intent for continuous improvement and learning system is documented in parts, with local guidance or draft artefacts, but scope, priorities and success criteria are uneven.",
+      "3 - Established / Repeatable: The organisation has approved and communicated direction for continuous improvement and learning system, with defined objectives, artefacts and expected outcomes for Value Realization.",
+      "4 - Integrated / Managed: Direction for continuous improvement and learning system is aligned across functions, connected to related plans, risks, budgets and performance expectations.",
+      "5 - Optimised / Value-led: Direction for continuous improvement and learning system is reviewed against changing context, using performance results, stakeholder needs and external changes to reset priorities and value targets."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for structured improvement, lessons learned and capability uplift?",
+    "options": [
+      "1 - Initial / Reactive: There is unclear ownership for continuous improvement and learning system; decisions depend on individuals and control points are weak or absent.",
+      "2 - Developing / Structured: Responsibilities for continuous improvement and learning system exist in some areas, but interfaces, approval points and assurance requirements are incomplete.",
+      "3 - Established / Repeatable: Roles, accountabilities and decision rights for continuous improvement and learning system are defined, communicated and used in routine governance forums.",
+      "4 - Integrated / Managed: Governance for continuous improvement and learning system is integrated across functions, contractors and lifecycle stages, with visible escalation and assurance of key decisions.",
+      "5 - Optimised / Value-led: Accountability for continuous improvement and learning system is assured and refined accountability, with independent assurance, learning from decisions and clear ownership of value outcomes."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve structured improvement, lessons learned and capability uplift?",
+    "options": [
+      "1 - Initial / Reactive: There is little reliable evidence for continuous improvement and learning system; decisions rely on opinion, local spreadsheets or incomplete records.",
+      "2 - Developing / Structured: Information for continuous improvement and learning system is captured, but quality, ownership, history or system alignment is inconsistent; evidence such as improvement pipeline, lessons learned, corrective actions, benefit tracking and innovation records is incomplete.",
+      "3 - Established / Repeatable: Reliable evidence for continuous improvement and learning system is available and used for routine planning, execution and assurance; typical artefacts include improvement pipeline, lessons learned, corrective actions, benefit tracking and innovation records.",
+      "4 - Integrated / Managed: Information for continuous improvement and learning system is integrated across systems and functions, enabling transparent cost, risk, performance and lifecycle trade-offs.",
+      "5 - Optimised / Value-led: Evidence for continuous improvement and learning system is predictive, assured and trended; analytics and lessons learned are used to anticipate issues and optimise sustained improvement in value, resilience and capability."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "Implementation and integration",
+    "question": "Is structured improvement, lessons learned and capability uplift consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Reactive: Continuous improvement and learning system is not consistently applied; delivery is reactive and disconnected from wider asset management processes.",
+      "2 - Developing / Structured: Continuous improvement and learning system is applied locally with pockets of good practice, but handovers, interfaces and lifecycle alignment remain weak.",
+      "3 - Established / Repeatable: Continuous improvement and learning system is repeatable and controlled, with standard methods, competent roles and controlled execution across the normal scope of work.",
+      "4 - Integrated / Managed: Continuous improvement and learning system is integrated across lifecycle interfaces, connected to planning, risk, data, finance, operations, maintenance and assurance processes.",
+      "5 - Optimised / Value-led: Continuous improvement and learning system is embedded and optimised enterprise-wide; delivery adapts to changing conditions and demonstrably improves sustained improvement in value, resilience and capability."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for structured improvement, lessons learned and capability uplift measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Reactive: Performance of continuous improvement and learning system is not measured; gaps are found mainly after failures, audits or stakeholder complaints.",
+      "2 - Developing / Structured: Performance of continuous improvement and learning system is measured inconsistently; some corrective actions are raised, but trend analysis and benefit confirmation are limited.",
+      "3 - Established / Repeatable: Performance of continuous improvement and learning system is reviewed against targets, with actions tracked and evidence used to correct recurring gaps.",
+      "4 - Integrated / Managed: Performance of continuous improvement and learning system is linked to outcomes and improvement actions, with leading and lagging measures showing contribution to sustained improvement in value, resilience and capability.",
+      "5 - Optimised / Value-led: Performance of continuous improvement and learning system is benchmarked and continuously improved, with innovation, benchmarking and lessons learned improving capability, resilience and value over time."
+    ],
+    "ratingBasis": "GFMAM-aligned contextual maturity anchor: capability, governance, evidence, integration, performance, adaptability and value."
+  }
+]

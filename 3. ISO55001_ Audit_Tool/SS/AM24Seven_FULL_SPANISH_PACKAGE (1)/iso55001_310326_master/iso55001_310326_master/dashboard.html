@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>ISO 55001 Auditoría — Panel</title>
+<style>
+  :root{
+    --cream:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --ok:#16a34a;   /* C */
+    --warn:#f59e0b; /* PC */
+    --bad:#ef4444;  /* NC */
+    --na:#dbeafe;   /* very light pastel blue for NA */
+    --na-border:#bfdbfe;
+    --chip:#f3f4f6; --chip2:#eceef1;
+
+    --columns: 7;           /* Clause 4..10 */
+    --rows: 30;             /* max boxes per column */
+    --cell: 18px;           /* box height */
+    --gap: 4px;             /* gap between boxes */
+    --maxw: 780px;          /* tuned for A4 portrait */
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; background:var(--cream); color:var(--ink);
+    font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  }
+
+  .shell{min-height:100vh; display:flex; flex-direction:column}
+
+  .topbar{
+    position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:8px; align-items:center;
+    background:var(--panel); border-bottom:1px solid var(--line); padding:10px;
+  }
+  .btn{
+    appearance:none; border:1px solid var(--line); background:var(--chip); color:var(--ink);
+    padding:8px 12px; border-radius:10px; cursor:pointer; font-size:13px;
+  }
+  .btn:hover{background:var(--chip2)}
+  .btn.print{background:#eef1ff; border-color:#b6c3ff}
+  .btn.danger{background:#ffecec; border-color:#ef9a9a}
+  .spacer{flex:1 1 auto}
+  .pill{
+    background:#fafafa; border:1px solid var(--line); color:var(--muted);
+    padding:6px 10px; border-radius:999px; font-size:12px;
+  }
+
+  .wrap{
+    width:calc(100vw - 40px);
+    max-width:var(--maxw);
+    margin:14px auto 20px;
+    padding:0 4px;
+  }
+
+  /* Chart grid */
+  .chart{
+    display:grid;
+    grid-template-columns: repeat(var(--columns), minmax(0,1fr));
+    gap:12px;
+    align-items:end;
+    justify-content:center;
+  }
+  .col{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+  }
+  .col .toplabel{
+    font-variant-numeric:tabular-nums;
+    font-size:12px;
+    color:#111827;
+    text-align:center;
+  }
+  .stack{
+    width:100%;
+    min-height: calc(var(--rows) * (var(--cell) + var(--gap)));
+    display:flex;
+    flex-direction:column-reverse; /* visual stack from bottom up */
+    align-items:stretch;
+    gap:var(--gap);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:8px 6px;
+    background:#fff;
+  }
+  .box{
+    width:100%;
+    height:var(--cell);
+    border-radius:6px;
+    border:1px solid var(--line);
+    background:#e5e7eb;
+    font-size:10px;
+    line-height:var(--cell);
+    text-align:center;
+    color:#111827;
+    font-variant-numeric:tabular-nums;
+    overflow:hidden;
+    white-space:nowrap;
+  }
+  .box.C{  background:var(--ok);   border-color:#0f6a2f; color:#f9fafb; }
+  .box.PC{ background:var(--warn); border-color:#b76d07; color:#111827; }
+  .box.NC{ background:var(--bad);  border-color:#b91c1c; color:#f9fafb; }
+  .box.NA{ background:var(--na);   border-color:var(--na-border); color:#1e3a8a; }
+
+  /* Placeholder rows for “no question” */
+  .box.empty{
+    background:transparent;
+    border-color:transparent;
+    color:transparent;
+  }
+
+  .bottomlabels{
+    margin-top:10px;
+    display:grid;
+    grid-template-columns: repeat(var(--columns), minmax(0,1fr));
+    gap:12px;
+    justify-content:center;
+    color:#111827;
+    font-weight:700;
+    font-size:11px;
+    text-align:center;
+  }
+
+  .legend{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-top:12px;
+    justify-content:center;
+  }
+  .tag{
+    display:flex; align-items:center; gap:6px;
+    padding:6px 10px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:#fff;
+    font-size:12px;
+    color:#374151;
+  }
+  .sw{
+    width:12px; height:12px;
+    border-radius:3px;
+    border:1px solid var(--line);
+  }
+  .sw.C{  background:var(--ok);  border-color:#0f6a2f }
+  .sw.PC{ background:var(--warn);border-color:#b76d07}
+  .sw.NC{ background:var(--bad); border-color:#b91c1c}
+  .sw.NA{ background:var(--na);  border-color:var(--na-border)}
+
+  @media print{
+    @page{
+      size:A4 portrait;
+      margin:15mm;
+    }
+    .topbar{display:none!important}
+    body{background:#fff}
+    .wrap{
+      width:100%;
+      max-width:100%;
+      margin:0;
+      padding:0;
+    }
+  }
+</style>
+<!-- html2canvas for PNG export -->
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+<div class="shell">
+<div class="topbar">
+<button class="btn" onclick="window.location.href='index.html'">Back to Index</button>
+<button class="btn danger" onclick="window.close()">Close Tab</button>
+<div class="spacer"></div>
+<button class="btn" id="btnPng">Guardar as PNG</button>
+<button class="btn print" onclick="window.print()">Print</button>
+<span class="pill" id="auditIdPill">Auditoría: default</span>
+</div>
+<div class="wrap" id="dashRoot">
+<div class="chart" id="chart"></div>
+<div class="bottomlabels" id="labels"></div>
+<div class="legend">
+<div class="tag"><span class="sw C"></span> C (Conforme)</div>
+<div class="tag"><span class="sw PC"></span> PC (Partial)</div>
+<div class="tag"><span class="sw NC"></span> NC (Non-conforming)</div>
+<div class="tag"><span class="sw NA"></span> Not answered yet</div>
+</div>
+</div>
+</div>
+<script>
+/* Clauses 4..10 */
+const CLAUSES = [
+  {id:"4",  title:"Context"},
+  {id:"5",  title:"Leadership"},
+  {id:"6",  title:"Planning"},
+  {id:"7",  title:"Support"},
+  {id:"8",  title:"Operation"},
+  {id:"9",  title:"Performance"},
+  {id:"10", title:"Improvement"},
+];
+
+const ROWS = 30; // visual rows per column
+
+/* Pull data from index-side storage */
+const progress = JSON.parse(localStorage.getItem("iso55001_audit_progress")||"{}") || {};
+const answers  = JSON.parse(localStorage.getItem("iso55001_audit_answers")||"null");
+const auditId  = localStorage.getItem("iso55001_audit_id") || "default";
+
+document.getElementById('auditIdPill').textContent = "Audit: " + auditId;
+
+const chart  = document.getElementById('chart');
+const labels = document.getElementById('labels');
+
+function pct(n){ return Math.max(0, Math.min(100, Math.round(n))); }
+
+CLAUSES.forEach(cl=>{
+  const p = progress[cl.id] || {complete:0,c:0,pc:0,nc:0};
+
+  // Extract detailed answers + question codes (from clause pages)
+  let records = [];
+  if (answers && Array.isArray(answers[cl.id])) {
+    records = answers[cl.id].map((rec, idx)=>{
+      if (rec && typeof rec === "object"){
+        const state = rec.state || rec.status || rec.answer || rec.value || "NA";
+        const code  = rec.code  || rec.q       || rec.question || rec.id || ("Q"+(idx+1));
+        return {state, code};
+      } else {
+        // simple "C"/"PC"/"NC"/"NA"
+        return {state:String(rec||"NA"), code:"Q"+(idx+1)};
+      }
+    });
+  }
+  const qCount = records.length; // real questions for this clause
+
+  // Build column
+  const col = document.createElement('div');
+  col.className = 'col';
+
+  const completion = pct(p.complete || (qCount ? (100 * records.filter(r=>r.state!=="NA").length / qCount) : 0));
+  const confIndex  = qCount
+    ? Math.round(
+        (records.filter(r=>r.state==="C").length +
+         0.5*records.filter(r=>r.state==="PC").length) / qCount * 100
+      )
+    : 0;
+
+  const toplabel = document.createElement('div');
+  toplabel.className = 'toplabel';
+  toplabel.textContent = `CI ${confIndex}% • ${completion}%`;
+  col.appendChild(toplabel);
+
+  const stack = document.createElement('div');
+  stack.className = 'stack';
+
+  /* We always render ROWS visual slots, but only the bottom qCount slots
+     contain real questions; the rest are transparent placeholders.
+     Because .stack uses column-reverse, index 0 is the bottom row. */
+  for (let i=0; i<ROWS; i++){
+    const b = document.createElement('div');
+
+    if (i < qCount){
+      const rec = records[i];
+      const state = (rec.state==="C"||rec.state==="PC"||rec.state==="NC"||rec.state==="NA")
+        ? rec.state : "NA";
+      b.className = `box ${state}`;
+      b.textContent = rec.code || ("Q"+(i+1));  // e.g. "Q 4.1.2"
+    } else {
+      b.className = 'box empty';
+      b.textContent = ""; // visually blank
+    }
+
+    stack.appendChild(b);
+  }
+
+  col.appendChild(stack);
+  chart.appendChild(col);
+
+  const lab = document.createElement('div');
+  lab.textContent = `Clause ${cl.id} — ${cl.title}`;
+  labels.appendChild(lab);
+});
+
+/* Save as PNG */
+document.getElementById('btnPng').onclick = ()=>{
+  if (typeof html2canvas === 'undefined'){
+    alert("html2canvas failed to load — PNG export not available.");
+    return;
+  }
+  const target = document.getElementById('dashRoot');
+  html2canvas(target, {scale:2}).then(canvas=>{
+    const link = document.createElement('a');
+    link.download = `iso55001-dashboard-${auditId}.png`;
+    link.href = canvas.toDataURL('image/png');
+    link.click();
+  });
+};
+</script>
+</body>
+</html>

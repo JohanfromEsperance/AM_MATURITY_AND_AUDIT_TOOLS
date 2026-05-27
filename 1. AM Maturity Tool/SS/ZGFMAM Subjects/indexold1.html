@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AM8760 Process Index</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --header-h: 10vh;
+      --nav-h: 58px;
+      --card-min: 240px; /* minimum section width before wrapping */
+      --gap: 0.75rem;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Lexend Sans', sans-serif;
+      font-size: clamp(12px, 0.7rem + 0.4vw, 18px);
+      background: #f2f2f2;
+    }
+
+    .top-header {
+      height: var(--header-h);
+      width: 100%;
+      background-color: #444;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: clamp(1.2rem, 2.2vw, 2rem);
+      font-weight: 700;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .top-navbar {
+      height: var(--nav-h);
+      width: 100%;
+      background-color: #e8e8e8;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0 0.75rem;
+      position: sticky;
+      top: var(--header-h);
+      z-index: 9;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      background: #dcdcdc;
+      border: 1px solid #c8c8c8;
+      padding: 0.45rem 0.75rem;
+      border-radius: 8px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background-color .2s, transform .02s;
+    }
+    .back-link:active { transform: translateY(1px); }
+    .back-link:hover { background: #cfcfcf; }
+
+    .nav-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .nav-btn, .nav-arrow {
+      padding: 0.45rem 0.75rem;
+      font-size: 0.95rem;
+      border: 1px solid #c8c8c8;
+      border-radius: 8px;
+      background-color: #ddd;
+      cursor: pointer;
+      transition: background-color 0.25s ease;
+    }
+    .nav-btn:hover, .nav-arrow:hover { background-color: #c3c3c3; }
+
+    /* Responsive, dynamically adjustable grid for the sections */
+    .main-content{
+    height: calc(100vh - var(--header-h) - var(--nav-h));
+    overflow-x: auto;          /* horizontal scroll if needed */
+    overflow-y: hidden;
+    padding: var(--gap);
+    display: grid;
+    grid-auto-flow: column;    /* ← make one row */
+    grid-auto-columns: minmax(var(--card-min), 1fr);
+    gap: var(--gap);
+    background-color: #f9f9f9;
+    }
+
+    .process-section {
+      background-color: #fff;
+      display: flex;
+      flex-direction: column;
+      min-height: 320px;
+      border-radius: 8px;
+      box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+      overflow: hidden; /* keep header corners rounded */
+    }
+
+    .section-header {
+      background-color: #ccc;
+      padding: 0.75rem 1rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .section-definition {
+      margin: 0 1rem 0.75rem;
+      background:#eee;
+      padding: 0.75rem;
+      border-radius: 6px;
+    }
+
+    .accordion-header {
+      background-color: #ddd;
+      padding: 0.5rem 0.75rem;
+      font-weight: 500;
+      margin: 0.4rem 0.75rem 0;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .accordion-body {
+      padding: 0.5rem 0.75rem 0.9rem;
+    }
+
+    textarea {
+      width: 100%;
+      height: 90px;
+      font-family: 'Lexend Sans', sans-serif;
+      font-size: clamp(0.8rem, 0.7rem + 0.2vw, 0.95rem);
+      padding: 0.5rem;
+      border-radius: 6px;
+      border: 1px solid #d0d0d0;
+      resize: vertical; /* user can resize text areas as needed */
+    }
+
+    .summary-buttons {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+      margin: 0.75rem;
+    }
+
+    .summary-buttons button,
+    .summary-buttons a button {
+      font-family: 'Lexend Sans', sans-serif;
+      font-size: 0.95rem;
+      width: 100%;
+      padding: 0.5rem;
+      border: 1px solid #c8c8c8;
+      border-radius: 8px;
+      background-color: #bbb;
+      color: #000;
+      cursor: pointer;
+      transition: background-color 0.25s ease;
+    }
+    .summary-buttons button:hover { background-color: #a7a7a7; }
+
+    /* Small screens: tighten gaps a bit */
+    @media (max-width: 640px) {
+      :root { --card-min: 200px; --gap: 0.5rem; }
+      .top-navbar { grid-template-columns: 1fr auto; grid-auto-flow: row; }
+      .nav-buttons { order: 2; }
+    }
+
+    /* Large screens: allow wider minimums for denser layouts */
+    @media (min-width: 1400px) {
+      :root { --card-min: 280px; }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="top-header">AM8760 Navigation Index</div>
+
+  <div class="top-navbar">
+    <!-- Back to Home ALWAYS goes to index.html -->
+    <a href="index.html" class="back-link" title="Back to Main">
+      ⟵ Back to Home
+    </a>
+
+    <div class="nav-buttons" aria-label="Quick Pages">
+      <button type="button" class="nav-btn" onclick="goTo(0)">1</button>
+      <button type="button" class="nav-btn" onclick="goTo(1)">2</button>
+      <button type="button" class="nav-btn" onclick="goTo(2)">3</button>
+      <button type="button" class="nav-btn" onclick="goTo(3)">4</button>
+      <button type="button" class="nav-btn" onclick="goTo(4)">5</button>
+      <button type="button" class="nav-btn" onclick="goTo(5)">6</button>
+    </div>
+
+    <div style="display:flex; gap:0.5rem; justify-content:flex-end;">
+      <button type="button" class="nav-arrow" onclick="navigate(-1)">← Previous</button>
+      <button type="button" class="nav-arrow" onclick="navigate(1)">Next →</button>
+    </div>
+  </div>
+
+  <div class="main-content" id="process-index">
+
+    <!-- SECTION 1 -->
+    <div class="process-section" id="section-1">
+      <h2 class="section-header" onclick="toggleDefinition('def-1')">Context and Stakeholders</h2>
+      <div class="section-definition" id="def-1" style="display:none;">
+        This area emphasises understanding the organisation’s purpose, context, and the needs of stakeholders. It ensures that asset management activities are aligned with organisational objectives and stakeholder expectations.
+      </div>
+
+      <div class="summary-buttons">
+        <a href="ContextandStakeholders/context_and_stakeholders.html"><button type="button">Summary Review</button></a>
+        <button type="button" onclick="alert('Navigate to 6W1H and 7R integration')">6W1H and 7R Integration</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-1-1')">Organisational Purpose and Context</div>
+      <div class="accordion-body" id="acc-1-1" style="display:none;">
+        <textarea></textarea>
+        <a href="ContextandStakeholders/context_and_stakeholders_process.html"><button type="button" style="margin-top:0.5rem;">Go to Page</button></a>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-1-2')">Stakeholder Engagement</div>
+      <div class="accordion-body" id="acc-1-2" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section1_item2.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-1-3')">Item 3</div>
+      <div class="accordion-body" id="acc-1-3" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section1_item3.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-1-4')">Item 4</div>
+      <div class="accordion-body" id="acc-1-4" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section1_item4.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-1-5')">Item 5</div>
+      <div class="accordion-body" id="acc-1-5" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section1_item5.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-1-6')">Item 6</div>
+      <div class="accordion-body" id="acc-1-6" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section1_item6.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-1-7')">Item 7</div>
+      <div class="accordion-body" id="acc-1-7" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section1_item7.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-1-8')">Item 8</div>
+      <div class="accordion-body" id="acc-1-8" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section1_item8.html')">Go to Page</button>
+      </div>
+    </div>
+
+    <!-- SECTION 2 -->
+    <div class="process-section" id="section-2">
+      <h2 class="section-header" onclick="toggleDefinition('def-2')">Governance</h2>
+      <div class="section-definition" id="def-2" style="display:none;">
+        Governance focuses on establishing frameworks and systems to direct and control asset management activities effectively.
+      </div>
+
+      <div class="summary-buttons">
+        <button type="button" onclick="alert('Navigate to summary page')">Summary Review</button>
+        <button type="button" onclick="alert('Navigate to 6W1H and 7R integration')">6W1H and 7R Integration</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-2-1')">Asset Management Policy</div>
+      <div class="accordion-body" id="acc-2-1" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section2_item1.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-2-2')">Asset Management System</div>
+      <div class="accordion-body" id="acc-2-2" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section2_item2.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-2-3')">Asset Management Assurance and Audit</div>
+      <div class="accordion-body" id="acc-2-3" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section2_item3.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-2-4')">Technical Standards and Legislation</div>
+      <div class="accordion-body" id="acc-2-4" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section2_item4.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-2-5')">Management of Change</div>
+      <div class="accordion-body" id="acc-2-5" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section2_item5.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-2-6')">Item 6</div>
+      <div class="accordion-body" id="acc-2-6" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section2_item6.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-2-7')">Item 7</div>
+      <div class="accordion-body" id="acc-2-7" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section2_item7.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-2-8')">Item 8</div>
+      <div class="accordion-body" id="acc-2-8" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section2_item8.html')">Go to Page</button>
+      </div>
+    </div>
+
+    <!-- SECTION 3 -->
+    <div class="process-section" id="section-3">
+      <h2 class="section-header" onclick="toggleDefinition('def-3')">Asset Management Planning</h2>
+      <div class="section-definition" id="def-3" style="display:none;">
+        This area covers the development of strategies and plans to manage assets over their lifecycle, ensuring alignment with organisational goals.
+      </div>
+
+      <div class="summary-buttons">
+        <button type="button" onclick="alert('Navigate to summary page')">Summary Review</button>
+        <button type="button" onclick="alert('Navigate to 6W1H and 7R integration')">6W1H and 7R Integration</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-3-1')">Asset Management Strategy and Objectives</div>
+      <div class="accordion-body" id="acc-3-1" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section3_item1.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-3-2')">Demand Analysis</div>
+      <div class="accordion-body" id="acc-3-2" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section3_item2.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-3-3')">Sustainable Development</div>
+      <div class="accordion-body" id="acc-3-3" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section3_item3.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-3-4')">Item 4</div>
+      <div class="accordion-body" id="acc-3-4" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section3_item4.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-3-5')">Item 5</div>
+      <div class="accordion-body" id="acc-3-5" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section3_item5.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-3-6')">Item 6</div>
+      <div class="accordion-body" id="acc-3-6" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section3_item6.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-3-7')">Item 7</div>
+      <div class="accordion-body" id="acc-3-7" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section3_item7.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-3-8')">Item 8</div>
+      <div class="accordion-body" id="acc-3-8" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section3_item8.html')">Go to Page</button>
+      </div>
+    </div>
+
+    <!-- SECTION 4 -->
+    <div class="process-section" id="section-4">
+      <h2 class="section-header" onclick="toggleDefinition('def-4')">Leadership and People</h2>
+      <div class="section-definition" id="def-4" style="display:none;">
+        Leadership and People address the human factors in asset management, including leadership commitment, organisational culture, and workforce capabilities.
+      </div>
+
+      <div class="summary-buttons">
+        <button type="button" onclick="alert('Navigate to summary page')">Summary Review</button>
+        <button type="button" onclick="alert('Navigate to 6W1H and 7R integration')">6W1H and 7R Integration</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-4-1')">Asset Management Leadership</div>
+      <div class="accordion-body" id="acc-4-1" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section4_item1.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-4-2')">Organisational Culture</div>
+      <div class="accordion-body" id="acc-4-2" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section4_item2.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-4-3')">Organisational Structure</div>
+      <div class="accordion-body" id="acc-4-3" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section4_item3.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-4-4')">Competence Management</div>
+      <div class="accordion-body" id="acc-4-4" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section4_item4.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-4-5')">Organisational Change Management</div>
+      <div class="accordion-body" id="acc-4-5" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section4_item5.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-4-6')">Item 6</div>
+      <div class="accordion-body" id="acc-4-6" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section4_item6.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-4-7')">Item 7</div>
+      <div class="accordion-body" id="acc-4-7" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section4_item7.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-4-8')">Item 8</div>
+      <div class="accordion-body" id="acc-4-8" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section4_item8.html')">Go to Page</button>
+      </div>
+    </div>
+
+    <!-- SECTION 5 -->
+    <div class="process-section" id="section-5">
+      <h2 class="section-header" onclick="toggleDefinition('def-5')">Data and Information</h2>
+      <div class="section-definition" id="def-5" style="display:none;">
+        This area focuses on managing data and information to support asset management decisions and activities effectively.
+      </div>
+
+      <div class="summary-buttons">
+        <button type="button" onclick="alert('Navigate to summary page')">Summary Review</button>
+        <button type="button" onclick="alert('Navigate to 6W1H and 7R integration')">6W1H and 7R Integration</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-5-1')">Asset Management Data and Information Strategy</div>
+      <div class="accordion-body" id="acc-5-1" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section5_item1.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-5-2')">Asset Data and Information Standards</div>
+      <div class="accordion-body" id="acc-5-2" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section5_item2.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-5-3')">Asset Management Data and Information Management</div>
+      <div class="accordion-body" id="acc-5-3" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section5_item3.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-5-4')">Asset Management Data and Information Systems</div>
+      <div class="accordion-body" id="acc-5-4" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section5_item4.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-5-5')">Configuration Management</div>
+      <div class="accordion-body" id="acc-5-5" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section5_item5.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-5-6')">Knowledge Management</div>
+      <div class="accordion-body" id="acc-5-6" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section5_item6.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-5-7')">Item 7</div>
+      <div class="accordion-body" id="acc-5-7" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section5_item7.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-5-8')">Item 8</div>
+      <div class="accordion-body" id="acc-5-8" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section5_item8.html')">Go to Page</button>
+      </div>
+    </div>
+
+    <!-- SECTION 6 -->
+    <div class="process-section" id="section-6">
+      <h2 class="section-header" onclick="toggleDefinition('def-6')">Delivery</h2>
+      <div class="section-definition" id="def-6" style="display:none;">
+        Delivery encompasses the execution of asset management plans, including the acquisition, operation, maintenance, and disposal of assets.
+      </div>
+
+      <div class="summary-buttons">
+        <button type="button" onclick="alert('Navigate to summary page')">Summary Review</button>
+        <button type="button" onclick="alert('Navigate to 6W1H and 7R integration')">6W1H and 7R Integration</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-6-1')">Asset Creation and Acquisition</div>
+      <div class="accordion-body" id="acc-6-1" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section6_item1.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-6-2')">Systems Engineering</div>
+      <div class="accordion-body" id="acc-6-2" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section6_item2.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-6-3')">Maintenance Delivery</div>
+      <div class="accordion-body" id="acc-6-3" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section6_item3.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-6-4')">Integrated Reliability</div>
+      <div class="accordion-body" id="acc-6-4" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section6_item4.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-6-5')">Asset Operations</div>
+      <div class="accordion-body" id="acc-6-5" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section6_item5.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-6-6')">Incident Management and Response</div>
+      <div class="accordion-body" id="acc-6-6" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section6_item6.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-6-7')">Asset Repurposing and Disposal</div>
+      <div class="accordion-body" id="acc-6-7" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section6_item7.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-6-8')">Supply Chain Management</div>
+      <div class="accordion-body" id="acc-6-8" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section6_item8.html')">Go to Page</button>
+      </div>
+    </div>
+
+    <!-- SECTION 7 -->
+    <div class="process-section" id="section-7">
+      <h2 class="section-header" onclick="toggleDefinition('def-7')">Value Realisation</h2>
+      <div class="section-definition" id="def-7" style="display:none;">
+        Value Realisation focuses on ensuring that asset management activities deliver value to the organisation and its stakeholders.
+      </div>
+
+      <div class="summary-buttons">
+        <button type="button" onclick="alert('Navigate to summary page')">Summary Review</button>
+        <button type="button" onclick="alert('Navigate to 6W1H and 7R integration')">6W1H and 7R Integration</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-7-1')">Decision Making</div>
+      <div class="accordion-body" id="acc-7-1" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section7_item1.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-7-2')">Lifecycle Value Realisation</div>
+      <div class="accordion-body" id="acc-7-2" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section7_item2.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-7-3')">Resource Strategy and Management</div>
+      <div class="accordion-body" id="acc-7-3" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section7_item3.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-7-4')">Shutdown and Outage Strategy and Planning</div>
+      <div class="accordion-body" id="acc-7-4" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section7_item4.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-7-5')">Contingency Planning and Resilience</div>
+      <div class="accordion-body" id="acc-7-5" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section7_item5.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-7-6')">Item 6</div>
+      <div class="accordion-body" id="acc-7-6" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section7_item6.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-7-7')">Item 7</div>
+      <div class="accordion-body" id="acc-7-7" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section7_item7.html')">Go to Page</button>
+      </div>
+
+      <div class="accordion-header" onclick="toggleAccordion('acc-7-8')">Item 8</div>
+      <div class="accordion-body" id="acc-7-8" style="display:none;">
+        <textarea></textarea>
+        <button type="button" style="margin-top:0.5rem;" onclick="navigateToPage('section7_item8.html')">Go to Page</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleAccordion(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.style.display = (el.style.display === "none" || !el.style.display) ? "block" : "none";
+    }
+    function toggleDefinition(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.style.display = (el.style.display === "none" || !el.style.display) ? "block" : "none";
+    }
+    function navigateToPage(url) {
+      window.location.href = url;
+    }
+
+    // Page list (ensure these match your actual paths)
+    const pages = [
+      "index.html",
+      "ContextandStakeholders/context_and_stakeholders.html",
+      "Governance/governance_summary.html",
+      "Planning/asset_planning_summary.html",
+      "Leadership/leadership_summary.html",
+      "Data/data_summary.html",
+      "Delivery/delivery_summary.html",
+      "Value/value_realisation_summary.html"
+    ];
+
+    // Navigate by relative offset (-1 = prev, 1 = next)
+    function navigate(offset) {
+      // Use full path to be robust across folders
+      const path = window.location.pathname;
+      const file = path.substring(path.lastIndexOf("/") + 1) || "index.html";
+      const currentIndex = pages.indexOf(file);
+      // If not found (e.g., different file), fall back to first page
+      const safeIndex = currentIndex >= 0 ? currentIndex : 0;
+      const targetIndex = safeIndex + offset;
+
+      if (targetIndex >= 0 && targetIndex < pages.length) {
+        window.location.href = pages[targetIndex];
+      } else {
+        alert("No more pages in this direction.");
+      }
+    }
+
+    // Direct jump by index (for the numbered buttons in the navbar)
+    function goTo(i){
+      if (i >= 0 && i < pages.length) window.location.href = pages[i];
+    }
+  </script>
+</body>
+</html>

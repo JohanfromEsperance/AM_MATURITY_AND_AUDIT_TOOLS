@@ -1,0 +1,562 @@
+<!-- AM24Seven 40 Elements Asset Management Maturity Tool REV1 – WordPress Drop-in Landing Page HTML -->
+<div class="aa-40e-landing" id="aa40ElementsLandingREV1">
+  <style>
+    .aa-40e-landing{
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;
+      color:#1f2937;
+      max-width:1180px;
+      margin:0 auto;
+      line-height:1.56;
+    }
+    .aa-40e-landing *{box-sizing:border-box;}
+    .aa-40e-landing a{color:inherit;}
+    .aa-40e-landing .hero{
+      background:linear-gradient(135deg,#ffffff 0%,#f8fafc 48%,#eef7f6 100%);
+      border:1px solid #d1d5db;
+      border-radius:18px;
+      padding:24px 22px 18px;
+      margin-bottom:16px;
+      box-shadow:0 10px 28px rgba(15,23,42,.06);
+      overflow:hidden;
+      position:relative;
+    }
+    .aa-40e-landing .hero:before{
+      content:"";
+      position:absolute;
+      inset:-80px -80px auto auto;
+      width:260px;
+      height:260px;
+      border-radius:50%;
+      background:rgba(15,118,110,.08);
+      pointer-events:none;
+    }
+    .aa-40e-landing .eyebrow{
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      padding:5px 10px;
+      border-radius:999px;
+      background:#0f766e;
+      color:#fff;
+      font-weight:800;
+      font-size:12px;
+      letter-spacing:.3px;
+      text-transform:uppercase;
+      margin-bottom:10px;
+      position:relative;
+      z-index:1;
+    }
+    .aa-40e-landing h1{
+      font-size:33px;
+      margin:0 0 8px;
+      font-weight:900;
+      letter-spacing:.1px;
+      color:#111827;
+      line-height:1.18;
+      position:relative;
+      z-index:1;
+    }
+    .aa-40e-landing h2{
+      color:#0f766e;
+      margin:0 0 9px;
+      font-size:22px;
+      line-height:1.25;
+    }
+    .aa-40e-landing h3{
+      color:#111827;
+      margin:0 0 7px;
+      font-size:16px;
+    }
+    .aa-40e-landing .sub{
+      margin:0;
+      color:#4b5563;
+      font-size:16px;
+      max-width:930px;
+      position:relative;
+      z-index:1;
+    }
+    .aa-40e-landing .punch{
+      margin-top:14px;
+      padding:13px 15px;
+      border-left:6px solid #0f766e;
+      background:#ffffff;
+      border-radius:12px;
+      font-weight:800;
+      color:#111827;
+      position:relative;
+      z-index:1;
+    }
+    .aa-40e-landing .cta-row{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:16px;
+      position:relative;
+      z-index:1;
+    }
+    .aa-40e-landing .cta{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:10px 14px;
+      border-radius:12px;
+      text-decoration:none;
+      font-weight:850;
+      border:1px solid #0f766e;
+      background:#0f766e;
+      color:#ffffff;
+      transition:transform .12s ease,box-shadow .12s ease,background .12s ease;
+    }
+    .aa-40e-landing .cta:hover{
+      transform:translateY(-1px);
+      box-shadow:0 8px 18px rgba(15,118,110,.18);
+    }
+    .aa-40e-landing .cta.secondary{
+      background:#ffffff;
+      color:#0f766e;
+    }
+    .aa-40e-landing .hero-image{
+      margin:16px 0 0;
+      border:1px solid #d1d5db;
+      background:#fff;
+      border-radius:16px;
+      overflow:hidden;
+      box-shadow:0 8px 20px rgba(15,23,42,.06);
+    }
+    .aa-40e-landing .hero-image img{
+      display:block;
+      width:100%;
+      height:auto;
+    }
+    .aa-40e-landing .image-caption{
+      padding:9px 12px;
+      color:#64748b;
+      font-size:12px;
+      background:#f8fafc;
+      border-top:1px solid #e5e7eb;
+    }
+    .aa-40e-landing .badge-row{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:10px;
+      margin:14px 0 16px;
+    }
+    .aa-40e-landing .badge{
+      border:1px solid #dbe3e6;
+      background:#ffffff;
+      border-radius:14px;
+      padding:12px;
+      min-height:84px;
+    }
+    .aa-40e-landing .badge strong{
+      display:block;
+      color:#111827;
+      font-size:14px;
+      margin-bottom:4px;
+    }
+    .aa-40e-landing .badge span{
+      display:block;
+      color:#6b7280;
+      font-size:13px;
+    }
+    .aa-40e-landing .feature-band{
+      border:1px solid #d1d5db;
+      background:#ffffff;
+      border-radius:16px;
+      padding:16px;
+      margin:0 0 14px;
+    }
+    .aa-40e-landing .process-strip{
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:10px;
+      margin-top:12px;
+    }
+    .aa-40e-landing .process-step{
+      background:#f8fafc;
+      border:1px solid #dbe3e6;
+      border-radius:14px;
+      padding:12px;
+      min-height:96px;
+    }
+    .aa-40e-landing .step-num{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      width:26px;
+      height:26px;
+      border-radius:9px;
+      background:#0f766e;
+      color:#fff;
+      font-weight:900;
+      margin-bottom:8px;
+      font-size:13px;
+    }
+    .aa-40e-landing .acc{
+      background:#ffffff;
+      border:1px solid #d1d5db;
+      border-radius:15px;
+      overflow:hidden;
+      margin:10px 0;
+    }
+    .aa-40e-landing .acc-btn{
+      width:100%;
+      text-align:left;
+      border:0;
+      background:#f3f4f6;
+      color:#111827;
+      padding:15px 16px;
+      cursor:pointer;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      font-weight:900;
+      font-size:16px;
+    }
+    .aa-40e-landing .acc-btn:hover{background:#eceef1;}
+    .aa-40e-landing .acc-btn:focus{outline:2px solid #0f766e;outline-offset:2px;}
+    .aa-40e-landing .acc-icon{
+      width:24px;
+      height:24px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:8px;
+      background:#0f766e;
+      color:#fff;
+      font-size:13px;
+      flex:0 0 auto;
+    }
+    .aa-40e-landing .acc-tag{
+      margin-left:auto;
+      font-weight:700;
+      font-size:12px;
+      color:#6b7280;
+      white-space:nowrap;
+    }
+    .aa-40e-landing .acc-panel{
+      display:none;
+      padding:16px;
+      border-top:1px solid #d1d5db;
+    }
+    .aa-40e-landing .acc.open .acc-panel{display:block;}
+    .aa-40e-landing .acc.open .acc-btn{background:#ffffff;}
+    .aa-40e-landing p{margin:8px 0;}
+    .aa-40e-landing ul{margin:8px 0 8px 20px;padding:0;}
+    .aa-40e-landing li{margin:5px 0;}
+    .aa-40e-landing .grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:12px;
+      margin-top:10px;
+    }
+    .aa-40e-landing .grid.three{grid-template-columns:repeat(3,1fr);}
+    .aa-40e-landing .grid.four{grid-template-columns:repeat(4,1fr);}
+    .aa-40e-landing .card{
+      border:1px solid #e5e7eb;
+      background:#f9fafb;
+      border-radius:14px;
+      padding:13px 13px 11px;
+    }
+    .aa-40e-landing .card-title{
+      font-weight:900;
+      margin:0 0 6px;
+      font-size:14px;
+      color:#111827;
+    }
+    .aa-40e-landing .note{
+      color:#5b6472;
+      font-size:13px;
+    }
+    .aa-40e-landing .score-strip{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:10px;
+      margin-top:10px;
+    }
+    .aa-40e-landing .score{
+      border-radius:14px;
+      padding:12px;
+      border:1px solid #d1d5db;
+      background:#fff;
+    }
+    .aa-40e-landing .score b{display:block;font-size:18px;color:#111827;}
+    .aa-40e-landing .score span{font-size:13px;color:#6b7280;}
+    .aa-40e-landing .element-list{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:8px 12px;
+      margin-top:10px;
+      font-size:13px;
+    }
+    .aa-40e-landing .element-list div{
+      border:1px solid #e5e7eb;
+      background:#fff;
+      border-radius:10px;
+      padding:8px 10px;
+    }
+    .aa-40e-landing .footer-note{
+      margin-top:14px;
+      padding:12px 14px;
+      border-radius:14px;
+      background:#f8fafc;
+      border:1px dashed #cbd5e1;
+      color:#475569;
+      font-size:13px;
+    }
+    .aa-40e-landing .bottom-cta{
+      margin-top:16px;
+      background:linear-gradient(135deg,#0f766e 0%,#115e59 100%);
+      color:#fff;
+      border-radius:18px;
+      padding:18px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+    .aa-40e-landing .bottom-cta strong{
+      display:block;
+      font-size:19px;
+      margin-bottom:4px;
+    }
+    .aa-40e-landing .bottom-cta span{
+      color:#d9f3ef;
+      display:block;
+      max-width:760px;
+    }
+    .aa-40e-landing .bottom-cta .cta{
+      background:#fff;
+      color:#0f766e;
+      border-color:#fff;
+    }
+    @media (max-width:1020px){
+      .aa-40e-landing .badge-row{grid-template-columns:repeat(2,1fr);}
+      .aa-40e-landing .process-strip{grid-template-columns:1fr;}
+      .aa-40e-landing .grid,.aa-40e-landing .grid.three,.aa-40e-landing .grid.four{grid-template-columns:1fr;}
+      .aa-40e-landing .score-strip{grid-template-columns:1fr;}
+      .aa-40e-landing .element-list{grid-template-columns:1fr;}
+      .aa-40e-landing h1{font-size:25px;}
+      .aa-40e-landing .acc-btn{align-items:flex-start;}
+      .aa-40e-landing .acc-tag{display:none;}
+    }
+    @media (max-width:560px){
+      .aa-40e-landing{max-width:100%;}
+      .aa-40e-landing .hero,.aa-40e-landing .feature-band,.aa-40e-landing .acc-panel{padding:14px;}
+      .aa-40e-landing .badge-row{grid-template-columns:1fr;}
+      .aa-40e-landing .cta{width:100%;}
+    }
+  </style>
+
+  <div class="hero">
+    <div class="eyebrow">AM24Seven 40 Elements Release</div>
+    <h1>AM24Seven 40 Elements Asset Management Maturity Tool</h1>
+    <p class="sub">A practical online maturity assessment and improvement planning workspace for asset-intensive organisations. The tool helps teams assess capability, gather evidence, identify gaps, generate an Asset Management Improvement Plan and track maturity improvement over time.</p>
+    <div class="punch">The 40 Elements model turns maturity assessment into an evidence-based improvement process: assess what exists, audit what can be proven, prioritise what matters, and convert findings into accountable action.</div>
+    <div class="cta-row">
+        <a class="cta secondary" href="#aa40ElementsCapability" aria-label="Review 40 Elements capability">Review Capability</a>
+      <a class="cta secondary" href="#aa40ElementsReference" aria-label="Review source framework note">Reference Note</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://asset-academy.com/wp-content/uploads/2026/05/am24seven-40-elements-whiteboard.png" alt="AM24Seven 40 Elements Asset Management Maturity Tool whiteboard showing audit process, maturity process, 40 elements, spider chart and improvement planning workflow">
+      <div class="image-caption">Suggested landing page banner: AM24Seven 40 Elements maturity, audit and improvement process whiteboard. Replace the image URL above with the final WordPress Media Library URL after upload.</div>
+    </div>
+  </div>
+
+  <div class="badge-row" id="aa40ElementsCapability">
+    <div class="badge"><strong>40 Elements Model</strong><span>Structured maturity coverage across the full asset management system.</span></div>
+    <div class="badge"><strong>Evidence-led Audit View</strong><span>Question prompts, artefacts, notes and defensible capability scoring.</span></div>
+    <div class="badge"><strong>Capability + Element Spiders</strong><span>Visual maturity reporting for executive and diagnostic review.</span></div>
+    <div class="badge"><strong>AMIP Generator</strong><span>Improvement actions, owners, priorities, status fields and export-ready reporting.</span></div>
+  </div>
+
+  <section class="feature-band">
+    <h2>From assessment to action</h2>
+    <p>The tool is designed for practical use in workshops, internal reviews, improvement planning and management conversations. It supports the full cycle from maturity scoring to accountable improvement delivery.</p>
+    <div class="process-strip">
+      <div class="process-step"><span class="step-num">1</span><h3>Prepare</h3><p class="note">Define scope, assessment team, business context and evidence expectations.</p></div>
+      <div class="process-step"><span class="step-num">2</span><h3>Assess</h3><p class="note">Score each element using maturity descriptors and operational evidence.</p></div>
+      <div class="process-step"><span class="step-num">3</span><h3>Audit</h3><p class="note">Check evidence, capture notes and identify gaps that matter.</p></div>
+      <div class="process-step"><span class="step-num">4</span><h3>Improve</h3><p class="note">Generate the AMIP, assign owners, set priorities and plan delivery.</p></div>
+      <div class="process-step"><span class="step-num">5</span><h3>Track</h3><p class="note">Monitor actions, reassess maturity and demonstrate improvement.</p></div>
+    </div>
+  </section>
+
+  <section class="acc open">
+    <button class="acc-btn" type="button"><span class="acc-icon">1</span>What the 40 Elements tool is<span class="acc-tag">Maturity diagnostic</span></button>
+    <div class="acc-panel">
+      <p>The AM24Seven 40 Elements Asset Management Maturity Tool is a digital assessment workspace that helps organisations understand the maturity of their asset management capability across leadership, governance, people, strategy, decision-making, lifecycle delivery, information, risk, improvement and value outcomes.</p>
+      <p>It is not a tick-box compliance checklist. It is a structured way to create a clear line of sight between organisational purpose, asset management capability, evidence, risk, value and practical improvement actions.</p>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">2</span>Why the model matters<span class="acc-tag">Whole-system view</span></button>
+    <div class="acc-panel">
+      <p>Many organisations assess asset management maturity from a narrow maintenance or engineering perspective. The 40 Elements model provides a broader management system view, helping leaders see whether the organisation has the governance, information, decision-making and delivery capability required to create value from assets over time.</p>
+      <div class="grid">
+        <div class="card"><div class="card-title">Clear maturity profile</div><div class="note">Shows strengths, weak points and uneven capability across the asset management system.</div></div>
+        <div class="card"><div class="card-title">Evidence-based scoring</div><div class="note">Supports scoring with artefacts, observations and defensible assessment notes.</div></div>
+        <div class="card"><div class="card-title">Improvement prioritisation</div><div class="note">Helps teams focus on gaps that affect risk, cost, performance and value.</div></div>
+        <div class="card"><div class="card-title">Repeatable review cycle</div><div class="note">Creates a consistent process for reassessment and progress tracking.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">3</span>Assessment structure<span class="acc-tag">10 capability areas</span></button>
+    <div class="acc-panel">
+      <p>The landing view and online tool are organised around ten capability areas. These provide the practical navigation structure for the 40 maturity elements.</p>
+      <div class="grid">
+        <div class="card"><div class="card-title">1. Purpose and Context</div><div class="note">Alignment to organisational purpose, context, stakeholders and value expectations.</div></div>
+        <div class="card"><div class="card-title">2. Leadership and Governance</div><div class="note">Policy, accountability, governance, assurance and management system control.</div></div>
+        <div class="card"><div class="card-title">3. Organisation and People</div><div class="note">Roles, competence, culture, change, knowledge and organisational capability.</div></div>
+        <div class="card"><div class="card-title">4. Strategy and Planning</div><div class="note">Strategic asset management planning, objectives, demand, resources and lifecycle planning.</div></div>
+        <div class="card"><div class="card-title">5. Asset Management Decision-making</div><div class="note">Value, risk, cost, performance, investment, prioritisation and decision quality.</div></div>
+        <div class="card"><div class="card-title">6. Life Cycle Delivery</div><div class="note">Create, operate, maintain, renew, dispose and optimise assets through life.</div></div>
+        <div class="card"><div class="card-title">7. Information Management</div><div class="note">Data, information systems, configuration, asset intelligence and reporting quality.</div></div>
+        <div class="card"><div class="card-title">8. Risk Management</div><div class="note">Asset risk, resilience, assurance, controls, incidents and business continuity.</div></div>
+        <div class="card"><div class="card-title">9. Review and Continual Improvement</div><div class="note">Performance review, audits, corrective action, learning and improvement control.</div></div>
+        <div class="card"><div class="card-title">10. Value and Outcomes</div><div class="note">Benefits, outcomes, customer value, organisational value and realised performance.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">4</span>The 40 Elements<span class="acc-tag">Detailed coverage</span></button>
+    <div class="acc-panel">
+      <p>The model uses 40 practical assessment elements to support a detailed maturity review. Each element should be assessed through the lens of evidence, business relevance, maturity, consistency and improvement need.</p>
+      <div class="element-list">
+        <div>1. Purpose and Context</div><div>2. Leadership and Governance</div>
+        <div>3. Organisation and People</div><div>4. Strategy and Planning</div>
+        <div>5. Decision-making</div><div>6. Life Cycle Delivery</div>
+        <div>7. Information Management</div><div>8. Risk Management</div>
+        <div>9. Review and Improvement</div><div>10. Value and Outcomes</div>
+        <div>11. Stakeholder Engagement</div><div>12. Asset Policy</div>
+        <div>13. Demand Analysis</div><div>14. Asset Planning</div>
+        <div>15. Financial Planning</div><div>16. Asset Creation</div>
+        <div>17. Systems Engineering</div><div>18. Configuration Management</div>
+        <div>19. Asset Operations</div><div>20. Maintenance Management</div>
+        <div>21. Reliability Management</div><div>22. Condition Management</div>
+        <div>23. Asset Utilisation</div><div>24. Health and Performance</div>
+        <div>25. Safety and Environment</div><div>26. Supply Chain Management</div>
+        <div>27. Service Delivery</div><div>28. Knowledge Management</div>
+        <div>29. Change Management</div><div>30. Information and Data Quality</div>
+        <div>31. Technology Management</div><div>32. Resource Management</div>
+        <div>33. Competency Management</div><div>34. Culture and Behaviour</div>
+        <div>35. Communication Management</div><div>36. Legal and Compliance</div>
+        <div>37. Sustainability Management</div><div>38. Resilience Management</div>
+        <div>39. Innovation Management</div><div>40. Continuous Improvement</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">5</span>How maturity is scored<span class="acc-tag">1 to 5 scale</span></button>
+    <div class="acc-panel">
+      <p>The assessment uses a maturity scale to distinguish between reactive practices, developing capability, established processes, integrated management and value-led maturity. The intent is to guide professional judgement and evidence review rather than force a mechanical score.</p>
+      <div class="score-strip">
+        <div class="score"><b>1–2</b><span>Reactive or developing capability. Practices are local, inconsistent, person-dependent or only partially structured.</span></div>
+        <div class="score"><b>3</b><span>Established capability. Processes are repeatable, governed and supported by evidence, but may not be integrated.</span></div>
+        <div class="score"><b>4–5</b><span>Integrated or value-led capability. Practices are cross-functional, assured, data-informed and linked to business value.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">6</span>Spider charts and reporting<span class="acc-tag">Executive + diagnostic</span></button>
+    <div class="acc-panel">
+      <p>The tool provides reporting views that translate the assessment into a visible maturity profile. The capability spider supports executive discussion across the ten capability areas. The detailed element spider supports a deeper diagnostic review of strengths, gaps and improvement opportunities.</p>
+      <div class="grid three">
+        <div class="card"><div class="card-title">Capability spider</div><div class="note">Shows maturity balance across the ten capability areas.</div></div>
+        <div class="card"><div class="card-title">Element spider</div><div class="note">Shows detailed maturity patterns across the 40 elements.</div></div>
+        <div class="card"><div class="card-title">Summary report</div><div class="note">Provides a management-ready view of maturity status and improvement priorities.</div></div>
+        <div class="card"><div class="card-title">Lowest element table</div><div class="note">Highlights the weakest areas requiring attention and evidence review.</div></div>
+        <div class="card"><div class="card-title">PDF export</div><div class="note">Creates a report output for workshops, leadership review and implementation discussions.</div></div>
+        <div class="card"><div class="card-title">Saved assessments</div><div class="note">Supports new, load and save workflows for repeatable maturity review.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">7</span>AMIP improvement planning<span class="acc-tag">Audit to action</span></button>
+    <div class="acc-panel">
+      <p>The Asset Management Improvement Plan is the action engine of the tool. It converts low maturity areas and assessment findings into practical actions with accountable owners, priorities, status, dates, artefacts and notes.</p>
+      <ul>
+        <li>Generate improvement actions from weak or low-scoring maturity areas.</li>
+        <li>Group actions by capability area for easier review and ownership.</li>
+        <li>Assign owners, delivery months, status, priorities and target artefacts.</li>
+        <li>Add organisation-specific improvement lines during workshops.</li>
+        <li>Export improvement actions for delivery tracking and management reporting.</li>
+        <li>Use the AMIP as the basis for reassessment and improvement governance.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">8</span>Who should use it<span class="acc-tag">Asset-intensive teams</span></button>
+    <div class="acc-panel">
+      <ul>
+        <li>Executives needing visibility of asset management capability, risk and improvement priorities.</li>
+        <li>Asset managers establishing a maturity baseline and improvement roadmap.</li>
+        <li>Maintenance, reliability, engineering and operations teams improving lifecycle delivery.</li>
+        <li>Internal audit and assurance teams reviewing the effectiveness of asset management controls.</li>
+        <li>Project, capital and planning teams aligning investment decisions to lifecycle value.</li>
+        <li>Consultants and facilitators running asset management maturity workshops.</li>
+        <li>Organisations preparing for ISO 55001 improvement, certification readiness or management review.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="acc">
+    <button class="acc-btn" type="button"><span class="acc-icon">9</span>The Asset Academy difference<span class="acc-tag">Practical implementation</span></button>
+    <div class="acc-panel">
+      <p>The Asset Academy approach treats maturity as a practical improvement journey. The 40 Elements tool helps teams move from discussion to evidence, from evidence to insight, from insight to prioritised action, and from action to measurable improvement.</p>
+      <p>The method is designed for real asset-intensive environments where teams must balance cost, risk, performance, service, compliance, reliability and long-term value.</p>
+    </div>
+  </section>
+
+  <section class="acc" id="aa40ElementsReference">
+    <button class="acc-btn" type="button"><span class="acc-icon">10</span>Reference and source basis<span class="acc-tag">Attribution note</span></button>
+    <div class="acc-panel">
+      <p>The 40 Elements tool has been developed by The Asset Academy and is informed by globally recognised asset management frameworks. These references have been adapted into a practical maturity model to support applied organisational improvement and internal capability development.</p>
+      <div class="footer-note">
+        <strong>Reference note:</strong> This tool is informed by the Institute of Asset Management Anatomy model and the Global Forum on Maintenance and Asset Management Asset Management Landscape. The model, questions, wording, workflows, scoring approach and improvement planning structure have been adapted by The Asset Academy for practical maturity assessment, evidence review and improvement planning. Users should refer to the original IAM and GFMAM publications for authoritative source material.
+      </div>
+    </div>
+  </section>
+
+  <div class="bottom-cta">
+    <div>
+      <strong>Start the 40 Elements maturity review</strong>
+      <span>Use the tool to assess capability, create the maturity profile, generate the AMIP and build a structured improvement plan.</span>
+    </div>
+    <a class="cta" href="https://asset-academy.com/AMMA/subject_maturity_assessment_index.html" target="_blank" rel="noopener">Open the Tool</a>
+  </div>
+
+  <script>
+    (function(){
+      const root=document.getElementById('aa40ElementsLandingREV1');
+      if(!root)return;
+      const accs=Array.from(root.querySelectorAll('.acc'));
+      const btns=Array.from(root.querySelectorAll('.acc-btn'));
+
+      function closeAll(except){
+        accs.forEach(a=>{
+          if(a!==except)a.classList.remove('open');
+        });
+      }
+
+      btns.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+          const acc=btn.closest('.acc');
+          const isOpen=acc.classList.contains('open');
+          closeAll(acc);
+          if(!isOpen) acc.classList.add('open');
+        });
+      });
+    })();
+  </script>
+</div>

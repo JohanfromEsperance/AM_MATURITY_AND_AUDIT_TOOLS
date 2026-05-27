@@ -1,0 +1,1 @@
+const radarLabels = ['Purpose & Context','Leadership & Governance','Organisation & People','Strategy & Planning','Asset Management Decision-making','Life Cycle Delivery','Information Management','Risk Management','Review & Continual Improvement','Value & Outcomes'];

@@ -1,0 +1,257 @@
+[
+  {
+    "element": "8.1 Operaciónal planning and control",
+    "theme": "ISO 8 / Governance intent",
+    "question": "Is there approved governance that defines how 8.1 Operaciónal planning and control is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.1 Operaciónal planning and control is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.1 Operaciónal planning and control exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.1 Operaciónal planning and control is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.1 Operaciónal planning and control is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.1 Operaciónal planning and control is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.1 Operaciónal planning and control",
+    "theme": "ISO 8 / Process design",
+    "question": "Is there a defined, repeatable process for 8.1 Operaciónal planning and control that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.1 Operaciónal planning and control is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.1 Operaciónal planning and control exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.1 Operaciónal planning and control is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.1 Operaciónal planning and control is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.1 Operaciónal planning and control is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.1 Operaciónal planning and control",
+    "theme": "ISO 8 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 8.1 Operaciónal planning and control is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.1 Operaciónal planning and control is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.1 Operaciónal planning and control exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.1 Operaciónal planning and control is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.1 Operaciónal planning and control is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.1 Operaciónal planning and control is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.1 Operaciónal planning and control",
+    "theme": "ISO 8 / Integration and decision making",
+    "question": "Is 8.1 Operaciónal planning and control integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.1 Operaciónal planning and control is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.1 Operaciónal planning and control exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.1 Operaciónal planning and control is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.1 Operaciónal planning and control is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.1 Operaciónal planning and control is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.1 Operaciónal planning and control",
+    "theme": "ISO 8 / Review and improvement",
+    "question": "Is 8.1 Operaciónal planning and control periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.1 Operaciónal planning and control is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.1 Operaciónal planning and control exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.1 Operaciónal planning and control is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.1 Operaciónal planning and control is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.1 Operaciónal planning and control is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.2 Management of change",
+    "theme": "ISO 8 / Governance intent",
+    "question": "Is there approved governance that defines how 8.2 Management of change is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.2 Management of change is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.2 Management of change exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.2 Management of change is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.2 Management of change is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.2 Management of change is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.2 Management of change",
+    "theme": "ISO 8 / Process design",
+    "question": "Is there a defined, repeatable process for 8.2 Management of change that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.2 Management of change is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.2 Management of change exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.2 Management of change is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.2 Management of change is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.2 Management of change is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.2 Management of change",
+    "theme": "ISO 8 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 8.2 Management of change is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.2 Management of change is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.2 Management of change exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.2 Management of change is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.2 Management of change is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.2 Management of change is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.2 Management of change",
+    "theme": "ISO 8 / Integration and decision making",
+    "question": "Is 8.2 Management of change integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.2 Management of change is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.2 Management of change exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.2 Management of change is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.2 Management of change is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.2 Management of change is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.2 Management of change",
+    "theme": "ISO 8 / Review and improvement",
+    "question": "Is 8.2 Management of change periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.2 Management of change is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.2 Management of change exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.2 Management of change is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.2 Management of change is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.2 Management of change is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.3 Outsourced activities",
+    "theme": "ISO 8 / Governance intent",
+    "question": "Is there approved governance that defines how 8.3 Outsourced activities is applied across the asset management system and linked to organisational value?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.3 Outsourced activities is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.3 Outsourced activities exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.3 Outsourced activities is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.3 Outsourced activities is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.3 Outsourced activities is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: governance charter, policy statements, authority matrix, committee records, SAMP/AMP references.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "governance charter, policy statements, authority matrix, committee records, SAMP/AMP references",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.3 Outsourced activities",
+    "theme": "ISO 8 / Process design",
+    "question": "Is there a defined, repeatable process for 8.3 Outsourced activities that identifies inputs, outputs, owners, controls and escalation points?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.3 Outsourced activities is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.3 Outsourced activities exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.3 Outsourced activities is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.3 Outsourced activities is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.3 Outsourced activities is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: process maps, RACI, procedure, workflow, control plan, assurance checklist.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "process maps, RACI, procedure, workflow, control plan, assurance checklist",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.3 Outsourced activities",
+    "theme": "ISO 8 / Evidencia and artefacts",
+    "question": "Can the organisation demonstrate current evidence that 8.3 Outsourced activities is being used and maintained, not only documented?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.3 Outsourced activities is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.3 Outsourced activities exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.3 Outsourced activities is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.3 Outsourced activities is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.3 Outsourced activities is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: completed records, registers, decisions, minutes, sample work packs, system screenshots.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "completed records, registers, decisions, minutes, sample work packs, system screenshots",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.3 Outsourced activities",
+    "theme": "ISO 8 / Integration and decision making",
+    "question": "Is 8.3 Outsourced activities integrated with risk, cost, performance, lifecycle planning, budgeting and operational decision making?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.3 Outsourced activities is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.3 Outsourced activities exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.3 Outsourced activities is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.3 Outsourced activities is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.3 Outsourced activities is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "risk registers, investment papers, trade-off decisions, lifecycle plans, KPI dashboards",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  },
+  {
+    "element": "8.3 Outsourced activities",
+    "theme": "ISO 8 / Review and improvement",
+    "question": "Is 8.3 Outsourced activities periodically reviewed and improved using audit findings, performance trends, stakeholder feedback and lessons learned?",
+    "options": [
+      "1 - Reactivo / No Conforme: 8.3 Outsourced activities is unclear, informal or inconsistently applied; evidence is weak and outcomes depend on individual effort rather than the management system.",
+      "2 - En desarrollo / Parcialmente conforme: 8.3 Outsourced activities exists in pockets or draft form; some evidence is available but application is inconsistent across functions, assets or sites.",
+      "3 - Establecido / Conforme: 8.3 Outsourced activities is defined, approved, communicated and supported by repeatable evidence that meets the audit intent for controlled lifecycle delivery, work management and outsourced activity assurance.",
+      "4 - Integrado / Gestionado: 8.3 Outsourced activities is integrated across planning, delivery, risk, information and performance routines, with clear ownership and effective assurance.",
+      "5 - Optimizado / Orientado al valor: 8.3 Outsourced activities is actively improved using performance results, audit learning, stakeholder feedback and value-based decision making."
+    ],
+    "ratingBasis": "Hybrid audit anchor: ISO 55001:2024 clause 8 intent, GFMAM Ed.3 maturity logic, evidence strength, integration, assurance and value realisation. Evidencia examples: management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence.",
+    "isoCláusula": "8",
+    "gfmamOverlay": "Lifecycle Delivery and Operaciónal Control",
+    "evidenceExamples": "management review actions, audit findings, improvement backlog, AMIP actions, close-out evidence",
+    "auditOutcome": "Use 1-2 as NC/PC risk, 3 as conforming baseline, 4-5 as maturity/leading-practice evidence."
+  }
+]

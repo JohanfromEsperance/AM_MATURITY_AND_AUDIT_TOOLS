@@ -1,0 +1,422 @@
+[
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for asset management strategy, objectives and alignment to organisational objectives, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for asset management strategy and objectives is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for asset management strategy and objectives is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for asset management strategy and objectives is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for asset management strategy and objectives is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for asset management strategy and objectives is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for asset management strategy, objectives and alignment to organisational objectives, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for asset management strategy and objectives is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for asset management strategy and objectives is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for asset management strategy and objectives is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for asset management strategy and objectives is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for asset management strategy and objectives is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve asset management strategy, objectives and alignment to organisational objectives, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for asset management strategy and objectives is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for asset management strategy and objectives is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for asset management strategy and objectives is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for asset management strategy and objectives is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for asset management strategy and objectives is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is asset management strategy, objectives and alignment to organisational objectives consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for asset management strategy and objectives is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for asset management strategy and objectives is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for asset management strategy and objectives is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for asset management strategy and objectives is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for asset management strategy and objectives is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.1 Asset Management Strategy and Objectives",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for asset management strategy, objectives and alignment to organisational objectives measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for asset management strategy and objectives is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for asset management strategy and objectives is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for asset management strategy and objectives is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for asset management strategy and objectives is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for asset management strategy and objectives is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for future demand, service needs, utilisation and demand scenarios, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for demand analysis is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for demand analysis is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for demand analysis is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for demand analysis is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for demand analysis is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for future demand, service needs, utilisation and demand scenarios, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for demand analysis is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for demand analysis is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for demand analysis is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for demand analysis is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for demand analysis is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve future demand, service needs, utilisation and demand scenarios, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for demand analysis is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for demand analysis is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for demand analysis is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for demand analysis is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for demand analysis is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is future demand, service needs, utilisation and demand scenarios consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for demand analysis is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for demand analysis is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for demand analysis is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for demand analysis is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for demand analysis is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.2 Demand Analysis",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for future demand, service needs, utilisation and demand scenarios measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for demand analysis is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for demand analysis is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for demand analysis is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for demand analysis is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for demand analysis is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for sustainability, environmental, social and long term stewardship considerations, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for sustainable development is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for sustainable development is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for sustainable development is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for sustainable development is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for sustainable development is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for sustainability, environmental, social and long term stewardship considerations, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for sustainable development is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for sustainable development is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for sustainable development is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for sustainable development is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for sustainable development is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve sustainability, environmental, social and long term stewardship considerations, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for sustainable development is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for sustainable development is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for sustainable development is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for sustainable development is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for sustainable development is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is sustainability, environmental, social and long term stewardship considerations consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for sustainable development is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for sustainable development is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for sustainable development is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for sustainable development is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for sustainable development is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.3 Sustainable Development",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for sustainability, environmental, social and long term stewardship considerations measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for sustainable development is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for sustainable development is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for sustainable development is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for sustainable development is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for sustainable development is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for integrated asset management planning across horizons and portfolios, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for planning is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for planning is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for planning is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for planning is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for planning is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for integrated asset management planning across horizons and portfolios, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for planning is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for planning is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for planning is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for planning is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for planning is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve integrated asset management planning across horizons and portfolios, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for planning is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for planning is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for planning is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for planning is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for planning is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is integrated asset management planning across horizons and portfolios consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for planning is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for planning is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for planning is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for planning is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for planning is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.4 Planning",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for integrated asset management planning across horizons and portfolios measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for planning is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for planning is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for planning is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for planning is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for planning is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for people, funding, materials, technology and partner resources, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for resourcing strategy and management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for resourcing strategy and management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for resourcing strategy and management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for resourcing strategy and management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for resourcing strategy and management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for people, funding, materials, technology and partner resources, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for resourcing strategy and management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for resourcing strategy and management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for resourcing strategy and management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for resourcing strategy and management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for resourcing strategy and management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve people, funding, materials, technology and partner resources, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for resourcing strategy and management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for resourcing strategy and management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for resourcing strategy and management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for resourcing strategy and management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for resourcing strategy and management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is people, funding, materials, technology and partner resources consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for resourcing strategy and management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for resourcing strategy and management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for resourcing strategy and management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for resourcing strategy and management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for resourcing strategy and management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.7 Resourcing Strategy and Management",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for people, funding, materials, technology and partner resources measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for resourcing strategy and management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for resourcing strategy and management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for resourcing strategy and management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for resourcing strategy and management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for resourcing strategy and management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for planned outage, shutdown and turnaround strategy and readiness, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for shutdown and outage strategy and planning is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for shutdown and outage strategy and planning is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for shutdown and outage strategy and planning is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for shutdown and outage strategy and planning is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for shutdown and outage strategy and planning is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for planned outage, shutdown and turnaround strategy and readiness, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for shutdown and outage strategy and planning is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for shutdown and outage strategy and planning is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for shutdown and outage strategy and planning is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for shutdown and outage strategy and planning is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for shutdown and outage strategy and planning is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve planned outage, shutdown and turnaround strategy and readiness, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for shutdown and outage strategy and planning is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for shutdown and outage strategy and planning is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for shutdown and outage strategy and planning is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for shutdown and outage strategy and planning is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for shutdown and outage strategy and planning is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is planned outage, shutdown and turnaround strategy and readiness consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for shutdown and outage strategy and planning is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for shutdown and outage strategy and planning is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for shutdown and outage strategy and planning is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for shutdown and outage strategy and planning is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for shutdown and outage strategy and planning is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  },
+  {
+    "element": "3.8 Shutdown and Outage Strategy and Planning",
+    "theme": "IAM 10-Box: Strategy & Planning",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for planned outage, shutdown and turnaround strategy and readiness measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Strategy & Planning capability for shutdown and outage strategy and planning is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Strategy & Planning capability for shutdown and outage strategy and planning is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Strategy & Planning capability for shutdown and outage strategy and planning is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Strategy & Planning capability for shutdown and outage strategy and planning is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Strategy & Planning capability for shutdown and outage strategy and planning is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Strategy, objectives, demand, sustainability, planning, resources and shutdown strategy. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Strategy & Planning"
+  }
+]

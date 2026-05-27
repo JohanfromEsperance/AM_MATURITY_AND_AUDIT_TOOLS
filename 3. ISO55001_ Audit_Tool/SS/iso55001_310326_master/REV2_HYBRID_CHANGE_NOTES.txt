@@ -1,0 +1,14 @@
+AM24Seven ISO 55001:2024 Hybrid Audit Tool REV2
+
+Open subject_maturity_assessment_index.html with VS Code Live Server.
+
+REV2 changes:
+- Converted the GFMAM maturity tool frame into an ISO 55001:2024 clause audit tool.
+- Clauses 4 to 10 are the primary navigation backbone.
+- Each clause contains paraphrased audit questions, evidence prompts, rating anchors and GFMAM maturity overlay logic.
+- Existing Asset Academy styling, local save/load, CSV export, AMIP, summary report, radar/spider pages and hardening files are retained.
+- ISO master package is included in iso55001_310326_master/.
+- Uploaded SAM2025 workbook retained in reference_sources/ for traceability and future detailed cross-reference.
+
+Important copyright note:
+This package does not reproduce ISO standard text. It uses paraphrased audit intent and requires the user to verify final audit criteria against licensed ISO 55001:2024 material.

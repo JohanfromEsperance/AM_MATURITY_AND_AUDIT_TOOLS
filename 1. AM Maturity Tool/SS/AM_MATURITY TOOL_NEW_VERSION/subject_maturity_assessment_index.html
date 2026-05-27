@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GFMAM Readiness – Subject Maturity Assessment</title>
+
+  <!-- Existing question styling -->
+  <link rel="stylesheet" href="subject_maturity_assessment_style.css" />
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Lexend Sans', sans-serif;
+      background: #f7f1e8;
+      overflow: hidden;
+    }
+
+    #container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    /* Top bar – mimic Shutdown Readiness look */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 16px;
+      background: #fbf5ec;
+      border-bottom: 1px solid #e0d1bf;
+      font-size: 13px;
+    }
+
+    .top-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      color: #444;
+    }
+
+    .top-brand {
+      color: #222;
+    }
+
+    .top-separator {
+      opacity: 0.6;
+    }
+
+    .top-title {
+      font-weight: 500;
+      color: #666;
+    }
+
+    .top-bar-right {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .top-button {
+      padding: 6px 10px;
+      border-radius: 14px;
+      border: 1px solid #d2c3b0;
+      background: #fff;
+      cursor: pointer;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .top-button:hover {
+      background: #f0e4d5;
+    }
+
+    a.top-link {
+      text-decoration: none;
+    }
+
+    /* Main 3-column layout */
+    .layout {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 240px 1fr 240px;
+      height: calc(100vh - 42px);
+    }
+
+    /* Side bars */
+    .sidebar {
+      background: #fbf5ec;
+      border-right: 1px solid #e0d1bf;
+      padding: 10px;
+      box-sizing: border-box;
+      overflow-y: auto;
+      font-size: 13px;
+    }
+
+    #right-sidebar {
+      border-right: none;
+      border-left: 1px solid #e0d1bf;
+    }
+
+    .sidebar-title {
+      font-weight: 600;
+      font-size: 13px;
+      margin-bottom: 6px;
+      color: #444;
+    }
+
+    /* Left – Subject navigation, SR style */
+    .subject-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .subject-nav-btn {
+      width: 100%;
+      text-align: left;
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      font-size: 12px;
+      background: #d4f3cf;
+      color: #234;
+    }
+
+    .subject-nav-btn:hover {
+      background: #bfe8b8;
+    }
+
+    .subject-nav-btn.active {
+      border: 1px solid #3ba56b;
+      box-shadow: 0 0 0 1px rgba(59,165,107,0.4);
+    }
+
+    /* Right – progress labels */
+    .progress-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 12px;
+    }
+
+    .progress-item {
+      padding: 4px 8px;
+      border-radius: 4px;
+      background: #fdfaf6;
+      border: 1px solid #e6d7c5;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .progress-label {
+      color: #555;
+    }
+
+    .progress-value {
+      font-weight: 600;
+      color: #333;
+    }
+
+    /* Main content area */
+    #main-content {
+      padding: 10px 16px;
+      overflow-y: auto;
+      box-sizing: border-box;
+      background: #ffffff;
+    }
+
+    /* Make sure question blocks still look fine */
+    .question-block {
+      max-width: 1100px;
+      margin: 0 auto 16px auto;
+    }
+
+    /* Small buttons inside main content (export/clear) */
+    .submit-btn {
+      padding: 8px 14px;
+      border-radius: 4px;
+      border: none;
+      font-size: 13px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+      <div class="top-bar-left">
+        <span class="top-brand">GFMAM Readiness</span>
+        <span class="top-separator">•</span>
+        <span class="top-title">Subject Maturity Assessment</span>
+      </div>
+      <div class="top-bar-right">
+        <!-- Use existing pages / filenames -->
+        <a class="top-link" href="simplified_summary_report.html" target="_blank">
+          <button class="top-button">Progress Dashboard</button>
+        </a>
+        <a class="top-link" href="subject_maturity_spider.html" target="_blank">
+          <button class="top-button">Performance Spider</button>
+        </a>
+        <a class="top-link" href="summary_report.html" target="_blank">
+          <button class="top-button">Summary Table</button>
+        </a>
+        <a class="top-link" href="https://asset-academy.com" target="_blank">
+          <button class="top-button">Back to The Asset Academy</button>
+        </a>
+      </div>
+    </div>
+
+    <!-- MAIN LAYOUT: LEFT (Subjects), CENTER (Questions), RIGHT (Progress) -->
+    <div class="layout">
+
+      <!-- LEFT SIDEBAR – Subject buttons -->
+      <aside class="sidebar" id="left-sidebar">
+        <div class="sidebar-title">Subjects</div>
+        <div class="subject-list">
+          <button class="subject-nav-btn" onclick="loadSubject(1)">Subject 1</button>
+          <button class="subject-nav-btn" onclick="loadSubject(2)">Subject 2</button>
+          <button class="subject-nav-btn" onclick="loadSubject(3)">Subject 3</button>
+          <button class="subject-nav-btn" onclick="loadSubject(4)">Subject 4</button>
+          <button class="subject-nav-btn" onclick="loadSubject(5)">Subject 5</button>
+          <button class="subject-nav-btn" onclick="loadSubject(6)">Subject 6</button>
+          <button class="subject-nav-btn" onclick="loadSubject(7)">Subject 7</button>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT – questions & completion tracker -->
+      <main id="main-content"></main>
+
+      <!-- RIGHT SIDEBAR – progress per subject -->
+      <aside class="sidebar" id="right-sidebar">
+        <div class="sidebar-title">Subject Progress</div>
+        <div class="progress-list">
+          <div class="progress-item">
+            <span class="progress-label">Subject 1</span>
+            <span class="progress-value" id="progress-1">0%</span>
+          </div>
+          <div class="progress-item">
+            <span class="progress-label">Subject 2</span>
+            <span class="progress-value" id="progress-2">0%</span>
+          </div>
+          <div class="progress-item">
+            <span class="progress-label">Subject 3</span>
+            <span class="progress-value" id="progress-3">0%</span>
+          </div>
+          <div class="progress-item">
+            <span class="progress-label">Subject 4</span>
+            <span class="progress-value" id="progress-4">0%</span>
+          </div>
+          <div class="progress-item">
+            <span class="progress-label">Subject 5</span>
+            <span class="progress-value" id="progress-5">0%</span>
+          </div>
+          <div class="progress-item">
+            <span class="progress-label">Subject 6</span>
+            <span class="progress-value" id="progress-6">0%</span>
+          </div>
+          <div class="progress-item">
+            <span class="progress-label">Subject 7</span>
+            <span class="progress-value" id="progress-7">0%</span>
+          </div>
+        </div>
+      </aside>
+
+    </div><!-- /.layout -->
+  </div><!-- /#container -->
+
+  <!-- Existing scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="subject_maturity_assessment_script.js"></script>
+
+  <script>
+    // Optional: highlight active subject button so it feels like SR tool
+    function highlightActiveSubject(subjectNumber) {
+      const buttons = document.querySelectorAll('.subject-nav-btn');
+      buttons.forEach((btn, index) => {
+        if (index + 1 === subjectNumber) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+    }
+
+    // Wrap original loadSubject so we can also highlight the left button
+    const originalLoadSubject = window.loadSubject;
+    window.loadSubject = function (subjectNumber) {
+      highlightActiveSubject(subjectNumber);
+      originalLoadSubject(subjectNumber);
+    };
+
+    // Initialise on Subject 1
+    window.addEventListener('DOMContentLoaded', () => {
+      loadSubject(1);
+    });
+  </script>
+</body>
+</html>

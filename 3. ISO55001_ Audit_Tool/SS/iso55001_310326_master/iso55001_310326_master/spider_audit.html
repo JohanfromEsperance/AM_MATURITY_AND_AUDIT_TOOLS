@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>ISO 55001 Audit — Spider</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <style>
+    :root {
+      --egg:#f7f5f0;
+      --ink:#24303a;
+      --line:#dadfe6;
+    }
+    body{
+      font-family:Inter,system-ui,Segoe UI,Roboto,Arial;
+      color:var(--ink);
+      margin:0;
+      background:#fff;
+    }
+    .wrap{
+      max-width:1100px;
+      margin:0 auto;
+      padding:16px;
+    }
+    .card{
+      background:var(--egg);
+      border:1px solid var(--line);
+      border-radius:14px;
+      padding:16px;
+    }
+    h1{
+      margin:0 0 8px;
+      font-size:1.35rem;
+    }
+    .sub{
+      color:#66727f;
+      margin-bottom:12px;
+      font-size:0.9rem;
+    }
+    .toolbar{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      margin:10px 0 16px;
+    }
+    .btn{
+      border:1px solid var(--line);
+      background:#fff;
+      border-radius:10px;
+      padding:.45rem .8rem;
+      font-weight:600;
+      cursor:pointer;
+      font-size:0.85rem;
+    }
+    .btn:hover{
+      background:#fdfdfd;
+    }
+    .btn.danger{
+      border-color:#fca5a5;
+      background:#fff1f1;
+    }
+    .btn.secondary{
+      border-style:dashed;
+      opacity:0.9;
+    }
+    /* Fix canvas layout so it doesn't resize-loop */
+    #canvasWrap{
+      width:100%;
+      height:520px;
+    }
+    canvas{
+      width:100%;
+      height:100%;
+    }
+
+    @media print{
+      .toolbar{display:none !important;}
+      .card{border:0;background:#fff;}
+      body{background:#fff;}
+    }
+  </style>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>ISO 55001 Audit • Clause Spider (0–5)</h1>
+      <div class="sub" id="meta">
+        Loading latest clause scores from audit responses…
+      </div>
+
+      <div class="toolbar">
+        <button class="btn" id="btnRefresh">Refresh</button>
+        <button class="btn" id="btnPrint">Print</button>
+        <button class="btn" id="btnSave">Save PNG</button>
+        <button class="btn secondary" id="btnBack">Back</button>
+        <button class="btn danger" id="btnClose">Close</button>
+      </div>
+
+      <div id="canvasWrap">
+        <canvas id="spider"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const metaEl = document.getElementById('meta');
+    const ctx    = document.getElementById('spider').getContext('2d');
+    let chart;
+
+    /* Soft radial bands (0–5) */
+    const BAND_COLORS = ['#ffebeb','#ffe9d2','#fff6c9','#e1f5db','#d4f5df'];
+
+    const radialBandsPlugin = {
+      id: 'radialBands',
+      beforeDraw(chart) {
+        const {ctx, scales} = chart;
+        const r = scales.r; if (!r) return;
+        const cx = r.xCenter, cy = r.yCenter;
+        for (let i = 0; i < 5; i++) {
+          const inner = r.getDistanceFromCenterForValue(i);
+          const outer = r.getDistanceFromCenterForValue(i + 1);
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(cx, cy, outer, 0, Math.PI * 2);
+          ctx.arc(cx, cy, inner, 0, Math.PI * 2, true);
+          ctx.closePath();
+          ctx.fillStyle = BAND_COLORS[i];
+          ctx.fill();
+          ctx.restore();
+        }
+      }
+    };
+
+    /* Clause metadata */
+    const CLAUSES = [
+      { id: "4",  label: "Clause 4 – Context" },
+      { id: "5",  label: "Clause 5 – Leadership" },
+      { id: "6",  label: "Clause 6 – Planning" },
+      { id: "7",  label: "Clause 7 – Support" },
+      { id: "8",  label: "Clause 8 – Operation" },
+      { id: "9",  label: "Clause 9 – Performance" },
+      { id: "10", label: "Clause 10 – Improvement" }
+    ];
+
+    /**
+     * Read answers from localStorage.
+     * Expected shape from clause pages:
+     *  iso55001_audit_answers = {
+     *    "4": [ { code:"Q 4.1.1", state:"C"|"PC"|"NC"|"NA", notes:"..." }, ... ],
+     *    ...
+     *  }
+     */
+    function loadAnswers() {
+      try {
+        const raw = localStorage.getItem('iso55001_audit_answers');
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== 'object') return null;
+        return parsed;
+      } catch (e) {
+        console.warn('Failed to parse iso55001_audit_answers', e);
+        return null;
+      }
+    }
+
+    /**
+     * Convert C/PC/NC to a 0–5 clause score.
+     * Simple weighting:
+     *   C  = 5
+     *   PC = 3
+     *   NC = 1
+     * NA / missing not counted.
+     */
+    function computeClauseScores(answers) {
+      const labels = [];
+      const values = [];
+      let scoredClauses = 0;
+
+      CLAUSES.forEach(c => {
+        const arr = Array.isArray(answers?.[c.id]) ? answers[c.id] : [];
+
+        const valid = arr.filter(x =>
+          x && typeof x.state === 'string' &&
+          ["C","PC","NC"].includes(x.state)
+        );
+
+        const total = valid.length;
+        let cCount = 0, pcCount = 0, ncCount = 0;
+        valid.forEach(v => {
+          if (v.state === "C")  cCount++;
+          if (v.state === "PC") pcCount++;
+          if (v.state === "NC") ncCount++;
+        });
+
+        let score = 0;
+        if (total > 0) {
+          const raw = (cCount * 5 + pcCount * 3 + ncCount * 1) / total;
+          score = Math.round(raw * 10) / 10; // 1 decimal
+          scoredClauses++;
+        }
+
+        labels.push(c.label);
+        values.push(score);
+      });
+
+      return { labels, values, scoredClauses };
+    }
+
+    function render(labels, values, scoredClauses) {
+      if (chart) chart.destroy();
+
+      chart = new Chart(ctx, {
+        type: 'radar',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Clause score (0–5)',
+            data: values,
+            fill: true,
+            borderWidth: 2,
+            backgroundColor: 'rgba(74,123,220,.18)',
+            borderColor: 'rgba(74,123,220,.9)',
+            pointRadius: 3,
+            pointHoverRadius: 5
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          animation: { duration: 250 },
+          scales: {
+            r: {
+              beginAtZero: true,
+              min: 0,
+              max: 5,
+              ticks: {
+                stepSize: 1,
+                showLabelBackdrop: false
+              },
+              grid: { color: 'rgba(36,48,58,.15)' },
+              angleLines: { color: 'rgba(36,48,58,.15)' },
+              pointLabels: {
+                color: '#24303a',
+                font: { weight: 600 }
+              }
+            }
+          },
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label(ctx) {
+                  return `${ctx.label}: ${ctx.formattedValue}/5`;
+                }
+              }
+            }
+          }
+        },
+        plugins: [radialBandsPlugin]
+      });
+
+      metaEl.textContent =
+        `Updated ${new Date().toLocaleString()} • ` +
+        `${scoredClauses}/${CLAUSES.length} clauses scored`;
+    }
+
+    function loadData() {
+      const answers = loadAnswers();
+      if (!answers) {
+        metaEl.textContent =
+          "No audit responses found yet — complete clause sections, then click Refresh.";
+        if (chart) {
+          chart.destroy();
+          chart = null;
+        }
+        return;
+      }
+
+      const { labels, values, scoredClauses } = computeClauseScores(answers);
+      render(labels, values, scoredClauses);
+    }
+
+    /* Buttons */
+    document.getElementById('btnRefresh').onclick = loadData;
+    document.getElementById('btnPrint').onclick   = () => window.print();
+    document.getElementById('btnSave').onclick    = () => {
+      if (!chart) return;
+      const a  = document.createElement('a');
+      a.href   = document.getElementById('spider').toDataURL('image/png');
+      a.download = `ISO55001-Audit-Spider-${new Date().toISOString().slice(0,10)}.png`;
+      a.click();
+    };
+    document.getElementById('btnBack').onclick    = () => {
+      // Try go back; if that fails (no history), do nothing.
+      try { window.history.back(); } catch(e) {}
+    };
+    document.getElementById('btnClose').onclick   = () => {
+      try { window.close(); } catch(e) {}
+    };
+
+    // Initial load
+    loadData();
+  </script>
+</body>
+</html>

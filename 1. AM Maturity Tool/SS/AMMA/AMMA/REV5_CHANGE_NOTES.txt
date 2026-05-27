@@ -1,0 +1,11 @@
+AM24Seven Asset Management Maturity Assessment (GFMAM Elements) REV5
+
+Updates:
+- Rebuilt download package from REV4 base.
+- Renamed top header to Asset Management Maturity Assessment (GFMAM Elements).
+- Added secondary Element Spider Chart page showing all GFMAM Ed.3 elements.
+- Added Element Spider button to top menu and left navigation.
+- Added GFMAM Reference Library page with official web links to uploaded GFMAM source documents and GFMAM Ed.3 publication page.
+- Added Glossary & Definitions page.
+- Added Element Spider link into Summary Report and included detailed element chart section in the report.
+- Preserved scoring, notes, save/load, CSV, subject spider, summary report and PDF export functions.

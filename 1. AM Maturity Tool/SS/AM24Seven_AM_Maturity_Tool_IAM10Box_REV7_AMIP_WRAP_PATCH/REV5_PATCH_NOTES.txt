@@ -1,0 +1,15 @@
+REV5 PATCH - Element Spider Load Fix
+
+Corrected subject_maturity_element_spider.html.
+
+Issue found:
+- The Element Spider page contained a JavaScript syntax error in the buildElements() function.
+- The function did not close the Object.entries(...).forEach(...) call correctly before returning the element array.
+- This stopped the whole page script from executing, so the spider chart and table could not render.
+
+Fix applied:
+- Rebuilt the Element Spider page script.
+- Added safer fetch/localStorage fallback logic.
+- Added visible error handling if data loading fails.
+- Added zero-score chart behaviour when no responses are available.
+- Syntax checked the embedded JavaScript.

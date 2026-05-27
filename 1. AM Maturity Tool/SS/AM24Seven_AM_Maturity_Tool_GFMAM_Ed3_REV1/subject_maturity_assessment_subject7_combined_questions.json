@@ -1,0 +1,182 @@
+[
+  {
+    "element": "7.1 Outcomes and Impacts",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for measurement of outcomes, value and impacts for stakeholders?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.1 Outcomes and Impacts",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for measurement of outcomes, value and impacts for stakeholders?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.1 Outcomes and Impacts",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve measurement of outcomes, value and impacts for stakeholders?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.1 Outcomes and Impacts",
+    "theme": "Implementation and integration",
+    "question": "Is measurement of outcomes, value and impacts for stakeholders consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.1 Outcomes and Impacts",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for measurement of outcomes, value and impacts for stakeholders measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for monitoring of performance, condition, risk, controls and value delivery?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for monitoring of performance, condition, risk, controls and value delivery?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve monitoring of performance, condition, risk, controls and value delivery?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "Implementation and integration",
+    "question": "Is monitoring of performance, condition, risk, controls and value delivery consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.2 Monitoring",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for monitoring of performance, condition, risk, controls and value delivery measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "Direction and intent",
+    "question": "Is there a clear, approved and communicated approach for structured improvement, lessons learned and capability uplift?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "Governance and accountability",
+    "question": "Are ownership, decision rights, interfaces and assurance requirements defined for structured improvement, lessons learned and capability uplift?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "Information and evidence",
+    "question": "Is reliable information available and used to plan, execute, evidence and improve structured improvement, lessons learned and capability uplift?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "Implementation and integration",
+    "question": "Is structured improvement, lessons learned and capability uplift consistently applied across relevant assets, lifecycle stages, functions and outsourced activities?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  },
+  {
+    "element": "7.3 Continuous Improvement",
+    "theme": "Performance and improvement",
+    "question": "Are outcomes for structured improvement, lessons learned and capability uplift measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs?",
+    "options": [
+      "1 - Initial / Ad hoc: intent is unclear, undocumented or dependent on individuals; evidence is inconsistent and outcomes are reactive.",
+      "2 - Developing: basic practices exist but coverage is incomplete, interfaces are weak and evidence is not yet reliable across the organisation.",
+      "3 - Established: a defined and repeatable approach is implemented, roles are understood and evidence demonstrates routine application.",
+      "4 - Integrated: the approach is embedded across functions, connected to related processes, uses quality information and supports risk-based decisions.",
+      "5 - Optimised / Value-led: the approach is measured, assured, improved and demonstrably contributes to value, resilience and organisational objectives."
+    ]
+  }
+]

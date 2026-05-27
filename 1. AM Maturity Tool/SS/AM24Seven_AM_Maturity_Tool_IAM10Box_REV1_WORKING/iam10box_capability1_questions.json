@@ -1,0 +1,142 @@
+[
+  {
+    "element": "1.1 Organisational Purpose and Context",
+    "theme": "IAM 10-Box: Purpose & Context",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for alignment of asset management to organisational purpose, operating context and external/internal drivers, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Purpose & Context capability for organisational purpose and context is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Purpose & Context capability for organisational purpose and context is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Purpose & Context capability for organisational purpose and context is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Purpose & Context capability for organisational purpose and context is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Purpose & Context capability for organisational purpose and context is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Organisational purpose, context, stakeholders and line of sight to value. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Purpose & Context"
+  },
+  {
+    "element": "1.1 Organisational Purpose and Context",
+    "theme": "IAM 10-Box: Purpose & Context",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for alignment of asset management to organisational purpose, operating context and external/internal drivers, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Purpose & Context capability for organisational purpose and context is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Purpose & Context capability for organisational purpose and context is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Purpose & Context capability for organisational purpose and context is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Purpose & Context capability for organisational purpose and context is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Purpose & Context capability for organisational purpose and context is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Organisational purpose, context, stakeholders and line of sight to value. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Purpose & Context"
+  },
+  {
+    "element": "1.1 Organisational Purpose and Context",
+    "theme": "IAM 10-Box: Purpose & Context",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve alignment of asset management to organisational purpose, operating context and external/internal drivers, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Purpose & Context capability for organisational purpose and context is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Purpose & Context capability for organisational purpose and context is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Purpose & Context capability for organisational purpose and context is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Purpose & Context capability for organisational purpose and context is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Purpose & Context capability for organisational purpose and context is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Organisational purpose, context, stakeholders and line of sight to value. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Purpose & Context"
+  },
+  {
+    "element": "1.1 Organisational Purpose and Context",
+    "theme": "IAM 10-Box: Purpose & Context",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is alignment of asset management to organisational purpose, operating context and external/internal drivers consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Purpose & Context capability for organisational purpose and context is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Purpose & Context capability for organisational purpose and context is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Purpose & Context capability for organisational purpose and context is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Purpose & Context capability for organisational purpose and context is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Purpose & Context capability for organisational purpose and context is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Organisational purpose, context, stakeholders and line of sight to value. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Purpose & Context"
+  },
+  {
+    "element": "1.1 Organisational Purpose and Context",
+    "theme": "IAM 10-Box: Purpose & Context",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for alignment of asset management to organisational purpose, operating context and external/internal drivers measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Purpose & Context capability for organisational purpose and context is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Purpose & Context capability for organisational purpose and context is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Purpose & Context capability for organisational purpose and context is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Purpose & Context capability for organisational purpose and context is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Purpose & Context capability for organisational purpose and context is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Organisational purpose, context, stakeholders and line of sight to value. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Purpose & Context"
+  },
+  {
+    "element": "1.2 Stakeholder Management",
+    "theme": "IAM 10-Box: Purpose & Context",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for identification, analysis and management of stakeholder needs, expectations and value criteria, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Purpose & Context capability for stakeholder management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Purpose & Context capability for stakeholder management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Purpose & Context capability for stakeholder management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Purpose & Context capability for stakeholder management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Purpose & Context capability for stakeholder management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Organisational purpose, context, stakeholders and line of sight to value. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Purpose & Context"
+  },
+  {
+    "element": "1.2 Stakeholder Management",
+    "theme": "IAM 10-Box: Purpose & Context",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for identification, analysis and management of stakeholder needs, expectations and value criteria, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Purpose & Context capability for stakeholder management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Purpose & Context capability for stakeholder management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Purpose & Context capability for stakeholder management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Purpose & Context capability for stakeholder management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Purpose & Context capability for stakeholder management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Organisational purpose, context, stakeholders and line of sight to value. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Purpose & Context"
+  },
+  {
+    "element": "1.2 Stakeholder Management",
+    "theme": "IAM 10-Box: Purpose & Context",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve identification, analysis and management of stakeholder needs, expectations and value criteria, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Purpose & Context capability for stakeholder management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Purpose & Context capability for stakeholder management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Purpose & Context capability for stakeholder management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Purpose & Context capability for stakeholder management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Purpose & Context capability for stakeholder management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Organisational purpose, context, stakeholders and line of sight to value. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Purpose & Context"
+  },
+  {
+    "element": "1.2 Stakeholder Management",
+    "theme": "IAM 10-Box: Purpose & Context",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is identification, analysis and management of stakeholder needs, expectations and value criteria consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Purpose & Context capability for stakeholder management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Purpose & Context capability for stakeholder management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Purpose & Context capability for stakeholder management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Purpose & Context capability for stakeholder management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Purpose & Context capability for stakeholder management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Organisational purpose, context, stakeholders and line of sight to value. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Purpose & Context"
+  },
+  {
+    "element": "1.2 Stakeholder Management",
+    "theme": "IAM 10-Box: Purpose & Context",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for identification, analysis and management of stakeholder needs, expectations and value criteria measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Purpose & Context capability for stakeholder management is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Purpose & Context capability for stakeholder management is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Purpose & Context capability for stakeholder management is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Purpose & Context capability for stakeholder management is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Purpose & Context capability for stakeholder management is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Organisational purpose, context, stakeholders and line of sight to value. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Purpose & Context"
+  }
+]

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asset Management Maturity Assessment (GFMAM Elements)</title>
+  <link rel="stylesheet" href="subject_maturity_assessment_style.css" />
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand-block">
+      <img src="logo.png" alt="The Asset Academy" class="logo" />
+      <div><strong>AM24Seven</strong><span> Asset Management Maturity Assessment (GFMAM Elements)</span></div>
+    </div>
+    <div class="overall-wrap">
+      <span>Overall completion</span>
+      <div class="progress"><div id="overallFill"></div></div>
+      <strong id="overallPct">0%</strong>
+    </div>
+    <div class="actions">
+      <span class="pill" id="assessmentLabel">Assessment: default</span>
+      <button id="btnSpiderChart">Subject Spider</button>
+      <button id="btnElementSpider">Element Spider</button>
+      <button id="btnSummaryReport">Summary Report</button>
+      <button id="btnAMIP">Generate AMIP</button>
+      <button id="btnExportPdfReport">Export PDF Report</button>
+      <button id="btnNewAssessment">New</button>
+      <button id="btnLoadAssessment">Load</button>
+      <button id="btnSaveAssessment">Save</button>
+      <button id="btnBackSite">Back to Asset Academy</button>
+    </div>
+  </header>
+
+  <div class="mobile-subjects" id="mobileSubjects"></div>
+
+  <div class="layout">
+    <aside class="left-panel">
+      <h3>GFMAM Ed.3 Subject Groups</h3>
+      <nav id="leftNav"></nav>
+      <div class="help-card">
+        <strong>Assessment logic</strong>
+        <p>Score each question from 1 to 5 and capture evidence notes. The tool saves responses in the browser and keeps the existing CSV, summary and radar chart functions.</p>
+      </div>
+    </aside>
+
+    <main class="content-panel">
+      <section class="intro-card">
+        <h1>Asset Management Maturity Assessment (GFMAM Elements)</h1>
+        <p>Updated to the GFMAM Asset Management Landscape Third Edition structure, with Asset Academy styling, full-width utilisation and responsive mobile behaviour.</p>
+      </section>
+      <section class="assessment-card">
+        <main id="main-content"></main>
+      </section>
+    </main>
+
+    <aside class="right-panel">
+      <h3>Completion Tracker</h3>
+      <div id="trackerList"></div>
+      <div class="scale-card">
+        <strong>Maturity scale</strong>
+        <p><strong>1 Reactive:</strong> unclear, local or event-driven.</p><p><strong>2 Developing:</strong> structured in parts but inconsistent.</p><p><strong>3 Established:</strong> repeatable, governed and evidenced.</p><p><strong>4 Integrated:</strong> cross-functional and decision-led.</p><p><strong>5 Value-led:</strong> adaptive, assured and continuously improved.</p>
+      </div>
+      <div class="scale-card">
+        <strong>Saved assessments</strong>
+        <div id="savedAssessmentList"></div>
+      </div>
+    </aside>
+  </div>
+  <footer>© The Asset Academy</footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="subject_maturity_assessment_script.js"></script>
+<script src="site_hardening.js"></script>
+<script src="ai_advisor.js"></script>
+</body>
+</html>

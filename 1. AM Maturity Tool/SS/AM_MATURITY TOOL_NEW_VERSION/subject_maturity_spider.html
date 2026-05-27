@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Subject Maturity – Performance Spider</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+  <style>
+    :root {
+      --bg: #f7f3ea;
+      --panel: #ffffff;
+      --border: #e0d7c8;
+      --text: #24303a;
+      --muted: #6b7280;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at top left, #fdf7ec 0, #f3ece2 35%, #f7f3ea 70%, #f1ebe2 100%);
+      color: var(--text);
+    }
+    .wrap {
+      min-height: 100vh;
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      padding: 16px;
+    }
+    .card {
+      flex: 1;
+      max-width: 900px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      box-shadow:
+        0 14px 30px rgba(15, 23, 42, 0.08),
+        0 0 0 1px rgba(255, 255, 255, 0.8);
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+      padding-bottom: 8px;
+    }
+    .title {
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .subtitle {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    #meta {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+    .btn {
+      border-radius: 999px;
+      border: 1px solid #d7cbb8;
+      padding: 4px 12px;
+      font-size: 11px;
+      background: #ffffff;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn:hover {
+      filter: brightness(0.97);
+    }
+    #canvasWrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-top: 8px;
+    }
+    #spider {
+      max-width: 520px;
+      max-height: 520px;
+      width: 100%;
+    }
+    @media (max-width: 640px) {
+      .card {
+        padding: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div>
+          <div class="title">Subject Maturity – Performance Spider</div>
+          <div class="subtitle">Average rating per subject (1–5)</div>
+        </div>
+        <div id="meta">Waiting for scores…</div>
+      </header>
+
+      <div class="toolbar">
+        <button class="btn" id="btnRefresh">Refresh</button>
+        <button class="btn" id="btnPrint">Print</button>
+        <button class="btn" id="btnSave">Save PNG</button>
+      </div>
+
+      <div id="canvasWrap">
+        <canvas id="spider"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    const meta = document.getElementById('meta');
+    const ctx  = document.getElementById('spider').getContext('2d');
+    let chart;
+
+    function buildChart(labels, values) {
+      if (chart) {
+        chart.destroy();
+      }
+
+      if (!labels.length) {
+        meta.textContent = 'No scores found yet — complete some questions in the main tool, then refresh.';
+        return;
+      }
+
+      chart = new Chart(ctx, {
+        type: 'radar',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Average rating',
+            data: values,
+            fill: true,
+            backgroundColor: 'rgba(34,197,94,0.12)',
+            borderColor: 'rgba(22,163,74,1)',
+            pointBackgroundColor: 'rgba(22,163,74,1)',
+            pointRadius: 3,
+            pointHoverRadius: 4,
+            borderWidth: 2
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            r: {
+              min: 0,
+              max: 5,
+              ticks: {
+                stepSize: 1,
+                showLabelBackdrop: false
+              },
+              grid: { color: 'rgba(148,163,184,0.4)' },
+              angleLines: { color: 'rgba(148,163,184,0.4)' },
+              pointLabels: {
+                color: '#111827',
+                font: { weight: 600 }
+              }
+            }
+          },
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label(context) {
+                  return context.label + ': ' + context.formattedValue + '/5';
+                }
+              }
+            }
+          }
+        }
+      });
+
+      const filled = values.filter(v => Number(v) > 0).length;
+      const total  = labels.length || 0;
+      meta.textContent = 'Updated ' + new Date().toLocaleString() + ' • ' +
+                         filled + '/' + total + ' subjects scored';
+    }
+
+    // Local fallback – compute from localStorage
+    async function loadFromLocalStorage() {
+      const labels = [];
+      const values = [];
+
+      for (let i = 1; i <= 7; i++) {
+        const file = 'subject_maturity_assessment_subject' + i + '_combined_questions.json';
+        try {
+          const res = await fetch(file);
+          const questions = await res.json();
+          const total = questions.length || 0;
+
+          const responses = JSON.parse(localStorage.getItem('subject' + i + 'Responses') || '[]');
+          const ratingSum = Array.isArray(responses)
+            ? responses.reduce((sum, r) => sum + (parseInt(r.rating || '0', 10) || 0), 0)
+            : 0;
+
+          const avg = total ? ratingSum / total : 0;
+          labels.push('Subject ' + i);
+          values.push(Number(avg.toFixed(2)));
+        } catch (err) {
+          console.warn('Unable to load subject', i, err);
+        }
+      }
+
+      buildChart(labels, values);
+      return labels.length > 0;
+    }
+
+    async function loadData() {
+      // First try localStorage
+      const hadLocal = await loadFromLocalStorage();
+
+      // Then ask the opener (index page) for fresher scores
+      if (window.opener && window.opener !== window) {
+        try {
+          window.opener.postMessage({ type: 'sm:getScores' }, '*');
+        } catch (e) {}
+      } else if (!hadLocal) {
+        meta.textContent = 'No scores found yet — complete some subjects, then refresh.';
+      }
+    }
+
+    // Listen for scores pushed from the main window
+    window.addEventListener('message', (ev) => {
+      if (!ev.data || ev.data.type !== 'sm:scores' || !ev.data.payload) return;
+      const { labels, values } = ev.data.payload;
+      buildChart(labels || [], values || []);
+    });
+
+    document.getElementById('btnRefresh').onclick = loadData;
+    document.getElementById('btnPrint').onclick   = () => window.print();
+    document.getElementById('btnSave').onclick    = () => {
+      const a = document.createElement('a');
+      a.href = document.getElementById('spider').toDataURL('image/png');
+      a.download = 'Subject-Maturity-Spider-' + new Date().toISOString().slice(0,10) + '.png';
+      a.click();
+    };
+
+    // Initial load
+    loadData();
+  </script>
+</body>
+</html>

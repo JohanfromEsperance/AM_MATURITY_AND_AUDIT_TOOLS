@@ -1,0 +1,352 @@
+[
+  {
+    "element": "2.1 Asset Management Policy",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for policy direction, principles and commitment for asset management, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management policy is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management policy is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management policy is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management policy is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management policy is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.1 Asset Management Policy",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for policy direction, principles and commitment for asset management, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management policy is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management policy is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management policy is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management policy is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management policy is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.1 Asset Management Policy",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve policy direction, principles and commitment for asset management, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management policy is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management policy is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management policy is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management policy is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management policy is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.1 Asset Management Policy",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is policy direction, principles and commitment for asset management consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management policy is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management policy is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management policy is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management policy is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management policy is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.1 Asset Management Policy",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for policy direction, principles and commitment for asset management measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management policy is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management policy is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management policy is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management policy is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management policy is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.2 Asset Management System",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for integrated management system arrangements for asset management, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management system is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management system is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management system is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management system is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management system is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.2 Asset Management System",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for integrated management system arrangements for asset management, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management system is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management system is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management system is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management system is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management system is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.2 Asset Management System",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve integrated management system arrangements for asset management, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management system is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management system is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management system is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management system is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management system is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.2 Asset Management System",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is integrated management system arrangements for asset management consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management system is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management system is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management system is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management system is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management system is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.2 Asset Management System",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for integrated management system arrangements for asset management measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management system is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management system is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management system is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management system is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management system is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.3 Asset Management Assurance and Audit",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for assurance, audit and independent review of asset management controls, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management assurance and audit is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management assurance and audit is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management assurance and audit is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management assurance and audit is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management assurance and audit is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.3 Asset Management Assurance and Audit",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for assurance, audit and independent review of asset management controls, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management assurance and audit is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management assurance and audit is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management assurance and audit is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management assurance and audit is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management assurance and audit is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.3 Asset Management Assurance and Audit",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve assurance, audit and independent review of asset management controls, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management assurance and audit is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management assurance and audit is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management assurance and audit is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management assurance and audit is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management assurance and audit is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.3 Asset Management Assurance and Audit",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is assurance, audit and independent review of asset management controls consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management assurance and audit is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management assurance and audit is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management assurance and audit is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management assurance and audit is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management assurance and audit is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.3 Asset Management Assurance and Audit",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for assurance, audit and independent review of asset management controls measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management assurance and audit is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management assurance and audit is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management assurance and audit is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management assurance and audit is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management assurance and audit is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.4 Technical Standards & Legislation",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for technical standards, legal obligations and compliance controls, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for technical standards & legislation is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for technical standards & legislation is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for technical standards & legislation is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for technical standards & legislation is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for technical standards & legislation is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.4 Technical Standards & Legislation",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for technical standards, legal obligations and compliance controls, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for technical standards & legislation is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for technical standards & legislation is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for technical standards & legislation is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for technical standards & legislation is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for technical standards & legislation is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.4 Technical Standards & Legislation",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve technical standards, legal obligations and compliance controls, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for technical standards & legislation is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for technical standards & legislation is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for technical standards & legislation is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for technical standards & legislation is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for technical standards & legislation is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.4 Technical Standards & Legislation",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is technical standards, legal obligations and compliance controls consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for technical standards & legislation is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for technical standards & legislation is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for technical standards & legislation is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for technical standards & legislation is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for technical standards & legislation is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "2.4 Technical Standards & Legislation",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for technical standards, legal obligations and compliance controls measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for technical standards & legislation is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for technical standards & legislation is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for technical standards & legislation is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for technical standards & legislation is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for technical standards & legislation is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate a clear, approved and communicated approach for leadership commitment, accountability and direction for asset management, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management leadership is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management leadership is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management leadership is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management leadership is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management leadership is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate ownership, decision rights, interfaces and assurance requirements defined for leadership commitment, accountability and direction for asset management, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management leadership is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management leadership is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management leadership is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management leadership is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management leadership is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is reliable information available and used to plan, execute, evidence and improve leadership commitment, accountability and direction for asset management, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management leadership is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management leadership is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management leadership is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management leadership is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management leadership is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate is leadership commitment, accountability and direction for asset management consistently applied across relevant assets, lifecycle stages, functions and outsourced activities, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management leadership is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management leadership is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management leadership is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management leadership is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management leadership is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  },
+  {
+    "element": "4.1 Asset Management Leadership",
+    "theme": "IAM 10-Box: Leadership & Governance",
+    "question": "IAM 10-Box capability check: Does the organisation demonstrate outcomes for leadership commitment, accountability and direction for asset management measured, reviewed and improved based on value, risk, cost, performance and stakeholder needs, with clear accountability, evidence, lifecycle integration and value-based decision control?",
+    "options": [
+      "1 - Initial / Reactive: Leadership & Governance capability for asset management leadership is largely local, reactive or person-dependent; evidence is weak and decisions are not consistently linked to organisational value.",
+      "2 - Developing / Structured: Leadership & Governance capability for asset management leadership is documented in parts, but application is uneven across functions, asset classes or lifecycle stages.",
+      "3 - Established / Repeatable: Leadership & Governance capability for asset management leadership is defined, repeatable and supported by approved artefacts, roles, controls and evidence.",
+      "4 - Integrated / Managed: Leadership & Governance capability for asset management leadership is integrated across planning, risk, information, delivery and performance routines, with accountable review and cross-functional use.",
+      "5 - Optimised / Value-led: Leadership & Governance capability for asset management leadership is continuously improved using measured outcomes, changing context, stakeholder needs and cost-risk-performance optimisation."
+    ],
+    "ratingBasis": "IAM 10-Box capability maturity anchor: Policy, leadership, governance, assurance, standards and the AM system. Interpreted from GFMAM Landscape elements and IAM Anatomy principles without reproducing source text.",
+    "sourceAlignment": "GFMAM element re-organised into IAM 10-Box capability: Leadership & Governance"
+  }
+]

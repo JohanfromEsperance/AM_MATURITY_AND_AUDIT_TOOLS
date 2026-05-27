@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>1. Management Questionnaire</title>
+  <link rel="stylesheet" href="_accordion.css" />
+  <style>
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:#24303A;margin:0;padding:12px}
+    h1{margin:4px 0 10px;font-size:1.4rem;display:flex;gap:10px;align-items:center}
+    .btn{border:1px solid #DADFE6;background:#fff;border-radius:10px;padding:.45rem .7rem;font-weight:600;cursor:pointer}
+    .controls{display:flex;gap:8px;margin:6px 0 12px}
+    .icon-info{width:22px;height:22px;border-radius:50%;border:1px solid #DADFE6;background:#fff;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+    dialog{border:1px solid #DADFE6;border-radius:12px;padding:0;max-width:720px;width:calc(100% - 24px)}
+    .dlg-hd{padding:.8rem 1rem;border-bottom:1px solid #DADFE6;font-weight:800}
+    .dlg-bd{padding:1rem}
+    .dlg-ft{padding:.8rem 1rem;border-top:1px solid #DADFE6;display:flex;justify-content:flex-end}
+    .legend{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:.5rem 0 1rem}
+    .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid #DADFE6;border-radius:10px;padding:.25rem .5rem;background:#fff}
+    .sw{width:14px;height:14px;border-radius:4px;display:inline-block}
+    .g1{background:#FFD6D6}.g2{background:#FFE4C9}.g3{background:#FFF6C9}.g4{background:#DCF8D6}.g5{background:#CFF6D1}
+    .qmeta{font-size:.8rem;color:#6B7A85;margin-top:.25rem}
+    .qid{font-weight:800;width:3.2rem}
+    .qrow{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center}
+    .radios label{margin-right:8px}
+    textarea{width:100%;min-height:56px;border:1px solid #DADFE6;border-radius:8px;padding:8px}
+  </style>
+</head>
+<body>
+
+  <h1>1. Management Questionnaire
+    <button class="icon-info" id="mgmtEvidence" title="What counts as evidence?">i</button>
+  </h1>
+
+  <div class="controls">
+    <button class="btn" id="mgmtSave">Save</button>
+    <button class="btn" id="mgmtClear">Clear</button>
+    <button class="btn" id="mgmtPrint">Print</button>
+  </div>
+
+  <div class="legend">
+    <span class="chip"><span class="sw g1"></span>1 Not in place</span>
+    <span class="chip"><span class="sw g2"></span>2 Partial</span>
+    <span class="chip"><span class="sw g3"></span>3 Largely</span>
+    <span class="chip"><span class="sw g4"></span>4 With evidence</span>
+    <span class="chip"><span class="sw g5"></span>5 Optimised</span>
+  </div>
+
+  <!-- Evidence pop-over -->
+  <dialog id="mgmtEvidenceDlg">
+    <div class="dlg-hd">Shutdown Evidence Levels</div>
+    <div class="dlg-bd">
+      <table style="width:100%;border-collapse:collapse">
+        <thead>
+          <tr>
+            <th style="text-align:left;border:1px solid #E6EAF0;padding:.5rem;background:#F7F9FC;width:70px">Score</th>
+            <th style="text-align:left;border:1px solid #E6EAF0;padding:.5rem;background:#F7F9FC">Meaning</th>
+            <th style="text-align:left;border:1px solid #E6EAF0;padding:.5rem;background:#F7F9FC">Typical evidence (Management)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td style="border:1px solid #E6EAF0;padding:.5rem"><b>1</b></td><td style="border:1px solid #E6EAF0;padding:.5rem">Not in place</td><td style="border:1px solid #E6EAF0;padding:.5rem">No plan; verbal intent; scattered emails; reliance on memory.</td></tr>
+          <tr><td style="border:1px solid #E6EAF0;padding:.5rem"><b>2</b></td><td style="border:1px solid #E6EAF0;padding:.5rem">Partial</td><td style="border:1px solid #E6EAF0;padding:.5rem">Whiteboard notes; draft docs not approved; uncontrolled sheets.</td></tr>
+          <tr><td style="border:1px solid #E6EAF0;padding:.5rem"><b>3</b></td><td style="border:1px solid #E6EAF0;padding:.5rem">Largely in place</td><td style="border:1px solid #E6EAF0;padding:.5rem">Documented; roles assigned; actions tracked but inconsistent.</td></tr>
+          <tr><td style="border:1px solid #E6EAF0;padding:.5rem"><b>4</b></td><td style="border:1px solid #E6EAF0;padding:.5rem">Fully + evidence</td><td style="border:1px solid #E6EAF0;padding:.5rem">Approved & version-controlled; sign-offs; briefings; audit trail.</td></tr>
+          <tr><td style="border:1px solid #E6EAF0;padding:.5rem"><b>5</b></td><td style="border:1px solid #E6EAF0;padding:.5rem">Optimised</td><td style="border:1px solid #E6EAF0;padding:.5rem">System-embedded; dashboards & KPIs; lessons learned integrated.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="dlg-ft"><button class="btn" id="mgmtEvidenceClose">Close</button></div>
+  </dialog>
+
+  <div id="sections"></div>
+
+  <script>
+    /* ============ DATA ============ */
+    const SECTIONS = [
+      {title:"1. General", qs:[
+        [1,"Have the lessons from the previous outage been reviewed and addressed at S/D Kick off Meeting?"],
+        [2,"Are business critical issues clearly defined (S/D duration, S/D Budget, Post S/D Production Ramp)?"],
+        [3,"Has the budget been developed from first principles?"],
+        [4,"Has the S/D been included in overall Business Plan?"],
+        [5,"Are success KPIs defined (Safety, Quality, Schedule)?  Priority?"],
+        [6,"Has a detail Contract Strategy been developed (EPCM, Labour Hire,)?"],
+        [7,"Are there other major S/Ds occurring during the time?"],
+        [8,"Has a Business Risk assessment been carried out (Market timing, Contingency of overrun, equipment damage, etc)?"],
+        [9,"Has a S/D Risk Assessment been undertaken, Did you hold a Workshop assessing high risk work packs?"],
+        [10,"Has preliminary authorisation been given (signed off) to plan S/D?  Timing, SOW, Budget?"],
+        [11,"Have all statutory Requirements been addressed? HES, Environmental, Workcover? Local Council? Etc?"],
+        [12,"Has a  SD Ste-Up sheet been developed for Plant Handover?  Ready to be signed off by Operations to S/D Manager?"],
+        [13,"Have meeting schedules been planned?  Planning? S/D?"],
+        [14,"Have Planning meeting minutes been taken and distributed?"],
+        [15,"Have Planning meeting attendees regularly attending?"]
+      ]},
+      {title:"2. Safety", qs:[
+        [16,"Are Safety Goals Clearly defined?"],
+        [17,"Has a Safety Management Plan been developed to include all aspects of S/D safety, including assigned Safety Manager, summary of key safety points for issue to all S/D personnel at Safety Induction?"],
+        [18,"Have confined Space jobs been identified?  Documentation in place?"],
+        [19,"Has Isolation Management Plan been developed?  Resourced? Accredited personnel?"]
+      ]},
+      {title:"3. Quality", qs:[
+        [20,"Has a S/D execution Plan been drafted?"],
+        [21,"Are Work packs being progressed during planning phase?  Are Work packs progress being measured?  S Curve? & complete?"],
+        [22,"Are ITPs included in high risk Work packs?"],
+        [23,"Has ITP training been delivered to tradesmen?"]
+      ]},
+      {title:"4. Scope of Work", qs:[
+        [24,"Has extent of SOW been identified (Major Worklist identified)?"],
+        [25,"Is there a system in place to control transmittal of work tasks for S/D?"],
+        [26,"Have Capital Works (that are planned for S/D) been identified and communicated to S/D Manager?"],
+        [27,"Does Capital Works execution during S/D fall under S/D Manager responsibilities?"],
+        [28,"Has  Electrical Scope been defined? (Disconnect / Reconnect included?)"],
+        [29,"Has IT scope been identified? New software?"]
+      ]},
+      {title:"5. Budget / Estimate", qs:[
+        [30,"Has a probability Budget been developed (Budget range) for the S/D?"],
+        [31,"Has RHIO, PSA GM sufficient Contingency Budget? Above S/D approvals?"]
+      ]},
+      {title:"6. Organisation", qs:[
+        [32,"Establish Steering Committee?"],
+        [33,"Are Steering Committee position descriptions clearly defined?"],
+        [34,"Are all stakeholders represented on Steering Committee (Operations, Maintenance, safety, etc)?"],
+        [35,"Are Steering Committee Members available to assist S/D team?"],
+        [36,"Have Steering Committee Meetings been minuted and actions identified?"],
+        [37,"Has Staging (Planning) Organisation Team been assigned?"],
+        [38,"Has Execution Organisation Team been assigned?"],
+        [39,"Is it clear who is responsible from \"FEED OFF\" to \"FEED ON\""],
+        [40,"Is Site Attendance sheet being developed to indicate 24hr management coverage? N/S decision makers?"]
+      ]},
+      {title:"7. Resources", qs:[
+        [41,"Is there an approved Contractor List?"],
+        [42,"Has a Principal Contractor been committed?"],
+        [43,"Is there sufficient resources for Staging plan (6 months)?"],
+        [44,"Is a detailed Resource Management Plan (by shift, trades, etc) considered for the S/D?"],
+        [45,"Are all tools and equipment being checked for workability?"],
+        [46,"Have specialists tools / jigs being overhauled?"]
+      ]},
+      {title:"8. Schedules", qs:[
+        [47,"Has a Staging plan timeline been develop (to allow sufficient Planning time)?"],
+        [48,"Is staging Plan timeline being monitored?"],
+        [49,"Set timing of Shutdown, non production Window"],
+        [50,"Has a \"FREEZE\" date been agreed for work pack issue? (Change Management follows this date)"],
+        [51,"Has contingency been included in execution timeline to allow for maintenance surprises? %?"],
+        [52,"Has the Critical Paths been identified?  Which Jobs are high risk?"]
+      ]},
+      {title:"9. Contract / Spares", qs:[
+        [53,"Have long lead time items / spares identified / committed?"],
+        [54,"Is there a dedicated Spares Management Coordinator?"],
+        [55,"Has a detailed Spares management plan been developed? (detailed inspection, tested ,cylinders stroked, corrosion checked, location, etc)"],
+        [56,"Is it planned to have a Hire Equipment Plan"]
+      ]},
+      {title:"10. Commissioning", qs:[
+        [57,"Has Commissioning Coordinator been assigned?"],
+        [58,"Has Commissioning responsibilities been identified?"]
+      ]},
+      {title:"11. IR", qs:[
+        [59,"Are EBAs being negotiated around S/D?"],
+        [60,"Is there a plan for a S/D Site Agreement?"]
+      ]},
+      {title:"12. Change Management", qs:[
+        [61,"Has Change Management procedure been communicated? Including approval levels?"],
+        [62,"Is Change Management vigorously enforced?"],
+        [63,"Does Change Management approval include risk assessment, wrt time, cost, safety, etc?"]
+      ]},
+      {title:"13. Engineering", qs:[
+        [64,"Have all engineering scopes been identified?"],
+        [65,"Are Engineering Works being monitored for completion?  May affect spares and long lead items?"],
+        [66,"Engineering Team responsibilities identified?  N/S?"]
+      ]},
+      {title:"14. Other", qs:[
+        [67,"Is a weekly progress report being issued?"],
+        [68,"Is a S/D Close Out Report required?"],
+        [69,"Has a Daily Reporting requirement been issued?"],
+        [70,"Has a Site Layout indicating emergency meeting areas, spares areas, laydown areas, amenities (for new contractors), etc, been developed"],
+        [71,"Has a Crane Management Plan been developed, with a Crane Coordinator (non working)?"],
+        [72,"Have S/D utilities been planned? Construction Power, air, water, etc"],
+        [73,"Communication Method of Shift Handover?  Diary?"],
+        [74,"Shutdown Team Focus from Planning Phase to Implementation Phase?"],
+        [75,"Roles & Responsibilities of Shutdown Planning Team - Clearly understood?"]
+      ]}
+    ];
+
+    /* ============ RENDER ============ */
+    (function render(){
+      var container = document.getElementById("sections");
+      var html = "";
+      for (var s=0; s<SECTIONS.length; s++){
+        var sec = SECTIONS[s], qHtml = "";
+        for (var i=0; i<sec.qs.length; i++){
+          var num = sec.qs[i][0], text = sec.qs[i][1], id = "q1_" + num;
+          qHtml += ''
+            + '<div class="question" data-id="'+id+'" data-qnum="'+num+'">'
+            +   '<div class="qtext"><span class="qid">'+num+'.</span> '+text+'</div>'
+            +   '<div class="qrow">'
+            +     '<div class="radios">'
+            +       '<label title="No plan / no proof"><input type="radio" name="'+id+'" value="1"> 1</label>'
+            +       '<label title="Draft / informal evidence"><input type="radio" name="'+id+'" value="2"> 2</label>'
+            +       '<label title="Documented & partly used"><input type="radio" name="'+id+'" value="3"> 3</label>'
+            +       '<label title="Approved + audit trail"><input type="radio" name="'+id+'" value="4"> 4</label>'
+            +       '<label title="Embedded & improving"><input type="radio" name="'+id+'" value="5"> 5</label>'
+            +     '</div>'
+            +     '<div><textarea name="'+id+'_c" placeholder="Comments, evidence, links..."></textarea></div>'
+            +   '</div>'
+            +   '<div class="qmeta">Hint: 1 No plan • 2 Draft • 3 Documented & partly used • 4 Approved + evidence • 5 Embedded & improving</div>'
+            + '</div>';
+        }
+        html += '<details '+(s===0?'open':'')+'><summary>'+sec.title+'</summary><div class="panel">'+qHtml+'</div></details>';
+      }
+      container.innerHTML = html;
+    })();
+
+    /* Evidence dialog */
+    document.getElementById("mgmtEvidence").onclick = function(){ document.getElementById("mgmtEvidenceDlg").showModal(); };
+    document.getElementById("mgmtEvidenceClose").onclick = function(){ document.getElementById("mgmtEvidenceDlg").close(); };
+
+    /* Save / Clear */
+    document.getElementById("mgmtSave").onclick = function(){
+      document.body.dispatchEvent(new Event("change",{bubbles:true}));
+      alert("Saved Management responses.");
+    };
+    document.getElementById("mgmtClear").onclick = function(){
+      if(!confirm("Clear all Management answers and comments?")) return;
+      document.querySelectorAll('input[type="radio"]').forEach(function(r){ r.checked = false; });
+      document.querySelectorAll('textarea').forEach(function(t){ t.value = ""; });
+      document.body.dispatchEvent(new Event("change",{bubbles:true}));
+    };
+
+    /* Print: pure DOM, no document.write and no template strings */
+    document.getElementById("mgmtPrint").onclick = function(){
+      var rows = Array.from(document.querySelectorAll(".question")).map(function(q){
+        var qnum = q.getAttribute("data-qnum") || "";
+        var id = q.getAttribute("data-id") || "";
+        var txt = (q.querySelector(".qtext") ? q.querySelector(".qtext").textContent : id).replace(/^\s*\d+\.\s*/,"").trim();
+        var picked = q.querySelector('input[type="radio"]:checked');
+        var score = picked ? picked.value : "";
+        var commentEl = q.querySelector('textarea[name="'+id+'_c"]');
+        var comment = commentEl ? commentEl.value : "";
+        return {qnum:qnum, text:txt, score:score, comment:comment};
+      });
+
+      var scores = rows.map(function(r){ return Number(r.score)||0; }).filter(function(v){ return v>0; });
+      var avg = scores.length ? (scores.reduce(function(a,b){return a+b;},0) / scores.length) : 0;
+
+      var w = window.open("", "_blank");
+      var docReady = function(){
+        var d = w.document;
+        d.title = "Management Report";
+
+        var style = d.createElement("style");
+        style.textContent = "body{font-family:Inter,system-ui,Segoe UI,Arial;margin:24px;color:#111}"
+          +"h1{margin:0 0 8px}.meta{color:#555;margin-bottom:14px}"
+          +"table{width:100%;border-collapse:collapse}"
+          +"th,td{border:1px solid #ddd;padding:8px;vertical-align:top}"
+          +"th{background:#f5f7fa;text-align:left}"
+          +"@page{margin:16mm}";
+        d.head.appendChild(style);
+
+        var h1 = d.createElement("h1"); h1.textContent = "Shutdown Readiness — Management"; d.body.appendChild(h1);
+        var meta = d.createElement("div"); meta.className="meta";
+        meta.textContent = "Generated: "+(new Date().toLocaleString())+" | Average score: "+avg.toFixed(2)+" / 5";
+        d.body.appendChild(meta);
+
+        var table = d.createElement("table");
+        var thead = d.createElement("thead"); var trh = d.createElement("tr");
+        ["#","Assessment Criteria","Score","Comments / Evidence"].forEach(function(h,i){
+          var th = d.createElement("th"); th.textContent = h;
+          if(i===0) th.style.width="60px";
+          if(i===2){ th.style.width="80px"; th.style.textAlign="center"; }
+          trh.appendChild(th);
+        });
+        thead.appendChild(trh); table.appendChild(thead);
+
+        var tbody = d.createElement("tbody");
+        rows.forEach(function(r){
+          var tr = d.createElement("tr");
+          var td1 = d.createElement("td"); td1.textContent = r.qnum;
+          var td2 = d.createElement("td"); td2.textContent = r.text;
+          var td3 = d.createElement("td"); td3.textContent = r.score || ""; td3.style.textAlign="center";
+          var td4 = d.createElement("td"); td4.textContent = r.comment || "";
+          tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tr.appendChild(td4);
+          tbody.appendChild(tr);
+        });
+        table.appendChild(tbody); d.body.appendChild(table);
+
+        setTimeout(function(){ try{ w.focus(); w.print(); }catch(e){} }, 200);
+      };
+
+      // For some browsers the new window isn't immediately ready
+      try {
+        docReady();
+      } catch(e) {
+        setTimeout(docReady, 50);
+      }
+    };
+  </script>
+
+  <script src="_helper.js"></script>
+</body>
+</html>

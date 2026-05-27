@@ -1,0 +1,13 @@
+AM24Seven AM Madurez Tool - REV4
+
+Fixes and upgrades:
+1. Restored Spider Chart as a visible standalone navigation item in the left menu and mobile menu.
+2. Added Spider Chart button to the top action bar.
+3. Rebuilt subject_maturity_spider.html as a full-width responsive canvas chart that does not depend on Chart.js.
+4. Rebuilt summary_report.html so the subject table, radar/spider profile, executive summary, gaps and element details are rendered from browser assessment data and question JSON files.
+5. Kept the PDF export function only on the top menu/report flow, not on the Spider page.
+6. Added no-data warnings so the user is told when assessment data is not available in local storage.
+7. Preserved current scoring, save/load, notes, CSV export, identification page and report export logic.
+
+Test start file:
+subject_maturity_assessment_index.html

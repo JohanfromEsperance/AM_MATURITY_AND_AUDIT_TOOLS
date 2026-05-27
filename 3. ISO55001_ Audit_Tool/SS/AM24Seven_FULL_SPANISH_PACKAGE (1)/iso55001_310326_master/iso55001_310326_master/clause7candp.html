@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Cláusula 7 — Soporte (ISO 55001) — Context &amp; Purpose</title>
+<style>
+  :root{
+    /* Match site theme */
+    --cream:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --chip:#f3f4f6; --chip2:#eceef1;
+    --maxw:1480px; --content:90vw;
+
+    /* Type scale */
+    --fs-base:clamp(13px,1.2vw,15px);
+    --fs-h1:clamp(18px,2.2vw,22px);
+    --fs-h2:clamp(15px,1.8vw,18px);
+    --fs-meta:clamp(11px,1.05vw,12px);
+  }
+  *{box-sizing:border-box}
+  html,body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+  body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+
+  .wrap{width:min(100%,var(--content),var(--maxw)); margin:0 auto; padding:14px 16px 24px}
+  .topbar{
+    position:sticky; top:0; z-index:5; display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+    background:var(--cream); border-bottom:1px solid var(--line); padding:8px 0 10px;
+  }
+  .btn{appearance:none; border:1px solid var(--line); background:var(--chip); color:var(--ink);
+       padding:8px 12px; border-radius:10px; cursor:pointer}
+  .btn:hover{background:var(--chip2)}
+  .btn.danger{background:#ffecec; border-color:#ef9a9a}
+  .btn.print{background:#eef1ff; border-color:#b6c3ff}
+  .pill{display:inline-block; background:#fafafa; border:1px solid var(--line);
+        color:var(--muted); padding:6px 10px; border-radius:999px; font-size:var(--fs-meta)}
+
+  h1{font-size:var(--fs-h1); margin:10px 0 12px}
+  h2{font-size:var(--fs-h2); margin:10px 0 8px}
+  p{margin:8px 0; color:#374151}
+  ul{margin:6px 0 6px 18px}
+  li{margin:4px 0}
+
+  /* Accordion */
+  .acc{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel); margin:12px 0}
+  .acc + .acc{margin-top:10px}
+  .acc-h{
+    width:100%; text-align:left; background:var(--panel); border:0; border-bottom:1px solid var(--line);
+    display:flex; gap:10px; align-items:center; padding:12px 14px; cursor:pointer; font-weight:700; font-size:var(--fs-h2)
+  }
+  .acc-h:focus{outline:2px solid var(--chip2)}
+  .acc-h .tag{font-size:var(--fs-meta); color:var(--muted); font-weight:600; margin-left:auto}
+  .acc-c{padding:12px 14px; display:none}
+  .acc.open .acc-c{display:block}
+  .acc.open .acc-h{background:#fafafa}
+
+  .grid{display:grid; gap:12px}
+  .callout{border:1px dashed var(--line); border-radius:10px; padding:10px; background:#fff}
+  .note{color:var(--muted); font-size:var(--fs-meta)}
+
+  @media print{
+    .topbar{display:none!important}
+    body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+    .acc-c{display:block!important}
+    .acc-h{background:#fff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="topbar">
+<button class="btn" id="expandAll">Expand all</button>
+<button class="btn" id="collapseAll">Collapse all</button>
+<button class="btn print" id="printBtn">Print</button>
+<button class="btn danger" id="closeBtn">Close</button>
+<span class="pill">Cláusula 7 — Soporte (ISO 55001:2024)</span>
+</div>
+<h1>Cláusula 7 — Soporte</h1>
+<p class="note">This Context &amp; Purpose panel frames the enabling capabilities required to establish, maintain, and improve the AMS: resources, competence, awareness, communication, documented information, data &amp; information, and organisational knowledge. Guía below paraphrases ISO 55002 and maps to GFMAM subjects for cross-framework alignment.</p>
+ 1) Cláusula Overview 
+<section class="acc">
+<button class="acc-h">
+      1) Cláusula Overview
+      <span class="tag">Resources • Competence • Awareness • Communication • DI • Data • Knowledge</span>
+</button>
+<div class="acc-c">
+<p>Cláusula 7 defines the organisational support functions and enabling resources the AMS relies on. It sets the capability conditions for reliable, repeatable, and well-governed asset management across the lifecycle.</p>
+</div>
+</section>
+<!-- 2) Purpose -->
+<section class="acc">
+<button class="acc-h">
+      2) Purpose of Cláusula 7
+      <span class="tag">Capable • Informed • Documented • Knowledge-enabled</span>
+</button>
+<div class="acc-c">
+<ul>
+<li>Ensure sufficient and appropriate resources are available to operate the AMS.</li>
+<li>Make sure people are competent for their AM roles and responsibilities.</li>
+<li>Build awareness of the AMS, roles, and consequences of non-performance.</li>
+<li>Establish effective internal/external communication channels.</li>
+<li>Control documented information required by the AMS/standard.</li>
+<li>Provide high-quality asset data and information for decisions.</li>
+<li>Retain and share organisational knowledge for continuity and improvement.</li>
+</ul>
+</div>
+</section>
+<!-- 3) Sub-clauses & Best-practice Indicators -->
+<section class="acc">
+<button class="acc-h">
+      3) Sub-clause Detail &amp; Best-Practice Indicators
+      <span class="tag">7.1 • 7.2 • 7.3 • 7.4 • 7.5 • 7.6 • 7.7</span>
+</button>
+<div class="acc-c">
+<div class="grid">
+<div class="callout" id="7-1">
+<h2>7.1 Resources</h2>
+<p><strong>Intent:</strong> Determine and provide human, physical, financial, technological, and information resources required for AMS and lifecycle delivery.</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Link resource needs to objectives, risks, criticality, and lifecycle strategies; review adequacy in management review.</p>
+<p><strong>Best-practice indicators:</strong></p>
+<ul>
+<li>Lifecycle-aligned resource plans and budgets tied to risk/condition/criticality.</li>
+<li>Adequate staffing, tooling, technology, and systems evidenced.</li>
+<li>Regular adequacy review at management review.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Groups 1 &amp; 3 — Resource Management, Financial Planificación, Organisational Structure.</p>
+</div>
+<div class="callout" id="7-2">
+<h2>7.2 Competence</h2>
+<p><strong>Intent:</strong> Ensure personnel are competent based on education, training, skills, and experience for AM roles.</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Define role-based competence, assess, address gaps via training/development, and maintain records.</p>
+<ul>
+<li>AM competence framework across strategic/tactical/operational roles.</li>
+<li>Training plans, assessments, and records demonstrable.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Group 1 — Competence &amp; Training, Skills &amp; Capability Framework.</p>
+</div>
+<div class="callout" id="7-3">
+<h2>7.3 Awareness</h2>
+<p><strong>Intent:</strong> Ensure personnel know the AM policy/objectives, their role, and consequences of non-performance.</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Use onboarding, toolbox talks, comms plans, and leadership messages to embed awareness.</p>
+<ul>
+<li>Personnel can explain their AM responsibilities and impacts.</li>
+<li>Awareness embedded in inductions and regular communications.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Group 1 — Awareness, Culture, Engagement &amp; Change.</p>
+</div>
+<div class="callout" id="7-4">
+<h2>7.4 Communication</h2>
+<p><strong>Intent:</strong> Provide structured internal/external communication for asset management activities.</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Define channels and responsibilities for information flow across departments and with regulators, suppliers, contractors, and stakeholders. </p>
+<ul>
+<li>AMS communication plan and channels in use; stakeholder links to 4.2.</li>
+<li>Structured reporting for performance, risk, and incidents.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Group 1 — Stakeholder Communication, Reporting.</p>
+</div>
+<div class="callout" id="7-5">
+<h2>7.5 Documented Information</h2>
+<p><strong>Intent:</strong> Control and maintain documented information required by the AMS and standard.</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Implement document governance for creation, approval, version control, access, retention, and deletion, tied to operational procedures and decisions.</p>
+<ul>
+<li>Controlled procedures, AMPs, and records with clear versioning and review cycles.</li>
+<li>Central repository with authorised approvals and accessibility.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Group 3 — Information Management, Process Control, Document Governance.</p>
+</div>
+<div class="callout" id="7-6">
+<h2>7.6 Data and Information</h2>
+<p><strong>Intent:</strong> Identify, structure, and assure asset data to support lifecycle decisions.</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Define data standards/ownership and assure quality (completeness, accuracy, timeliness, consistency, relevance); integrate across EAM/CMMS, GIS, SCADA, ERP.</p>
+<ul>
+<li>Data standards (taxonomy/hierarchy; ISO 14224 where relevant); register integrity controls.</li>
+<li>Integrado condition/performance/risk/lifecycle data in systems.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Group 5 — Asset Knowledge &amp; Information (Information Quality, Data Standards).</p>
+</div>
+<div class="callout" id="7-7">
+<h2>7.7 Organisational Knowledge</h2>
+<p><strong>Intent:</strong> Retain, share, and apply knowledge (technical and organisational) to deliver AM outcomes.</p>
+<p><strong>ISO 55002 (paraphrased):</strong> Identify critical knowledge, capture lessons learned, provide continuity through workforce changes, and maintain accessible knowledge systems.</p>
+<ul>
+<li>Knowledge management process; lessons learned feeding CI and standards.</li>
+<li>Succession planning; historical performance data curated and accessible.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Group 5 — Knowledge Management, Lessons Learned, Information Systems.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4) Best-practice conformance profile -->
+<section class="acc">
+<button class="acc-h">
+      4) Best-Practice Conformance Profile (Panel Summary)
+      <span class="tag">Conforme • Partial • Non-conforming</span>
+</button>
+<div class="acc-c">
+<h2>Conforme organisations</h2>
+<ul>
+<li>Resourcing aligned to lifecycle needs; competence defined and evidenced.</li>
+<li>Controlled documented information; structured communication; reliable data pipelines.</li>
+<li>Active knowledge management with lessons learned embedded in CI.</li>
+</ul>
+<h2>Partially conforming organisations</h2>
+<ul>
+<li>Competence gaps or inconsistent assessment; fragmented communications.</li>
+<li>Document control uneven; data quality or ownership unclear.</li>
+</ul>
+<h2>Non-conforming organisations</h2>
+<ul>
+<li>No competence framework or resourcing discipline.</li>
+<li>Uncontrolled documentation; unreliable/inaccessible data; no comms plan.</li>
+</ul>
+</div>
+</section>
+<p class="note">Use this page with Cláusula-7 audit questions to validate the enabling platform: resourcing, competence, awareness, communication, documentation, data quality, and knowledge continuity.</p>
+</div>
+<script>
+/* ---------- Accordion behaviours ---------- */
+function setOpen(el, open){ el.classList.toggle('open', !!open); }
+function expandAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,true)); emitHeightSoon(); }
+function collapseAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,false)); emitHeightSoon(); }
+
+document.getElementById('expandAll').onclick=expandAll;
+document.getElementById('collapseAll').onclick=collapseAll;
+document.getElementById('printBtn').onclick=()=>window.print();
+document.getElementById('closeBtn').onclick=()=>postParent({type:'summary:close'});
+
+/* ---------- Parent messaging for fit ---------- */
+function postParent(p){ try{ window.parent && window.parent!==window && window.parent.postMessage(p,'*'); }catch(e){} }
+function emitHeight(){
+  const h=Math.max(720,
+    document.body.scrollHeight, document.documentElement.scrollHeight,
+    document.body.offsetHeight, document.documentElement.offsetHeight);
+  postParent({type:'summary:height', h});
+}
+let emitTimer=null;
+function emitHeightSoon(){ clearTimeout(emitTimer); emitTimer=setTimeout(emitHeight, 40); }
+window.addEventListener('resize', emitHeightSoon);
+if(document.fonts && document.fonts.ready){ document.fonts.ready.then(emitHeightSoon); }
+new ResizeObserver(emitHeightSoon).observe(document.body);
+
+/* ---------- Init ---------- */
+(function init(){
+  const accs=[...document.querySelectorAll('.acc')];
+
+  // Default: all sections closed on load
+  accs.forEach(a => setOpen(a, false));
+
+  // Toggle with "one open at a time" behaviour
+  document.querySelectorAll('.acc-h').forEach(h => h.addEventListener('click', () => {
+    const a = h.parentElement;
+    const isOpen = a.classList.contains('open');
+
+    // Close all first
+    accs.forEach(x => setOpen(x, false));
+
+    // If the clicked one was previously closed, open it; if it was open, leave all closed
+    if (!isOpen) {
+      setOpen(a, true);
+    }
+
+    emitHeightSoon();
+  }));
+
+  postParent({type:'summary:ready'});
+  emitHeightSoon();
+})();
+
+</script>
+</body>
+</html>

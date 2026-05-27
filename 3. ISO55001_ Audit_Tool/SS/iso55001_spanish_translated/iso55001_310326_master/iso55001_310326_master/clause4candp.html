@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Clause 4 — Context &amp; Purpose (ISO 55001)</title>
+<style>
+  :root{
+    /* Match site theme */
+    --cream:#f7f3e8; --ink:#1f2937; --muted:#6b7280; --line:#d1d5db; --panel:#ffffff;
+    --chip:#f3f4f6; --chip2:#eceef1;
+    --maxw:1480px; --content:90vw;
+
+    /* Type scale */
+    --fs-base:clamp(13px,1.2vw,15px);
+    --fs-h1:clamp(18px,2.2vw,22px);
+    --fs-h2:clamp(15px,1.8vw,18px);
+    --fs-meta:clamp(11px,1.05vw,12px);
+  }
+  *{box-sizing:border-box}
+  html,body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+  body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+
+  .wrap{width:min(100%,var(--content),var(--maxw)); margin:0 auto; padding:14px 16px 24px}
+  .topbar{
+    position:sticky; top:0; z-index:5; display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+    background:var(--cream); border-bottom:1px solid var(--line); padding:8px 0 10px;
+  }
+  .btn{appearance:none; border:1px solid var(--line); background:var(--chip); color:var(--ink);
+       padding:8px 12px; border-radius:10px; cursor:pointer}
+  .btn:hover{background:var(--chip2)}
+  .btn.danger{background:#ffecec; border-color:#ef9a9a}
+  .btn.print{background:#eef1ff; border-color:#b6c3ff}
+  .pill{display:inline-block; background:#fafafa; border:1px solid var(--line);
+        color:var(--muted); padding:6px 10px; border-radius:999px; font-size:var(--fs-meta)}
+
+  h1{font-size:var(--fs-h1); margin:10px 0 12px}
+  h2{font-size:var(--fs-h2); margin:10px 0 8px}
+  p{margin:8px 0; color:#374151}
+  ul{margin:6px 0 6px 18px}
+  li{margin:4px 0}
+
+  /* Accordion */
+  .acc{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel); margin:12px 0}
+  .acc + .acc{margin-top:10px}
+  .acc-h{
+    width:100%; text-align:left; background:var(--panel); border:0; border-bottom:1px solid var(--line);
+    display:flex; gap:10px; align-items:center; padding:12px 14px; cursor:pointer; font-weight:700; font-size:var(--fs-h2)
+  }
+  .acc-h:focus{outline:2px solid var(--chip2)}
+  .acc-h .tag{font-size:var(--fs-meta); color:var(--muted); font-weight:600; margin-left:auto}
+  .acc-c{padding:12px 14px; display:none}
+  .acc.open .acc-c{display:block}
+  .acc.open .acc-h{background:#fafafa}
+
+  .grid{display:grid; gap:12px}
+  .callout{border:1px dashed var(--line); border-radius:10px; padding:10px; background:#fff}
+  .note{color:var(--muted); font-size:var(--fs-meta)}
+
+  @media print{
+    .topbar{display:none!important}
+    body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:var(--fs-base)/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+  overflow-x:hidden;
+  overflow-y:hidden;
+}
+    .acc-c{display:block!important}
+    .acc-h{background:#fff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="topbar">
+<button class="btn" id="expandAll">Expand all</button>
+<button class="btn" id="collapseAll">Collapse all</button>
+<button class="btn print" id="printBtn">Print</button>
+<button class="btn danger" id="closeBtn">Cerrar</button>
+<span class="pill">Clause 4 — Context &amp; Purpose (ISO 55001:2024)</span>
+</div>
+<h1>Clause 4 — Context of the Organisation</h1>
+<p class="note">Use this Context &amp; Purpose panel during planning and kickoff to align evidence expectations and map good practice. Sections below paraphrase and interpret ISO 55002 guidance and map to GFMAM subjects for practice alignment.</p>
+<!-- 1. Clause Overview -->
+<section class="acc">
+<button class="acc-h">
+      1) Clause Overview
+      <span class="tag">Foundation for AMS • Context • Stakeholders • Scope • Decisions</span>
+</button>
+<div class="acc-c">
+<p>Clause 4 requires an organisation to formally understand and define internal/external factors that affect the AMS, identify stakeholder needs, set AMS scope and boundaries, and establish the decision model used to manage assets through the lifecycle. It is the foundation upon which the rest of the AMS (Liderazgo, Planificación, Operation, Assurance, Improvement) depends.</p>
+<div class="callout note">Downstream clauses should reference evidence defined here (e.g., stakeholder requirements feeding objectives and risk treatment; scope feeding SAMP/AMP boundaries).</div>
+</div>
+</section>
+<!-- 2. Purpose -->
+<section class="acc">
+<button class="acc-h">
+      2) Purpose of Clause 4
+      <span class="tag">Alignment • Scope • Decision Framework</span>
+</button>
+<div class="acc-c">
+<ul>
+<li>Align the AMS with organisational context, strategy, and value definition.</li>
+<li>Embed stakeholder expectations into objectives and risk management.</li>
+<li>Define clear scope, boundaries, interfaces, and justified exclusions.</li>
+<li>Adopt a consistent decision framework (Cost–Riesgo–Desempeño / value-based).</li>
+<li>Provide the baseline for lifecycle plans and performance evaluation.</li>
+</ul>
+<p class="note">Asset management is an organisational discipline, not only a technical function; Clause 4 connects strategy and governance to lifecycle delivery.</p>
+</div>
+</section>
+<!-- 3. Sub-clauses -->
+<section class="acc">
+<button class="acc-h">
+      3) Sub-clause Detail &amp; Best-Practice Indicators
+      <span class="tag">4.1 • 4.2 • 4.3 • 4.4 • 4.5</span>
+</button>
+<div class="acc-c">
+<div class="grid">
+<div class="callout">
+<h2>4.1 Understanding the Organisation and Its Context</h2>
+<p><strong>Intent:</strong> Identify and understand internal and external issues affecting the AMS and achievement of AM objectives.</p>
+<p><strong>ISO 55002 guidance (paraphrased):</strong> Analyse internal factors (structure, culture, resources, finance) and external factors (market, regulation, environment, technology). Review periodically so context stays current and relevant.</p>
+<p><strong>Best-practice indicators:</strong></p>
+<ul>
+<li>Documented context assessment (SWOT/PESTLE/environmental scan) with update cycle.</li>
+<li>Clear line-of-sight from context → risk register → objectives.</li>
+<li>Liderazgo review and sign-off.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Group 1 Organisation &amp; People — Strategic Planificación, Policy, Organisation, Liderazgo.</p>
+</div>
+<div class="callout">
+<h2>4.2 Understanding the Needs and Expectations of Stakeholders</h2>
+<p><strong>Intent:</strong> Identify stakeholders, determine requirements/obligations/expectations, and integrate them into AMS planning and decisions.</p>
+<p><strong>ISO 55002 guidance (paraphrased):</strong> Build a stakeholder register (internal/external), classify requirements (mandatory, contractual, voluntary), and reflect them in objectives and performance criteria.</p>
+<p><strong>Best-practice indicators:</strong></p>
+<ul>
+<li>Complete stakeholder register (roles, interests, influence, obligations).</li>
+<li>Structured engagement mechanisms (workshops, interviews, surveys) with evidence trail.</li>
+<li>Explicit linkage to objectives, KPIs, and risk treatment.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Groups 1 &amp; 2 — Stakeholder Engagement, Riesgo Management, Decision-Making.</p>
+</div>
+<div class="callout">
+<h2>4.3 Determining the Scope of the Gestión de Activos System</h2>
+<p><strong>Intent:</strong> Define physical, organisational, and process boundaries of the AMS; remove ambiguity on assets, processes, interfaces, and exclusions.</p>
+<p><strong>ISO 55002 guidance (paraphrased):</strong> Document scope (asset classes, lifecycle coverage, decision rights, interfaces, exclusions with justification). Scope must align with strategic objectives and be accessible to practitioners.</p>
+<p><strong>Best-practice indicators:</strong></p>
+<ul>
+<li>Controlled scope statement (AMS Manual/SAMP), with boundaries and interfaces.</li>
+<li>Asset/services mapping (hierarchy, lifecycle coverage), justified exclusions.</li>
+<li>Scope reflected in SAMP → AMPs → lifecycle strategies.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Group 2 Estrategia &amp; Planificación — AM Estrategia &amp; Planificación, AMS.</p>
+</div>
+<div class="callout">
+<h2>4.4 Gestión de Activos System</h2>
+<p><strong>Intent:</strong> Establish, implement, maintain, and continually improve an AMS appropriate to the organisation’s needs and context.</p>
+<p><strong>ISO 55002 guidance (paraphrased):</strong> Structure the AMS around processes, roles, interactions, controls, and documented information. Ensure compatibility with business governance and integration with enterprise systems.</p>
+<p><strong>Best-practice indicators:</strong></p>
+<ul>
+<li>Defined AMS documentation set (SAMP, AMPs, procedures, templates).</li>
+<li>Gobernanza model (roles, responsibilities, authorities) and reviews.</li>
+<li>Integration with EAM/CMMS, finance, risk, and compliance systems.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Group 3 Enablers — Asset Information, Processes, Organisational Gobernanza.</p>
+</div>
+<div class="callout">
+<h2>4.5 Asset Decision-Making</h2>
+<p><strong>Intent:</strong> Ensure decisions are evidence-based and value-driven, considering cost, risk, and performance impacts through the lifecycle.</p>
+<p><strong>ISO 55002 guidance (paraphrased):</strong> Define decision criteria (CRP/value methods), use condition and risk evaluation, apply lifecycle costing, and record traceable decisions.</p>
+<p><strong>Best-practice indicators:</strong></p>
+<ul>
+<li>Documented decision criteria/method (CRP or cost-risk-value) and thresholds.</li>
+<li>Ciclo de Vida trade-off modelling (LLC/CAPEX/OPEX) with recorded rationale.</li>
+<li>Use of predictive insights or reliability/risk models.</li>
+</ul>
+<p><strong>GFMAM mapping:</strong> Group 4 Ciclo de Vida Delivery — Demand, Acquisition/Renewal, O&amp;M, Disposal.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Best-practice conformance profile -->
+<section class="acc">
+<button class="acc-h">
+      4) Best-Practice Conformance Profile (Panel Resumen)
+      <span class="tag">Conforming • Partial • Non-conforming</span>
+</button>
+<div class="acc-c">
+<h2>Conforming organisations</h2>
+<ul>
+<li>Clear documentation of organisational context and review cadence.</li>
+<li>Structured stakeholder analysis with active engagement and link to objectives/KPIs.</li>
+<li>Explicit, controlled AMS scope with justified exclusions and interfaces.</li>
+<li>Integrated AMS architecture (SAMP → AMP → lifecycle strategies).</li>
+<li>Evidencia-based, value-driven decision-making with CRP modelling and predictive insights.</li>
+</ul>
+<h2>Partially conforming organisations</h2>
+<ul>
+<li>Informal or incomplete context and stakeholder tracking.</li>
+<li>Scope documented but unclear/incomplete across assets/services.</li>
+<li>Inconsistent decision practices between departments/functions.</li>
+</ul>
+<h2>Non-conforming organisations</h2>
+<ul>
+<li>No documented context or stakeholder analysis.</li>
+<li>No defined AMS scope.</li>
+<li>Reactive decisions without evidence or value framework.</li>
+</ul>
+</div>
+</section>
+<p class="note">This interpretation aligns Clause 4 with GFMAM subject groups to assist cross-framework audits and improvement roadmaps.</p>
+</div>
+<script>
+/* ---------- Accordion behaviours ---------- */
+function setOpen(el, open){ el.classList.toggle('open', !!open); }
+function expandAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,true)); emitHeightSoon(); }
+function collapseAll(){ document.querySelectorAll('.acc').forEach(a=>setOpen(a,false)); emitHeightSoon(); }
+
+document.getElementById('expandAll').onclick=expandAll;
+document.getElementById('collapseAll').onclick=collapseAll;
+document.getElementById('printBtn').onclick=()=>window.print();
+document.getElementById('closeBtn').onclick=()=>postParent({type:'summary:close'});
+
+/* ---------- Parent messaging for fit ---------- */
+function postParent(p){ try{ window.parent && window.parent!==window && window.parent.postMessage(p,'*'); }catch(e){} }
+function emitHeight(){
+  const h=Math.max(720,
+    document.body.scrollHeight, document.documentElement.scrollHeight,
+    document.body.offsetHeight, document.documentElement.offsetHeight);
+  postParent({type:'summary:height', h});
+}
+let emitTimer=null;
+function emitHeightSoon(){ clearTimeout(emitTimer); emitTimer=setTimeout(emitHeight, 40); }
+window.addEventListener('resize', emitHeightSoon);
+if(document.fonts && document.fonts.ready){ document.fonts.ready.then(emitHeightSoon); }
+new ResizeObserver(emitHeightSoon).observe(document.body);
+
+/* ---------- Init ---------- */
+(function init(){
+  const accs=[...document.querySelectorAll('.acc')];
+
+  // Default: all sections closed on load
+  accs.forEach(a => setOpen(a, false));
+
+  // Toggle with "one open at a time" behaviour
+  document.querySelectorAll('.acc-h').forEach(h => h.addEventListener('click', () => {
+    const a = h.parentElement;
+    const isOpen = a.classList.contains('open');
+
+    // Close all first
+    accs.forEach(x => setOpen(x, false));
+
+    // If the clicked one was previously closed, open it; if it was open, leave all closed
+    if (!isOpen) {
+      setOpen(a, true);
+    }
+
+    emitHeightSoon();
+  }));
+
+  postParent({type:'summary:ready'});
+  emitHeightSoon();
+})();
+
+</script>
+</body>
+</html>

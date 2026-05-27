@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>ISO 55001 Auditoría — Printable Report</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+    :root{
+      --bg:#ffffff;
+      --egg:#f7f5f0;
+      --ink:#24303a;
+      --muted:#66727f;
+      --line:#dadfe6;
+    }
+    *{box-sizing:border-box}
+    html,body{
+      margin:0; padding:0;
+      font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--ink); background:#fff;
+      overflow-anchor:none;
+    }
+
+    .topbar{
+      position:sticky; top:0;
+      background:#fff;
+      border-bottom:1px solid var(--line);
+      display:flex; gap:8px;
+      align-items:center; justify-content:space-between;
+      padding:10px 14px; z-index:5;
+    }
+    .btn{
+      border:1px solid var(--line);
+      background:#fff;
+      border-radius:10px;
+      padding:.45rem .9rem;
+      font-weight:600;
+      cursor:pointer;
+      font-size:0.9rem;
+    }
+    .btn:hover{background:#f3f4f7}
+    .btn.primary{background:#111827;color:#f9fafb;border-color:#111827}
+    .btn.primary:hover{background:#020617}
+
+    .wrap{
+      max-width:1100px;
+      margin:0 auto;
+      padding:16px;
+    }
+    h1,h2,h3{margin:.2rem 0 .6rem}
+
+    .card{
+      background:var(--egg);
+      border:1px solid var(--line);
+      border-radius:14px;
+      padding:16px;
+      margin-bottom:16px;
+    }
+    .meta{color:var(--muted);margin-bottom:10px;font-size:0.9rem}
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:10px 16px;
+      font-size:0.9rem;
+    }
+    .field{
+      display:flex;
+      flex-direction:column;
+      gap:2px;
+    }
+    .field label{
+      font-weight:600;
+      font-size:0.85rem;
+      color:#374151;
+    }
+    .field input,
+    .field textarea{
+      border:1px solid var(--line);
+      border-radius:8px;
+      padding:6px 8px;
+      font:inherit;
+      background:#fff;
+    }
+    .field textarea{
+      resize:vertical;
+      min-height:70px;
+    }
+
+    textarea.notes{
+      width:100%;
+      min-height:140px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      padding:10px;
+      background:#fff;
+      font:inherit;
+      resize:vertical;
+    }
+
+    .sec{
+      page-break-before:always;
+      margin-top:16px;
+    }
+    .head{
+      display:flex;
+      align-items:baseline;
+      justify-content:space-between;
+      gap:12px;
+      border-bottom:1px solid var(--line);
+      padding-bottom:6px;
+      margin-bottom:4px;
+    }
+    .kv{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      font-size:.9rem;
+      color:#45525f;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:8px;
+      font-size:0.9rem;
+    }
+    th,td{
+      border:1px solid #e6eaf0;
+      padding:6px 8px;
+      vertical-align:top;
+    }
+    th{
+      background:#f7f9fc;
+      text-align:left;
+    }
+    .qid{white-space:nowrap;width:90px}
+    .state{text-align:center;white-space:nowrap;width:80px;font-weight:600}
+    .clause-col{white-space:nowrap;width:90px}
+    .loading{font-style:italic;color:var(--muted);padding:6px 0}
+
+    /* Dashboard embed */
+    .dash-card{
+      background:var(--egg);
+      border:1px solid var(--line);
+      border-radius:14px;
+      padding:12px 14px;
+    }
+    .dash-note{font-size:0.85rem;color:var(--muted);margin-bottom:6px}
+    .dash-frame{
+      width:100%;
+      height:500px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+
+    #ifx{
+      position:fixed;
+      left:-99999px; top:-99999px;
+      width:1px;height:1px;
+      overflow:hidden;
+      pointer-events:none;
+      opacity:0;
+    }
+
+    @media print{
+      .topbar{display:none}
+      .wrap{padding:0}
+      .card{border:0;background:#fff}
+      textarea.notes,
+      .field input,
+      .field textarea{border:0;min-height:0}
+      thead{display:table-header-group}
+      .dash-frame{
+        height:420px; /* try keep it on a page */
+      }
+    }
+
+    @media (max-width:720px){
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+<div class="topbar">
+<div style="font-weight:800">ISO 55001 Auditoría — Printable Report</div>
+<div>
+<button class="btn" id="btnSaveMeta">Guardar Header</button>
+<button class="btn" id="btnPrint">Print</button>
+<button class="btn" id="btnClose">Cerrar</button>
+</div>
+</div>
+<div class="wrap">
+<!-- COVER / HEADER -->
+<div class="card">
+<h1 id="reportTitle">ISO 55001 Gestión de Activos System Auditoría</h1>
+<div class="meta" id="coverMeta">Loading header…</div>
+<div class="grid" style="margin-bottom:10px">
+<div class="field">
+<label for="auditorName">Auditor name</label>
+<input id="auditorName" placeholder="Name of lead auditor"/>
+</div>
+<div class="field">
+<label for="auditorQuals">Auditor qualifications</label>
+<input id="auditorQuals" placeholder="e.g. CAMA, CTAM, CPAM…"/>
+</div>
+<div class="field">
+<label for="auditorOrg">Auditing organisation / company</label>
+<input id="auditorOrg" placeholder="Consulting firm / internal audit team"/>
+</div>
+<div class="field">
+<label for="auditorAddr">Auditor address / contact</label>
+<input id="auditorAddr" placeholder="Address, email, or contact details"/>
+</div>
+<div class="field">
+<label for="auditDate">Auditoría date</label>
+<input id="auditDate" placeholder="YYYY-MM-DD"/>
+</div>
+<div class="field">
+<label for="auditScope">Auditoría scope (sites / assets / boundaries)</label>
+<textarea id="auditScope" placeholder="Describe organisational boundary, sites, asset classes, period covered, etc."></textarea>
+</div>
+</div>
+<h3>Overall audit notes</h3>
+<textarea class="notes" id="auditNotes" placeholder="Type high-level observations, key strengths, gaps, risks, recommendations, and follow-up actions. These notes can be saved for reuse when regenerating the report."></textarea>
+</div>
+<!-- DASHBOARD SNAPSHOT -->
+<section class="sec">
+<div class="head">
+<h2>Panel Snapshot</h2>
+<div class="kv">
+<div><b>Source:</b> dashboard.html</div>
+<div id="dashHint" style="color:var(--muted);font-size:0.85rem;">
+            Use the main tool to update scores; refresh this report so the dashboard view reflects latest ratings.
+          </div>
+</div>
+</div>
+<div class="dash-card">
+<div class="dash-note">
+          The embedded dashboard shows clause-by-clause question coverage and C / PC / NC distribution.  
+          For board papers, you can also export the dashboard as PNG directly from <code>dashboard.html</code>.
+        </div>
+<iframe class="dash-frame" src="dashboard.html" title="ISO 55001 Auditoría Panel Preview"></iframe>
+</div>
+</section>
+<!-- CLAUSE SECTIONS (auto-built) -->
+<div id="sections"></div>
+</div>
+<!-- hidden iframe host for harvesting clause pages -->
+<div aria-hidden="true" id="ifx"></div>
+<script>
+/* ===================== BASIC UTILS ===================== */
+try{
+  if('scrollRestoration' in history) history.scrollRestoration='manual';
+}catch{}
+
+/** Keep scroll stable while changing DOM. */
+function holdScroll(fn){
+  const x = scrollX, y = scrollY;
+  try{ fn(); } finally{ scrollTo(x,y); }
+}
+
+/* ===================== META STORAGE ===================== */
+const META_KEY = 'iso55001_audit_report_meta_v1';
+
+function loadMeta(){
+  try{ return JSON.parse(localStorage.getItem(META_KEY) || '{}') || {}; }
+  catch{ return {}; }
+}
+function saveMeta(meta){
+  try{ localStorage.setItem(META_KEY, JSON.stringify(meta)); }catch{}
+}
+
+/* Bind header fields */
+const auditorNameEl  = document.getElementById('auditorName');
+const auditorQualsEl = document.getElementById('auditorQuals');
+const auditorOrgEl   = document.getElementById('auditorOrg');
+const auditorAddrEl  = document.getElementById('auditorAddr');
+const auditDateEl    = document.getElementById('auditDate');
+const auditScopeEl   = document.getElementById('auditScope');
+const auditNotesEl   = document.getElementById('auditNotes');
+const coverMetaEl    = document.getElementById('coverMeta');
+
+(function initMeta(){
+  const meta = loadMeta();
+  auditorNameEl.value  = meta.auditorName  || '';
+  auditorQualsEl.value = meta.auditorQuals || '';
+  auditorOrgEl.value   = meta.auditorOrg   || '';
+  auditorAddrEl.value  = meta.auditorAddr  || '';
+  auditDateEl.value    = meta.auditDate    || '';
+  auditScopeEl.value   = meta.auditScope   || '';
+  auditNotesEl.value   = meta.auditNotes   || '';
+
+  const ts = meta.generatedAt
+    ? new Date(meta.generatedAt)
+    : new Date();
+  coverMetaEl.textContent =
+    `Generated: ${ts.toLocaleString()} • Standard: ISO 55001:2024 • Scope and details below.`;
+})();
+
+document.getElementById('btnSaveMeta').onclick = () => {
+  const meta = {
+    auditorName : auditorNameEl.value.trim(),
+    auditorQuals: auditorQualsEl.value.trim(),
+    auditorOrg  : auditorOrgEl.value.trim(),
+    auditorAddr : auditorAddrEl.value.trim(),
+    auditDate   : auditDateEl.value.trim(),
+    auditScope  : auditScopeEl.value.trim(),
+    auditNotes  : auditNotesEl.value.trim(),
+    generatedAt : new Date().toISOString()
+  };
+  saveMeta(meta);
+  coverMetaEl.textContent =
+    `Generated: ${new Date(meta.generatedAt).toLocaleString()} • Standard: ISO 55001:2024 • Scope and details below.`;
+  alert('Header and notes saved for this browser.');
+};
+
+/* ===================== CLAUSE CONFIG ===================== */
+
+const CLAUSES = [
+  { id:"4",  title:"Context of the organisation",         page:"clause4.html"  },
+  { id:"5",  title:"Leadership",                          page:"clause5.html"  },
+  { id:"6",  title:"Planning",                            page:"clause6.html"  },
+  { id:"7",  title:"Support",                             page:"clause7.html"  },
+  { id:"8",  title:"Operation",                           page:"clause8.html"  },
+  { id:"9",  title:"Performance Evaluation",              page:"clause9.html"  },
+  { id:"10", title:"Improvement",                         page:"clause10.html" }
+];
+
+/* Snapshot of answers maintained by clause pages (if available) */
+let answersSnapshot = {};
+try{
+  answersSnapshot = JSON.parse(localStorage.getItem('iso55001_audit_answers') || '{}') || {};
+}catch{
+  answersSnapshot = {};
+}
+
+/* ===================== IFRAME LOADER (like STO report) ===================== */
+
+const ifx = document.getElementById('ifx');
+
+/** Load a clause page in a hidden iframe and return its document once radios have rendered. */
+function loadDocViaIframe(url){
+  return new Promise((resolve,reject)=>{
+    const f = document.createElement('iframe');
+    f.src = url;
+    f.setAttribute('sandbox','allow-same-origin allow-scripts');
+    f.setAttribute('tabindex','-1');
+    f.setAttribute('aria-hidden','true');
+    f.style.width='1px';
+    f.style.height='1px';
+    f.style.opacity='0';
+    f.style.pointerEvents='none';
+
+    const cleanup = () => { try{f.remove();}catch{} };
+
+    f.onload = () => {
+      const doc = f.contentDocument || f.contentWindow.document;
+      let tries = 0;
+      const timer = setInterval(()=>{
+        tries++;
+        const radios = doc.querySelectorAll('input[type=radio][name]');
+        const qs     = doc.querySelectorAll('.q');
+        if(radios.length>0 || qs.length>0 || tries>40){
+          clearInterval(timer);
+          try{ resolve(doc); } catch(e){ reject(e); }
+          cleanup();
+        }
+      },50);
+    };
+    f.onerror = () => { cleanup(); reject(new Error('iframe load error')); };
+
+    ifx.appendChild(f);
+  });
+}
+
+/* ===================== HARVEST QUESTIONS FROM CLAUSE PAGE ===================== */
+
+/**
+ * Returns an array of:
+ * {
+ *   code: "Q 4.1.2",
+ *   clause: "4.1",
+ *   text: "Question text…",
+ *   state: "C"|"PC"|"NC"|"NA",
+ *   notes: "…"
+ * }
+ */
+function harvestClause(doc, clauseId){
+  const rows = [];
+  const snapshot = Array.isArray(answersSnapshot[clauseId])
+    ? answersSnapshot[clauseId]
+    : [];
+  const snapMap = {};
+  snapshot.forEach(r=>{
+    if(!r || !r.code) return;
+    snapMap[String(r.code).trim()] = {
+      state:(r.state||'').trim(),
+      notes:(r.notes||'')
+    };
+  });
+
+  const cards = Array.from(doc.querySelectorAll('.q'));
+  cards.forEach(card=>{
+    const codeEl = card.querySelector('.q-code');
+    const textEl = card.querySelector('.q-text');
+    const notesEl= card.querySelector('.notes textarea');
+
+    const codeText = codeEl ? codeEl.textContent.trim() : '';
+    const text = textEl ? textEl.textContent.trim() : '';
+    const qid  = card.getAttribute('data-qid') || '';
+
+    // derive subclause from id if possible
+    let clauseNum = '';
+    if(qid && qid.includes('.')){
+      const parts = qid.split('.');
+      clauseNum = parts[0] + '.' + parts[1];
+    }
+
+    // default from DOM
+    let state = 'NA';
+    const radios = Array.from(card.querySelectorAll('input[type="radio"]'));
+    const checked = radios.find(r=>r.checked);
+    if(checked && checked.value) state = checked.value;
+
+    let notes = notesEl ? notesEl.value || '' : '';
+
+    // override from snapshot if present (ensures we align with dashboard)
+    const snapKey = codeText || (qid ? 'Q '+qid : '');
+    if(snapKey && snapMap[snapKey]){
+      if(snapMap[snapKey].state) state = snapMap[snapKey].state;
+      if(snapMap[snapKey].notes) notes = snapMap[snapKey].notes;
+    }
+
+    rows.push({
+      code: codeText || (qid ? 'Q '+qid : ''),
+      clause: clauseNum,
+      text,
+      state,
+      notes
+    });
+  });
+
+  return rows;
+}
+
+/* ===================== BUILD REPORT BODY ===================== */
+
+const sectionsContainer = document.getElementById('sections');
+
+function clauseStats(rows){
+  const total = rows.length || 1;
+  let c=0, pc=0, nc=0, ans=0;
+  rows.forEach(r=>{
+    if(r.state==='C') { c++; ans++; }
+    else if(r.state==='PC') { pc++; ans++; }
+    else if(r.state==='NC') { nc++; ans++; }
+  });
+  return {
+    total,
+    answered: ans,
+    pctAnswered: Math.round(ans/total*100),
+    c, pc, nc
+  };
+}
+
+(async function buildReport(){
+  for(const clause of CLAUSES){
+    let sec;
+    holdScroll(()=>{
+      sec = document.createElement('section');
+      sec.className = 'sec';
+
+      const head = document.createElement('div');
+      head.className = 'head';
+
+      const h2 = document.createElement('h2');
+      h2.textContent = `Clause ${clause.id} — ${clause.title}`;
+
+      const kv = document.createElement('div');
+      kv.className = 'kv';
+      kv.innerHTML = `<div>Loading clause responses…</div>`;
+
+      head.appendChild(h2);
+      head.appendChild(kv);
+      sec.appendChild(head);
+
+      const loading = document.createElement('div');
+      loading.className = 'loading';
+      loading.textContent = 'Reading saved audit data for this clause…';
+      sec.appendChild(loading);
+
+      sectionsContainer.appendChild(sec);
+    });
+
+    try{
+      const doc  = await loadDocViaIframe(clause.page);
+      const rows = harvestClause(doc, clause.id);
+
+      if(!rows.length) throw new Error('no rows found');
+
+      const stats = clauseStats(rows);
+      const kv = sec.querySelector('.kv');
+      if(kv){
+        kv.innerHTML =
+          `<div><b>Questions:</b> ${stats.total}</div>`+
+          `<div><b>Answered:</b> ${stats.answered} (${stats.pctAnswered}%)</div>`+
+          `<div><b>C / PC / NC:</b> ${stats.c} / ${stats.pc} / ${stats.nc}</div>`;
+      }
+
+      const table = document.createElement('table');
+      table.innerHTML = `
+        <thead>
+          <tr>
+            <th class="qid">Question code</th>
+            <th class="clause-col">Sub-clause</th>
+            <th>Audit question / criteria</th>
+            <th class="state">State (C / PC / NC)</th>
+            <th>Comments / Evidence</th>
+          </tr>
+        </thead>
+      `;
+      const tbody = document.createElement('tbody');
+
+      rows.forEach(r=>{
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td class="qid">${r.code || ''}</td>
+          <td class="clause-col">${r.clause || ''}</td>
+          <td>${r.text || ''}</td>
+          <td class="state">${r.state || 'NA'}</td>
+          <td>${r.notes ? String(r.notes).replace(/\n/g,'<br>') : ''}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      table.appendChild(tbody);
+
+      holdScroll(()=>{
+        const loading = sec.querySelector('.loading');
+        if(loading) sec.replaceChild(table, loading);
+      });
+
+    }catch(err){
+      console.warn('Report build error for clause', clause.id, err);
+      holdScroll(()=>{
+        const loading = sec.querySelector('.loading');
+        if(loading) loading.textContent = 'Could not read questions for this clause (check clause page and local storage).';
+      });
+    }
+  }
+})();
+
+/* ===================== BUTTONS ===================== */
+
+document.getElementById('btnPrint').onclick = () => window.print();
+document.getElementById('btnClose').onclick = () => window.close();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+[
+  {
+    "element": "6.1.1 General",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.1.1",
+    "questionNo": "ISO-12",
+    "question": "Can the organisation demonstrate, with objective evidence, that it when planning for the asset management system, does the organization consider internal and external issues, including climate change, referenced in Q1 and Q2, and stakeholder needs and expectations referenced in Q3 to determine the risks and opportunities that need to be addressed to achieve its intended results in accordance with ISO 55001:2024 clause 6.1.1 (General)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.1.1 General is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.1.1 General are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.1.1 General is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.1.1 General is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.1.1 General is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.1.1 General: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Context analysis, issue register, climate relevance assessment and AMS scope inputs",
+    "auditPrompts": "• Does this approach provide assurance that asset management objectives will be achieved? • Does this approach ensure undesired effects are prevented or reduced? • Does this approach ensure continual improvement is achieved?",
+    "whyItMatters": "This clause ensures that organizations proactively identify factors that could impact asset management outcomes, both threats and opportunities, and that it embeds strategic foresight and resilience into planning and decision-making.",
+    "questionGuidance": "When assessing this question the assessor should I) look for structured identification methods (e.g. predictive modelling tools, workshops, risk matrices), ii) confirm alignment with strategic context and stakeholder needs, iii) check for lifecycle coverage, i.e. risks and opportunities should span planning to disposal, iv) assess documentation and traceability, e.g. risk registers, decision logs etc., v) verify review mechanisms and update frequency, and vi) ensure integration into broader decision-making processes."
+  },
+  {
+    "element": "6.1.2 Actions to address risk",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.1.2",
+    "questionNo": "ISO-13",
+    "question": "Can the organisation demonstrate, with objective evidence, that it established processes for the assessment of risks related to assets, asset management and the asset management system in accordance with ISO 55001:2024 clause 6.1.2 (Actions to address risk)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.1.2 Actions to address risk is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.1.2 Actions to address risk are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.1.2 Actions to address risk is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.1.2 Actions to address risk is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.1.2 Actions to address risk is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.1.2 Actions to address risk: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset risk framework, risk register, treatment plans, contingency interface and control effectiveness evidence",
+    "auditPrompts": "• Do these risk assessment processes enable the identification of risks? • Do these risk assessment processes enable the analysis of risks and how they change over time? • Do these risk assessment processes enable the evaluation of risks? • Do these risk assessment processes enable the organization to determine the criticality of assets in achieving its asset management objectives? • Do these risk assessment processes enable the organization to consider alternatives and decide on preferred options to treat risks?",
+    "whyItMatters": "This clause ensures that risk identification leads to tangible, planned actions. It bridges strategy and execution, embedding risk response into the operational fabric of the organization.",
+    "questionGuidance": "When assessing this question, review documented action plans linked to identified risks. Confirm integration into asset management processes (e.g. maintenance, investment planning). Check for clear ownership, timelines, and expected outcomes. Assess monitoring mechanisms and how effectiveness is tracked. Look for feedback loops and continual improvement practices. Validate contingency planning for critical risks."
+  },
+  {
+    "element": "6.1.2 Actions to address risk",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.1.2",
+    "questionNo": "ISO-14",
+    "question": "Can the organisation demonstrate, with objective evidence, that it ensure that its risks related to assets, asset management and the asset management system are considered in its overall risk management approach, including contingency planning in accordance with ISO 55001:2024 clause 6.1.2 (Actions to address risk)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.1.2 Actions to address risk is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.1.2 Actions to address risk are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.1.2 Actions to address risk is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.1.2 Actions to address risk is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.1.2 Actions to address risk is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.1.2 Actions to address risk: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset risk framework, risk register, treatment plans, contingency interface and control effectiveness evidence",
+    "auditPrompts": "",
+    "whyItMatters": "This clause ensures that asset management related risks are addressed alongside other business risks in an integrated manner as part of the overall organizational risk management framework.",
+    "questionGuidance": "When assessing this question, review documented action plans linked to identified risks. Confirm integration into asset management processes (e.g. maintenance, investment planning). Check for clear ownership, timelines, and expected outcomes. Assess monitoring mechanisms and how effectiveness is tracked. Look for feedback loops and continual improvement practices. Validate contingency planning for critical risks."
+  },
+  {
+    "element": "6.1.2 Actions to address risk",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.1.2",
+    "questionNo": "ISO-15",
+    "question": "Can the organisation demonstrate, with objective evidence, that it plan actions to address, treat, monitor and communicate risks related to assets, asset management and the asset management system in accordance with ISO 55001:2024 clause 6.1.2 (Actions to address risk)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.1.2 Actions to address risk is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.1.2 Actions to address risk are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.1.2 Actions to address risk is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.1.2 Actions to address risk is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.1.2 Actions to address risk is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.1.2 Actions to address risk: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset risk framework, risk register, treatment plans, contingency interface and control effectiveness evidence",
+    "auditPrompts": "• Do these actions take into account how these risks can change with time? • Are these actions integrated and implemented into the organization's asset management system processes? • Is the effectiveness of these actions evaluated? • Is documented information available on these planned actions and their implementation and evaluation? • Are these actions integrated and implemented into the organization's asset management system processes? • Is the effectiveness of these actions evaluated? • Is documented information available on these planned actions and their implementation and evaluation?",
+    "whyItMatters": "This clause ensures that risk identification leads to tangible, planned actions. It bridges strategy and execution, embedding risk response into the operational structure and culture of the organization.",
+    "questionGuidance": "When assessing this question, review documented action plans linked to identified risks. Confirm integration into asset management processes (e.g. maintenance, investment planning). Check for clear ownership, timelines, and expected outcomes. Assess monitoring mechanisms and how effectiveness is tracked. Look for feedback loops and continual improvement practices. Validate contingency planning for critical risks."
+  },
+  {
+    "element": "6.1.3 Actions to address opportunities",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.1.3",
+    "questionNo": "ISO-16",
+    "question": "Can the organisation demonstrate, with objective evidence, that it established processes for opportunity management in accordance with ISO 55001:2024 clause 6.1.3 (Actions to address opportunities)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.1.3 Actions to address opportunities is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.1.3 Actions to address opportunities are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.1.3 Actions to address opportunities is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.1.3 Actions to address opportunities is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.1.3 Actions to address opportunities is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.1.3 Actions to address opportunities: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Opportunity register, evaluation criteria, improvement pipeline and benefit tracking record",
+    "auditPrompts": "• Do the processes include for the identification, gathering, collection, or capture of opportunities? • Do the processes enable the organization to decide on the opportunities to be addressed to improve performance of the assets, asset management, and the asset management system?",
+    "whyItMatters": "This clause ensures that actions taken are not just implemented, but assessed for impact. It supports learning, adaptation, and continual improvement - core principles of effective asset management.",
+    "questionGuidance": "When assessing this question, check to what extent the organization has identified opportunities from: i) analysis of its context, e.g. PESTEL, ii) internal and external issues, including climate change, iii) stakeholder requirements, iv) feedback and how this informs future planning and corrective actions, v) evaluation frameworks, e.g. KPIs, performance dashboards, vi) audit findings (internal and external), vii) asset management system reviews and management reviews (checking for deviations from expected intended results), viii) evidence of learning, e.g. updated procedures, training etc, ix) review of unplanned events and root cause analysis, and ix) risk analysis, innovation and continual improvements. Ensure transparency and stakeholder communication."
+  },
+  {
+    "element": "6.1.3 Actions to address opportunities",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.1.3",
+    "questionNo": "ISO-17",
+    "question": "Can the organisation demonstrate, with objective evidence, that it plan actions to address the opportunities that have been decided on in accordance with ISO 55001:2024 clause 6.1.3 (Actions to address opportunities)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.1.3 Actions to address opportunities is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.1.3 Actions to address opportunities are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.1.3 Actions to address opportunities is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.1.3 Actions to address opportunities is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.1.3 Actions to address opportunities is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.1.3 Actions to address opportunities: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Opportunity register, evaluation criteria, improvement pipeline and benefit tracking record",
+    "auditPrompts": "• Do these actions take into account how these opportunities can change with time?",
+    "whyItMatters": "This clause ensures that opportunity identification leads to tangible, planned actions. It bridges strategy and execution, embedding risk response into the operational structure and culture of the organization.",
+    "questionGuidance": "When assessing this question, review documented action plans linked to identified opportunities. Confirm integration into asset management processes (e.g. maintenance, investment planning). Check for clear ownership, timelines, and expected outcomes. Assess monitoring mechanisms and how effectiveness is tracked. Look for feedback loops and continual improvement practices. Validate contingency planning for critical risks in realizing the identified opportunities."
+  },
+  {
+    "element": "6.2.1 Strategic asset management plan (SAMP)",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.2.1",
+    "questionNo": "ISO-18",
+    "question": "Can the organisation demonstrate, with objective evidence, that it developed a strategic asset management plan (SAMP) that contains the strategies and approaches for decision-making and the implementation and alignment of asset management activities in accordance with ISO 55001:2024 clause 6.2.1 (Strategic asset management plan (SAMP))?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.2.1 Strategic asset management plan (SAMP) is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.2.1 Strategic asset management plan (SAMP) are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.2.1 Strategic asset management plan (SAMP) is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.2.1 Strategic asset management plan (SAMP) is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.2.1 Strategic asset management plan (SAMP) is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.2.1 Strategic asset management plan (SAMP): assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management decision-making framework, value criteria and decision records",
+    "auditPrompts": "• Is the SAMP consistent with the asset management policy and organizational objectives? • Does the SAMP include a decision making framework, and does it define the value to be achieved? • Are asset management objectives and approaches to achieve them clearly defined in the SAMP? • Does the SAMP determine the processes to identify capabilities needed to achieve asset management objectives? • Are timeframes relevant for achieving the SAMP, and the asset management objectives, clearly defined? • Are contingencies for the achievement of the SAMP, and approaches to achieve them, identified and planned for? • Does the SAMP include approaches for improving the asset management system, asset management, and assets? • To what extent does the organization ensure that the SAMP is aligned with its financial and other resource plans? • Is the SAMP periodically reviewed, updated, and made available as documented information?",
+    "whyItMatters": "A fundamental principle of asset management is the alignment of organizational objectives with technical and financial decisions, plans, and activities. The SAMP is the mechanism through which this alignment is achieved. It translates strategic intent into coordinated asset management objectives, defines the value to be delivered, and establishes the framework for decision making across the asset lifecycle. The SAMP ensures that asset management activities are not only consistent with policy but also integrated with resource planning, risk management, and performance improvement. According to the Institute of Asset Management (IAM) guidance, the SAMP should be context-specific, stakeholder-informed, and continuously updated to remain relevant and effective.",
+    "questionGuidance": "When assessing this question, review the SAMP for alignment with policy and strategy. Confirm inclusion of decision frameworks and value definitions. Check for specific, measurable, achievable, relevant, and time bound (SMART) objectives and lifecycle planning. Look for capability assessments and improvement initiatives. Validate integration with financial/resource plans. Ensure regular review and documentation."
+  },
+  {
+    "element": "6.2.2 Asset management objectives",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.2.2",
+    "questionNo": "ISO-19",
+    "question": "Can the organisation demonstrate, with objective evidence, that it establish measurable (where practicable) asset management objectives at relevant functions and levels to realize value in accordance with ISO 55001:2024 clause 6.2.2 (Asset management objectives)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.2.2 Asset management objectives is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.2.2 Asset management objectives are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.2.2 Asset management objectives is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.2.2 Asset management objectives is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.2.2 Asset management objectives is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.2.2 Asset management objectives: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management objectives register, KPI cascade, targets and monitoring record",
+    "auditPrompts": "• Do the asset management objectives consider organizational context (current and future, and internal and external), risks and opportunities, and asset condition, performance and capability? • Are the asset management objectives consistent and aligned with organizational objectives? • Are the asset management objectives determined to realize value? • Are the asset management objectives consistent with the asset management policy? • Do the asset management objectives consider applicable stakeholder requirements? • Are the asset management objectives monitored, periodically reviewed and updated as appropriate, and communicated to relevant stakeholders? • Are the asset management objectives available as documented information?",
+    "whyItMatters": "Asset management objectives are the operational expression of strategic alignment. They serve as the measurable targets that guide lifecycle activities, resource allocation, and performance monitoring. ISO 55001 emphasizes that these objectives must reflect the organization’s context, stakeholder expectations, and the condition and capability of its assets. The IAM Anatomy and Pathway to Excellence reinforce that objectives should be cascaded across functions and levels, enabling consistent decision-making and accountability. Establishing robust, traceable objectives is essential for demonstrating value realization, managing risk, and achieving continual improvement.",
+    "questionGuidance": "The assessor should check how the organizational objectives are translated into asset management objectives at the highest level (as part of developing the SAMP); and then how these are systematically cascaded down to the different functions (e.g. projects, operations, maintenance, etc.) and at different levels (e.g. operating unit, divisions, departments etc. OR portfolio, asset system, asset classes, etc.). Further guidance on establishing the asset management objectives can be found in ISO 55002 Clause 6.2.1."
+  },
+  {
+    "element": "6.2.3 Planning to achieve asset management objectives",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.2.3",
+    "questionNo": "ISO-20",
+    "question": "Can the organisation demonstrate, with objective evidence, that it establish and maintain asset management plan(s), which are aligned with the asset management policy and SAMP, to achieve its asset management objectives in accordance with ISO 55001:2024 clause 6.2.3 (Planning to achieve asset management objectives)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.2.3 Planning to achieve asset management objectives is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.2.3 Planning to achieve asset management objectives are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.2.3 Planning to achieve asset management objectives is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.2.3 Planning to achieve asset management objectives is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.2.3 Planning to achieve asset management objectives is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.2.3 Planning to achieve asset management objectives: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Approved asset management policy, communication record and policy review evidence",
+    "auditPrompts": "• Are the asset management plans aligned with other organizational planning activities (e.g. finance, HR, other support functions etc.)? • Are the asset management plans developed using a decision-making framework? • Are the asset management plans documented and available? • Do the asset management plans clearly specify what will be done, what resources are needed, who is responsible, and when it will be completed over a given time horizon? • Does the organization determine how results will be evaluated, and how they are used to improve planning? • Does the organization determine requirements for documented information? • Does the organization determine the lifecycle processes, and the methods to be used in managing its assets? • Does the organization determine the financial and non-financial implications of the plans? • Does the organization determine the review period for the asset management plans.",
+    "whyItMatters": "Asset management planning is the vital step in determining the lifecycle activities required to achieve asset management objectives. ISO 55001 requires that planning be integrated with other organizational processes and informed by decision-making frameworks, risk assessments, and resource constraints. The Institute of Asset Management (IAM) guidance on strategic planning and decision support highlights the importance of balancing cost, risk, and performance across time horizons. Effective planning ensures that activities are prioritized, responsibilities are clear, and outcomes are evaluated. It is the operational core of the asset management system, enabling structured delivery of value and resilience.",
+    "questionGuidance": "When answering this question, the assessor should I) review planning documents for completeness and alignment, ii) check that SAMP is part of the organization's planning process, e.g. sets objectives and approach, provides a framework for creating the asset management plans, iii) confirm the use of decision frameworks and lifecycle thinking, iv) check for integration with finance, HR, and other functions, v) assess the clarity of roles, timelines, and evaluation methods, and vi) validate documentation and responsiveness to change."
+  },
+  {
+    "element": "6.3 Planning of changes",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.3",
+    "questionNo": "ISO-21",
+    "question": "Can the organisation demonstrate, with objective evidence, that it have an approach for undertaking change in a planned manner after identifying the need for changes to the assets, asset management and the asset management system in accordance with ISO 55001:2024 clause 6.3 (Planning of changes)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.3 Planning of changes is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.3 Planning of changes are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.3 Planning of changes is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.3 Planning of changes is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.3 Planning of changes is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.3 Planning of changes: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset management plans, implementation schedule, resource plan, risk controls and approval evidence",
+    "auditPrompts": "",
+    "whyItMatters": "This addresses the need for organizations to address the need to manage a range of permanent and temporary changes within the organization related to assets, asset management and the asset management system. This could involve adapting to new legislation, integrating novel technologies, or handling the loss of staff with critical asset knowledge.",
+    "questionGuidance": "The robustness of the organization's change management process needs to be assessed, including the evaluation of risk and opportunities. Risk assessment and management should identify, evaluate, and prioritize activities of the organization related to the assets, asset management and asset management systems. This is because such changes could affect the delivery of asset management objectives."
+  },
+  {
+    "element": "6.3 Planning of changes",
+    "theme": "ISO 55001:2024 Clause 6 - Planning",
+    "clause": "6.",
+    "subClause": "6.3",
+    "questionNo": "ISO-22",
+    "question": "Can the organisation demonstrate, with objective evidence, that it undertake risk assessment on any planned, temporary, or permanent changes to assets, asset management, or the asset management system that can affect the delivery of asset management objectives prior to the implementation of the changes in accordance with ISO 55001:2024 clause 6.3 (Planning of changes)?",
+    "options": [
+      "1 - Initial / Reactive: Evidence for clause 6.3 Planning of changes is incomplete, informal or person-dependent; controls are reactive and not consistently linked to the asset management system.",
+      "2 - Developing / Structured: Requirements for clause 6.3 Planning of changes are recognised and partially documented, but application, ownership and evidence are inconsistent across functions or assets.",
+      "3 - Established / Repeatable: clause 6.3 Planning of changes is defined, approved, implemented and supported by repeatable evidence, assigned accountability and controlled documented information.",
+      "4 - Integrated / Managed: clause 6.3 Planning of changes is integrated with planning, risk, decision-making, resources, delivery and performance evaluation; results are reviewed and acted on.",
+      "5 - Optimised / Value-led: clause 6.3 Planning of changes is continually improved using performance evidence, stakeholder feedback, changing context and cost-risk-performance value outcomes."
+    ],
+    "ratingBasis": "ISO 55001:2024 audit maturity anchor for 6.3 Planning of changes: assess conformity, implementation, objective evidence, effectiveness, integration and continual improvement.",
+    "sourceAlignment": "Rephrased and reorganised from the supplied ISO 55001:2024 audit workbook and aligned to the Asset Academy audit tool format. Reference context: ISO 55001:2024 clauses, ISO 55002 guidance, IAM Anatomy and GFMAM maturity principles.",
+    "requiredArtefact": "Asset risk framework, risk register, treatment plans, contingency interface and control effectiveness evidence",
+    "auditPrompts": "",
+    "whyItMatters": "Temporary or permanent changes may influence the delivery of asset management objectives. Therefore an organization needs to have systems and processes in place to be able to anticipate and assess impact on achieving the asset management objectives.",
+    "questionGuidance": "When answering this question, the robustness of the organization's process for managing change needs to be assessed, including the evaluation of risks and opportunities related to the planned change in assets, asset management and asset management systems. This is because such changes could affect the delivery of asset management objectives."
+  }
+]

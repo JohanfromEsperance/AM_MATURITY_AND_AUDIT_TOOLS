@@ -1,0 +1,20 @@
+REV7 Corporate Objectives AMIP Alignment Patch
+
+Scope implemented:
+- Added Corporate Objectives Alignment section to amip_improvement_plan.html.
+- Allows entry of up to six corporate objectives.
+- Allows TXT/CSV/JSON objective file loading, using the first six objectives found.
+- Saves corporate objectives with the AMIP package in browser local storage.
+- Adds Analyse Objective Alignment buttons in the toolbar and objectives section.
+- Adds Corporate Objective Alignment analytical column to the AMIP action table.
+- Adds objective alignment summary cards: objectives loaded, aligned actions, partial flags and weak/not-evident flags.
+- Updates CSV export to include Corporate Objective Alignment, Alignment Score and Matched Objective.
+- Retains existing AMIP generation, custom lines, delete selected, timeline, save/load and PDF export workflow.
+
+Analytical method:
+- Each AMIP action is compared with loaded corporate objectives using keyword overlap and strategic-theme matching.
+- Strategic themes include safety, risk, compliance, performance, reliability, cost, data, people, sustainability and stakeholder value.
+- Output classifications are Aligned, Partially Aligned, Weak / Not Evident, or No Objectives Loaded.
+
+Primary file changed:
+- amip_improvement_plan.html

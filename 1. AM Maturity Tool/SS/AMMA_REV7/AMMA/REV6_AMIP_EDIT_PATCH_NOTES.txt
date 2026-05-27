@@ -1,0 +1,7 @@
+REV6 AMIP Edit Patch
+- Added Add Custom Line buttons to the top toolbar and AMIP table section.
+- Added selectable AMIP rows with select all and delete selected functions.
+- Added per-line Delete button.
+- Converted owner, priority, current maturity, artefact, recommended action, month and status fields into dropdown controls with default statements.
+- Added expanded WHO dropdown including Engineering Manager, Finance Manager, IT Manager, CEO, COO, CFO, CIO, HR Manager, Reliability Engineer and related AM roles.
+- Preserved save, load, CSV export, PDF export, timeline refresh and AI advisor embed.
